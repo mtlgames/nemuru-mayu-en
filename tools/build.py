@@ -42,8 +42,10 @@ def english(tree: Path) -> None:
     import fmv_insert  # these import this module through extract
     import gfx_insert
     import insert
+    import keyboard
 
     disc = insert.texts(tree)
+    keyboard.patch(disc)
     gfx_insert.patch(disc)
     fmv_insert.patch(disc)
     stray = insert.outside(disc)
