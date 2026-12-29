@@ -1,15 +1,24 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem (disc/overlays, text engine/pointers, compression, graphics survey). Every finding is marked
+with how far it is proven:
 
-- **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
-  passing roundtrip test. Name the test or savestate.
-- **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
-  before code depends on it.
+- **verified** — proven by disassembly, decoded known strings, byte-exact unpack/offset math, or roundtrip test.
+- **guess** — inferred from patterns; promote to verified before code depends on it.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+Addresses are for the Redump Japan disc dump (`SLPS_025.97`, SHA-1 in `rom.sha1`).
+
+## Prior work
+
+Web searches across Romhacking.net, GitHub, and general PS1 translation forums (2026-12-29) found **no** public
+open-source translation patch, disassembly, or file-format documentation for *Nemuru Mayu* (`SLPS-02597` / 眠ル繭).
+All format documentation below is fresh reverse engineering from the disc image.
+
+## Index
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [disc-and-overlays.md](disc-and-overlays.md) | ISO layout, `FILELOC.DAT` index, PS-X EXE header, RAM map, all 26 overlays (`0x04`–`0x1D`), free-space candidates, leftover `mapdebug.bin` | verified |
+| [text.md](text.md) | Shift-JIS + native 1-byte half-width support, all 5 embedded fonts and 4 VRAM renderers, all 34 dialogue control codes (`game.bin`), all text containers and pointer formats (`SLPS_025.97`, overlays, `map.bin`, `enmfile.tbl`, `enmfile.bin`, `enmtbl.bin`/`enemy.bin`) | verified |
+| [compression.md](compression.md) | 16-bit halfword LZSS (`0x8005C274`) decompression & recompression, CLUT + LZ16 image container streams | verified |
+| [graphics.md](graphics.md) | Static sweep of all 20 graphics archives, embedded overlay graphics, and all 133 STR FMVs; official English character spellings from credits | verified |

@@ -16,6 +16,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| イズィム | Izimu | | Official spelling from in-game English credits (`title.bin`, `ending.str`) | Izim, Izum |
+| ダクロ | Dakuro | | Official spelling from in-game English credits | |
+| シリコ | Cirico | | Official spelling from in-game English credits | Shiriko, Silico |
+| カソア | Kasoa | | Official spelling from in-game English credits | |
+| マシウル | Mashiuru | | Official spelling from in-game English credits | Masiuru |
+| ヨウ | You | | Official spelling from in-game English credits (Fairy You) | Yo, Yoh |
+| イン | In | | Official spelling from in-game English credits (Fairy In) | Yin |
 
 ## Places
 | JP | EN | max | notes | Avoid |
