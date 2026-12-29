@@ -8,8 +8,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクの魂を持っているかどうか、{br}光の魔法を当ててみれば分かりマス。{press}",
   "command": 2309258,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hit them with light magic, and we'll know whether they have my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魂は持っていなかったようデス。{press}",
   "command": 2309358,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like this one didn't have the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}！　……魂、持ってるみたいデス！{press}",
   "command": 2309409,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "! ...I think this one has my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}この魂を取り戻せた意味は大っきいデス。{br}ボク、分かりマス。{br}『結界』へ戻りましょう。{press}{clear}{hero}さんにも、{br}きっと、喜んでもらえるはずデス。{press}",
   "command": 2309492,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It means so, so much to have this soul back! I can tell! Let's go back to the Sanctuary.{page}I'm sure you'll be happy about it too, {hero}-san!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクの魂を持っているかどうか、{br}光の魔法を当ててみれば分かりマス。{press}",
   "command": 2309664,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hit them with light magic, and we'll know whether they have my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魂は持っていなかったようデス。{press}",
   "command": 2309759,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like this one didn't have the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクの魂を持っているかどうか、{br}光の魔法を当ててみれば分かりマス。{press}",
   "command": 2309830,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hit them with light magic, and we'll know whether they have my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魂は持っていなかったようデス。{press}",
   "command": 2309925,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like this one didn't have the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクの魂を持っているかどうか、{br}光の魔法を当ててみれば分かりマス。{press}",
   "command": 2309996,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hit them with light magic, and we'll know whether they have my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魂は持っていなかったようデス。{press}",
   "command": 2310096,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like this one didn't have the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}！　……魂、持ってるみたいデス！{press}",
   "command": 2310147,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "! ...I think this one has my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}この魂を取り戻せた意味は大っきいデス。{br}ボク、分かりマス。{br}『結界』へ戻りましょう。{press}{clear}{hero}さんにも、{br}きっと、喜んでもらえるはずデス。{press}",
   "command": 2310230,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It means so, so much to have this soul back! I can tell! Let's go back to the Sanctuary.{page}I'm sure you'll be happy about it too, {hero}-san!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクの魂を持っているかどうか、{br}光の魔法を当ててみれば分かりマス。{press}",
   "command": 2310402,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hit them with light magic, and we'll know whether they have my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魂は持っていなかったようデス。{press}",
   "command": 2310497,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like this one didn't have the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクの魂を持っているかどうか、{br}光の魔法を当ててみれば分かりマス。{press}",
   "command": 2310568,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hit them with light magic, and we'll know whether they have my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魂は持っていなかったようデス。{press}",
   "command": 2310668,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like this one didn't have the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}！　……魂、持ってるみたいデス！{press}",
   "command": 2310719,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "! ...I think this one has my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}この魂を取り戻せた意味は大っきいデス。{br}ボク、分かりマス。{br}『結界』へ戻りましょう。{press}{clear}{hero}さんにも、{br}きっと、喜んでもらえるはずデス。{press}",
   "command": 2310802,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It means so, so much to have this soul back! I can tell! Let's go back to the Sanctuary.{page}I'm sure you'll be happy about it too, {hero}-san!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクの魂を持っているかどうか、{br}光の魔法を当ててみれば分かりマス。{press}",
   "command": 2310974,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hit them with light magic, and we'll know whether they have my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魂は持っていなかったようデス。{press}",
   "command": 2311069,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like this one didn't have the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクの魂を持っているかどうか、{br}光の魔法を当ててみれば分かりマス。{press}",
   "command": 2311140,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hit them with light magic, and we'll know whether they have my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魂は持っていなかったようデス。{press}",
   "command": 2311235,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like this one didn't have the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクの魂を持っているかどうか、{br}光の魔法を当ててみれば分かりマス。{press}",
   "command": 2311306,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hit them with light magic, and we'll know whether they have my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魂は持っていなかったようデス。{press}",
   "command": 2311401,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like this one didn't have the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクの魂を持っているかどうか、{br}光の魔法を当ててみれば分かりマス。{press}",
   "command": 2311472,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hit them with light magic, and we'll know whether they have my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魂は持っていなかったようデス。{press}",
   "command": 2311567,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like this one didn't have the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクの魂を持っているかどうか、{br}光の魔法を当ててみれば分かりマス。{press}",
   "command": 2311638,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hit them with light magic, and we'll know whether they have my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魂は持っていなかったようデス。{press}",
   "command": 2311733,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like this one didn't have the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクの魂を持っているかどうか、{br}光の魔法を当ててみれば分かりマス。{press}",
   "command": 2311804,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hit them with light magic, and we'll know whether they have my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魂は持っていなかったようデス。{press}",
   "command": 2311899,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like this one didn't have the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクの魂を持っているかどうか、{br}光の魔法を当ててみれば分かりマス。{press}",
   "command": 2311970,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hit them with light magic, and we'll know whether they have my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魂は持っていなかったようデス。{press}",
   "command": 2312065,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like this one didn't have the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクの魂を持っているかどうか、{br}光の魔法を当ててみれば分かりマス。{press}",
   "command": 2312136,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hit them with light magic, and we'll know whether they have my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魂は持っていなかったようデス。{press}",
   "command": 2312236,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like this one didn't have the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}！　……魂、持ってるみたいデス！{press}",
   "command": 2312287,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "! ...I think this one has my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}この魂を取り戻せた意味は大っきいデス。{br}ボク、分かりマス。{br}『結界』へ戻りましょう。{press}{clear}{hero}さんにも、{br}きっと、喜んでもらえるはずデス。{press}",
   "command": 2312370,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It means so, so much to have this soul back! I can tell! Let's go back to the Sanctuary.{page}I'm sure you'll be happy about it too, {hero}-san!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『深き光寺院界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、ダークゾーンをくまなく歩く{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 2312728,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Deep Light Temple Realm!{page}It looks like the quest was to walk every corner of the Dark Zone. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:02}ソリタルブ：{br}シリコの魂ってなんだい？{br}ククク……俺達が、正直に話すとでも？{press}",
   "command": 2313569,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico's soul? What's that? Heh heh heh... Did you think we'd be honest with you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:02}ソリタルブ：{br}シリコの魂ってなんだい？{press}",
   "command": 2313656,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico's soul? What's that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:02}ソリタルブ：{br}{hero}め……{br}貴様のせいで……{br}私が『魔界』のエナジーにならないと……{press}",
   "command": 2313706,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Curse you, {hero}... It's your fault... Now I must become the Makai's energy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:02}ソリタレブン：{br}シリコの魂？{br}ここは、墓地だからなあ。{br}関係ないけどね、墓地だからね。{press}",
   "command": 2313834,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico's soul? Well, this is a graveyard, after all. Not that that matters. It's just a graveyard, you know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:02}ソリタレブン：{br}魂？　ここは、墓地だからなあ。{press}",
   "command": 2313930,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "A soul? Well, this is a graveyard, after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:02}ソリタレブン：{br}最悪だ……{br}シリコの魂がなくなったので、{br}私が『魔界』のエナジーにならないと……{press}",
   "command": 2313988,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This is the worst... Cirico's soul is gone, so now I must become the Makai's energy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:02}ソリタテ：{br}シリコの魂？{br}なんだそりゃ……{press}",
   "command": 2314133,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico's soul? What the heck is that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:02}ソリタテ：{br}シリコの魂なんか、知らねえよ……{press}",
   "command": 2314186,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico's soul? How the heck should I know...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:02}ソリタテ：{br}シリコの魂を解放したみたいだな。{br}ならば、{br}私が『魔界』のエナジーにならないと……{press}",
   "command": 2314242,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Looks like you freed Cirico's soul. Then I must become the Makai's energy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:00}潜む者：{br}ささ、目先の欲を捨てるのです。{br}さすれば、幸運が訪れますです。{press}",
   "command": 2314371,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Come, come, throw away your short-sighted greed. Then good luck comes to visit, yes it does.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:00}潜む者：{br}オレたちは、幸運を愛する者{br}君の人生に、ラッキーを呼び込もう！{press}",
   "command": 2314453,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We are the ones who love good luck. Let's call some Lucky into your life!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:00}潜む者：{br}『生前』？{br}……ああ、転生する前のことね。{br}さあて……覚えてナイね。{press}",
   "command": 2314535,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'When I was alive'? ...Ohh, before I was reborn, you mean. Weeell... Don't remember, nope.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:00}潜む者：{br}『魔書事件』？{br}……ああ『魔書事件』ね。{br}オレは、魔書事件の被害者ガイシャね。{press}",
   "command": 2314622,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The 'Grimoire Incident'? ...Ohh, the Grimoire Incident, yes. Me, I was a victim of the Grimoire Incident. A victim, yes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 2314918,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 2315123,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『虚無界』へ行きますカ？{press}",
   "command": 2317908,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Void Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2321928,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2322500,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2323072,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2323644,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2325444,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2326016,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2326588,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2327160,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2327510,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:02}ソリタン：{br}『黒き巨兵』を２体、倒すのです。{press}",
   "command": 2327570,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You must defeat two Black Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:02}残りのキースペルは、{br}ソリターが持っていますです。{press}",
   "command": 2327638,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Solittwo has the rest of the keyspell, he does.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:02}ソリタン：{br}さあ、{br}扉の奥にいる『黒き巨兵』を{br}倒してくださいです。{press}",
   "command": 2327700,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, please defeat the Black Colossus beyond the door, please do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:02}ソリタン：{br}我らは、元ドラゴーネ錬金術工房の者。{br}さ、司祭に話を聞くといいです……ククク{press}",
   "command": 2327789,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We were once of the Dragone Alchemy Workshop, we were. Now, go and hear what the priest has to say, please do... Heh heh heh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "jp": "{color:02}ソリタン：{br}さ、司祭に話を聞くといいです……ククク{press}",
   "command": 2327888,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, go and hear what the priest has to say, please do... Heh heh heh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "jp": "{color:02}ソリタン：{br}シリコの魂？{br}そんなものは、知らないです。{br}わたしは本当に、本当に知らないです。{press}{clear}本当に、本当に知らないです。{press}",
   "command": 2327959,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico's soul? I know of no such thing, I do not. I truly, truly do not know, I do not.{page}Truly, truly do not know, I do not.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "jp": "{color:02}ソリタン：{br}シリコの魂は、{br}この『深き光寺院界』を支えるのに必要だ{br}持ち去らないで……{press}",
   "command": 2328096,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico's soul is needed to hold up this Deep Light Temple Realm. Do not take it away...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{color:02}ソリタン：{br}シリコの魂は、{br}この『深き光寺院界』を支えるのに必要だ{br}持ち去らないで……{press}",
   "command": 2328189,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico's soul is needed to hold up this Deep Light Temple Realm. Do not take it away...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "jp": "{color:02}ソリタン：{br}くそう…………{br}シリコの魂がなくなったので、{br}私が『魔界』のエナジーにならないと……{press}",
   "command": 2328285,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Curse it... Cirico's soul is gone, so now I must become the Makai's energy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "jp": "{color:02}ソリター：{br}秘密、知りたけりゃ、{br}『黒き巨兵』を倒さなければならねえぜ。{press}",
   "command": 2328665,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You wanna know the secret, you gotta beat the Black Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "jp": "{color:02}残りのキースペルは、{br}ソリタンが持っているぜ。{press}",
   "command": 2328760,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Solitone's got the rest of the keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,8 +957,8 @@
   "jp": "{color:02}ソリター：{br}さあ、扉を開けろよ。{press}",
   "command": 2328818,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go on, open the door already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   "jp": "{color:02}ソリター：{br}『黒き巨兵』は、{br}我らの力を抑制する波動を放っていた。{press}",
   "command": 2328873,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Black Colossi were giving off waves that suppressed our power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -983,8 +983,8 @@
   "jp": "{color:02}ソリター：{br}これで、{br}我らの力は解放された。{press}",
   "command": 2328950,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now our power is unleashed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -996,8 +996,8 @@
   "jp": "{color:02}ソリター：{br}シリコの魂など知らんぜ！{press}",
   "command": 2329019,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I don't know a thing about Cirico's soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1009,8 +1009,8 @@
   "jp": "{color:02}ソリター：{br}ソリタンは、魂など持っていないぜ！{press}",
   "command": 2329067,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Solitone's got no soul on him!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1022,8 +1022,8 @@
   "jp": "{color:02}ソリター：{br}ソリタンが魂を持っている？{br}さあてね、知らないねえ……{press}",
   "command": 2329127,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Solitone has the soul? Well now, I wouldn't know...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1035,8 +1035,8 @@
   "jp": "{color:02}ソリター：{br}シリコの魂など知らん！{press}",
   "command": 2329204,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I know nothing of Cirico's soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1048,8 +1048,8 @@
   "jp": "{color:02}ソリター：{br}オマエがシリコの魂を解放し、{br}シリコの魂がなくなったので、{br}オレが『魔界』のエナジーにならないと…{press}",
   "command": 2329250,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You went and freed Cirico's soul. Cirico's soul is gone, so now I've gotta become the Makai's energy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,8 +1061,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2329934,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,8 +1074,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2331272,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2331844,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1100,8 +1100,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2332416,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1113,8 +1113,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2332988,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1126,8 +1126,8 @@
   "jp": "{color:02}ソリタイン：{br}『封印界』にいた、{br}我らの使者には会いましたか？{press}{clear}『恐るべきひとつの御名。ふたつの魂』{br}この言葉を聞きましたか？{br}さあ、その意味を知りたいでしょう。{br}奥へお入りください。{press}",
   "command": 2333192,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Did you meet our envoy in the Realm of Seals?{page}'One dreadful name. Two souls.' Did you hear those words? Come, you must want to know what that means. Please, step inside.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1139,8 +1139,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2333550,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1152,8 +1152,8 @@
   "jp": "{color:02}ソリタイン：{br}『恐るべきひとつの御名。ふたつの魂』{br}さあ、その意味を知りたいでしょう。{br}奥へお入りください。{press}",
   "command": 2333601,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'One dreadful name. Two souls.' Come, you must want to know what that means. Please, step inside.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1165,8 +1165,8 @@
   "jp": "{color:02}ソリタイン：{br}シリコの魂？{br}さあ、知らないな。{br}何のことかな？{press}",
   "command": 2333737,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico's soul? Well, I don't know. Whatever could you mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,8 +1178,8 @@
   "jp": "{color:02}ソリタイン：{br}シリコの魂？{br}何のことかな？{press}",
   "command": 2333809,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico's soul? Whatever could you mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1191,8 +1191,8 @@
   "jp": "{color:02}ソリタイン：{br}シリコの魂かい？{br}東の方へ抜けていった。{press}",
   "command": 2333864,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico's soul, is it? It slipped away to the east.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,8 +1204,8 @@
   "jp": "{color:02}ソリタイン：{br}シリコの魂は、東にある。……ククク……{press}",
   "command": 2333929,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico's soul is in the east. ...Heh heh heh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,8 +1217,8 @@
   "jp": "{color:02}ソリタイン：{br}くそ。{br}シリコの魂がなくなったので、{br}私が『魔界』のエナジーにならないと……{press}",
   "command": 2333993,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Blast. Cirico's soul is gone, so now I must become the Makai's energy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,8 +1230,8 @@
   "jp": "{color:02}ソリタイブ：{br}すべては、{br}邪魔な『黒き巨兵』を倒すことから始まる{press}",
   "command": 2335046,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Everything begins with defeating the Black Colossi that stand in the way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,8 +1243,8 @@
   "jp": "{color:02}ソリタイブ：{br}『黒き巨兵』を倒せたなら{br}司祭イスラ・ソリタリアが{br}相手になってくれる。{press}",
   "command": 2335121,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you can defeat the Black Colossi, the priest Isla Solitaria will deal with you himself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,8 +1256,8 @@
   "jp": "{color:02}ソリタイブ：{br}さあ、司祭の元へ。{press}",
   "command": 2335219,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, to the priest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,8 +1269,8 @@
   "jp": "{color:02}ソリタイブ：{br}さあ、さあ、司祭の元へ。{press}",
   "command": 2335263,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, now, to the priest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1282,8 +1282,8 @@
   "jp": "{color:02}ソリタイブ：{br}この寺院にシリコの魂を持つ者がいるか{br}……だと？{br}さあ、どうかな？{press}",
   "command": 2335322,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Does someone in this temple hold Cirico's soul... you ask? Well now, who can say?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1295,8 +1295,8 @@
   "jp": "{color:02}ソリタイブ：{br}わからんね……。{press}",
   "command": 2335412,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I couldn't tell you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1308,8 +1308,8 @@
   "jp": "{color:02}ソリタイブ：{br}シリコの魂を解放したな。{br}これでは、わたしが{br}『魔界』のエナジーにならなければ……{press}",
   "command": 2335454,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You freed Cirico's soul. Now I will have to become the Makai's energy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1321,8 +1321,8 @@
   "jp": "{color:02}ソリタォー：{br}司祭から話を聞きたくば、{br}『黒き巨兵』を２体、倒して。{press}",
   "command": 2335706,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you would hear the priest speak, defeat two Black Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1334,8 +1334,8 @@
   "jp": "{color:02}ソリタォー：{br}まずは、{br}２体の『黒き巨兵』を倒して。{press}",
   "command": 2335785,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "First, defeat the two Black Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1347,8 +1347,8 @@
   "jp": "{color:02}ソリタォー：{br}さあ、司祭の元へ。{br}あなたの聞きたいことがわかる。{br}くくく……{press}",
   "command": 2335850,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, to the priest. You will get the answers you seek. Heh heh heh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1360,8 +1360,8 @@
   "jp": "{color:02}ソリタォー：{br}さあ、司祭の元へ。{press}",
   "command": 2335936,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, to the priest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1373,8 +1373,8 @@
   "jp": "{color:02}ソリタォー：{br}シリコの魂を持つ者？{br}さあねえ、そんなこと言えないねえ。{br}言わなければ、殺すとでも言うのかい？{press}",
   "command": 2335989,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Who holds Cirico's soul? Well now, I couldn't possibly say. What, will you kill me if I don't talk?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,8 +1386,8 @@
   "jp": "{color:02}ソリタォー：{br}誰が持っているか、{br}{hero}なんかに{br}見抜けるものかよ。{press}",
   "command": 2336107,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "As if the likes of {hero} could ever tell who holds it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1399,8 +1399,8 @@
   "jp": "{color:02}ソリタォー：{br}くそう…………{br}シリコの魂がなくなったので、{br}私が『魔界』のエナジーにならないと……{press}",
   "command": 2336180,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Curse it... Cirico's soul is gone, so now I must become the Makai's energy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1412,8 +1412,8 @@
   "jp": "{color:02}ソリタリー：{br}『魔書事件』の謎を解きたいなら、{br}『黒き巨兵』を倒してください。{press}",
   "command": 2336429,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you wish to solve the riddle of the Grimoire Incident, please defeat the Black Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1425,8 +1425,8 @@
   "jp": "{color:02}残りのキースペルは、{br}ソリタスが持っています。{press}",
   "command": 2336530,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Solitsix has the rest of the keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1438,8 +1438,8 @@
   "jp": "{color:02}ソリタリー：{br}この扉の奥にいる『黒き巨兵』を{br}倒してください{press}",
   "command": 2336588,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please defeat the Black Colossus beyond this door.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1451,8 +1451,8 @@
   "jp": "{color:02}ソリタリー：{br}『魔書事件』の謎を解きたいのでしょう？{br}司祭に話を聞いてください。{press}",
   "command": 2336670,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You wish to solve the riddle of the Grimoire Incident, do you not? Please hear what the priest has to say.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1464,8 +1464,8 @@
   "jp": "{color:02}ソリタリー：{br}司祭に話を聞いてください。{press}",
   "command": 2336761,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please hear what the priest has to say.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1477,8 +1477,8 @@
   "jp": "{color:02}ソリタリー：{br}シリコの魂を誰が持っているか、{br}わたしが答えるとでも？{press}",
   "command": 2336821,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Did you think I would tell you who holds Cirico's soul?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1490,8 +1490,8 @@
   "jp": "{color:02}ソリタリー：{br}シリコの魂など知りません。{press}",
   "command": 2336900,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'm afraid I know nothing of Cirico's soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1503,8 +1503,8 @@
   "jp": "{color:02}ソリタリー：{br}シリコの魂がなくなったので、{br}わたしが『魔界』のエナジーに{br}ならないと……{press}",
   "command": 2336951,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico's soul is gone, so now I must become the Makai's energy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1516,8 +1516,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2337812,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1529,8 +1529,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2338384,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1542,8 +1542,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2338956,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1555,8 +1555,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2339528,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1568,8 +1568,8 @@
   "jp": "{color:02}イスラ・ソリタリア：{br}『恐るべきひとつの御名。ふたつの魂』{br}この言葉の意味を知りたくば、{br}『黒き巨兵』を倒してくるのだ……{press}",
   "command": 2339777,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'One dreadful name. Two souls.' If you would know what those words mean, go and defeat the Black Colossi...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1581,8 +1581,8 @@
   "jp": "{color:02}イスラ・ソリタリア：{br}『恐るべきひとつの御名。ふたつの魂』{br}この言葉の意味を知りたくば、{br}『黒き巨兵』を倒してくるのだ……{press}",
   "command": 2339911,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'One dreadful name. Two souls.' If you would know what those words mean, go and defeat the Black Colossi...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1594,8 +1594,8 @@
   "jp": "{color:02}イスラ・ソリタリア：{br}『霸王の剣』を手に入れたか…………{br}だが、この言葉の謎は知るまい……{press}{clear}『恐るべきひとつの御名。ふたつの魂』{br}この言葉の意味を知りたくば、{br}『黒き巨兵』を倒してくるのだ……{press}",
   "command": 2340040,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So you have gained the Overlord Sword... But I doubt you have solved this riddle...{page}'One dreadful name. Two souls.' If you would know what those words mean, go and defeat the Black Colossi...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1607,8 +1607,8 @@
   "jp": "{color:02}イスラ・ソリタリア：{br}『恐るべきひとつの御名。ふたつの魂』{br}さあ、『黒き巨兵』を倒してくるのだ。{press}",
   "command": 2340365,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'One dreadful name. Two souls.' Now, go and defeat the Black Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1620,8 +1620,8 @@
   "jp": "{color:02}イスラ・ソリタリア：{br}さあ、『黒き巨兵』を倒してくるのだ。{press}",
   "command": 2340472,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, go and defeat the Black Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1633,8 +1633,8 @@
   "jp": "{color:02}イスラ・ソリタリア：{br}もうわかっておろう？{br}我ら元ドラゴーネ錬金術工房の者が{br}何の為に、ここにいるか？{press}{clear}お主のような『呪われた者』を{br}転生させるためだ！{press}{clear}『黒き巨兵』なき今、{br}我らの力を解放できる！{press}",
   "command": 2340537,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Surely you understand by now? What we, once of the Dragone Alchemy Workshop, are here for?{page}To see that 'cursed ones' such as you are reborn!{page}Now that the Black Colossi are no more, we can unleash our power!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1646,8 +1646,8 @@
   "jp": "{color:02}魔光人スプマンテ：{br}シリコの魂を{br}解き放つわけには行かぬのだ……。{press}",
   "command": 2340780,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I cannot let Cirico's soul be set free...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1659,8 +1659,8 @@
   "jp": "{color:02}魔光人スプマンテ：{br}……ＪＵＭＰ呪文が効かぬ！{press}{clear}シリコが……{br}『結界』から邪魔をしているのか！{br}……ならば！{press}",
   "command": 2340866,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...The JUMP spell does not work!{page}Cirico... Meddling from the Sanctuary, are you!? ...Then so be it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1672,8 +1672,8 @@
   "jp": "{color:02}イスラ・ソリタリア：{br}シリコの魂が取り戻したければ、{br}探してみるがいい！{br}……ただでは渡さぬ……渡せぬ…………{press}",
   "command": 2341040,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you want Cirico's soul back, try and find it! ...I will not give it up for nothing... I cannot...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1685,8 +1685,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}{hero}さん。{br}魔人の呪文によって、{br}私の魂が、誰かの手に渡ってしまいました{press}{clear}この『深き光寺院界』にいる{br}１４人のローブの人たちを{br}ひとりずつ、調べるしかなさそうデス。{press}",
   "command": 2341163,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-san. The fiend's spell put my soul into somebody else's hands!{page}It looks like we'll just have to check the 14 people in robes in this Deep Light Temple Realm, one by one.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1698,8 +1698,8 @@
   "jp": "{color:00}潜む者：{br}君、ラッキー！{br}オレ、潜む者。{br}人生でサイコウに大切なモノ、何だ？{press}{clear}そう！　ソレは幸運！　ラッキーですよ！{press}{clear}君が手に入れた未解析アイテムをひとつ！{br}オレにくれないか？{br}幸運を呼び寄せるために。{press}",
   "command": 2341803,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hey, you! Lucky! Me, I'm a Lurker. What's the super most precious thing in life?{page}Yes! It is good luck! It's Lucky, yes!{page}One of those unidentified items you picked up! Won't you give it to me? To call good luck to you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1711,8 +1711,8 @@
   "jp": "{color:00}潜む者：{br}へえ、そう？　もったいない……{br}せっかくイイ事してやろうと思ったのに。{br}ラッキーは１度しかチャンスがナイのに。{press}{clear}……まあイイか。{br}ラッキーを愛するオレの仲間は、{br}暗闇の道の彼方にいるですよ！{br}行くですよ！{press}",
   "command": 2342014,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Oh, really? What a waste... And here I was going to do something nice for you. Lucky only gives you one chance, you know.{page}...Oh, fine. My friends who love Lucky are way down the dark path, yes! Off you go, yes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1724,8 +1724,8 @@
   "jp": "{color:00}潜む者：{br}なんたる不幸……{br}もらえるモノが、ひとつもない……{press}{clear}何か拾ったら、{br}また来るとラッキーになれるですよ！{press}",
   "command": 2342242,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Such terrible bad luck... You have not one thing I can take...{page}Pick something up and come back, and you can be Lucky, yes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1737,8 +1737,8 @@
   "jp": "{color:00}潜む者が、{br}未解析アイテムを１つ抜き取りました。{press}",
   "command": 2342364,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Lurker took 1 unidentified item from you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1750,8 +1750,8 @@
   "jp": "{color:00}潜む者：{br}へええ、これはいいアイテムだ。{br}よし、このアイテムの力を利用して{br}君のＬＰを回復してみようか。{press}",
   "command": 2342418,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ooooh, now this is a good item. Right, let's use this item's power to restore your LP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1763,8 +1763,8 @@
   "jp": "{color:00}潜む者：{br}この階にいるオレの仲間に会えば、{br}もっとイイことしてくれるハズ！{press}{clear}そうそう、欲のない君には、{br}この未解析アイテムを返すよ。{br}目先の小さな欲望にとらわれちゃダメだ。{press}",
   "command": 2342528,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Meet my friends on this floor, and they'll do something even nicer for you, for sure!{page}Oh yes, you have no greed, so I give this unidentified item back. Don't be a slave to small, short-sighted desires.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1776,8 +1776,8 @@
   "jp": "{color:00}潜む者から、{br}未解析アイテムを１つ受け取りました。{press}",
   "command": 2342703,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You received 1 unidentified item from the Lurker.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1789,8 +1789,8 @@
   "jp": "{color:02}ソリタイト：{br}ブレ……いや……あの裏切り者が作った{br}『黒き巨兵』さえいなければ……{press}",
   "command": 2343686,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Brav... No... If only it weren't for the Black Colossi that traitor made...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1802,8 +1802,8 @@
   "jp": "{color:02}ソリタイト：{br}２体の『黒き巨兵』を倒すのだ。{press}",
   "command": 2343779,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You must defeat the 2 Black Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1815,8 +1815,8 @@
   "jp": "{color:02}ソリタイト：{br}『黒き巨兵』を倒したようだな。{br}さあ、司祭に話かけるがいい。{press}",
   "command": 2343837,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It seems you have defeated the Black Colossi. Now, go and speak to the priest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1828,8 +1828,8 @@
   "jp": "{color:02}ソリタイト：{br}覚悟は決まった？{br}なら、{br}司祭に話かけるがいい。{press}",
   "command": 2343922,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Is your mind made up? Then go and speak to the priest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1841,8 +1841,8 @@
   "jp": "{color:02}ソリタイト：{br}たぶん。{br}呪いは、東の方に動いたんじゃない？{br}ククク……{press}",
   "command": 2344012,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Maybe. The curse moved off to the east, don't you think? Heh heh heh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1854,8 +1854,8 @@
   "jp": "{color:02}ソリタイト：{br}ここよりも東にあるよ。{br}シリコの魂は。…………ククク……{press}",
   "command": 2344092,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's east of here. Cirico's soul, that is. ...Heh heh heh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1867,8 +1867,8 @@
   "jp": "{color:02}ソリタイト：{br}たぶん。{br}シリコの魂は、東の方にあるんじゃない？{press}",
   "command": 2344175,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Maybe. Cirico's soul is off to the east, don't you think?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1880,8 +1880,8 @@
   "jp": "{color:02}ソリタイト：{br}ここよりも東にあるよ。{br}シリコの魂は。…………ククク……{press}",
   "command": 2344248,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's east of here. Cirico's soul, that is. ...Heh heh heh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1893,8 +1893,8 @@
   "jp": "{color:02}ソリタイト：{br}『魔界』には魂が必要…………{br}シリコの魂がなくなったので、{br}私が『魔界』のエナジーにならないと……{press}",
   "command": 2344328,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Makai needs souls... Cirico's soul is gone, so now I must become the Makai's energy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1906,8 +1906,8 @@
   "jp": "{color:02}ソリタブン：{br}『黒き巨兵』を倒すのだ。{br}全てはそれからだ。{press}",
   "command": 2344594,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Defeat the Black Colossi. Everything else comes after that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1919,8 +1919,8 @@
   "jp": "{color:02}ソリタブン：{br}『黒き巨兵』を倒すのだ。{press}",
   "command": 2344663,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Defeat the Black Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1932,8 +1932,8 @@
   "jp": "{color:02}ソリタブン：{br}いよいよだ。{br}さあ、司祭の話を聞くのだ。{press}",
   "command": 2344715,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The time has come. Now, hear what the priest has to say.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1945,8 +1945,8 @@
   "jp": "{color:02}ソリタブン：{br}さあ、司祭の話を聞くのだ。{press}",
   "command": 2344780,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, hear what the priest has to say.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1958,8 +1958,8 @@
   "jp": "{color:02}ソリタブン：{br}シリコの魂だと？{br}知ってても、教えるわけがなかろうよ。{br}魔法で攻撃されても言わぬ！{press}",
   "command": 2344841,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico's soul, you say? Even if I knew, why would I tell you? Attack me with magic, and I still won't talk!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1971,8 +1971,8 @@
   "jp": "{color:02}ソリタブン：{br}{hero}ごときに{br}見つけ出せるわけもない……{br}魔法で撃たれても口は割らん…………{press}",
   "command": 2344947,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "As if the likes of {hero} could ever find it... Shoot me with magic, and my lips stay sealed...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1984,8 +1984,8 @@
   "jp": "{color:02}ソリタブン：{br}なんたることか……{br}シリコの魂がなくなったので、{br}私が『魔界』のエナジーにならないと……{press}",
   "command": 2345044,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This is terrible... Cirico's soul is gone, so now I must become the Makai's energy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1997,8 +1997,8 @@
   "jp": "{color:02}ソリタス：{br}シリコの魂を取り戻したくば、{br}『黒き巨兵』を倒すのです。{press}",
   "command": 2345297,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you want Cirico's soul back, you must defeat the Black Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2010,8 +2010,8 @@
   "jp": "{color:02}残りのキースペルは、{br}ソリタリーが持っています。{press}",
   "command": 2345388,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Solitthree has the rest of the keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2023,8 +2023,8 @@
   "jp": "{color:02}ソリタス：{br}『黒き巨兵』が邪魔なのです。{press}",
   "command": 2345448,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Black Colossi are in the way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2036,8 +2036,8 @@
   "jp": "{color:02}ソリタス：{br}『黒き巨兵』が消え、{br}我らの力は解放された。{br}さあ、司祭の元へ。{press}",
   "command": 2345511,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Black Colossi are gone, and our power is unleashed. Now, to the priest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2049,8 +2049,8 @@
   "jp": "{color:02}ソリタス：{br}さあ、司祭の元へ。{press}",
   "command": 2345597,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, to the priest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2062,8 +2062,8 @@
   "jp": "{color:02}ソリタス：{br}ソリタリーの言う通り、{br}私たちは知りませんです。{br}　　　　　　　　　　　　　　　本当に。{press}",
   "command": 2345648,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "As Solitthree says, we do not know, we do not.{page}...Truly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2075,8 +2075,8 @@
   "jp": "{color:02}ソリタス：{br}ソリタリーの言う通り。{press}",
   "command": 2345758,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "As Solitthree says.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2088,8 +2088,8 @@
   "jp": "{color:02}ソリタス：{br}シリコの魂がなくなったので、{br}私が『魔界』のエナジーにならないと……{press}",
   "command": 2345804,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico's soul is gone, so now I must become the Makai's energy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2101,8 +2101,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2346564,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2114,8 +2114,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2347136,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2127,8 +2127,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2347708,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2140,8 +2140,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2348280,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2153,8 +2153,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2351000,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2166,8 +2166,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2351572,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2179,8 +2179,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 2352144,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2192,8 +2192,8 @@
   "jp": "{color:02}イトリー：{br}この『魔界』を消し去る方法を{br}知る者がいます。{press}{clear}でも、その方法を実行できる者がいません{br}……あなたなら……もしかして……{press}",
   "command": 2354872,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There are those who know how to wipe out this Makai.{page}But there is no one who can carry it out. ...Except you... just maybe...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2205,8 +2205,8 @@
   "jp": "{color:02}イトリー：{br}嘘に気をつけて……{br}この『深き光寺院界』は、{br}嘘つきだらけです。{press}",
   "command": 2355014,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Beware of lies... This Deep Light Temple Realm is full of liars.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2218,8 +2218,8 @@
   "jp": "{color:02}セメタリ・ビアンコ：{br}墓場には手を出すな……{br}呪われ、転生し、封じられ、{br}過去を忘れた怒れる魂が眠っている……{press}{clear}『楽園』の糧となるために……{press}",
   "command": 2355834,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Keep your hands off the graveyard... Cursed, reborn, sealed away, angry souls who have forgotten their past are sleeping here...{page}To become food for Eden...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2231,8 +2231,8 @@
   "jp": "{color:00}ゼーアネモーネ：{br}ここは！{br}人生に幸運を呼び込む者の集う場所。{press}{clear}人生で最高に大切なものは、幸運！{br}君が手に入れた未解析アイテムをひとつ！{br}幸運を呼び寄せるために、{br}オレにクレないか？{press}",
   "command": 2359583,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This is the place! The place where those who call good luck into their lives gather.{page}The most precious thing in life is good luck! One of those unidentified items you picked up! To call good luck to you, won't you give it to me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2244,8 +2244,8 @@
   "jp": "{color:00}ゼーアネモーネ：{br}……最悪の不幸が訪れればいい！{br}目先の欲に溺れ死にすればいい！{press}",
   "command": 2359774,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I hope the worst bad luck of all comes to you! I hope you drown in your short-sighted greed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2257,8 +2257,8 @@
   "jp": "{color:00}ゼーアネモーネが、{br}未解析アイテムを１つ抜き取りました。{press}",
   "command": 2359868,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Seeanemone took 1 unidentified item from you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2270,8 +2270,8 @@
   "jp": "{color:00}ゼーアネモーネ：{br}ハン、こんなモノしか持ってないのか？{press}{clear}幸運のために、もっとアイテムが必要だ。{br}もっとクレないか？{press}",
   "command": 2359930,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hah, is this all the junk you have?{page}Good luck needs more items. Won't you give me more?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2283,8 +2283,8 @@
   "jp": "{color:00}ゼーアネモーネ：{br}なんだ……もらえそうな未解析アイテム{br}持ってないじゃないか！{br}キエーーッケッケッケッケ！{press}{clear}ならば、もう用はない！{br}ものども！{br}こいつの幸運から何から……全てを！{br}全てを！　奪ってしまえぇぇえ！！{press}",
   "command": 2360054,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What... You don't have any unidentified items worth taking! Kyeeeh keh keh keh!{page}Then I have no more use for you! Men! Take this one's good luck and all the rest... Everything! Everything! Take it aaall!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2296,8 +2296,8 @@
   "jp": "{color:00}潜む者：{br}『連なる者』と闘えるなんて！{br}超幸運！{br}アンタにとっては超不運！{press}",
   "command": 2360297,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I get to fight the Linked One! Super lucky! For you, super unlucky!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2309,8 +2309,8 @@
   "jp": "{color:00}潜む者：{br}人として生き延びたいなんていう{br}目先の欲を捨てるのです。{br}さすれば、転生という幸運が訪れますです{press}",
   "command": 2360422,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Give up that short-sighted desire to go on living as a human. Then the good luck called rebirth will come to you, yes it will.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2322,8 +2322,8 @@
   "jp": "{color:00}潜む者：{br}君は『魔書事件』の{br}新たな被害者ガイシャね！{press}",
   "command": 2360579,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Grimoire Incident has a new victim! A victim, yes, and it's you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2335,8 +2335,8 @@
   "jp": "{color:00}潜む者：{br}オレたち、本当は、{br}この『楽園』で生まれた。{br}お前をだますために！{press}",
   "command": 2360685,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The truth is, we were born here in Eden. To trick you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2348,8 +2348,8 @@
   "jp": "{color:00}ゼーアネモーネ：{br}お前の自由は限られた時間の中だけの事。{br}お前の幸運は用意された限りあるモノ。{br}転生すれば、人の限界を越えられる！{press}{clear}お前も転生して、{br}魔精霊になれば永遠に生きられよう！{press}",
   "command": 2360808,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Your freedom lasts only so long. There's only so much good luck set aside for you. Be reborn, and you can go beyond human limits!{page}Be reborn as a Demon Spirit, and you too can live forever!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2361,8 +2361,8 @@
   "jp": "{color:00}ゼーアネモーネ：{br}楽園で生まれたオレたち魔物には分からん{br}人間として生きるって……{br}どういう感じ……だ？{press}",
   "command": 2361016,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We monsters were born in Eden, so we cannot know... To live as a human... What does it... feel like?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2374,8 +2374,8 @@
   "jp": "{color:00}奪われたアイテムが{br}いくつか取り戻せました。{press}",
   "command": 2361137,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You got back some of the items that were stolen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2387,8 +2387,8 @@
   "jp": "{color:02}イトォー：{br}よかった……{br}殺されちゃうかと思ったよ……{press}{clear}途中で魔物とバッタリ！{br}なんとかたどり着けたよ。{br}さ、回復の祭壇が使えるよ。{press}",
   "command": 2362378,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Oh, good... I thought I was going to get killed...{page}I bumped right into a monster on the way! But I made it here somehow. Now you can use the Altar of Recovery!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2400,8 +2400,8 @@
   "jp": "{color:02}イトォー：{br}よかった……{br}殺されちゃうかと思ったよ……{press}{clear}途中で魔物とバッタリ！{br}決闘して、こんなもの手に入れたよ。{br}プレゼントするよ。{press}",
   "command": 2362522,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Oh, good... I thought I was going to get killed...{page}I bumped right into a monster on the way! We had a duel, and look what I got! It's a present for you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2413,8 +2413,8 @@
   "jp": "{color:02}イトォー：{br}よかった……{br}殺されちゃうかと思ったよ……{press}{clear}途中で魔物とバッタリ！{br}決闘して、こんなもの手に入れたよ。{br}プレゼントするよ。{press}",
   "command": 2362673,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Oh, good... I thought I was going to get killed...{page}I bumped right into a monster on the way! We had a duel, and look what I got! It's a present for you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2426,8 +2426,8 @@
   "jp": "{color:02}イトン：{br}『ロレンス』と『デジデリオ』父子のこと{br}知っていますか？{br}彼らは、本当の親子ではないらしい。{press}{clear}知っていますか？{br}ブレイブハートの本当の名を？{press}{clear}それに、我らの主の名を知っていますか？{br}我らの主も転生させられたのです。{br}古の精霊となって、{br}『結界』の奥深くで眠っています。{press}",
   "command": 2363016,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Do you know about Laurence and Desiderio, the father and son? They say those two are not really parent and child.{page}Do you know Braveheart's real name?{page}And do you know the name of our master? Our master, too, was forced to be reborn. Our master became an Ancient Spirit, and now sleeps deep within the Sanctuary.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2439,8 +2439,8 @@
   "jp": "{color:02}イトン：{br}さあ、回復の祭壇へ、どうぞ！{press}",
   "command": 2363301,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This way to the Altar of Recovery, please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2452,8 +2452,8 @@
   "jp": "{color:02}ソリタサーテ：{br}ここに来たということは……{br}そうか……貴様…………{br}……だがな、シリコの魂など知りません！{press}",
   "command": 2363962,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you have come here... I see... You... ...But I'm afraid I know nothing of Cirico's soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2465,8 +2465,8 @@
   "jp": "{color:02}ソリタサーテ：{br}シリコの魂など知りません！{press}",
   "command": 2364078,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'm afraid I know nothing of Cirico's soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2478,8 +2478,8 @@
   "jp": "{color:02}ソリタサーテ：{br}シリコの魂を探しているのか？{br}俺が持っている。……なんてな。{press}",
   "command": 2364134,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Looking for Cirico's soul? I've got it. ...Just kidding.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2491,8 +2491,8 @@
   "jp": "{color:02}ソリタサーテ：{br}俺が持っている。……ククク。{press}",
   "command": 2364221,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I've got it. ...Heh heh heh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2504,8 +2504,8 @@
   "jp": "{color:02}ソリタサーテ：{br}確かに、間違いなく、絶対に、{br}シリコの魂がなくなったので、{br}私が『魔界』のエナジーにならないと……{press}",
   "command": 2364277,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Certainly, without a doubt, absolutely, Cirico's soul is gone, so now I must become the Makai's energy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2517,8 +2517,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2364538,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2530,8 +2530,8 @@
   "jp": "{color:02}ソリタォーテ：{br}シリコの魂を探しているのか？{br}俺が持っている。……なんてな。{press}",
   "command": 2364603,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Looking for Cirico's soul? I've got it. ...Just kidding.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2543,8 +2543,8 @@
   "jp": "{color:02}ソリタォーテ：{br}俺が持っている。……ククク。{press}",
   "command": 2364690,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I've got it. ...Heh heh heh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2556,8 +2556,8 @@
   "jp": "{color:02}ソリタォーテ：{br}シリコの魂を探しているのか？{br}俺が持っている。……そんなはずがない！{press}",
   "command": 2364748,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Looking for Cirico's soul? I've got it. ...As if!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2569,8 +2569,8 @@
   "jp": "{color:02}ソリタォーテ：{br}俺が持っている。……嘘だよ。{press}",
   "command": 2364843,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I've got it. ...That's a lie.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2582,8 +2582,8 @@
   "jp": "{color:02}ソリタォーテ：{br}永遠に生き続けたかった……が！{br}シリコの魂がなくなったので、{br}オレが『魔界』のエナジーにならなければ{press}",
   "command": 2364899,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I wanted to go on living forever... But! Cirico's soul is gone, so now I have to become the Makai's energy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2595,8 +2595,8 @@
   "jp": "{color:00}ゼーアネモーネ：{br}ククク……。{press}",
   "command": 2365336,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2608,8 +2608,8 @@
   "jp": "{color:00}ゼーアネモーネ：{br}ゆっくりしていけ……。{press}",
   "command": 2365448,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Stay as long as you like...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2621,8 +2621,8 @@
   "jp": "{color:02}イトリー：{br}さあ、回復の祭壇へ、どうぞ！{press}",
   "command": 2365723,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This way to the Altar of Recovery, please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2634,8 +2634,8 @@
   "jp": "{color:02}イトォー：{br}さあ、回復の祭壇へ、どうぞ！{press}",
   "command": 2365843,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This way to the Altar of Recovery, please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2647,8 +2647,8 @@
   "jp": "{color:02}ツァイト：{br}ム！　シリコが人間だったころ、{br}『魔界』に飲み込まれ、ソナタと同様に{br}『魔界』をさまよったことがある。{press}{clear}その時、力を貸した大精霊がいた……{br}あの方の復活を、我らは望ム！　ム！{br}では、ソナタの痛手を癒そう。{press}{clear}この寺院から、回復の祭壇へと{br}９枚の扉を抜けて行け。{br}さすれば、ソナタの受けた痛手の全てが{br}回復されよう。{press}{clear}ム！　ただし、{br}扉は『封印王』の魔力で封じられている。{br}扉の色に応じた魔法を当てれば{br}扉の封印が解かれる。{press}",
   "command": 2365980,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Mm! When Cirico was human, Cirico too was swallowed by the Makai and wandered it, just as you do.{page}There was a Great Spirit who lent aid in those days... We wish for that one's return! Mm! Now, let us heal your wounds.{page}From this temple, pass through the 9 doors to the Altar of Recovery. Do so, and every wound you have taken shall be healed.{page}Mm! However, the doors are sealed by the Sealing King's magic. Strike a door with magic that matches its color, and its seal shall be undone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2660,8 +2660,8 @@
   "jp": "{color:02}ツァイト：{br}ソナタの回復準備はできておる！{br}ム！　回復の祭壇へ行くがよい！{press}",
   "command": 2366415,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "All is ready for your recovery! Mm! Go to the Altar of Recovery!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2673,8 +2673,8 @@
   "jp": "{color:02}ツァイト：{br}しばし、待たれよ！{press}",
   "command": 2366504,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Wait a while!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2686,8 +2686,8 @@
   "jp": "{color:02}ツァイト：{br}今、このフロアに隠れている{br}仲間を呼び出した。{br}すぐに到着するだろう。{press}",
   "command": 2366555,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just now called a comrade who was hidden on this floor. The wait shall not be long.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2699,8 +2699,8 @@
   "jp": "{color:02}イトリー：{br}ダークゾーンの小部屋から{br}やってまいりました！{br}お待たせしました！{press}{clear}ダークゾーンを越えた場所に、{br}『ラッ教』という寺院があるのだけれど{br}見つけても、近づかない方がいいですよ。{press}",
   "command": 2366715,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Here I am, all the way from the little room in the Dark Zone! Sorry to keep you waiting!{page}Past the Dark Zone, there's a temple called the Luck Cult. But if you find it, you'd better not go near it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2712,8 +2712,8 @@
   "jp": "{color:02}ツァイト：{br}ソナタの回復準備はできておる！{br}ム！　回復の祭壇へ行くがよい！{press}",
   "command": 2366964,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "All is ready for your recovery! Mm! Go to the Altar of Recovery!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2725,8 +2725,8 @@
   "jp": "{color:02}ツァイト：{br}１０階で、ワレワレの仲間に出会ったか？{br}イトォーという名前の者が{br}待っていたはずだが。{press}{clear}まあ、よい。{br}今から、そいつを呼び出そう。{br}しばし、待たれよ！{press}",
   "command": 2367053,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Did you meet our comrade on B10? One by the name of Zeitfour should have been waiting there.{page}Ah, well. I shall call that one now. Wait a while!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2738,8 +2738,8 @@
   "jp": "{color:02}ツァイト：{br}呼び出した仲間イトォーは、{br}１０階から徒歩でやってくるため、{br}少し時間がかかる。{press}{clear}到着までは、回復の祭壇が使えないが、{br}あきらめてほしい。{press}",
   "command": 2367232,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Zeitfour, the comrade I called, is coming on foot from B10, and so it will take a little time.{page}Until then, the Altar of Recovery cannot be used. I must ask you to bear with it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2751,8 +2751,8 @@
   "jp": "{color:02}ツァイト：{br}呼び出した仲間イトォーは、{br}１０Ｆから徒歩でやってくるため、{br}少し時間がかかる。{press}{clear}到着までは、回復の祭壇が使えないが、{br}あきらめてほしい。{press}",
   "command": 2367401,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Zeitfour, the comrade I called, is coming on foot from B10, and so it will take a little time.{page}Until then, the Altar of Recovery cannot be used. I must ask you to bear with it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2764,8 +2764,8 @@
   "jp": "{color:02}ツァイト：{br}ソナタの回復準備はできておる！{br}ム！　回復の祭壇へ行くがよい！{press}",
   "command": 2367564,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "All is ready for your recovery! Mm! Go to the Altar of Recovery!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2777,8 +2777,8 @@
   "jp": "{color:02}ツァイト：{br}ムム！　いよいよ、最後……。{press}{clear}ムーーーー。もう分かっているだろうが、{br}ソナタが回復の祭壇を使うたびに、{br}一人ずつ、ワが仲間は死んでいく。{br}身代わりなのだよ、ソナタの。{press}{clear}ワが命さえ残っていれば、{br}再び仲間を作りだすこともできるので{br}気に病むことはない。ム！{press}{clear}だが、ワが命が消えてしまえば、{br}仲間は二度とよみがえれず、{br}回復の祭壇は二度と使えなくなる。{press}{clear}一度『結界』に帰り、{br}ワが仲間を復活させることをススめるが！{br}ムム……。{press}",
   "command": 2367653,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Mm, mm! So this is the last one...{page}Hmmmm... You must know by now. Each time you use the Altar of Recovery, one of my comrades dies. In your place, you see.{page}So long as my own life remains, I can make more comrades. You need not let it trouble you. Mm!{page}But if my life should go out, my comrades can never come back, and the Altar of Recovery can never be used again.{page}I do advise you to go back to the Sanctuary once, and let my comrades revive! Mmm...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2790,8 +2790,8 @@
   "jp": "{color:02}イトー：{br}シリコは、かつて、{br}この『魔界』のほとんどを破壊しました。{press}{clear}でも、最後には『封印王』に敗れ、{br}転生してしまったのです。{press}{clear}あなたは、『封印王』に勝てますか？{br}ああ、それから、暗闇の彼方に隠れた{br}幸運好きの連中には、{br}気をつけてください。{press}",
   "command": 2368576,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Long ago, Cirico destroyed most of this Makai.{page}But in the end, Cirico lost to the Sealing King, and was reborn.{page}Can you beat the Sealing King? Oh, and one more thing. Please be careful of that luck-loving bunch hidden away in the far dark.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2803,8 +2803,8 @@
   "jp": "{color:02}イトー：{br}さあ、回復の祭壇へ、どうぞ！{press}",
   "command": 2368827,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This way to the Altar of Recovery, please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2816,8 +2816,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}何かの力で、封じられていマス。{press}",
   "command": 2370585,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Some kind of power is keeping it sealed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2829,8 +2829,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『剣王界』へ行きますカ？{press}",
   "command": 2370634,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Sword King Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

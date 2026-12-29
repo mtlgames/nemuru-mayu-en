@@ -8,8 +8,8 @@
   "jp": "{color:03}氷寺院からの脱走者：{br}ダクロの過去…………{br}悲しみに彩られた過去だ…………{press}",
   "command": 2891552,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Dakuro's past... It's a past colored by sorrow...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:03}氷寺院からの脱走者：{br}あの氷寺院にいた司祭たちは{br}元ドラゴーネ錬金術工房にいた者たち。{br}俺も、そうさ。{press}{clear}さあ、迷宮の奥へいくなら、{br}地下７階まで送ってあげよう。{br}送ってあげようか？{press}",
   "command": 2891639,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The priests in that Ice Temple all used to be with the Dragone Alchemy Workshop. So was I.{page}Now, if you're going deeper into the labyrinth, I'll send you to B7. Shall I send you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:03}氷寺院からの脱走者：{br}さあ、迷宮の奥へいくなら、{br}地下７階まで送ってあげよう。{br}送ってあげようか？{press}",
   "command": 2891837,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, if you're going deeper into the labyrinth, I'll send you to B7. Shall I send you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:03}氷寺院からの脱走者：{br}ダクロの生前の秘密を知りたくないか？{press}{clear}……い、いや、俺の口からは言えないよ。{br}知りたいなら、{br}自分で、奴等に聞いてくれ。{br}もう、あそこには戻りたくないんだ。{press}{clear}氷寺院へ行くつもりはあるかい？{press}",
   "command": 2892434,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Wouldn't you like to know Dakuro's secret, from when he was alive?{page}...N-no, not from me. I can't say it. If you want to know, go and ask them yourself. I don't ever want to go back there.{page}Do you mean to go to the Ice Temple?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:03}氷寺院からの脱走者：{br}……そうか。{press}{clear}だが、ダクロの過去と『魔書事件』は、{br}無関係ではないのだ。{press}",
   "command": 2892654,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I see.{page}But Dakuro's past and the Grimoire Incident aren't unconnected, you know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:03}氷寺院からの脱走者：{br}……そうか。行くのか。{br}よし。{press}",
   "command": 2892756,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I see. You're going. Good.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:03}秘密を知りたいなら、{br}奴等の言いなりになって、{br}油断させるように。{br}ただし、奴等の嘘には騙されるな。{press}{clear}補助魔法は、習得しているか？{press}{clear}まだならば、『結界』の{br}コードトレーニングで、{br}習得しておくべきだ。{br}ドリームクレジットをあげよう。{press}",
   "command": 2892813,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you want the secret, do whatever they tell you and get them off their guard. Just don't be fooled by their lies.{page}Have you learned any Support Magic?{page}If you haven't, you should learn some in Code Training at the Sanctuary. Here, take some Dream Credits.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:03}青花の子供：{br}早く、ともだちを助けてー！{br}きみわるいクモのエジキになっちゃうよ！{press}",
   "command": 2893096,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hurry, help my friends! They're gonna get eaten up by a creepy spider!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:03}青花の子供：{br}こんな伝説を知ってるよ。{press}{clear}『連なる者すなわち魔界の戦士{br}　永劫の時を切り裂く剣を手に{br}　悪夢の楽園を滅ぼさん』{press}{clear}ウワサで聞いたんだけど、{br}『人花界』から、{br}いくつかの世界を越えたところに{br}『宝鎖界』ってところがあって……{press}{clear}すごい武器があるらしいよ。{br}それが伝説の剣かどうかは、知らないけど{press}{clear}ねえ、迷宮の奥へいくなら、{br}地下２階まで送ってあげるよ。{br}送ってあげようか？{press}",
   "command": 2893198,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "I know a legend. It goes like this.{page}'The Linked One, warrior of\\nthe Makai, shall raise the\\nsword that cleaves eternity\\nand end the nightmare Eden.'{page}It's just a rumor I heard, but a few worlds past the Human Flower Realm there's a place called the Jeweled Chain Realm...{page}They say there's an amazing weapon there. I don't know if it's the sword in the legend, though.{page}Hey, if you're going deeper in the labyrinth, I'll send you to B2. Want me to send you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:03}青花の子供：{br}『連なる者すなわち魔界の戦士{br}　永劫の時を切り裂く剣を手に{br}　悪夢の楽園を滅ぼさん』{press}{clear}ねえ、迷宮の奥へいくなら、{br}地下２階まで送ってあげるよ。{br}送ってあげようか？{press}",
   "command": 2893593,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'The Linked One, warrior of\\nthe Makai, shall raise the\\nsword that cleaves eternity\\nand end the nightmare Eden.'{page}Hey, if you're going deeper in the labyrinth, I'll send you to B2. Want me to send you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:03}青花の子供：{br}『連なる者すなわち魔界の戦士{br}　永劫の時を切り裂く剣を手に{br}　悪夢の楽園を滅ぼさん』{press}{clear}『獣王界』までたどり着いたみたいだね。{br}すごい武器があるという『宝鎖界』は{br}『獣王界』の少し先だよ。{press}{clear}ねえ、迷宮の奥へいくなら、{br}地下４階まで送ってあげるよ。{br}送ってあげようか？{press}",
   "command": 2893789,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "'The Linked One, warrior of\\nthe Makai, shall raise the\\nsword that cleaves eternity\\nand end the nightmare Eden.'{page}So you made it to the Beast King Realm! The Jeweled Chain Realm's just a little farther on. That's where they say the amazing weapon is!{page}Hey, if you're going deeper in the labyrinth, I'll send you to B4. Want me to send you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:03}青花の子供：{br}『連なる者すなわち魔界の戦士{br}　永劫の時を切り裂く剣を手に{br}　悪夢の楽園を滅ぼさん』{press}{clear}ねえ、迷宮の奥へいくなら、{br}地下４階まで送ってあげるよ。{br}送ってあげようか？{press}",
   "command": 2894084,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'The Linked One, warrior of\\nthe Makai, shall raise the\\nsword that cleaves eternity\\nand end the nightmare Eden.'{page}Hey, if you're going deeper in the labyrinth, I'll send you to B4. Want me to send you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:03}青花の子供：{br}ぼくのともだちを助けて！{press}{clear}ぼくはこの『魔界』の地下２階にある{br}『人花界』から逃げてきたんです。{br}一緒に、このコワイ世界に生まれた仲間が{br}きみわるいクモに食べられてるんだ。{press}{clear}ぼくじゃ、クモと決闘しても{br}エジキになるだけなんだ！{br}たすけて！　おねがい！{press}",
   "command": 2897188,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Help my friends!{page}I ran away from the Human Flower Realm. It's on B2 of this Makai. My friends were born into this scary world with me, and now a creepy spider's eating them!{page}If I had a duel with the spider, I'd just get eaten up too! Help! Please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:03}青花の子供：{br}そう…………。ぼくらなんて、{br}死ねばいいっていうんだね……{br}そんなこと言わないで、たすけて！{press}",
   "command": 2897459,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Oh... So you're saying we should just die, huh... Don't say that! Help us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:03}青花の子供：{br}ありがとう！{br}さすが、ぼくと同じように呪われた人！{br}気持ちがわかってますね！{press}",
   "command": 2897572,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Thank you! I knew somebody cursed just like me would understand how we feel!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:03}そうだ！　これ、使って！{br}ぼくが持ってても、無駄になるだけだし。{press}",
   "command": 2897666,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Oh, I know! Here, use this! It'd just go to waste if I kept it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}迷宮内で手に入れたばかりのアイテムは、{br}詳しいことがわからない。{press}{clear}どうやら、武器のようだ。{br}『結界』に戻って、解析してみようか。{press}{clear}迷宮内で決闘に負けた場合、{br}未解析アイテムは、全て消えてしまう。{br}無事に持ち帰られるかどうかは、{br}君、次第さ。{press}",
   "command": 2897746,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "When you've only just picked up an item in the labyrinth, you can't tell much about it.{page}Seems to be a weapon. How about we head back to the Sanctuary and identify it?{page}Lose a duel in the labyrinth, and every unidentified item you have disappears. Whether you get them home safe is up to you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:02}光の魔界を研究する者：{br}わたしからの質問は、{br}シリコの迷宮でさせてもらう。{press}",
   "command": 2898056,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I will ask you my question in Cirico's labyrinth.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:02}光の魔界を研究する者：{br}君は、君が最も尊敬する人物と{br}刃を交えることができるだろうか？{br}君の答えを行動で示してもらおう。{press}",
   "command": 2898138,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Could you cross swords with the person you respect the most? Show me your answer in deeds.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:04}剣王界の門番：{br}黒き鋼鉄の王国へもいらしてください。{press}{clear}防御を使いこなしていらっしゃいますか？{br}武器で切り裂けぬ特殊攻撃などは、{br}左手の防御で耐えてください。{br}そして、いずれ黒き王国へ！{press}",
   "command": 2898276,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Pray visit the black Kingdom of Steel as well.{page}Are you making full use of your guard? When a special attack or the like cannot be cut with a weapon, withstand it by guarding with your left hand. And one day, come to the black kingdom!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:04}剣王界の門番：{br}やはり、{hero}様は{br}我が王国の魔剣を受け継ぐことが{br}できたのですね！{press}",
   "command": 2898466,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is just as I believed! You were able to inherit our kingdom's demon sword, {hero}-sama!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:04}深き闇寺院よりの使者：{br}我が預言を聞きたくば、{br}カソアの迷宮へ来たれ。{press}{clear}ＤＣが欲しくば、罠を斬り歩けばよい。{br}罠を破壊すれば、{br}ＤＣ、ＬＰ、ＩＰなどが手に入るからな。{br}せいぜい強くなることだ。我らのために。{press}",
   "command": 2898563,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you would hear our prophecy, come to Kasoa's labyrinth.{page}If it is DC you want, walk about and cut down the traps. Destroy a trap and DC, LP, IP and more are yours. Do your best to grow strong. For our sake.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:04}深き闇寺院よりの使者：{br}我らを乗り越えた君は、{br}さらに奥へと進んでもらわねばならぬ。{press}",
   "command": 2898774,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have overcome us. Now you must go on, deeper still.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:02}白花屋敷よりの使者：{br}我らにも、お力をお貸し下さい。{press}",
   "command": 2898877,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I beseech you, lend your strength to us as well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:02}白花屋敷よりの使者：{br}みんな、『魔界』から解放されて{br}喜んでいることでしょう。{press}",
   "command": 2898938,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They must all be rejoicing now that they are free of the Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:02}光寺院からの脱走者：{br}光寺院の奴等は、{br}『白き騎士』の秘密を持っている。{press}",
   "command": 2899035,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That lot at the Light Temple hold the secret of the White Knight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:02}光寺院からの脱走者：{br}あの光寺院にいた司祭たちは{br}元ドラゴーネ錬金術工房にいた者たち。{br}俺も、そうさ。{press}",
   "command": 2899115,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The priests in that Light Temple all used to be with the Dragone Alchemy Workshop. So was I.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:02}光寺院からの脱走者：{br}光寺院の奴等は、{br}『白き騎士』の秘密を持っている。{press}",
   "command": 2899235,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That lot at the Light Temple hold the secret of the White Knight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:02}光寺院からの脱走者：{br}あの光寺院にいた司祭たちは{br}元ドラゴーネ錬金術工房にいた者たち。{br}俺も、そうさ。{press}",
   "command": 2899315,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The priests in that Light Temple all used to be with the Dragone Alchemy Workshop. So was I.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:04}闇寺院からの脱走者：{br}闇寺院の奴等は、{br}ドラゴーネ錬金術工房の{br}研究の秘密を知っている。{press}{clear}……ウワサで聞いたのだが、{br}『結界』では、{br}武器を何度でも使えるように鍛える{br}そんな夢が見られるらしいな……。{press}",
   "command": 2899435,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That lot at the Dark Temple know the secret of what the Dragone Alchemy Workshop was researching.{page}...It's only a rumor, but they say that at the Sanctuary you can have a dream where you train to use your weapon over and over...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:04}闇寺院からの脱走者：{br}あの闇寺院にいた司祭たちは{br}元ドラゴーネ錬金術工房にいた者たち。{br}俺も、そうさ。{press}",
   "command": 2899639,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The priests in that Dark Temple all used to be with the Dragone Alchemy Workshop. So was I.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:01}炎寺院からの脱走者：{br}炎寺院の奴等は、{br}イズィムに関わる、{br}ある男の秘密を知ってる。{press}",
   "command": 2899759,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That lot at the Fire Temple know the secret of a certain man, one tied to Izimu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:01}炎寺院からの脱走者：{br}あの炎寺院にいた司祭たちは{br}元ドラゴーネ錬金術工房にいた者たち。{br}俺も、そうさ。{press}",
   "command": 2899850,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The priests in that Fire Temple all used to be with the Dragone Alchemy Workshop. So was I.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:02}白花の子供：{br}アタシのお兄さんも助けて……{press}",
   "command": 2899970,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Help my big brother, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:02}白花の子供：{br}アタシのお兄さんたちを{br}助けてくれてありがとう。{press}",
   "command": 2900021,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for helping my big brother and the others.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:02}白花の子供：{br}アタシのお兄さんも助けて……{press}",
   "command": 2900102,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Help my big brother, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:02}白花の子供：{br}アタシのお兄さんたちを{br}助けてくれてありがとう。{press}",
   "command": 2900153,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for helping my big brother and the others.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:04}黒花の子供：{br}アタシの妹を助けて……{press}{clear}ところで、魔物探知ゲージ。{br}役立ってますか？{br}画面左右の下にある、光るゲージ。{press}{clear}右側に魔物がいると、{br}右のゲージが光るんです。{br}両方光ったら、前か後ろに魔物がいるよ。{press}",
   "command": 2900234,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Help my little sister...{page}Hey, is the monster gauge helping you? You know, those two gauges that light up at the bottom left and right of the screen?{page}If there's a monster on your right, the right gauge lights up. If they both light up, there's a monster in front of you or behind you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:04}黒花の子供：{br}アタシの妹を{br}助けてくれてありがとう。{press}",
   "command": 2900443,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for helping my little sister.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:01}赤花の子供：{br}ぼくのともだちも助けて……{press}",
   "command": 2900514,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Help my friends, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:01}赤花の子供：{br}ぼくのともだちを{br}助けてくれてありがとう。{press}",
   "command": 2900563,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for helping my friends.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:03}楽園守護者：{br}{hero}………………{br}新たなるイケニエ…………{press}",
   "command": 2900643,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}... A new sacrifice...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:03}楽園守護者：{br}この奥へ、『楽園』の奥へ{br}お前を進ませるわけにはいかない……{br}それが、我ら楽園守護者の使命……{press}{clear}お前の魂を……{br}『楽園』に捧げよ…………{press}",
   "command": 2900707,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I cannot let you go on, into the depths of Eden... Such is our mission as Eden Wardens...{page}Your soul... Offer it up to Eden...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}今のは、キースペルという呪文……{br}呪文で封じられた扉を開けるために必要な{br}カギとなる呪文だ。{press}{clear}この『封印界』のどこかに、{br}今のキースペルで開けられるようになる{br}扉があるのだろう。{press}",
   "command": 2900895,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That was a spell called a keyspell... It's the key you need to open a door sealed by a spell.{page}Somewhere in this Realm of Seals, I'd say there's a door that this keyspell will open now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 2904185,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 2904390,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:03}青花の子供：{br}{hero}さん！{br}この奥に、ぼくのともだちがいる{br}『人花界』へ通じてる階段があります。{press}{clear}でも、この扉の奥には{br}手ごわい魔物がいるよ！{br}{hero}さん、まだ{br}氷魔法を覚えてないみたいだし危ないよ。{press}{clear}『結界』のコードトレーニングで{br}氷魔法を覚えてきて！{br}ドリームクレジットをあげるよ。{press}{clear}ドリームクレジットは、『結界』で{br}いろんなトレーニングの夢を見るのに{br}必要なものなんだ{press}",
   "command": 2908738,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-san! The stairs up ahead lead to the Human Flower Realm, where my friends are.{page}But there's a really tough monster behind this door! {hero}-san, it looks like you haven't learned ice magic yet, so it's dangerous.{page}Go learn ice magic in Code Training at the Sanctuary! I'll give you some Dream Credits.{page}You need Dream Credits to have all kinds of training dreams at the Sanctuary.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:03}青花の子供：{br}『結界』のコードトレーニングで{br}魔法を覚えてきて！{press}",
   "command": 2909138,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go learn some magic in Code Training at the Sanctuary!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:03}青花の子供：{br}『結界』のコードトレーニングで{br}魔法を覚えてきて！{br}ドリームクレジットをあげるよ。{press}",
   "command": 2909210,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go learn some magic in Code Training at the Sanctuary! I'll give you some Dream Credits.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:03}青花の子供：{br}魔法は覚えているみたいだけど、{br}ドールにセットしてないから{br}使えないよ。{press}{clear}Ｒ１ボタンを押して、{br}メインメニューを開いて{br}ＭＡＧＩＣ　ＳＥＴＵＰを選んで{br}魔法をセットして！{press}",
   "command": 2909538,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Looks like you've learned magic, but it's not set on your doll, so you can't use it.{page}Press the R1 button to open the main menu, pick MAGIC SETUP and set your magic!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:03}青花の子供：{br}魔法を使って、決闘に勝って！{br}頑張って！{br}おうえんしてるから！{press}{clear}がんばって！{br}",
   "command": 2909726,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Use your magic and win the duel! Do your best! I'm cheering for you!{page}You can do it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:03}魔物なんかに負けないで！{press}",
   "command": 2909823,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Don't lose to some old monster!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:03}剣王界の門番：{br}今は、まだお会いすべき時ではありません{br}{hero}様の{br}御活躍を期待しております。{press}",
   "command": 2909944,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is not yet time for us to meet. We look forward to the great deeds of {hero}-sama.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:02}剣王界の門番：{br}白き樹木の王国へもいらしてください。{press}",
   "command": 2910328,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Pray visit the white Kingdom of Trees as well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:02}剣王界の門番：{br}やはり、{hero}様は{br}我が王国の魔剣を受け継ぐことが{br}できたのですね！{press}",
   "command": 2910389,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is just as I believed! You were able to inherit our kingdom's demon sword, {hero}-sama!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:03}氷の魔界を研究する者：{br}君が、迷宮の多くの謎を解いた後{br}ひとつ質問させてもらう。{br}君が『あの者』らの関係を知った後にな。{press}",
   "command": 2911404,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Once you have solved the many riddles of the labyrinth, I will ask you one question. After you have learned how 'those people' are bound to one another, that is.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:04}剣王界の門番：{br}黒き鋼鉄の王国へもいらしてください。{press}{clear}防御を使いこなしていらっしゃいますか？{br}武器で切り裂けぬ特殊攻撃などは、{br}左手の防御で耐えてください。{br}そして、いずれ黒き王国へ！{press}",
   "command": 2911616,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Pray visit the black Kingdom of Steel as well.{page}Are you making full use of your guard? When a special attack or the like cannot be cut with a weapon, withstand it by guarding with your left hand. And one day, come to the black kingdom!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:04}剣王界の門番：{br}やはり、{hero}様は{br}我が王国の魔剣を受け継ぐことが{br}できたのですね！{press}",
   "command": 2911806,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is just as I believed! You were able to inherit our kingdom's demon sword, {hero}-sama!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:03}剣王界の門番：{br}わたくし共の王のもとへ！{br}王国は、地下１４階にございます。{press}",
   "command": 2911968,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "To our king, I beg you! The kingdom lies on B14.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:03}剣王界の門番：{br}やはり、{hero}様は{br}我が王国の魔剣を受け継ぐことが{br}できたのですね！{press}{clear}さあ、この『魔界』を破壊してください！{br}地下１４階まで送ってさしあげます。{br}送りましょうか？{press}",
   "command": 2912055,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is just as I believed! You were able to inherit our kingdom's demon sword, {hero}-sama!{page}Now, I beg you, destroy this Makai! I shall send you to B14. Do you wish to be sent?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:03}剣王界の門番：{br}さあ、この『魔界』を破壊してください！{br}地下１４階まで送ってさしあげます。{br}送りましょうか？{press}",
   "command": 2912246,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, I beg you, destroy this Makai! I shall send you to B14. Do you wish to be sent?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:03}剣王界の門番：{br}{hero}様のお名前は、{br}聞き及んでおります。{br}御活躍、感服いたしております。{press}{clear}わたくしは、王国よりの使者。{br}わたくし共の王は、{br}『魔書事件』を起こした張本人の秘密を{br}伝えたいと申しておりました。{press}{clear}いかがでしょう。{br}地下１４階にございます王国を、{br}目指してくださいませぬか？{press}",
   "command": 2913232,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "The name of {hero}-sama has reached our ears. I am in awe of your deeds.{page}I am a messenger from the kingdom. Our king wishes to tell you the secret of the very one who caused the Grimoire Incident.{page}What say you? Will you not make for the kingdom, which lies on B14?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:03}剣王界の門番：{br}…………そうですか。ですが、{br}『魔書事件』の犯人を知るためにも{br}ぜひ、王国へ…………{press}",
   "command": 2913520,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I see. And yet, if you would know who is to blame for the Grimoire Incident, I beg you, come to the kingdom...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:03}剣王界の門番：{br}{hero}様の御活躍。{br}そして、御決意。{br}我が王に申し伝えておきます。{press}",
   "command": 2913627,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The deeds of {hero}-sama. And your resolve. I shall report them to our king.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:03}武器は、もう入手されましたか？{br}十分に使いこなせておりますか？{br}武器で敵の魔法を切り裂けること、{br}御存知でしょうか？{press}{clear}是非とも、『結界』の{br}ウェポントレーニングを行なってください{press}{clear}ドリームクレジットを差し上げます。{br}ウェポントレーニングを行なえば、{br}武器の使用回数を増やせるのです。{press}",
   "command": 2913708,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Have you obtained a weapon yet? Are you able to wield it to the full? Did you know that a weapon can cut through the enemy's magic?{page}I beg you, do undergo Weapon Training at the Sanctuary.{page}Allow me to present you with some Dream Credits. Weapon Training increases the number of times you can use a weapon.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:01}炎の魔界を研究する者：{br}わたしからの質問は、{br}イズィムの迷宮でさせてもらう。{press}{clear}『虹』を越え、『エキセントリック』を{br}手に入れるといい。{press}",
   "command": 2914196,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I will ask you my question in Izimu's labyrinth.{page}You would do well to go beyond the 'rainbow' and obtain the 'Eccentric'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "jp": "{color:01}炎の魔界を研究する者：{br}他人の目的のために犠牲となるか？{br}他人の目的のための仲間となるか？{br}君の答えを行動で示してもらおう。{press}",
   "command": 2914337,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Will you be sacrificed for someone else's cause? Or will you become their ally in that same cause? Show me your answer in deeds.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "jp": "{color:03}氷の魔界を研究する者：{br}愛する者を救うために、{br}他人を犠牲にするか？{br}君の答えを行動で示してもらおう。{press}",
   "command": 2914571,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "To save the one you love, would you sacrifice others? Show me your answer in deeds.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "jp": "{color:03}氷の魔界を研究する者：{br}私の質問に答えてほしい。{press}{clear}たとえば、{br}愛する者を救うために、{br}他人を犠牲にしなければならないとしたら{br}君はどうする？{press}{clear}何百人もの人々を犠牲にすれば、{br}愛する者と永遠に生き続けられるとしたら{br}君ならば、永遠の命を選ぶか？{press}",
   "command": 2914682,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I want you to answer my question.{page}Suppose that to save the one you love, you had to sacrifice others. What would you do?{page}Suppose that by sacrificing hundreds of people, you could live forever with the one you love. Would you choose eternal life?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{color:03}氷の魔界を研究する者：{br}ふむ。{br}それが、君の考えか。{press}{clear}愛する者と死別したダクロは、{br}どう答えるだろうか？{br}…………答えられないかもしれないな。{press}",
   "command": 2914932,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. So that is what you think.{page}Dakuro was parted by death from the one he loved. How would he answer, I wonder? ...Perhaps he could not answer at all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "jp": "{color:03}氷の魔界を研究する者：{br}ふむ。{br}それが、君の考えか。{press}{clear}愛する者と死別したダクロは、{br}どう答えるだろうか？{br}…………答えられないかもしれないな。{press}",
   "command": 2915080,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. So that is what you think.{page}Dakuro was parted by death from the one he loved. How would he answer, I wonder? ...Perhaps he could not answer at all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "jp": "{color:02}光の魔界を研究する者：{br}わたしからの質問は、{br}シリコの迷宮でさせてもらう。{press}",
   "command": 2915396,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I will ask you my question in Cirico's labyrinth.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "jp": "{color:02}光の魔界を研究する者：{br}君は、君が最も尊敬する人物と{br}刃を交えることができるだろうか？{br}君の答えを行動で示してもらおう。{press}",
   "command": 2915478,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Could you cross swords with the person you respect the most? Show me your answer in deeds.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,8 +957,8 @@
   "jp": "{color:01}剣王界の門番：{br}赤き宝石の王国へもいらしてください。{press}",
   "command": 2915716,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Pray visit the red Kingdom of Gems as well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   "jp": "{color:01}剣王界の門番：{br}やはり、{hero}様は{br}我が王国の魔剣を受け継ぐことが{br}できたのですね！{press}",
   "command": 2915777,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is just as I believed! You were able to inherit our kingdom's demon sword, {hero}-sama!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -983,8 +983,8 @@
   "jp": "{color:04}闇の魔界を研究する者：{br}わたしからの質問は、{br}カソアの迷宮でさせてもらう。{press}{clear}『虹』を越え、『ロマンティック』を{br}手に入れるといい。{press}",
   "command": 2916860,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I will ask you my question in Kasoa's labyrinth.{page}You would do well to go beyond the 'rainbow' and obtain the 'Romantic'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -996,8 +996,8 @@
   "jp": "{color:04}闇の魔界を研究する者：{br}君の愛する人を救うために、{br}無関係の人間を罠にかけられるか？{br}君の答えを行動で示してもらおう。{press}",
   "command": 2916997,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "To save the one you love, could you set a trap for someone who had nothing to do with it? Show me your answer in deeds.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1009,8 +1009,8 @@
   "jp": "１：何もする気はない",
   "command": 2917469,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "1: Do nothing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1022,8 +1022,8 @@
   "jp": "２：マジックリターンの修業",
   "command": 2917469,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "2: Train in Magic Return",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1035,8 +1035,8 @@
   "jp": "３：我が身体との闘い",
   "command": 2917469,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "3: Battle the Magic Armor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1048,8 +1048,8 @@
   "jp": "１：何もする気はない",
   "command": 2918161,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "1: Do nothing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,8 +1061,8 @@
   "jp": "２：マジックリターンの修業",
   "command": 2918161,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "2: Train in Magic Return",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,8 +1074,8 @@
   "jp": "{color:03}魔法甲冑：{br}ここでは、氷地魔法を使って{br}リターンの修行を行なう。{press}",
   "command": 2918244,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Here you will train in Return, using Ice Ground magic.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "jp": "{color:03}魔法甲冑：{br}修行の間だけ、{br}○ボタンで氷地魔法が撃てるようにした。{br}○ボタンでコーディングせよ。{press}",
   "command": 2918333,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "For this training only, I have made it so the ○ button casts Ice Ground magic. Do the coding with the ○ button.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1100,8 +1100,8 @@
   "jp": "{color:03}魔法甲冑：{br}今回の修行は終わりだ。{br}ＬＰを元に戻しておいてやろう。{press}",
   "command": 2918465,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This training is over. I will restore your LP to what it was.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1113,8 +1113,8 @@
   "jp": "{color:03}魔法甲冑：{br}ブラボー！（すばらしい！）{br}今回の修行は終わりだ。{br}ＬＰを元に戻しておいてやろう。{press}",
   "command": 2918544,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Bravo! This training is over. I will restore your LP to what it was.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1126,8 +1126,8 @@
   "jp": "{color:03}魔法甲冑：{br}リターンで私にダメージを与えるのだ。{br}これでは、身体がもたぬよ。{br}今回はこれまで。ＬＰを回復してやろう。{press}",
   "command": 2918654,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You must damage me with Return. At this rate, your body will not hold out. That is all for this time. I will restore your LP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1139,8 +1139,8 @@
   "jp": "{color:03}魔法甲冑：{br}コーディングをスタートする{br}タイミングが悪い。{press}{clear}氷地魔法のコードを出しておき{br}私の放った氷地魔法がヒットする瞬間に{br}コーディングをスタートするのだ。{press}",
   "command": 2918784,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You start coding at the wrong moment.{page}Bring up the code for Ice Ground magic first. Then, at the instant my Ice Ground magic hits you, start coding.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1152,8 +1152,8 @@
   "jp": "{color:03}魔法甲冑：{br}特殊能力のリターンをセットすれば、{br}リターンを狙えるタイミングが{br}少しだけ伸びることを覚えておくといい。{press}{clear}リターンの練習がしたければ、{br}再び来るがいい。{press}",
   "command": 2918956,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Remember this. Setting the Return special ability gives you a little more time to perform a Return.{page}If you want to practice Return, you may come again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1165,8 +1165,8 @@
   "jp": "１：何もする気はない",
   "command": 2920749,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "1: Do nothing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,8 +1178,8 @@
   "jp": "２：マジッククラッシュの修業",
   "command": 2920749,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "2: Train in Magic Clash",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1191,8 +1191,8 @@
   "jp": "３：我が身体との闘い",
   "command": 2920749,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "3: Battle the Magic Armor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,8 +1204,8 @@
   "jp": "１：何もする気はない",
   "command": 2921443,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "1: Do nothing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,8 +1217,8 @@
   "jp": "２：マジッククラッシュの修業",
   "command": 2921443,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "2: Train in Magic Clash",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,8 +1230,8 @@
   "jp": "{color:03}魔法甲冑：{br}ここでは、氷空魔法を使って{br}マジッククラッシュの修行を行なう。{press}",
   "command": 2921528,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Here you will train in Magic Clash, using Ice Air magic.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,8 +1243,8 @@
   "jp": "{color:03}魔法甲冑：{br}修行の間だけ、{br}○ボタンで氷空魔法が撃てるようにした。{br}○ボタンでコーディングせよ。{press}",
   "command": 2921627,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "For this training only, I have made it so the ○ button casts Ice Air magic. Do the coding with the ○ button.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,8 +1256,8 @@
   "jp": "{color:03}魔法甲冑：{br}今回の修行は終わりだ。{br}ＬＰを元に戻しておいてやろう。{press}",
   "command": 2921762,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This training is over. I will restore your LP to what it was.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,8 +1269,8 @@
   "jp": "{color:03}魔法甲冑：{br}クラッシュした瞬間に、{br}２つの矢印が空間で点滅し、{br}奥へ向かう矢印が残っただろう。{press}{clear}激突した魔法どうしが互いに押しあい、{br}威力の勝った魔法が残る。{br}そして、矢印の方向に押し勝つのだ。{press}{clear}クラッシュは、飛空魔法同士であれば、{br}炎、光、氷、闇の{br}どの組み合わせでも発生する。{press}{clear}ただし、{br}走地魔法同士はクラッシュしない。{br}もちろん、飛空魔法と走地魔法の{br}組み合わせでもクラッシュしない。{press}",
   "command": 2921845,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "At the instant of the Clash, two arrows flashed in the air, and the arrow pointing away from you remained.{page}The two spells push against each other. The stronger spell remains and pushes through in the direction of the arrow.{page}Any two Air spells can Clash, in any combination of Fire, Light, Ice and Dark.{page}However, two Ground spells cannot Clash. Nor, of course, can an Air spell Clash with a Ground spell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1282,8 +1282,8 @@
   "jp": "{color:03}魔法甲冑：{br}クラッシュで私にダメージを与えるのだ。{br}これでは、身体がもたぬよ。{br}今回はこれまで。ＬＰを回復してやろう。{press}",
   "command": 2922245,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You must damage me with Clash. At this rate, your body will not hold out. That is all for this time. I will restore your LP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1295,8 +1295,8 @@
   "jp": "{color:03}魔法甲冑：{br}コーディングをスタートする{br}タイミングが悪い。{press}{clear}氷空魔法のコードを出しておき{br}私のコーディングがスタートする瞬間に{br}コーディングをスタートするのだ。{press}",
   "command": 2922381,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You start coding at the wrong moment.{page}Bring up the code for Ice Air magic first. Then, at the instant I start my coding, start yours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1308,8 +1308,8 @@
   "jp": "{color:03}魔法甲冑：{br}クラッシュの説明が聞きたければ、{br}再び来るがいい。{press}",
   "command": 2922556,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you want to hear about the Clash, you may come again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1321,8 +1321,8 @@
   "jp": "{color:01}深き炎寺院よりの使者：{br}我が預言を聞きたくば、{br}イズィムの迷宮へ来たれ。{press}",
   "command": 2922856,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you would hear our prophecy, come to Izimu's labyrinth.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1334,8 +1334,8 @@
   "jp": "{color:01}深き炎寺院よりの使者：{br}我らを乗り越えた君は、{br}さらに奥へと進んでもらわねばならぬ。{press}",
   "command": 2922936,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have overcome us. Now you must go on, deeper still.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1347,8 +1347,8 @@
   "jp": "{color:03}青花屋敷よりの使者：{br}我が主、そして、我が同胞を{br}よろしくお願いいたしまする。{press}",
   "command": 2923576,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I beseech you, look after my master and my brethren.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1360,8 +1360,8 @@
   "jp": "{color:03}青花屋敷よりの使者：{br}……そうですか。{br}みんな、この『魔界』から……{press}{clear}みんな、『魔界』から解放されて{br}喜んでいることでしょう。{press}{clear}では、私は、ここに残り、{br}あなたを手伝いましょう。{press}{clear}さあ、迷宮の奥へ向かわれるならば、{br}地下１１階まで送ってさしあげます。{br}送りましょうか？{press}",
   "command": 2923667,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...I see. So everyone has left this Makai...{page}They must all be rejoicing now that they are free of the Makai.{page}Then I shall stay behind here and help you.{page}Now, if you are heading deeper into the labyrinth, I shall send you to B11. Do you wish to be sent?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1373,8 +1373,8 @@
   "jp": "{color:03}青花屋敷よりの使者：{br}さあ、迷宮の奥へ向かわれるならば、{br}地下１１階まで送ってさしあげます。{br}送りましょうか？{press}",
   "command": 2923953,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, if you are heading deeper into the labyrinth, I shall send you to B11. Do you wish to be sent?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,8 +1386,8 @@
   "jp": "{color:03}青花屋敷よりの使者：{br}お願いたてまつりまする！{br}我が主に、お力をお貸し下さいませ！{press}{clear}{hero}様ならば、{br}必ずや、あの悪魔のような虫を{br}退治できましょう。{press}{clear}なにとぞ！　なにとぞ！{br}お力をお貸し下さいませ！{press}",
   "command": 2924733,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I beseech you! Please, lend my master your strength!{page}{hero}-sama, you can surely rid us of that fiendish insect.{page}Please, oh please! Lend us your strength!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1399,8 +1399,8 @@
   "jp": "{color:03}青花屋敷よりの使者：{br}……左様でございますか…………{br}いたしかたありません……{press}{clear}ですが……あの虫を退治せねば、{br}この世界の謎、{br}『永遠』の謎も解けませんよ……{press}",
   "command": 2924937,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I see... Then it cannot be helped...{page}But... unless that insect is destroyed, neither the riddle of this world nor the riddle of eternity can be solved...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1412,8 +1412,8 @@
   "jp": "{color:03}青花屋敷よりの使者：{br}ありがとうございます！{press}{clear}あの虫を倒せさえすれば……{br}この世界の謎、{br}『永遠』の謎について、{br}我が主も語ることができるでしょう。{press}",
   "command": 2925101,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, oh, thank you!{page}If only that insect is slain... my master, too, will be able to speak of the riddle of this world, and the riddle of eternity.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1425,8 +1425,8 @@
   "jp": "{color:03}ただし、悪魔のような虫は、{br}簡単には倒せないでしょう。{br}ライフポイントを増やしておくべきかと{br}思われまする。{press}{clear}『結界』のソウルキャッチで、{br}ライフポイントを増やすために、{br}このドリームクレジットを{br}お役立てくださいませ。{press}",
   "command": 2925252,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That fiendish insect, however, will not be slain easily. I humbly suggest that you increase your Life Points first.{page}Please put these Dream Credits to use, and increase your Life Points with Soul Catch at the Sanctuary.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1438,8 +1438,8 @@
   "jp": "{color:04}深き闇寺院よりの使者：{br}我が預言を聞きたくば、{br}カソアの迷宮へ来たれ。{press}{clear}ＤＣが欲しくば、罠を斬り歩けばよい。{br}罠を破壊すれば、{br}ＤＣ、ＬＰ、ＩＰなどが手に入るからな。{br}せいぜい強くなることだ。我らのために。{press}",
   "command": 2925680,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you would hear our prophecy, come to Kasoa's labyrinth.{page}If it is DC you want, walk about and cut down the traps. Destroy a trap and DC, LP, IP and more are yours. Do your best to grow strong. For our sake.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1451,8 +1451,8 @@
   "jp": "{color:04}深き闇寺院よりの使者：{br}我らを乗り越えた君は、{br}さらに奥へと進んでもらわねばならぬ。{press}",
   "command": 2925891,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have overcome us. Now you must go on, deeper still.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1464,8 +1464,8 @@
   "jp": "{color:03}深き氷寺院よりの使者：{br}『呪われし青き騎士ふたり。再会す』{br}これは、深き氷寺院の司祭より預かった{br}秘密の言葉だ。{press}",
   "command": 2926060,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Two cursed blue knights shall meet again.' These are secret words, entrusted to me by the Ice Priest of the Deep Temple.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1477,8 +1477,8 @@
   "jp": "{color:03}深き氷寺院よりの使者：{br}…………なんと、乗り越えたのか……{br}ならば、仕方あるまい。{br}さらに奥へと進んでもらわねばならぬ。{press}{clear}さあ、迷宮の奥へ向かうのだ。{br}地下１３階まで送ってやろう。{br}送ろうか？{press}",
   "command": 2926184,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...What? You overcame it...? Then there is no help for it. You must go on, deeper still.{page}Now, head into the depths of the labyrinth. I will send you to B13. Shall I?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1490,8 +1490,8 @@
   "jp": "{color:03}深き氷寺院よりの使者：{br}さあ、迷宮の奥へ向かうのだ。{br}地下１３階まで送ってやろう。{br}送ろうか？{press}",
   "command": 2926394,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, head into the depths of the labyrinth. I will send you to B13. Shall I?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1503,8 +1503,8 @@
   "jp": "{color:03}深き氷寺院よりの使者：{br}預言を聞け。{press}{clear}『呪われし青き騎士ふたり。再会す』{br}何のことかは分からんが、{br}この言葉を伝えるために、{br}ここで待っていた。{press}{clear}君が、言葉の意味を知りたいと望むなら{br}地下１３階を目指すのだ。{br}よいな？{press}",
   "command": 2927271,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hear the prophecy.{page}'Two cursed blue knights shall meet again.' What it means I do not know. I have been waiting here to give you these words.{page}If you wish to know what the words mean, make for B13. Is that clear?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1516,8 +1516,8 @@
   "jp": "{color:03}深き氷寺院よりの使者：{br}……そうか。{br}しかし、青き騎士ダクロはどうかな？{br}心当たりがあるようだが？{press}",
   "command": 2927497,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I see. But what of the blue knight Dakuro? It seems the words mean something to him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1529,8 +1529,8 @@
   "jp": "{color:03}深き氷寺院よりの使者：{br}『呪われし青き騎士ふたり。再会す』{br}この言葉の意味が知りたいか？{br}そうか、そうか。フフフ。{press}",
   "command": 2927602,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Two cursed blue knights shall meet again.' So, you wish to know what these words mean? I see, I see. Hm hm hm.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1542,8 +1542,8 @@
   "jp": "{color:03}行くがいい、深き氷寺院へ。{br}逝くがいい、楽園の糧として。{press}{clear}ふむ。深き氷寺院へたどり着くには、{br}低い魔法レベルでは困難だろう。{br}君の魂を鍛えるために、{br}ドリームクレジットをやろう。{press}{clear}『結界』のコードトレーニングで、{br}新たな魔法を習得するなり、{br}習得済みの魔法レベルを上げるなり、{br}自分に合った鍛え方をするのだ。{press}{clear}強くなった君の魂が{br}我らの魔人によって{br}『楽園』に捧げられる時が楽しみだ。{press}",
   "command": 2927720,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Go, then, to the Deep Ice Temple. Go, then, to your rest, as food for Eden.{page}Hm. With a low magic level, you will be hard put to reach the Deep Ice Temple. I will give you some Dream Credits to temper your soul.{page}Learn new magic in Code Training at the Sanctuary, or raise the level of the magic you have learned. Train in the way that suits you.{page}I look forward to the day when your soul, grown strong, is offered up to Eden by our fiend.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1555,8 +1555,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}{hero}殿……{br}『青き騎士ふたり』とは、{br}我が友アスールと俺のことだと思う。{press}{clear}俺は友に借りがある。{br}とうてい返せぬ程の借りが……。{br}頼む、深き氷寺院へ急いでくれ。頼む。{press}",
   "command": 2928108,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-dono... I think the two blue knights are my friend Azul and me.{page}I owe my friend a debt. A debt so big I could never repay it... Please, hurry to the Deep Ice Temple. Please.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1568,8 +1568,8 @@
   "jp": "{color:04}黒花屋敷よりの使者：{br}我らにも、お力をお貸し下さい。{press}{clear}『結界』にも迷宮があるって本当ですか？{br}ウワサでは、石を集める迷宮だとか？{press}",
   "command": 2928644,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I beseech you, lend your strength to us as well.{page}Is it true that the Sanctuary has a labyrinth of its own? Rumor calls it a labyrinth where one gathers stones.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1581,8 +1581,8 @@
   "jp": "{color:04}黒花屋敷よりの使者：{br}みんな、『魔界』から解放されて{br}喜んでいることでしょう。{press}",
   "command": 2928780,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They must all be rejoicing now that they are free of the Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1594,8 +1594,8 @@
   "jp": "{color:01}赤花屋敷よりの使者：{br}我らにも、お力をお貸し下さい。{press}{clear}聞いた話では、『結界』にある迷宮は、{br}石版に宝石をはめこむと、{br}ＩＰが手に入るとか？{press}{clear}はめ込む石の種類と、{br}はめこむ場所によって{br}ＩＰ量が変わる、という話ですよ。{br}……ウワサですが。{press}",
   "command": 2928948,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I beseech you, lend your strength to us as well.{page}From what I hear, in the labyrinth at the Sanctuary, one gains IP by setting gems into a stone tablet.{page}They say the amount of IP changes with the kind of stone and the place where it is set. ...It is only a rumor, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1607,8 +1607,8 @@
   "jp": "{color:01}赤花屋敷よりの使者：{br}みんな、『魔界』から解放されて{br}喜んでいることでしょう。{press}",
   "command": 2929188,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They must all be rejoicing now that they are free of the Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1620,8 +1620,8 @@
   "jp": "{color:03}深き氷寺院よりの使者：{br}『青き騎士』について知りたくないか？{br}君の魂が、価値あるものとなったとき、{br}伝えるべき言葉がある…………{press}",
   "command": 2929352,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do you not wish to know of the Blue Knight? When your soul has become a thing of worth, there are words I must give you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1633,8 +1633,8 @@
   "jp": "{color:02}深き光寺院よりの使者：{br}我が預言を聞きたくば、{br}シリコの迷宮へ来たれ。{press}",
   "command": 2929776,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you would hear our prophecy, come to Cirico's labyrinth.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1646,8 +1646,8 @@
   "jp": "{color:02}深き光寺院よりの使者：{br}我らを乗り越えた君は、{br}さらに奥へと進んでもらわねばならぬ。{press}",
   "command": 2929854,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have overcome us. Now you must go on, deeper still.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1659,8 +1659,8 @@
   "jp": "{color:03}氷寺院からの脱走者：{br}ダクロの過去……知りたくないか？{br}地下５階を乗り越えたなら、{br}少し、話がしたい……{press}",
   "command": 2930228,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Dakuro's past... Wouldn't you like to know about it? Once you've made it past B5, I'd like a word with you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1672,8 +1672,8 @@
   "jp": "{color:03}青花屋敷よりの使者：{br}『永遠』の謎を知りたくはありませんか？{br}もし、知りたいならば、{br}お願いしたきことがございます……後程。{press}",
   "command": 2931020,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do you not wish to know the riddle of eternity? If you do, there is something I must beseech of you... later.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1685,8 +1685,8 @@
   "jp": "{color:02}白花屋敷よりの使者：{br}我らにも、お力をお貸し下さい。{press}",
   "command": 2931236,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I beseech you, lend your strength to us as well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1698,8 +1698,8 @@
   "jp": "{color:02}白花屋敷よりの使者：{br}みんな、『魔界』から解放されて{br}喜んでいることでしょう。{press}",
   "command": 2931297,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They must all be rejoicing now that they are free of the Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1711,8 +1711,8 @@
   "jp": "{color:01}妖術士のしもべ：{br}時はめぐるぐるぐる。{br}過去の出来事がくり返される。{br}それを断ち切るのは、あなたであります{press}",
   "command": 2931963,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Time goes round and round and round. The events of the past repeat themselves. The one to break the circle is you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1724,8 +1724,8 @@
   "jp": "{color:00}インジェクションルーム：{br}特殊能力を装備するためには{br}５０ＩＰが必要です。{press}",
   "command": 2932184,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Equipping a special ability requires 50 IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1737,8 +1737,8 @@
   "jp": "{color:00}インジェクションルーム：{br}５０ＩＰを消費して{br}特殊能力を装備しますか？{press}",
   "command": 2932264,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Spend 50 IP to equip a special ability?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1750,8 +1750,8 @@
   "jp": "{color:04}妖術士のしもべ：{br}……あなたが、いつしか、{br}我らの主を助けてくださると信じて、{br}あなたの力となりましょう。{press}",
   "command": 2933171,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Trusting that one day you will save our master, we shall be your strength.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1763,8 +1763,8 @@
   "jp": "{color:03}妖術士のしもべ：{br}…………我らは、あなたの味方。{br}『魔転界』と『獣王界』について{br}お知らせするために待ってたのであります{press}{clear}地下３階『魔転界』は、{br}ぐるぐるぐるぐる回る世界。{br}回る通路に乗り、{br}ぐるぐるぐるぐる魔力の海を越えるのです{press}{clear}そこには{br}特殊能力『リターン』が隠されています。{br}決闘のとき、{br}リターンがラクに狙えるようになります。{press}",
   "command": 2934480,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...We are on your side. We have been waiting here to report to you on the Rotating Realm and the Beast King Realm!{page}B3, the Rotating Realm, is a world that goes round and round and round and round. Ride the turning corridors and cross the sea of magic, round and round and round and round!{page}The special ability Return is hidden there. It makes it easier to aim for a Return in a duel.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1776,8 +1776,8 @@
   "jp": "{color:03}妖術士のしもべ：{br}地下３階『魔転界』は、{br}ぐるぐるぐるぐる回る世界。{br}回る通路に乗り、魔力の海を越えるのです{press}",
   "command": 2934822,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "B3, the Rotating Realm, is a world that goes round and round and round and round. Ride the turning corridors and cross the sea of magic!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1789,8 +1789,8 @@
   "jp": "{color:03}妖術士のしもべ：{br}地下４階『獣王界』では、{br}ある男があなたを待っています。{br}それは、運命的な出会い…………かも{press}",
   "command": 2934940,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "On B4, the Beast King Realm, a certain man is waiting for you. It is a fateful meeting... maybe.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1802,8 +1802,8 @@
   "jp": "{color:03}妖術士のしもべ：{br}地下１３階にて{br}我らの仲間が、{br}あなたの冒険をお手伝いします。{press}",
   "command": 2935055,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "On B13, one of our comrades will help you on your adventure.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1815,8 +1815,8 @@
   "jp": "{color:02}妖術士のしもべ：{br}花の子供にも会いに行ってみてください。{br}あの子たちも{br}『魔界』のことにくわしいから。{press}",
   "command": 2935712,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please go and see the flower children as well. They, too, know a great deal about the Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1828,8 +1828,8 @@
   "jp": "{color:02}妖術士のしもべ：{br}我らの主…………{br}忘れられた繭…………{press}{clear}思い出してもらわないと……{br}深く深くふかーく潜って{br}思い出してもらわないと…………{press}",
   "command": 2935819,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Our master... The forgotten cocoon...{page}Must be made to remember... Must dive down deep, deep, deeeep, and be made to remember...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1841,8 +1841,8 @@
   "jp": "{color:00}インジェクションルーム：{br}特殊能力を装備するためには{br}５０ＩＰが必要です。{press}",
   "command": 2936104,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Equipping a special ability requires 50 IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1854,8 +1854,8 @@
   "jp": "{color:00}インジェクションルーム：{br}５０ＩＰを消費して{br}特殊能力を装備しますか？{press}",
   "command": 2936184,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Spend 50 IP to equip a special ability?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1867,8 +1867,8 @@
   "jp": "{color:03}剣王界の門番：{br}わたくし共の王が、{br}ある秘密をお伝えしたい{br}と申しておりました。{press}{clear}王は、地下１４階{br}『剣王界』におります。{press}",
   "command": 2936780,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Our king wishes to tell you a certain secret.{page}The king is on B14, in the Sword King Realm.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1880,8 +1880,8 @@
   "jp": "{color:03}深き氷寺院よりの使者：{br}『呪われし青き騎士ふたり。再会す』{br}この言葉の意味が知りたくば、{br}地下１３階『深き氷寺院界』へ行け。{press}",
   "command": 2937002,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Two cursed blue knights shall meet again.' If you wish to know what these words mean, go to B13, the Deep Ice Temple Realm.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1893,8 +1893,8 @@
   "jp": "{color:03}青花屋敷よりの使者：{br}我が主に、お力をお貸し下さいませ！{br}『永遠』の謎について{br}何かつかめるはず。{press}{clear}主は、地下１１階{br}『青花屋敷界』におります。{press}",
   "command": 2937227,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please, lend my master your strength! You should be able to learn something of the riddle of eternity.{page}My master is on B11, in the Blue Flower Manor Realm.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1906,8 +1906,8 @@
   "jp": "{color:03}氷寺院からの脱走者：{br}……ダクロの生前の秘密を{br}知りたければ、{br}地下７階『氷寺院界』へ行ってくれ。{press}",
   "command": 2937471,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...If you want to know Dakuro's secret, from when he was alive, go on down to B7, the Ice Temple Realm.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1919,8 +1919,8 @@
   "jp": "{color:03}妖術士のしもべ：{br}地下３階の『魔転界』、{br}地下４階の『獣王界』を越え、{br}さらなる深みを目指してくださいませ。{press}",
   "command": 2937670,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Pass through the Rotating Realm on B3 and the Beast King Realm on B4, and make for greater depths still, if you please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1932,8 +1932,8 @@
   "jp": "{color:03}青花の子供：{br}ぼくのともだちたちを助けて！{br}お願いします！{press}{clear}ぼくのともだちは、{br}地下２階の『人花界』にいます。{br}早く助けてあげないと、{br}きみわるいクモに食べられちゃうよ！{press}",
   "command": 2937874,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Help my friends! Please!{page}My friends are on B2, in the Human Flower Realm. If nobody helps them quick, they're gonna get eaten by a creepy spider!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1945,8 +1945,8 @@
   "jp": "{color:04}妖術士のしもべ：{br}『来たるべき未来{br}　来たるべき選ばれし者{br}　閉ざされし時の繭を解き放たん』{press}",
   "command": 2938524,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'A future yet to come,\\na chosen one yet to come,\\nshall free time's cocoon.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1958,8 +1958,8 @@
   "jp": "{color:01}妖術士のしもべ：{br}ぐるぐるぐるぐる…………{br}めぐる時、めぐる言葉……{br}東の部屋で、４人で待ってる。{press}",
   "command": 2938636,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Round and round and round and round... Time goes round, words go round... In the room to the east, the four of us are waiting.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1971,8 +1971,8 @@
   "jp": "{color:04}闇の魔界を研究する者：{br}『予測された霸王の再来{br}　予感された崩壊の序曲{br}　予期された解放の歩み』{press}",
   "command": 2938772,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'The Overlord's return,\\nforetold. Ruin's overture,{page}foreboded. The march to\\nfreedom, foreseen.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1984,8 +1984,8 @@
   "jp": "{color:01}炎の魔界を研究する者：{br}……やはり、魂の高みに到達したか。{br}君に質問したい。{br}私たちについてきてくれ。{press}",
   "command": 2938888,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So your soul has reached the heights after all. I wish to ask you a question. Come with us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1997,8 +1997,8 @@
   "jp": "{color:04}闇の魔界を研究する者：{br}この『魔界』の深みへと{br}到達できるのは、{br}強き魂を持つ者のみ……{press}",
   "command": 2939083,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Only those with strong souls can reach the depths of this Makai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2010,8 +2010,8 @@
   "jp": "{color:01}炎の魔界を研究する者：{br}その先に進めるのは、{br}選ばれし者のみ…………{press}",
   "command": 2939175,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Beyond that point, only the chosen may go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2023,8 +2023,8 @@
   "jp": "{color:04}剣王界の門番：{br}『秘められし魂、失われし過去{br}　閉ざされし繭、封じられし現在{br}　現在を滅ぼし未来を開く心の剣を持て』{press}",
   "command": 2939793,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'A hidden soul, a lost past.\\nA shut cocoon, a bound now.{page}Bear the sword of the heart:\\nend the now, free tomorrow.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2036,8 +2036,8 @@
   "jp": "{color:01}剣王界の門番：{br}あなた様の魂は、閉ざされた内部で{br}雄々しい翼を広げております。{br}心に翼を持つお方……ささ、こちらへ。{press}",
   "command": 2939929,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Your soul is spreading gallant wings within a closed place. You who bear wings in your heart... This way, if you please.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2049,8 +2049,8 @@
   "jp": "{color:04}剣王界の門番：{br}{hero}様ならば、{br}きっと…………{press}",
   "command": 2940122,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If it is you, {hero}-sama, then surely...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2062,8 +2062,8 @@
   "jp": "{color:01}剣王界の門番：{br}そう。{br}{hero}様ならば、{br}必ずや王国へたどり着けましょう……{press}",
   "command": 2940170,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Yes. If it is you, {hero}-sama, you will surely reach the kingdom...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2075,8 +2075,8 @@
   "jp": "{color:04}深き闇寺院よりの使者：{br}『選ばれし繭と選ばれし魂{br}　永劫の時の器となりしその身{br}　楽園の深淵へと誘うべし』{press}",
   "command": 2940730,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Chosen cocoon, chosen soul,\\nbody made eternity's vessel,{page}be led into Eden's abyss.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2088,8 +2088,8 @@
   "jp": "{color:01}深き炎寺院よりの使者：{br}我らは、預言者。{br}君に伝える言葉を、預かりし者。{br}さあ、ついてくるがいい。{press}",
   "command": 2940856,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We are prophets. We are entrusted with words to pass on to you. Now, you may follow us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2101,8 +2101,8 @@
   "jp": "{color:04}深き闇寺院よりの使者：{br}我らの預言は、予言でもある。{br}君の運命は、{br}我らの手の内にある。{press}",
   "command": 2941047,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We tell you what we were told. We foretell what is to come. Your fate is in our hands.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2114,8 +2114,8 @@
   "jp": "{color:01}深き炎寺院よりの使者：{br}偉大なる楽園の支配者より{br}我らは言葉を託された。{press}",
   "command": 2941139,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We were entrusted with words by the great ruler of Eden.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2127,8 +2127,8 @@
   "jp": "{color:04}黒花屋敷よりの使者：{br}『偽りの言葉、偽りの世界、偽りの命{br}　真の言葉、真の世界、真の命{br}　古き骸を捨て、蛇は幾度もよみがえる』{press}",
   "command": 2941646,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'False word, world and life.\\nTrue word, world and life.{page}Shedding its husk, the snake\\nis born again and again.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2140,8 +2140,8 @@
   "jp": "{color:01}赤花屋敷よりの使者：{br}蛇と出会える者の到来を、{br}我らは待ち望んでおりました。{br}まずは、我らの願いをお聞き下さいませ。{press}{clear}こちらへ、どうぞ。{press}",
   "command": 2941792,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have long awaited the coming of one who can meet the snake. But first, I beseech you, hear our plea.{page}This way, please.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2153,8 +2153,8 @@
   "jp": "{color:04}黒花屋敷よりの使者：{br}{hero}様……{br}蛇と闘うには……{br}準備が必要でございます。{press}",
   "command": 2942021,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-sama... To fight the snake... you must first prepare.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2166,8 +2166,8 @@
   "jp": "{color:01}赤花屋敷よりの使者：{br}時が満ちるまで、{br}蛇への手出しは、{br}無用でございます。{press}",
   "command": 2942098,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Until the time is ripe, I beg you, leave the snake alone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2179,8 +2179,8 @@
   "jp": "{color:04}闇寺院からの脱走者：{br}『選ばれし者と求めし者{br}　呪いにより結ばれし両者{br}　逃れられぬ逢着すべき運命』{press}",
   "command": 2942532,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'The chosen and the seeker,\\ntwo bound fast by a curse,{page}doomed to one rencounter.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2192,8 +2192,8 @@
   "jp": "{color:01}炎寺院からの脱走者：{br}「逢着（ほうちゃく）」とは、{br}困難や矛盾などと出会うこと。{br}過去から連なる君の運命。{press}{clear}俺たちに、ついてこい。{press}",
   "command": 2942652,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Rencounter' means running up against hardship or contradiction. That's your fate, linked to the past.{page}Follow us.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2205,8 +2205,8 @@
   "jp": "{color:04}闇寺院からの脱走者：{br}世界は、ひとつではない……{br}見る者の数だけ存在する。{press}",
   "command": 2942859,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There isn't just one world... There are as many as there are people looking.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2218,8 +2218,8 @@
   "jp": "{color:01}炎寺院からの脱走者：{br}君の見ている世界と{br}君の友人の見ている世界は、{br}全く別のものだ。{press}",
   "command": 2942938,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The world you see and the world your friend sees are nothing alike.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2231,8 +2231,8 @@
   "jp": "{color:04}黒花の子供：{br}『楽園を滅ぼす魔界の戦士来たる時{br}　虐げられし花の子供ら{br}　永劫の恐怖より解き放たれん』{press}",
   "command": 2943272,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'When the Makai warrior\\ncomes to end Eden, trampled{page}children of the flowers go\\nfree of eternal terror.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2244,8 +2244,8 @@
   "jp": "{color:01}赤花の子供：{br}いまのは、ぼくたちの間の伝説だよ。{br}ねぇ、{hero}さん{br}ぼく知ってるよ。{press}{clear}{hero}さんに、{br}力を貸してる大精霊さまは、{br}昔、騎士だった人たちだよ。{press}{clear}この日を待っていたよ！{br}ぼくたちに、ついてきて！{press}",
   "command": 2943394,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That was a legend we've got, just us. Hey, {hero}-san, I know something.{page}The Great Spirits lending you their power, {hero}-san, they used to be knights a long time ago.{page}We've been waiting for this day! Come with us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2257,8 +2257,8 @@
   "jp": "{color:04}黒花の子供：{br}この宙に浮いてる氷は何？{press}",
   "command": 2943664,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What's this ice floating in the air?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2270,8 +2270,8 @@
   "jp": "{color:04}黒花の子供：{br}これも、誰かの魂で作られてるんでしょ？{br}誰の魂で出来てるんだろ？{press}",
   "command": 2943724,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This is made out of somebody's soul too, right? I wonder whose soul it is.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2283,8 +2283,8 @@
   "jp": "{color:01}赤花の子供：{br}そんなの知らないよ。{br}それに、ぼくのともだちがいる迷宮は{br}もっとすごい、火山があるよ。{press}",
   "command": 2943823,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "How should I know? Besides, there's something way more amazing in the labyrinth where my friends are. A volcano!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2296,8 +2296,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}呪文により封じられている。{press}",
   "command": 2944434,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed by a spell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2309,8 +2309,8 @@
   "jp": "{color:03}ロレンスの影：{br}魔界の歩き方を説明しようかの。{br}何を知りたい？{press}{clear}",
   "command": 2946986,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Shall I explain how to get about in the Makai? What would you like to know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2322,8 +2322,8 @@
   "jp": "罠",
   "command": 2947053,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Traps",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2335,8 +2335,8 @@
   "jp": "ドリンクアイテム",
   "command": 2947053,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Drink Items",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2348,8 +2348,8 @@
   "jp": "決闘",
   "command": 2947053,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Duels",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2361,8 +2361,8 @@
   "jp": "特殊能力",
   "command": 2947053,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Special Abilities",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2374,8 +2374,8 @@
   "jp": "ＩＰ",
   "command": 2947053,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "IP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2387,8 +2387,8 @@
   "jp": "獲得アイテム",
   "command": 2947053,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Items You Find",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2400,8 +2400,8 @@
   "jp": "精霊",
   "command": 2947053,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Spirits",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2413,8 +2413,8 @@
   "jp": "何も聞かない",
   "command": 2947053,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Nothing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2426,8 +2426,8 @@
   "jp": "{color:03}ロレンスの影：{br}罠の何を知りたいんじゃ？{press}{clear}",
   "command": 2947212,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What would you like to know about traps?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2439,8 +2439,8 @@
   "jp": "罠の見分け方",
   "command": 2947258,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "How to spot traps",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2452,8 +2452,8 @@
   "jp": "罠の外し方",
   "command": 2947258,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "How to remove traps",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2465,8 +2465,8 @@
   "jp": "罠の種類",
   "command": 2947258,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Types of traps",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2478,8 +2478,8 @@
   "jp": "何も聞かない",
   "command": 2947258,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Nothing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2491,8 +2491,8 @@
   "jp": "青",
   "command": 2947395,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Blue",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2504,8 +2504,8 @@
   "jp": "{color:03}ロレンスの影：{br}ドリンクアイテムの何を知りたいんじゃ？{press}{clear}",
   "command": 2947418,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What would you like to know about drink items?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2517,8 +2517,8 @@
   "jp": "入手方法",
   "command": 2947478,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "How to get them",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2530,8 +2530,8 @@
   "jp": "種類と効果",
   "command": 2947478,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Types and effects",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2543,8 +2543,8 @@
   "jp": "使用方法",
   "command": 2947478,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "How to use them",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2556,8 +2556,8 @@
   "jp": "何も聞かない",
   "command": 2947478,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Nothing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2569,8 +2569,8 @@
   "jp": "{color:03}ロレンスの影：{br}決闘の何を知りたいんじゃ？{press}{clear}",
   "command": 2947626,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What would you like to know about duels?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2582,8 +2582,8 @@
   "jp": "決闘の開始",
   "command": 2947674,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "How duels start",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2595,8 +2595,8 @@
   "jp": "決闘方法",
   "command": 2947674,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "How to duel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2608,8 +2608,8 @@
   "jp": "勝敗と逃走",
   "command": 2947674,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Winning, losing and fleeing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2621,8 +2621,8 @@
   "jp": "何も聞かない",
   "command": 2947674,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Nothing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2634,8 +2634,8 @@
   "jp": "{color:03}ロレンスの影：{br}特殊能力の何を知りたいんじゃ？{press}{clear}",
   "command": 2947824,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What would you like to know about special abilities?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2647,8 +2647,8 @@
   "jp": "種類と効果",
   "command": 2947876,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Types and effects",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2660,8 +2660,8 @@
   "jp": "装備方法",
   "command": 2947876,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "How to equip them",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2673,8 +2673,8 @@
   "jp": "何も聞かない",
   "command": 2947876,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Nothing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2686,8 +2686,8 @@
   "jp": "{color:03}ロレンスの影：{br}ＩＰの何を知りたいんじゃ？{press}{clear}",
   "command": 2947988,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What would you like to know about IP?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2699,8 +2699,8 @@
   "jp": "ＩＰとは？",
   "command": 2948036,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What is IP?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2712,8 +2712,8 @@
   "jp": "獲得方法",
   "command": 2948036,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "How to get it",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2725,8 +2725,8 @@
   "jp": "使用方法",
   "command": 2948036,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "How to use them",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2738,8 +2738,8 @@
   "jp": "何も聞かない",
   "command": 2948036,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Nothing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2751,8 +2751,8 @@
   "jp": "{color:03}ロレンスの影：{br}獲得アイテムの何を知りたいんじゃ？{press}{clear}",
   "command": 2948184,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What would you like to know about the items you find?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2764,8 +2764,8 @@
   "jp": "獲得アイテムのアナライズ（解析）",
   "command": 2948240,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Analyzing (identifying) items",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2777,8 +2777,8 @@
   "jp": "獲得アイテムの種類",
   "command": 2948240,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Types of items",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2790,8 +2790,8 @@
   "jp": "獲得アイテムの保有数",
   "command": 2948240,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Number of items you can hold",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2803,8 +2803,8 @@
   "jp": "何も聞かない",
   "command": 2948240,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Nothing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2816,8 +2816,8 @@
   "jp": "{color:03}ロレンスの影：{br}精霊の何を知りたいんじゃ？{press}{clear}",
   "command": 2948432,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What would you like to know about spirits?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2829,8 +2829,8 @@
   "jp": "精霊とは何か？",
   "command": 2948480,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What are spirits?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2842,8 +2842,8 @@
   "jp": "解放方法",
   "command": 2948480,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "How to free them",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2855,8 +2855,8 @@
   "jp": "秘密",
   "command": 2948480,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Their secret",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2868,8 +2868,8 @@
   "jp": "何も聞かない",
   "command": 2948480,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Nothing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2881,8 +2881,8 @@
   "jp": "{color:03}ロレンスの影：{br}……聞こえるか？{br}今度の魔物からは逃げられん！{br}闘って勝たねばならん。{press}{clear}まず、方向キーの上を押し、{br}魔物の目の前まで接近するんじゃ。{press}",
   "command": 2948930,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Can you hear me? There is no running from this monster! You must fight it and win.{page}First, press up on the D-pad and go right up to the monster, close enough to touch.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2894,8 +2894,8 @@
   "jp": "{color:03}ロレンスの影：{br}そうじゃ。{br}これが、魔物に一番近づいた状態じゃ。{br}次に、Ｒ２ボタンを押すんじゃ。{press}",
   "command": 2949106,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There you go. That is as close to a monster as you can get. Next, press the R2 button.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2907,8 +2907,8 @@
   "jp": "{color:03}ロレンスの影：{br}すると、右手コマンドが表示されるんじゃ{br}一番上の「パンチ」を方向キーで選び、{br}○ボタンで決定するんじゃ。{press}",
   "command": 2949206,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, you see, the right-hand commands appear. Choose Punch, at the very top, with the D-pad, and confirm with the ○ button.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2920,8 +2920,8 @@
   "jp": "{color:03}ロレンスの影：{br}そうじゃ！{br}今のが、パンチ攻撃じゃ。{press}{clear}パンチは目の前の相手にしか当たらぬ。{br}方向キーで、相手に接近してから{br}攻撃するようにな。{press}{clear}相手の撃つ魔法の射程距離は３パネル。{br}方向キーの下を押して後ろに下がり、{br}３パネル以上距離をとれば、{br}魔法をよけられるじゃろう。{press}{clear}Ｌ２ボタンでは、左手コマンドが開く。{br}一番上の「防御」を選び{br}○ボタンを押している間だけ、{br}相手から受けるダメージを軽減できる。{press}{clear}では、頑張って、倒してみよ。{press}",
   "command": 2949347,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "There you go! That was a punch.{page}A punch only hits an opponent right in front of you, mind you. Close in with the D-pad first, then attack.{page}The magic your opponent casts has a range of 3 panels. Press down on the D-pad to back away. Keep a distance of 3 panels or more, and you should be able to dodge the magic.{page}The L2 button opens the left-hand commands. Choose Guard, at the very top, and as long as you hold the ○ button, you take less damage from your opponent.{page}Now then, do your best and bring it down.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2933,8 +2933,8 @@
   "jp": "{color:03}ロレンスの影：{br}決闘の最中は、常に{br}自分のライフポイント（ＬＰ）に注意せよ{press}{clear}ＬＰは、画面の右側、{br}迷宮階層表示の下にある。{br}紫の数字が、現在値。{br}緑の数値が、最高値。{press}{clear}残りＬＰが少なくなると、{br}画面の左右が、赤く点滅をくり返す。{br}覚えておくとよいじゃろう。{press}{clear}今回は、ワシが回復しておいてやろう。{press}",
   "command": 2949837,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "During a duel, always keep an eye on your Life Points (LP).{page}Your LP is on the right side of the screen, below the labyrinth floor display. The purple number is what you have now. The green number is your maximum.{page}When you are running low on LP, the left and right edges of the screen keep flashing red. You would do well to remember that.{page}This time, I will restore it for you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2946,8 +2946,8 @@
   "jp": "{color:03}もう一度、{br}決闘の練習をしてみるか？{press}",
   "command": 2950136,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Would you like to practice dueling once more?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2959,8 +2959,8 @@
   "jp": "{color:03}ロレンスの影：{br}ならば、先へ進むがよい。{br}『迷宮』の歩き方が分からぬなら、{br}この部屋に入るがよい。{press}",
   "command": 2950197,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Then you may go on ahead. If you do not know how to get about in the labyrinth, come into this room.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2972,8 +2972,8 @@
   "jp": "{color:03}ロレンスの影：{br}なかなかスジがよいな。{br}では……『魂の世界』のひとつ目の迷宮{br}『封印界』の奥へと進むがよい。{press}{clear}『迷宮』の歩き方が分からぬなら、{br}この部屋に入るがよい。{press}",
   "command": 2950304,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have quite a knack for it. Now then... Go on into the depths of the Realm of Seals, the first labyrinth of the World of Souls.{page}If you do not know how to get about in the labyrinth, come into this room.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2985,8 +2985,8 @@
   "jp": "{color:03}ロレンスの影：{br}お主、セーブをしておらぬな？{press}{clear}この『魂の世界』では、{br}過去を失わぬために、{br}行動の記録が大切なんじゃ。{press}{clear}『結界』に戻った時に、{br}ＤＡＴＡコマンドでセーブするといい。{press}",
   "command": 2950557,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have not been saving, have you?{page}In this World of Souls, you see, a record of your deeds is important, so that you do not lose your past.{page}When you return to the Sanctuary, you had best save with the DATA command.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2998,8 +2998,8 @@
   "jp": "{color:03}ロレンスの影：{br}……待て、感じぬか？　魔物の気配……{press}",
   "command": 2950879,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Wait. Do you not feel it? A monster is near...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3011,8 +3011,8 @@
   "jp": "{color:03}正面に魔物が現れ、{br}お主を決闘空間に引きずり込むじゃろう。{press}",
   "command": 2950997,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "A monster will appear straight ahead, and drag you into the Duel Space, I'd say.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3024,8 +3024,8 @@
   "jp": "{color:03}ロレンスの影：{br}……ワシの声が聞こえるか？{br}今のお主では、{br}闘いはまだ無理じゃ！{press}{clear}方向キーの右を押し、{br}向きを変えるんじゃ。{press}",
   "command": 2951082,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Can you hear my voice? As you are now, you are not yet fit to fight!{page}Press right on the D-pad and turn yourself around.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3037,8 +3037,8 @@
   "jp": "{color:03}ロレンスの影：{br}今度は、方向キーの上を押し、{br}決闘空間の壁に向かうんじゃ。{press}{clear}壁にたどり着いても、{br}そのまま{br}方向キーの上を押し続けるんじゃ。{press}",
   "command": 2951235,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now press up on the D-pad and head for the wall of the Duel Space.{page}Even when you reach the wall, keep on pressing up on the D-pad, just like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3050,8 +3050,8 @@
   "jp": "{color:03}ロレンスの影：{br}うまく逃げられたようじゃの。{press}{clear}決闘から逃げるには、{br}今のように、後ろを向いて、{br}壁に向かって進み続ければいいんじゃ。{press}",
   "command": 2951459,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well now, it seems you got away nicely.{page}To flee from a duel, just turn your back as you did just now and keep walking into the wall.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3063,8 +3063,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}？{br}…………今のは、誰だ？{br}……何か言いたげな表情だったな。{press}",
   "command": 2953320,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "? ...Who was that just now? ...Looked like they wanted to say something.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3076,8 +3076,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『人花界』へ行くかい？{press}",
   "command": 2953402,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Human Flower Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3089,8 +3089,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ここから、{br}俺たちが封じられた『結界』へ……{br}俺のもとへ戻って来られる。{press}{clear}『結界』は、迷宮とは切り離された場所。{br}それゆえ闘いとは無縁の安全な場所だ。{br}『結界』へ戻るかい？{press}",
   "command": 2956752,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "From here, you can go to the Sanctuary where we're sealed... You can come back to me.{page}The Sanctuary's cut off from the labyrinth. So it's a safe place, and there's no fighting there. Care to head back to the Sanctuary?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3102,8 +3102,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『結界』へ戻るかい？{press}",
   "command": 2956940,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head back to the Sanctuary?",
+  "status": "done",
   "notes": ""
  }
 ]

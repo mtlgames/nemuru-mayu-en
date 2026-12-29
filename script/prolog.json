@@ -9,8 +9,8 @@
   "ptr": [
    260908
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Desiderio",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23,8 +23,8 @@
   "ptr": [
    260904
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Alchemy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "ptr": [
    199256
   ],
-  "en": "",
-  "status": "todo",
+  "en": "What is your name?{page}Use the directional buttons to choose a character.\\nSelect a △ on any of the four sides and press ○ to switch character lists.{page}○: enter character, confirm\\n×: erase one character\\nSTART: confirm name\\nSELECT: help",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "ptr": [
    199264
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Is your name\\n{hero}?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "ptr": [
    199268
   ],
-  "en": "",
-  "status": "todo",
+  "en": "What sex is\\n{hero}?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "ptr": [
    199260
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Use the directional buttons to choose a character.\\nSelect a △ on any of the four sides and press ○ to switch character lists.{page}○: enter character, confirm\\n×: erase one character\\nSTART: confirm name\\nSELECT: help",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "ptr": [
    213441
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Logic",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "ptr": [
    213449
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Memory",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "ptr": [
    213457
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Sense",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "ptr": [
    213465
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Wits",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "ptr": [
    213473
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Vision",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "ptr": [
    213481
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Focus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "ptr": [
    213489
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Craft",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "ptr": [
    213497
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Speed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "ptr": [
    213505
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Adapt",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "ptr": [
    215380
   ],
-  "en": "",
-  "status": "todo",
+  "en": "A doll has been born that will drag you into the Makai, the world inside this grimoire. Listen to me, and listen well.{page}Any moment now, 'it' will appear. ...It was the same for me. Lose the duel with 'it', and you'll be reborn in the Makai, like the rest of us.{page}If you want to go on living as a human being, you can't afford to lose that duel.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "ptr": [
    215388
   ],
-  "en": "",
-  "status": "todo",
+  "en": "We must set the doll's stats. Shall I decide them?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "ptr": [
    215392
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Please set the doll's stats! Or would it be better if I decided them?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "ptr": [
    215396
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Time to set the doll's stats. Or would you rather I decided them?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "ptr": [
    215400
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Go on, set the doll's stats. Well? Shall I decide them for you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "ptr": [
    215412
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Press ○ to set each stat. If you are lost, press SELECT.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "ptr": [
    215416
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Please press ○ to set each stat! If you get lost, please press SELECT!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "ptr": [
    215420
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Press ○ to set each stat. If you get lost, just hit SELECT.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "ptr": [
    215424
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Now press ○ and set each stat. If there's something you don't understand, press SELECT.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -345,8 +345,8 @@
   "ptr": [
    215436
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Controls:\\nPress ○ twice to set each stat. Use the up and down directional buttons to select a stat.{page}Set a value for every stat.{page}Do you want a Great Spirit to set them for you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "ptr": [
    215440
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Are these stats acceptable?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,8 +373,8 @@
   "ptr": [
    215444
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Are these stats okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,8 +387,8 @@
   "ptr": [
    215448
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Happy to go with these stats?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,8 +401,8 @@
   "ptr": [
    215452
   ],
-  "en": "",
-  "status": "todo",
+  "en": "So these stats satisfy you, do they?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "ptr": [
    215344
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The stats are well balanced.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -429,8 +429,8 @@
   "ptr": [
    215360
   ],
-  "en": "",
-  "status": "todo",
+  "en": "{item:0080}{color:01} obtained.\\nI will put it on the doll.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -443,8 +443,8 @@
   "ptr": [
    215348
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Fate's smiling on us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   "ptr": [
    215364
   ],
-  "en": "",
-  "status": "todo",
+  "en": "{item:0080}{color:02} is ours!\\nI'll put it on the doll!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -471,8 +471,8 @@
   "ptr": [
    215352
   ],
-  "en": "",
-  "status": "todo",
+  "en": "With stats that well balanced,",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,8 +485,8 @@
   "ptr": [
    215368
   ],
-  "en": "",
-  "status": "todo",
+  "en": "{item:0080}{color:03} is yours.\\nI'll fit it on the doll.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "ptr": [
    215356
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Your stats were just right:",
+  "status": "done",
   "notes": ""
  },
  {
@@ -513,8 +513,8 @@
   "ptr": [
    215372
   ],
-  "en": "",
-  "status": "todo",
+  "en": "{item:0080}{color:04} is yours.\\nI'll even put it on the doll for you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -527,8 +527,8 @@
   "ptr": [
    220023
   ],
-  "en": "",
-  "status": "todo",
+  "en": "...Do not look into this cursed grimoire.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "ptr": [
    220232
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Right now! Please, close your eyes right now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -555,8 +555,8 @@
   "ptr": [
    220441
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Keep this up and you'll be cursed...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,8 +569,8 @@
   "ptr": [
    220650
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Now turn your eyes away from this grimoire...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,8 +583,8 @@
   "ptr": [
    220870
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The brand... of the curse... Too late, then...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -597,8 +597,8 @@
   "ptr": [
    224722
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Shall I lend you my searing fire?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,8 +611,8 @@
   "ptr": [
    224739
   ],
-  "en": "",
-  "status": "todo",
+  "en": "I can lend you my shining light! Would you like that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -625,8 +625,8 @@
   "ptr": [
    224756
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Care to join forces with me and use the power of ice?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -639,8 +639,8 @@
   "ptr": [
    224773
   ],
-  "en": "",
-  "status": "todo",
+  "en": "So you want to use my power of darkness?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -653,8 +653,8 @@
   "ptr": [
    224790
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Then I will prepare a doll of my own color, the War God Doll.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -667,8 +667,8 @@
   "ptr": [
    224807
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Okay! Then I'll get a doll ready that's the same color as me, the Pontiff Doll!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -681,8 +681,8 @@
   "ptr": [
    224824
   ],
-  "en": "",
-  "status": "todo",
+  "en": "How about I get the Sage Doll ready, then? It's the same color as me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -695,8 +695,8 @@
   "ptr": [
    224841
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Very well. I'll prepare a doll that suits me, the Demon King Doll.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -709,8 +709,8 @@
   "ptr": [
    225471
   ],
-  "en": "",
-  "status": "todo",
+  "en": "...Why? Why did 'it' not fight to the very end?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "ptr": [
    225488
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Could it be... Um, could it be that {hero}-san is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -737,8 +737,8 @@
   "ptr": [
    225505
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Hold on... We don't know that for sure yet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -751,8 +751,8 @@
   "ptr": [
    225522
   ],
-  "en": "",
-  "status": "todo",
+  "en": "But you can't rule it out, either. I feel it too. This one... reminds me of someone...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -765,8 +765,8 @@
   "ptr": [
    225539
   ],
-  "en": "",
-  "status": "todo",
+  "en": "...{hero}-san. Whoever you are, we cannot let the Makai gain any more power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -779,8 +779,8 @@
   "ptr": [
    225556
   ],
-  "en": "",
-  "status": "todo",
+  "en": "That's right! We'll lend you our power to help you break the curse!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -793,8 +793,8 @@
   "ptr": [
    225573
   ],
-  "en": "",
-  "status": "todo",
+  "en": "You want to break your curse. We've got our own reasons. What do you say? Care to join forces?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -807,8 +807,8 @@
   "ptr": [
    225590
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Do you want to die?{page}Once the curse takes effect, your body dies, and your soul alone is reborn here in the Makai. ...Just like ours.{page}...Now trust us. We won't do you wrong. Go on, you're coming to the Makai with us. Understood?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -821,8 +821,8 @@
   "ptr": [
    225607
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Now, look. This is the world drawn in 'Nemuru Mayu', the grimoire in which we were sealed...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -835,8 +835,8 @@
   "ptr": [
    224858
   ],
-  "en": "",
-  "status": "todo",
+  "en": "...The Sealing King... the cocoon of the Sanctuary... ...We who were sealed... And... the shape without shape...{page}...From here on, you must read further into the grimoire with your own hands.{page}Even we do not know how to break the curse laid on you. But there must be a way.{page}This much we know. There was one great person who was cursed, and yet was never sealed in the Makai.{page}Search the Makai, and you will surely find how to break the curse.{page}Now. Of the four of us, whose power will you use?{page}My soul was sealed in the grimoire, and I became the Great Spirit of fire.{page}What I remember is... the smile of a childhood friend... ...The voice of someone dear... And that I wished to be stronger than anyone...{page}But I cannot recall it clearly. Come with me, deep into the Makai. My memories must be sealed there, and with them the way to break your curse.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -849,8 +849,8 @@
   "ptr": [
    224875
   ],
-  "en": "",
-  "status": "todo",
+  "en": "I used to be human too! My soul was reborn inside the grimoire. I didn't have a choice. That's how I became the Great Spirit of light.{page}What I remember is... a hot summer day, a line of ants... Father, soaked after the rain... I loved Father so much... But I can't remember anything else about the old days.{page}I want to get my own memories back too! So please, won't you come deep into the Makai with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -863,8 +863,8 @@
   "ptr": [
    224892
   ],
-  "en": "",
-  "status": "todo",
+  "en": "...About the way you cast that spell just now... You've got quite a knack for it. I suppose I should've expected as much...{page}Goes without saying, but I used to be human too. I was reborn in the Makai and became the Great Spirit of ice.{page}My memories? ...I can see a chain whip... a broken sword... A man with a bloodstained sword, standing in a bedroom... I couldn't tell you what I'm remembering...{page}I want my own memories back. You want your own curse broken. What do you say? Care to join forces?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -877,8 +877,8 @@
   "ptr": [
    224909
   ],
-  "en": "",
-  "status": "todo",
+  "en": "When I was reborn in the Makai, I became the Great Spirit of darkness.{page}Before I was reborn... Someone was after me... A black shadow, slashing at me as if it were dancing... A tough one... Who was that?{page}You want your curse broken, and I want to be free of the Makai. So I'll lend you the power of darkness. Well? Do you want to use my power?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -891,8 +891,8 @@
   "ptr": [
    224926
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Then let us connect with the finished War God Doll.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "ptr": [
    224943
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Okay then! I'll connect with the finished Pontiff Doll!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -919,8 +919,8 @@
   "ptr": [
    224960
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Right, I'll connect with the finished Sage Doll.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -933,8 +933,8 @@
   "ptr": [
    224977
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The Demon King Doll is finished. Now I'll connect with it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -945,8 +945,8 @@
   "box": "stat",
   "jp": "理解",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "Logic",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,8 +957,8 @@
   "box": "stat",
   "jp": "記憶",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "Memory",
+  "status": "done",
   "notes": ""
  },
  {
@@ -969,8 +969,8 @@
   "box": "stat",
   "jp": "認識",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "Sense",
+  "status": "done",
   "notes": ""
  },
  {
@@ -981,8 +981,8 @@
   "box": "stat",
   "jp": "応用",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "Wits",
+  "status": "done",
   "notes": ""
  },
  {
@@ -993,8 +993,8 @@
   "box": "stat",
   "jp": "想像",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "Vision",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1005,8 +1005,8 @@
   "box": "stat",
   "jp": "集中",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "Focus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1017,8 +1017,8 @@
   "box": "stat",
   "jp": "器用",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "Craft",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1029,8 +1029,8 @@
   "box": "stat",
   "jp": "速さ",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "Speed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1041,8 +1041,8 @@
   "box": "stat",
   "jp": "適応",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "Adapt",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1053,8 +1053,8 @@
   "box": "stat",
   "jp": "獲得",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "Gained",
+  "status": "done",
   "notes": ""
  }
 ]

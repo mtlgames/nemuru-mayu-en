@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『赤花屋敷界』の隠しクエストを{br}クリアした{press}{clear}クエストは、全ての罠を一度は消す{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 765812,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Red Flower Manor Realm.{page}The quest was to remove every trap at least once, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:01}魔精霊パパーヴル：{br}来たか……{br}人花界の支配者パパーヴルの仇……{br}俺と同じ名を持つ双子の弟の仇……{press}",
   "command": 767318,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So you've come... You killed Papaver, ruler of the Human Flower Realm... You killed my younger twin brother, who bore the same name as me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:01}魔精霊パパーヴル：{br}うぬ……このままでは、済まさぬ……{br}取り憑いてやる……生き延びてやる……{press}",
   "command": 767438,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Grr... This does not end here... I'll possess you... I'll live on, just you watch...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:01}魔花パパルナ：{br}我が供物となり、共に『楽園』を作らん！{press}",
   "command": 767574,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Become my offering, and let us make Eden together!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}魔花パパルナ：{br}{hero}…………{br}余りにも強い…………{press}",
   "command": 767652,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}... Too... strong...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 767837,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 768042,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』へ行くか？{press}",
   "command": 769732,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Guardian Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:01}バリック：{br}{hero}様、{br}お待ちしておりました。{press}{clear}わたくしのこと、覚えてくれていますか？{br}『人花界』でお会いしました{br}バリックです。{press}{clear}わたしは、今でも{br}自分の過去を思い出せません。{br}でも、それでも構わないのです。{press}{clear}今は、誰かのために生きる意味がある。{br}誰かのために役立てている。{br}それだけで満足しているのです。{br}多少の刺激が欲しいとは思いますが。{press}{clear}さあ、わたしを解き放てば{br}またＩＰを差し上げられます。{br}もちろん、何度も会いに来てくだされば、{br}それだけ、ＩＰも大きく膨らみます。{press}",
   "command": 772519,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-sama, I have been waiting for you.{page}Do you remember me? I am Barrique. We met in the Human Flower Realm.{page}Even now, I can't remember my own past. But I don't mind.{page}Now I have someone to live for. Someone I can help. That alone is enough for me. Though I would like a little excitement.{page}Now, if you set me free, I can give you IP again. Of course, the more often you come to see me, the more IP I can give you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:01}バリック：{br}{hero}様。{br}会いに来て下さってうれしい！{press}{clear}あなたに会うたびに、{br}わたしの魂の力が高まるのが分かる。{press}{clear}誰かのために生きるって素晴らしい！{br}わたしを戒めから解き放てば{br}わたしの魂は、あなたのものです。{press}",
   "command": 772992,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-sama. I'm so happy you came to see me!{page}Each time I meet you, I can feel the power of my soul growing.{page}How wonderful it is to live for someone! If you set me free from my bonds, my soul is yours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}バリックの戒めを解く？{press}",
   "command": 773197,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Will you undo Barrique's bonds?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:01}バリック：{br}分かりました。{br}また会いに来てください。{press}",
   "command": 773246,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I understand. Please come and see me again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:01}バリック：{br}ちょっとした刺激！{br}たまには戦ってみようかしら！{press}",
   "command": 773344,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "A little excitement! Perhaps I'll try fighting for once!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:01}バリック：{br}ああ、これで……{br}これで、ひとつの目的が果たせました。{br}さあ、ＩＰを受け取ってください。{press}{clear}また、お会いしましょう。{br}ブレイブハート様によく似たあなた………{press}",
   "command": 773440,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ah, with this... With this, I have fulfilled one purpose. Now, please accept this IP.{page}Let us meet again. You who look so much like Braveheart-sama...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:01}バリック：{br}ちょっとした刺激！{br}たまには戦ってみようかしら！{press}",
   "command": 773657,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "A little excitement! Perhaps I'll try fighting for once!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:01}バリック：{br}たまには気まぐれも楽しいもの。{br}お付き合いありがとうございました。{br}では、また。{press}",
   "command": 773738,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "A whim is fun once in a while. Thank you for keeping me company. Well then, until next time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:01}主人アイスーマ：{br}はじめまして。{br}あなたのような方が来る日を{br}待っておりました。……六百年もの間。{press}{clear}{hero}さん、{br}あなたに『魔界』と『楽園』について{br}話しておきたい。{press}{clear}……のですが、今は、まだ。{press}",
   "command": 776792,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "How do you do. I have been waiting for the day when someone like you would come. ...For six hundred years.{page}{hero}-san, I wish to speak with you about the Makai and Eden.{page}...But not just yet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:01}主人アイスーマ：{br}はじめまして。{br}あなたのような方が来る日を{br}待っておりました。……六百年もの間。{press}{clear}{hero}さん、{br}あなたに『魔界』と『楽園』について{br}話しておきたい。{press}{clear}……のですが、今は、まだ。{press}",
   "command": 777312,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "How do you do. I have been waiting for the day when someone like you would come. ...For six hundred years.{page}{hero}-san, I wish to speak with you about the Makai and Eden.{page}...But not just yet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:01}バーダバン：{br}{hero}様、{br}我が主人に力をお貸し下さいませ。{press}",
   "command": 777877,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-sama, please lend our master your strength.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:01}バーダバン：{br}この『赤花屋敷界』にいる魔物は{br}幻術を扱うサソリです。{press}",
   "command": 777944,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The monster in this Red Flower Manor Realm is a scorpion, a master of illusions.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:01}バーダバン：{br}サソリの幻術は恐ろしい…………{press}",
   "command": 778021,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The scorpion's illusions are terrible...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:01}バーダバン：{br}幻術に騙され、{br}サソリの手下となった者は{br}小屋に閉じ込めてあります。{press}",
   "command": 778079,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Those who were fooled by the illusions and became the scorpion's minions are locked up in the huts.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:01}バーダバン：{br}サソリの幻術にお気をつけください。{press}",
   "command": 778169,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please beware of the scorpion's illusions.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:01}バーダモン：{br}地下１階へ向かった仲間は、{br}無事にたどり着けたのでしょうか？{press}",
   "command": 778309,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Our companion who set out for B1... Did he get there safely?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:01}バーダモン：{br}この『赤花屋敷界』には、{br}恐ろしいサソリがいます。{br}奴は、幻術を使うのです。{press}",
   "command": 778397,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There is a terrible scorpion in this Red Flower Manor Realm. It uses illusions.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:01}バーダモン：{br}サソリの見せる幻に気をつけてください。{press}",
   "command": 778495,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please beware of the visions the scorpion shows you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:01}バーダモン：{br}小屋にいる連中は、{br}元々私たちの仲間でした。{press}{clear}ですが、サソリの幻術にかかり、{br}この『魔界』を『楽園』と思い込み{br}おかしくなったのであります。{press}",
   "command": 778561,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The people in the huts used to be our companions.{page}But they fell under the scorpion's illusions. They came to believe that this Makai is Eden, and lost their minds.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:01}バーダモン：{br}サソリの見せる幻に気をつけてください。{press}",
   "command": 778722,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please beware of the visions the scorpion shows you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:01}ネッピオーロ：{br}……う、失せろ！{br}イズィムの魂を渡すわけにゃ、{br}いかねえんだ！{press}",
   "command": 779427,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...G-get lost! No way am I handing over Izimu's soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:01}ネッピオーロ：{br}だ、だから嫌だったんだよ……{br}ただ『楽園』で{br}のんびりしたかっただけなのによぉお……{press}",
   "command": 779607,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Th-this is why I didn't want to do it... All I wanted was to take it easy in Eden, that's aaall...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:01}室内の声：{br}…………うるさい！{press}",
   "command": 780305,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Shut up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:01}室内の声：{br}罠を消さすわけにゃいかねえんだ！{br}……う、失せろ！{press}",
   "command": 780350,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I can't let you get rid of the trap! ...G-get lost!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:01}室内の声：{br}…………お前なんか、転生しちまえ……{press}",
   "command": 780421,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...You... Go get yourself reborn...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:01}アイスーマに仕える者：{br}花がいっぱいってことは、{br}封印王が言うところの『楽園』っぽい{br}ってことです。{press}{clear}花の数は、犠牲者の数。{br}転生してから魔物に喰われた仲間の数。{press}",
   "command": 780646,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "All these flowers make it look rather like what the Sealing King calls 'Eden'.{page}The number of flowers is the number of victims. The number of our friends who were reborn, then eaten by monsters.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:01}アイスーマに仕える者：{br}どうぞ。{press}",
   "command": 780815,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please, go ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:01}アイスーマに仕える者：{br}『楽園』と『魔界』についてお話ししたい{br}……のですが、{br}その前にひとつお願いがあります。{press}{clear}この『魔界』を支配する{br}サソリの魔物を倒してきてください。{press}",
   "command": 780862,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I would like to tell you about Eden and the Makai... but first, I have a favor to ask.{page}Please go and defeat the scorpion monster that rules this Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:01}アイスーマに仕える者：{br}頑張ってください。{press}",
   "command": 781041,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Good luck to you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:01}アイスーマに仕える者：{br}……サソリめ！{br}ついに、攻めてきたのか！？{press}",
   "command": 781090,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Damned scorpion! So you've come for us at last!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:01}バーダモン：{br}！{press}{clear}サソリめ！{press}",
   "command": 781275,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "!{page}Damned scorpion!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:01}主人アイスーマ：{br}隣にいる執事からも{br}情報を得ておいてくれたまえ。{press}",
   "command": 781545,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do consult my butler here beside me as well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:01}主人アイスーマ：{br}この部屋に仕掛けられたトラップは、{br}悪魔のサソリが仕掛けた物。{press}{clear}それゆえ、通常の方法では{br}解除できないのだ。{br}この奥に、{br}イズィム様の魂があるというのに……{press}",
   "command": 781628,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The trap laid in this room is the work of the demon scorpion.{page}That is why it cannot be removed by ordinary means. And to think that Izimu-sama's soul lies just beyond...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:01}主人アイスーマ：{br}この屋敷内の窓を調べてみてくれたまえ。{br}どうも、そこに罠を消すための{br}キースペルを持ってくればよいらしいのだ{press}{clear}ともかく、その前に{br}悪魔のサソリを退治してくれたまえ。{press}",
   "command": 781808,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do take a look at the windows in this manor. It seems that is where one must bring the keyspell that removes the trap.{page}In any case, do deal with the demon scorpion first.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:01}主人アイスーマ：{br}サソリ！？{br}{hero}さんは、{br}転生してしまったのか？{press}{clear}『魔界』と『楽園』の秘密を{br}{hero}さんに{br}伝えたかったのに…………サソリめ！{press}",
   "command": 782170,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "A scorpion!? Has {hero}-san been reborn...?{page}I wanted to tell {hero}-san the secrets of the Makai and of Eden... Damned scorpion!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:01}執事リヴォルノ：{br}…………やはり、サソリなのか！{br}御主人様を！　よくも！{br}{hero}様をどうした！{press}",
   "command": 782357,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So it is the scorpion after all! My master! How dare you! What have you done with {hero}-sama!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:01}魔精霊パパーヴル：{br}…………くくく……{press}",
   "command": 782522,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Heh heh heh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:01}魔精霊パパーヴル：{br}くくく……俺の幻術で{br}お前を、俺の姿に変えてやったのさ……{br}くくく……狙い通り殺し合ったか……{press}{clear}だが、これで、この『楽園』から{br}魂がずいぶんと少なくなってしまった、{br}お前を転生させて魂を補充しなければな！{press}",
   "command": 782566,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh... My illusion gave you my own shape... Heh heh heh... So you went for each other's throats, just as I planned...{page}But now this Eden has lost a good many souls. I'll have to get you reborn to fill the gap!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:01}魔精霊パパーヴル：{br}お前の強さなど、{br}『封印王』様の足元にもおよばぬ！{br}俺の８本足の足元にもな！{press}",
   "command": 782856,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Strong, are you? You're dirt under the Sealing King-sama's feet! And under mine! All eight of them!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:01}魔精霊パパーヴル：{br}これが俺の本当の姿……{press}{clear}『魔界』は、魂の花を咲かせることで{br}『楽園』になる……{br}ここにいた奴等は、そう言いたかったのさ{br}さあ、心残りなく、この世界の花となれ！{press}",
   "command": 783004,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This is my true form...{page}The Makai becomes Eden when the flowers of souls bloom in it... That's what the ones here wanted to tell you. Now, leave no regrets behind, and become a flower of this world!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:01}魔精霊パパーヴル：{br}クソ！{press}{clear}だが、イズィムの魂を封じた館の罠は{br}魔法などでは消せん！{br}ざまあみろ……クヒャハハハッハッハァ{press}",
   "command": 783203,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Damn it!{page}But no magic will ever remove the trap in the manor where Izimu's soul is sealed! Serves you right! Kyahahaha ha haaa!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:01}主人アイスーマ：{br}はじめまして。{br}あなたのような方が来る日を{br}待っておりました。……六百年もの間。{press}{clear}{hero}さん、{br}あなたに『魔界』と『楽園』について{br}話しておきたい。{press}{clear}……のですが、今は、まだ。{press}",
   "command": 783442,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "How do you do. I have been waiting for the day when someone like you would come. ...For six hundred years.{page}{hero}-san, I wish to speak with you about the Makai and Eden.{page}...But not just yet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:01}魔精霊となった者：{br}うふふ、かーわーいーなー{press}{clear}んん？{br}なんだ、あんた？{press}{clear}！{br}サソリ！　お前サソリだな！{br}ひいいいいいいっ！　とうとう来たな！{br}うおおおおおおお！{press}",
   "command": 784096,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hee hee, sooo cuuute...{page}Hmm? Who're you?{page}! Scorpion! You're the scorpion! Eeeeek! You've come at last! Uoooooooh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:01}執事リヴォルノ：{br}ふう！{br}御無事で？{br}微力ながら、お手伝いさせて頂きます。{press}",
   "command": 784378,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Phew! Are you unharmed? I am of little use, but allow me to assist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:01}魔精霊となった者：{br}……転生しろお！{br}お前が転生しないと……俺が、{br}俺が『魔界』を支えなきゃならな……{press}{clear}ぐげえ！{press}",
   "command": 784471,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Be reborn! If you aren't reborn... I'll... I'll have to hold up the Makai my--{page}Gweeegh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:01}サソリの幻術にかかった者：{br}うふふ、おれが１番かわいーなー{press}{clear}ん？{br}あんた、まだ転生しないのか？{br}ほら、これやるよ。{press}",
   "command": 784951,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hee hee, I'm the cuuutest...{page}Hm? You still not reborn? Here, have this.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:01}転生して、俺の代わりに{br}サソリに食われてくれよ。{br}俺が転生させてやろうか？{br}うひゃひゃひゃひゃ！{press}",
   "command": 785087,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go get reborn and let the scorpion eat you instead of me. Want me to make sure you're reborn? Uhyahyahyahya!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:01}…………ん？{press}",
   "command": 785273,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:01}うげぁあ！！{press}",
   "command": 785301,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ugyaaagh!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:01}執事リヴォルノ：{br}ふう！{br}御無事で？{br}微力ながら、お手伝いさせて頂きます。{press}",
   "command": 785345,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Phew! Are you unharmed? I am of little use, but allow me to assist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:01}執事リヴォルノ：{br}悪魔のサソリを退治してくださいませぬか{press}{clear}この花屋敷界を影で支配するサソリを{br}退治してくだされば、{br}私たちは自由になれます。{press}{clear}そうなれば、{br}もう恐れるものはございません。{br}全てをお話することができるでしょう。{press}{clear}サソリの幻術にやられ、{br}魔精霊となった者を捕らえておきました。{br}こちらが、小屋のカギでございます。{press}",
   "command": 785553,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Might I ask you to destroy the demon scorpion?{page}It rules this Flower Manor Realm from the shadows. If you would destroy it, we shall be free.{page}Then there will be nothing left to fear, and I shall be able to tell you everything.{page}We have captured those who fell to the scorpion's illusions and became Demon Spirits. Here is the key to the hut.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:01}執事リヴォルノ：{br}私も微力ながら、{br}お手伝いさせて頂きます。{press}",
   "command": 785900,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I am of little use, but allow me to assist as well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:01}執事リヴォルノ：{br}…………そんな……まさか……{press}",
   "command": 785974,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...No... It cannot be...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:01}執事リヴォルノ：{br}…………その、その姿は…………{press}",
   "command": 786035,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...That... that form...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:01}アイスーマに仕える者：{br}{hero}様ですね。{press}{clear}我らが主・アイスーマが{br}待ちかねておりました。{br}どうぞ、お入りください。{press}",
   "command": 786254,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-sama, I take it.{page}Our master, Ai Suma, has been waiting for you. Please, come in.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:01}アイスーマに仕える者：{br}どうぞ。{press}",
   "command": 786371,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please, go ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:01}アイスーマに仕える者：{br}あなたが、そこの扉を出た後、{br}問題が解決するまで、{br}扉を閉めさせていただきます。{press}",
   "command": 786418,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Once you leave by that door, we will keep it shut until the matter is settled.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "jp": "{color:01}アイスーマに仕える者：{br}我が主人に危険がおよばぬように、{br}扉を閉ざします。{press}",
   "command": 786530,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We will shut the door, so that no danger can reach our master.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "jp": "{color:01}アイスーマに仕える者：{br}ひいいい！　サ、サソリだぁ！{press}",
   "command": 786610,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Eeeek! S-Scorpion!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "jp": "{color:01}バーダバン：{br}！！{press}{clear}サソリめ！！{press}",
   "command": 786783,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "!!{page}Damned scorpion!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 789126,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}生前、こんな迷信を聞いたことがある。{br}『双子は不吉』……{press}{clear}魔精霊パパーヴルは、{br}たしかに、不吉な双子だったかもしれない{br}けれど、全ての双子が不吉だとは、{br}私には思えない…………{press}",
   "command": 789191,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "When I was alive, I heard a superstition. 'Twins are ill-omened'...{page}Demon Spirit Papaver and that other Papaver may indeed have been ill-omened twins. But I do not believe that all twins are ill-omened...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}何者かの力で封じられている。{press}",
   "command": 789961,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is sealed by someone's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『虚無界』へ行くか？{press}",
   "command": 790012,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Void Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

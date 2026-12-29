@@ -8,8 +8,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あたしの『魂のかけら』は、{br}この階のどこかに飛ばされたわ。{br}……探さなければ。{press}",
   "command": 4753062,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My Soul Fragment's been flung somewhere on this floor. ...We have to find it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:04}楽園守護者：{br}楽園守護騎士・四天王からの伝言がある。{br}『カソア……必ず殺す。殺す。必ず！』{br}……だそうだ。{press}{clear}{hero}よ、{br}貴様も死ぬか？{press}",
   "command": 4753273,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I bring a message from an Eden Knight, one of the Four Heavenly Kings.{page}'Kasoa... I swear I'll kill you. Kill you. I swear it!' ...Or so I am told.{page}{hero}, do you wish to die as well?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4753567,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4753959,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4754351,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4754743,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4755135,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4755534,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4755933,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4756332,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4756731,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4757130,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4757529,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4757921,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4758320,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4758719,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4759264,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4759663,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4760062,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4760461,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4760860,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4761259,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4761658,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに、魔物を５体{br}殺すことだったようね。{br}クエストクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4762057,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to kill 5 monsters without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 4762376,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 4762581,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 4764592,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:04}カソア：{color:14}{br}楽園守護者が言っていた伝言……{br}あたしを狙う者……誰なのかしら？{press}{clear}この魂に封じられた記憶を取り戻せば、{br}何か思い出せるのかしら。{br}『結界』へ戻りなさい。{br}過去を、取り戻すために。{press}",
   "command": 4764835,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That message the Eden Warden gave us... Somebody's after me... Who could it be?{page}If I get back the memory sealed in this soul, will something come to me, I wonder? Go back to the Sanctuary. We're taking back the past.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『獣王界』へ行きたい？{press}",
   "command": 4765314,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Beast King Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:04}ロレンスの影：{br}解けぬ謎に行き詰まった時は、{br}再び、謎の場所へ{br}行ってみることも大切じゃ。{press}",
   "command": 4768304,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "When a riddle has you stumped, mind you, it pays to go back to where you found it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:04}ロレンスの影：{br}『歩みを阻む罠の壁。{br}　永遠に消えぬ楽園の守護。{br}　呪文知る者のみを選ぶ。』{press}",
   "command": 4770276,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'A wall of traps bars the\\nway, Eden's ward unfading.{page}It chooses only those who\\nknow the spell.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:04}ロレンスの影：{br}ふむ。{br}謎を解くには、歩くのが一番じゃ。{br}分かっておるようじゃの。{press}",
   "command": 4772656,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hmm. To solve a riddle, walking is best. Seems you know that already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:04}カソア：{color:14}{br}前方に、消せない罠が{br}張り巡らされているわ。{br}わかるかしら？{press}",
   "command": 4773713,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Up ahead, the place is strung with traps you can't erase. Can you tell?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:04}ロレンスの影：{br}うむ…………消えぬ罠、じゃな。{br}さて、お主は、どうするかな？{press}",
   "command": 4773863,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Yes... A trap that does not vanish, eh? Now then, what will you do?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:04}ロレンスの影：{br}ワシは影。{br}定められし時をくり返す影。{br}ワシに任せるんじゃ。{press}",
   "command": 4773979,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I am a shadow. A shadow that repeats its appointed time. Leave it to me, now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:04}カソア：{color:14}{br}なによ……これ。{br}攻撃魔法で消せないわ。{br}普通の罠じゃないってことね。{press}",
   "command": 4775701,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What is... this? My attack magic can't erase it. So these are no ordinary traps.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:04}カソア：{color:14}{br}なによ……これ。{br}攻撃魔法で消せないわ。{br}普通の罠じゃないってことね。{press}",
   "command": 4775901,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What is... this? My attack magic can't erase it. So these are no ordinary traps.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:04}カソア：{color:14}{br}なによ……これ。{br}攻撃魔法で消せないわ。{br}普通の罠じゃないってことね。{press}",
   "command": 4776101,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What is... this? My attack magic can't erase it. So these are no ordinary traps.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:04}カソア：{color:14}{br}なによ……これ。{br}攻撃魔法で消せないわ。{br}普通の罠じゃないってことね。{press}",
   "command": 4776301,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What is... this? My attack magic can't erase it. So these are no ordinary traps.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 4776816,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:04}カソア：{color:14}{br}楽園守護者が言っていた伝言……{br}あたしを狙う者……誰なのかしら？{press}{clear}この魂に封じられた記憶を取り戻せば、{br}何か思い出せるのかしら。{br}『結界』へ戻りなさい。{br}過去を、取り戻すために。{press}",
   "command": 4777059,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That message the Eden Warden gave us... Somebody's after me... Who could it be?{page}If I get back the memory sealed in this soul, will something come to me, I wonder? Go back to the Sanctuary. We're taking back the past.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:04}カソア：{color:14}{br}なによ……これ。{br}攻撃魔法で消せないわ。{br}普通の罠じゃないってことね。{press}",
   "command": 4777709,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What is... this? My attack magic can't erase it. So these are no ordinary traps.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 4778040,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:04}カソア：{color:14}{br}楽園守護者が言っていた伝言……{br}あたしを狙う者……誰なのかしら？{press}{clear}この魂に封じられた記憶を取り戻せば、{br}何か思い出せるのかしら。{br}『結界』へ戻りなさい。{br}過去を、取り戻すために。{press}",
   "command": 4778283,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That message the Eden Warden gave us... Somebody's after me... Who could it be?{page}If I get back the memory sealed in this soul, will something come to me, I wonder? Go back to the Sanctuary. We're taking back the past.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 4782504,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:04}カソア：{color:14}{br}楽園守護者が言っていた伝言……{br}あたしを狙う者……誰なのかしら？{press}{clear}この魂に封じられた記憶を取り戻せば、{br}何か思い出せるのかしら。{br}『結界』へ戻りなさい。{br}過去を、取り戻すために。{press}",
   "command": 4782747,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That message the Eden Warden gave us... Somebody's after me... Who could it be?{page}If I get back the memory sealed in this soul, will something come to me, I wonder? Go back to the Sanctuary. We're taking back the past.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 4783904,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:04}カソア：{color:14}{br}楽園守護者が言っていた伝言……{br}あたしを狙う者……誰なのかしら？{press}{clear}この魂に封じられた記憶を取り戻せば、{br}何か思い出せるのかしら。{br}『結界』へ戻りなさい。{br}過去を、取り戻すために。{press}",
   "command": 4784147,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That message the Eden Warden gave us... Somebody's after me... Who could it be?{page}If I get back the memory sealed in this soul, will something come to me, I wonder? Go back to the Sanctuary. We're taking back the past.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:04}ロレンスの影：{br}人間は、何かを残すために生きておる。{br}この『魂の世界』に転生するまでは、{br}そう思っておった。{press}{clear}自分が生きていた証を残す。{br}誰かの思い出の中に、歴史の中に、{br}……書物の中に。{br}お主には、何か残せるものがあるかのお？{press}",
   "command": 4787450,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "People live in order to leave something behind. Until I was reborn in this World of Souls, that is what I believed.{page}To leave proof that you lived. In somebody's memories, in history... in a book. Have you anything that you could leave behind, eh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:04}ロレンスの影：{br}墓を作るのも、{br}生きていたことの証のひとつじゃろう。{press}{clear}じゃが、{br}もし死ぬことなく生き続けられるとしたら{br}……どうじゃ？　墓なぞ、いらぬわな。{press}",
   "command": 4793198,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Making a grave, too, is one way to prove that you lived, I'd say.{page}But what if you could go on living, and never die at all...? Eh? You would have no use for a grave then, would you now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:04}カソア：{color:14}{br}何者かの力で封じられているわ。{press}",
   "command": 4794691,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed by somebody's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『魔爪界』へ行きたい？{press}",
   "command": 4794742,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Demon Claw Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

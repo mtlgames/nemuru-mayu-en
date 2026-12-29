@@ -8,8 +8,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『虚無界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、光る足場を特定の回数{br}出現させることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 2228940,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Void Realm!{page}It looks like the quest was to make the glowing footholds appear a set number of times. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 2237607,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 2237812,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}何者かの力で封じられていマス。{press}",
   "command": 2243257,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Somebody's power is keeping it sealed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『深き光寺院界』へ行きますカ？{press}",
   "command": 2243308,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Deep Light Temple Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクが、虚無の穴の上に{br}魔力の道を作りマス。{press}{clear}でも、魔力がかき消される場所には、{br}道を作れそうもありません。{press}{clear}少しずつしか、道は作れないんデス。{br}迷わないように、気をつけて！{press}",
   "command": 2253171,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'll make a path of magic over the pits of the void!{page}But I don't think I can make one where magic gets erased.{page}I can only make the path a little at a time. Please be careful not to get lost!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクが、虚無の穴の上に{br}魔力の道を作りマス。{press}{clear}でも、魔力がかき消される場所には、{br}道を作れそうもありません。{press}{clear}少しずつしか、道は作れないんデス。{br}迷わないように、気をつけて！{press}",
   "command": 2259362,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'll make a path of magic over the pits of the void!{page}But I don't think I can make one where magic gets erased.{page}I can only make the path a little at a time. Please be careful not to get lost!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクが、虚無の穴の上に{br}魔力の道を作りマス。{press}{clear}でも、魔力がかき消される場所には、{br}道を作れそうもありません。{press}{clear}少しずつしか、道は作れないんデス。{br}迷わないように、気をつけて！{press}",
   "command": 2262537,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'll make a path of magic over the pits of the void!{page}But I don't think I can make one where magic gets erased.{page}I can only make the path a little at a time. Please be careful not to get lost!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2265174,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}……よかったデス。{br}虚無の穴に、魂が飲み込まれる前に{br}取り戻すことができて。{press}{clear}『結界』に戻りましょう！{br}そして、父上の日記を思い出さなくちゃ！{press}",
   "command": 2265235,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Thank goodness! We got my soul back before the pits of the void swallowed it up.{page}Let's go back to the Sanctuary! I have to remember what was in Father's diary!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}！{br}魂を飛ばすキースペルの罠が！{press}",
   "command": 2265396,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "! A keyspell trap that sends the soul flying!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}……？{press}{clear}ああ、なるほどね。{br}この虚無空間には、{br}『封印王』の魔力も届かないみたいデス。{br}この『魔界』自体が壊れちゃってるみたい{press}",
   "command": 2265479,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...?{page}Oh, now I get it! It looks like not even the Sealing King's magic can reach this empty void. I think the Makai itself is broken...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクが、虚無の穴の上に{br}魔力の道を作りマス。{press}{clear}でも、魔力がかき消される場所には、{br}道を作れそうもありません。{press}{clear}少しずつしか、道は作れないんデス。{br}迷わないように、気をつけて！{press}",
   "command": 2276121,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'll make a path of magic over the pits of the void!{page}But I don't think I can make one where magic gets erased.{page}I can only make the path a little at a time. Please be careful not to get lost!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクが、虚無の穴の上に{br}魔力の道を作りマス。{press}{clear}でも、魔力がかき消される場所には、{br}道を作れそうもありません。{press}{clear}少しずつしか、道は作れないんデス。{br}迷わないように、気をつけて！{press}",
   "command": 2276536,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'll make a path of magic over the pits of the void!{page}But I don't think I can make one where magic gets erased.{page}I can only make the path a little at a time. Please be careful not to get lost!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクが、虚無の穴の上に{br}魔力の道を作りマス。{press}{clear}でも、魔力がかき消される場所には、{br}道を作れそうもありません。{press}{clear}少しずつしか、道は作れないんデス。{br}迷わないように、気をつけて！{press}",
   "command": 2277658,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'll make a path of magic over the pits of the void!{page}But I don't think I can make one where magic gets erased.{page}I can only make the path a little at a time. Please be careful not to get lost!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクが、虚無の穴の上に{br}魔力の道を作りマス。{press}{clear}でも、魔力がかき消される場所には、{br}道を作れそうもありません。{press}{clear}少しずつしか、道は作れないんデス。{br}迷わないように、気をつけて！{press}",
   "command": 2278637,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'll make a path of magic over the pits of the void!{page}But I don't think I can make one where magic gets erased.{page}I can only make the path a little at a time. Please be careful not to get lost!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクが、虚無の穴の上に{br}魔力の道を作りマス。{press}{clear}でも、魔力がかき消される場所には、{br}道を作れそうもありません。{press}{clear}少しずつしか、道は作れないんデス。{br}迷わないように、気をつけて！{press}",
   "command": 2279253,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'll make a path of magic over the pits of the void!{page}But I don't think I can make one where magic gets erased.{page}I can only make the path a little at a time. Please be careful not to get lost!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『白花屋敷界』へ行きますカ？{press}",
   "command": 2282080,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the White Flower Manor Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

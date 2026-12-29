@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『陽光寺院界』へ行くか？{press}",
   "command": 5934729,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Sunlight Temple Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『陽光寺院界』へ行きますカ？{press}",
   "command": 5934780,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Sunlight Temple Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『陽光寺院界』へ行くかい？{press}",
   "command": 5934833,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Sunlight Temple Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『陽光寺院界』へ行きたい？{press}",
   "command": 5934884,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Sunlight Temple Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:00}楽園守護騎士・ルブルム：{br}……違う。{br}…………イズィムではない…………{press}",
   "command": 5936872,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...No. ...You are not Izimu...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}…………ルブルム！{press}",
   "command": 5936950,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Rubrum!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:00}楽園守護騎士・ルブルム：{br}…………来てしまったか…………{br}イズィムよ……{press}{clear}まさか、最愛の君と闘うことになろうとは{br}夢にも思わなかったよ…………{press}",
   "command": 5936988,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So you have come... Izimu...{page}That I should have to fight you, you of all people, my dearest love... I never dreamed of such a thing...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:00}楽園守護騎士・ルブルム：{br}もう、おおよそのことはわかるだろう？{br}ここは、永遠を望む者にとっての楽園。{br}選ばれた者にとっての楽園なんだ。{press}",
   "command": 5937202,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You must have guessed most of it by now, haven't you?{page}This place is Eden to those who long for eternity. It is Eden to those who are chosen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:00}楽園守護騎士・ルブルム：{br}僕の愛しい人……{br}『楽園』にたて突いて、どうなる？{br}過去を取り戻して何になる？{press}",
   "command": 5937376,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My darling... If you raise your hand against Eden, what then? If you win back your past, what good will it do you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:00}楽園守護騎士・ルブルム：{br}錬金術師ドラゴーネ様が、{br}不治の病にかかった愛する妹マシウルを{br}その魂を救おうとしたことが悪なのか？{press}",
   "command": 5937520,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Alchemist Dragone-sama loved his younger sister, Mashiuru. She had an illness no one could cure, and he tried to save her soul. Was that so wicked of him?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:00}楽園守護騎士・ルブルム：{br}愛する者のために作った『楽園』を{br}君は滅ぼそうというのか？{br}自分の自由のためだけに……ひどいな。{press}",
   "command": 5937686,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "He made this Eden for someone he loved, and you would destroy it? Only for the sake of your own freedom... How cruel you are.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:00}楽園守護騎士・ルブルム：{br}どうして、僕の愛を受け入れない？{br}多くの人間の魂を糧にして手に入れる永遠{br}これほど贅沢な愛の贈り物もないだろう？{press}",
   "command": 5937848,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Why won't you accept my love?{page}An eternity bought with the souls of so many human beings... Could there be a more lavish gift of love?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:00}楽園守護騎士・ルブルム：{br}…………イズィムと会うまで{br}消えるわけにはいかない…………{press}",
   "command": 5938016,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Until I see Izimu, I can't fade away...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:00}楽園守護騎士・ルブルム：{br}もう、おおよそのことはわかるだろう？{br}ここは、永遠を望む者にとっての楽園。{br}選ばれた者にとっての楽園なんだ。{press}",
   "command": 5938115,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You must have guessed most of it by now, haven't you?{page}This place is Eden to those who long for eternity. It is Eden to those who are chosen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:00}楽園守護騎士・ルブルム：{br}僕の愛しい人……{br}『楽園』にたて突いて、どうなる？{br}過去を取り戻して何になる？{press}",
   "command": 5938258,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My darling... If you raise your hand against Eden, what then? If you win back your past, what good will it do you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:00}楽園守護騎士・ルブルム：{br}錬金術師ドラゴーネ様が、{br}不治の病にかかった愛する妹マシウルを{br}その魂を救おうとしたことが悪なのか？{press}",
   "command": 5938371,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Alchemist Dragone-sama loved his younger sister, Mashiuru. She had an illness no one could cure, and he tried to save her soul. Was that so wicked of him?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:00}楽園守護騎士・ルブルム：{br}愛する者のために作った『楽園』を{br}君は滅ぼそうというのか？{br}自分の自由のためだけに……ひどいな。{press}",
   "command": 5938506,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "He made this Eden for someone he loved, and you would destroy it? Only for the sake of your own freedom... How cruel you are.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:00}楽園守護騎士・ルブルム：{br}どうして、僕の愛を受け入れない？{br}多くの人間の魂を糧にして手に入れる永遠{br}これほど贅沢な愛の贈り物もないだろう？{press}",
   "command": 5938637,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Why won't you accept my love?{page}An eternity bought with the souls of so many human beings... Could there be a more lavish gift of love?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:00}楽園守護騎士・ルブルム：{br}…………{hero}！{br}全ては貴様の存在がまねいたこと！{br}貴様が大人しく転生していれば…………{press}",
   "command": 5938779,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...{hero}!{page}You've brought all this upon us just by existing! If only you'd let yourself be reborn without a fight...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:01}イズィム：{br}…………ルブルム………………{br}あわれな………………{press}",
   "command": 5938892,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Rubrum...{page}You poor man...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護騎士界』の{br}隠しクエストをクリアした。{press}{clear}クエストは、隠された順番通りに{br}全ての宝箱を開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5939538,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Knight Realm.{page}The quest was to open all the treasure chests in the hidden order. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護騎士界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、秘密の順番通りに{br}全部の宝箱を開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5939715,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Guardian Knight Realm!{page}It looks like the quest was to open all the treasure chests in the secret order. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、隠された順番通りに{br}全ての宝箱を開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5939945,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the treasure chests in the hidden order. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、隠された順番通りに{br}全ての宝箱を開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5940154,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the treasure chests in the hidden order. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:00}楽園守護騎士・四天王：{br}こっちへ来るんだ…………{press}",
   "command": 5940928,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Come over here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:00}楽園守護騎士・四天王の声：{br}…………ついにこの時が…………{press}",
   "command": 5942474,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...The time has come at last...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『月光寺院界』へ行くか？{press}",
   "command": 5947457,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Moonlight Temple Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『月光寺院界』へ行きますカ？{press}",
   "command": 5947508,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Moonlight Temple Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『月光寺院界』へ行くかい？{press}",
   "command": 5947561,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Moonlight Temple Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『月光寺院界』へ行きたい？{press}",
   "command": 5947612,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Moonlight Temple Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

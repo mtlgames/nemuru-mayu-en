@@ -8,8 +8,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『聖球界』このフロアに隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、全部の扉を一度は開ける{br}ことだったみたい。{br}クエストをクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1822166,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden on this floor of the Sacred Orb Realm!{page}It looks like the quest was to open all the doors at least once. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 1826792,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 1826997,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『光寺院界』へ行きますカ？{press}",
   "command": 1831192,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Light Temple Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:00}幻の女：{br}……来て…………天の蛇のいる世界へ……{press}",
   "command": 1834321,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Come... to the world where the Heavenly Serpent is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}天の蛇って何デスか？{br}……{hero}さん？{br}知ってますか？{press}",
   "command": 1834400,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What's the Heavenly Serpent? ...{hero}-san? Do you know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの４ライン目を見つけまシタ！{press}",
   "command": 1838647,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 4 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの３ライン目を見つけまシタ！{press}",
   "command": 1838742,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 3 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの１ライン目を見つけまシタ！{press}",
   "command": 1838837,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 1 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの４ライン目を見つけまシタ！{press}",
   "command": 1839903,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 4 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの３ライン目を見つけまシタ！{press}",
   "command": 1839998,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 3 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの１ライン目を見つけまシタ！{press}",
   "command": 1840093,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 1 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの４ライン目を見つけまシタ！{press}",
   "command": 1841159,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 4 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの３ライン目を見つけまシタ！{press}",
   "command": 1841257,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 3 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの１ライン目を見つけまシタ！{press}",
   "command": 1841355,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 1 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの４ライン目を見つけまシタ！{press}",
   "command": 1843119,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 4 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの３ライン目を見つけまシタ！{press}",
   "command": 1843214,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 3 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの１ライン目を見つけまシタ！{press}",
   "command": 1843309,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 1 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの４ライン目を見つけまシタ！{press}",
   "command": 1845743,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 4 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの３ライン目を見つけまシタ！{press}",
   "command": 1845838,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 3 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの１ライン目を見つけまシタ！{press}",
   "command": 1845933,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 1 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの４ライン目を見つけまシタ！{press}",
   "command": 1847475,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 4 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの３ライン目を見つけまシタ！{press}",
   "command": 1847570,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 3 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの１ライン目を見つけまシタ！{press}",
   "command": 1847665,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 1 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの４ライン目を見つけまシタ！{press}",
   "command": 1849039,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 4 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの３ライン目を見つけまシタ！{press}",
   "command": 1849134,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 3 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの１ライン目を見つけまシタ！{press}",
   "command": 1849229,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 1 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの４ライン目を見つけまシタ！{press}",
   "command": 1850231,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 4 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの３ライン目を見つけまシタ！{press}",
   "command": 1850326,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 3 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの１ライン目を見つけまシタ！{press}",
   "command": 1850421,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 1 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの４ライン目を見つけまシタ！{press}",
   "command": 1852383,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 4 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの３ライン目を見つけまシタ！{press}",
   "command": 1852478,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 3 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの１ライン目を見つけまシタ！{press}",
   "command": 1852573,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 1 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの４ライン目を見つけまシタ！{press}",
   "command": 1854603,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 4 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの３ライン目を見つけまシタ！{press}",
   "command": 1854698,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 3 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルの１ライン目を見つけまシタ！{press}",
   "command": 1854793,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We found line 1 of the keyspell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}花の子が地下１階で言っていたこと{br}覚えてますか？{press}{clear}『地下６階にすごい武器がある』{br}……そんなこと言ってましたよね！{br}もしかして、この奥に？{press}",
   "command": 1868327,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do you remember what the flower child on B1 told us?{page}'There's an amazing weapon on B6.' ...That's what she said, right? Do you think it could be past here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}カギはかかってないのに、開きません。{press}",
   "command": 1869599,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's not locked, but it won't open.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『守護界』へ行きますカ？{press}",
   "command": 1877792,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Guardian Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

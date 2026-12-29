@@ -12,8 +12,8 @@
     132
    ]
   ],
-  "en": "",
-  "status": "todo",
+  "en": "You can carry no more drink items. Choose one to throw away.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,8 +29,8 @@
     296
    ]
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Throwing away {item:0080}. Proceed?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -8,8 +8,8 @@
   "jp": "{color:04}楽園守護者・テルツォ：{br}楽園守護騎士・四天王からの伝言がある。{press}{clear}『両親の仇、カソア！　絶対に許さない！{br}　絶対に、忘れない、許さない！』{br}……だそうだ。{press}{clear}このまま『楽園』で暴れ回り続ければ、{br}{hero}も{br}恨まれるだろうよ！{br}今のうちに転生してしまえ！{press}",
   "command": 5062676,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I bring a message from an Eden Knight, one of the Four Heavenly Kings.{page}'You killed my parents, Kasoa! I'll never forgive you! I'll never forget it, and I'll never forgive you!' ...Or so I am told.{page}Keep on running wild in Eden like this, and you will be hated too, {hero}! Be reborn now, while there is still time!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 5066477,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 5066682,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:04}カソア：{color:14}{br}何者かの力で封じられているわ。{press}",
   "command": 5070531,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed by somebody's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『黒花屋敷界』へ行きたい？{press}",
   "command": 5070582,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Black Flower Manor Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:04}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 5071585,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:04}カソア：{color:14}{br}転生した者の末路……{br}『魔界』に全てを吸い取られ{br}死に絶えることが…………末路……{press}",
   "command": 5071770,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The fate that awaits the reborn... The Makai sucks everything out of them, and they die... That's the fate... that awaits them...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:04}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 5073517,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5073716,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:04}カソア：{color:14}{br}楽園守護者が言っていた「伝言」……{br}『両親の仇』…………誰のことかしら。{press}{clear}……そうね、わたし{br}恨まれることには慣れていたわ……{br}でも、それと、この『魔界』に{br}どんな関係があるというの？{press}{clear}この魂の中に封じられた記憶は、{br}その謎を解くカギになるのかしら、ね。{press}",
   "command": 5073792,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "That 'message' the Eden Warden spoke of... 'You killed my parents'... Whose parents, I wonder.{page}...Yes. I was used to being hated... But what does that have to do with this Makai?{page}The memory sealed in this soul... Will it be the key to that riddle, I wonder...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:00}マシウル：{br}全ては、あの時から始まったの。{press}{clear}１３４５年。{br}お父様とお兄さまが、{br}始めてしまったことなの。{br}わたしのために…………ゆるして……{press}",
   "command": 5074383,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It all began back then.{page}1345. Father and my brother... They're the ones who started it all. They did it for me... Forgive me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:04}カソア：{color:14}{br}１３４５年……{press}{clear}『魔書』が初めて世に知られた年、{br}ブレイブハート様に{br}魔書探索を命ぜられた年。{press}",
   "command": 5074551,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "1345...{page}The year the world first learned of the grimoire. The year Braveheart-sama ordered me to search for it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:04}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 5076485,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魔物の死体にさわると、{br}かすかな記憶の残り香が感じられるわ。{press}{clear}『デジデリオ』という名前……{br}『憎しみ』という言葉……{br}『魔書』という言葉……{br}…………どういうことなの？{press}",
   "command": 5076670,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "When I touch this monster's corpse, I catch the faint, lingering scent of a memory.{page}The name 'Desiderio'... The word 'hatred'... The word 'grimoire'... What does it all mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:04}カソア：{color:14}{br}死体…………{br}転生した魂は、{br}この世界で死ぬと、どこへ行くのかしら？{press}",
   "command": 5076938,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "A corpse... When a reborn soul dies in this world, where does it go, I wonder?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:04}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 5077721,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:04}カソア：{color:14}{br}転生した者は、魂そのもの……{br}魂を『魔界』に抜き取られたら……{br}何も残らない……空っぽになる……{press}",
   "command": 5078246,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The reborn are nothing but soul... If the Makai draws that soul out of them... nothing's left... They're empty...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この『魔界』を作った者も{br}転生しているはず…………{br}なのに、永遠には生きられないというの？{press}",
   "command": 5078474,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Whoever made this Makai must have been reborn, too... And even so, they can't live forever?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:04}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 5079029,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:04}カソア：{color:14}{br}魔物の繭……空の繭……{br}魂を『魔界』に飲み込まれた繭……{br}転生しても永遠には生きられないの……？{press}",
   "command": 5079214,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Monster cocoons... Empty cocoons... Cocoons whose souls were swallowed by the Makai... Even if you're reborn, you can't live forever...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:04}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 5079825,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:04}カソア：{color:14}{br}魔物の死体よ……{br}『魔界』に転生した魂も……{br}いずれは、死ぬということね……{press}",
   "command": 5080010,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "A monster's corpse... So even a soul reborn in the Makai... dies, sooner or later...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5080328,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:04}カソア：{color:14}{br}楽園守護者が言っていた「伝言」……{br}『両親の仇』…………誰のことかしら。{press}{clear}……そうね、わたし{br}恨まれることには慣れていたわ……{br}でも、それと、この『魔界』に{br}どんな関係があるというの？{press}{clear}この魂の中に封じられた記憶は、{br}その謎を解くカギになるのかしら、ね。{press}",
   "command": 5080404,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "That 'message' the Eden Warden spoke of... 'You killed my parents'... Whose parents, I wonder.{page}...Yes. I was used to being hated... But what does that have to do with this Makai?{page}The memory sealed in this soul... Will it be the key to that riddle, I wonder...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5084688,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:04}カソア：{color:14}{br}楽園守護者が言っていた「伝言」……{br}『両親の仇』…………誰のことかしら。{press}{clear}……そうね、わたし{br}恨まれることには慣れていたわ……{br}でも、それと、この『魔界』に{br}どんな関係があるというの？{press}{clear}この魂の中に封じられた記憶は、{br}その謎を解くカギになるのかしら、ね。{press}",
   "command": 5084764,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "That 'message' the Eden Warden spoke of... 'You killed my parents'... Whose parents, I wonder.{page}...Yes. I was used to being hated... But what does that have to do with this Makai?{page}The memory sealed in this soul... Will it be the key to that riddle, I wonder...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:04}タムスォー：{br}よく、見つけてくれた。{br}会えないと、あきらめていたよ……{press}{clear}ボクは、『深き闇寺院界』からやって来た{br}出会えた記念に、{br}ボクのライフポイントを{br}君に上げよう。少しだけどね。{press}",
   "command": 5085785,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You found me! I'd given up on ever meeting you...{page}I came from the Deep Dark Temple Realm. To mark our meeting, I'll give you some of my Life Points. Only a few, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:04}タムスォー：{br}『深き闇寺院界』で{br}君がボクを必要とするまで{br}ボクはここに残るよ。{press}",
   "command": 5085990,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'll stay here until you need me in the Deep Dark Temple Realm.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:04}タムスォー：{br}ボクには、ジャンプ能力はない。{br}だから、ボクは徒歩で戻るしかない。{br}魔物と戦いながら。{press}",
   "command": 5086093,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I don't have the power to jump. So the only way back for me is on foot. Fighting monsters as I go.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:04}タムスォー：{br}ボクが『深き闇寺院界』まで{br}無事に戻れるかは運任せだけれど、{br}たぶん何とかなると思う。{press}",
   "command": 5086216,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's up to luck whether I make it back to the Deep Dark Temple Realm in one piece, but I think I'll probably manage somehow.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:04}タムスォー：{br}さあ、もう行って。{press}",
   "command": 5086339,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go on, off you go.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『幻霧界』へ行きたい？{press}",
   "command": 5089190,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Phantom Mist Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

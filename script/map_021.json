@@ -8,8 +8,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『人花界』に隠されてたクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部の宝箱の中身を{br}手に入れることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1544852,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Human Flower Realm!{page}It looks like the quest was to get what was inside all the treasure chests. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:02}ロレンスの影：{br}残念ながら、時間切れで失敗じゃ！{br}再び挑戦するがいい。{press}",
   "command": 1547671,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Too bad, you ran out of time. You have failed! Come and try again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:02}ロレンスの影：{br}宝箱が出た。{br}制限時間内に宝箱を開けるんじゃ！{press}",
   "command": 1547878,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "A treasure chest has appeared. Open it within the time limit!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 1548077,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 1548282,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}何かの力で、封じられていマス。{press}",
   "command": 1551063,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Some kind of power is keeping it sealed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魂の記憶が気になりマス。{br}一度結界に戻って……{press}",
   "command": 1551119,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'm curious about the soul's memory! Let's go back to the Sanctuary for now...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『魔転界』へ行きますカ？{press}",
   "command": 1551185,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Rotating Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:00}幻の女：{br}……あなたは！？{br}……あなたは…………デジデリオ？{press}",
   "command": 1552327,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...You!? ...Are you... Desiderio?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}……今の人、誰？{br}{hero}さんに、{br}見覚えがあるみたいデスね。{press}{clear}『デジデリオ』って{br}誰かの名前なのかなあ？{br}…………分かんないけど。{press}",
   "command": 1552417,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Who was that person just now? It's like they'd seen you before, {hero}-san!{page}Is 'Desiderio' somebody's name, I wonder? ...I just don't know, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}この花の向こうに扉がありマス。{br}でも、花が咲いてるカラ{br}通れないデス。{press}",
   "command": 1553385,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There's a door on the other side of these flowers! But the flowers are in bloom, so we can't get through.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:02}魔花リーリウム：{br}……ヒィッ……白き騎士？{br}……白、しろ……{press}",
   "command": 1553608,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Eek... White Knight? ...White, white...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 1556188,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:02}魔精霊クリノン：{br}シリコ？　『白き騎士』の……？{br}クヒャッハッハッハ！{br}何も知らずに来たのか！？　ヒャハハハ！{press}",
   "command": 1556247,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico? The White Knight's...? Kyahahaha! You came here without knowing a thing!? Hyahahaha!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:02}魔精霊クリノン：{br}…………{hero}め……{press}",
   "command": 1556454,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Curse you, {hero}...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}……これは、ボクの『魂のかけら』。{br}クモが言ってた『白き騎士』って{br}何のこと？{press}{clear}ボク、昔のこと、よく覚えてないんデス。{br}たぶん、魂を奪われちゃっているから……{br}この魂を『結界』へ持って来てくれれば、{br}昔のこと、思い出せるカモ……{press}",
   "command": 1556514,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...This is my Soul Fragment! What did the spider mean by 'the White Knight'?{page}I don't really remember the old days. I think it's because my soul's been taken from me... If you bring this soul to the Sanctuary, I might even remember the old days!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:02}ヨビコロン：{br}クモ倒してくれてありがとー！{press}{clear}あ……あれ？　もしかして、ぼくたち、{br}このコワイとこから、でていけるの？{br}自由になれるの？{press}{clear}ふるふる……ふるふる……{br}ありがと！　ありがとー！{press}{clear}そうだ。{br}□ボタンで全体マップ出して、{br}○ボタンを押すと、ＩＰを消費して{br}ジャンプ（瞬間転移）できるよ！{press}{clear}表示されてるフロアの階段そばにある{br}ジャンプポイントまでジャンプするんだ。{br}フロアの表示は方向キーの上下で変わるよ{press}{clear}それからね！{br}地下１階で待ってるから会いに来て！{br}協力するから！{press}",
   "command": 1556813,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for beating the spider!{page}H-huh? Does this mean we can get out of this scary place? Are we gonna be free?{page}Shiver, shiver... Shiver, shiver... Thanks! Thank you!{page}Oh, I know. If you bring up the full map with the □ button and press the ○ button, you can use up IP to jump (that's teleporting)!{page}You jump to the Jump Point next to the stairs on the floor it's showing. Up and down on the D-pad change which floor it shows.{page}And another thing! I'll be waiting on B1, so come and see me! I'll help you out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}この花の向こうに扉がありマス。{br}でも、花が咲いてるカラ{br}通れないデス。{press}",
   "command": 1558284,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There's a door on the other side of these flowers! But the flowers are in bloom, so we can't get through.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:02}魔花リーリウム：{br}……ヒィッ……白き騎士？{br}……白、しろ……{press}",
   "command": 1558507,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Eek... White Knight? ...White, white...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:02}アッサンブラージュ：{br}わたしには、何もない……{press}{clear}何も覚えていない……{br}やりたい事もない……{br}何も、ない…………{press}{clear}人の心の残虐性が形を成した{br}この戒めに囚われていても、{br}何も心は動かない。{press}{clear}だから、目的を持っているあなたに{br}協力させて。{br}わたしも、誰かのために、{br}目的を持って行動したい。{press}{clear}わたしに何度も会いに来て。{br}あなたが会いに来てくれることが{br}わたしの望み。{press}{clear}そして、いつしか、{br}この在ってはならない戒めから{br}わたしを解き放って。{press}",
   "command": 1563838,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "I have nothing...{page}I remember nothing... There is nothing I want to do... Nothing... at all...{page}These bonds are the cruelty of the human heart given shape. Even trapped in them, I feel nothing.{page}You have a purpose. So let me help you. I want a purpose, too. I want to do something for someone else.{page}Come and see me again and again. That is all I wish for.{page}And one day, set me free from these bonds that should never have existed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:02}アッサンブラージュ：{br}{hero}様。{br}会いに来て下さってうれしい！{press}{clear}あなたに会うたびに、{br}わたしの魂の力が高まるのが分かる。{press}{clear}誰かのために生きるって素晴らしい！{br}わたしを戒めから解き放てば{br}わたしの魂は、あなたのものです。{press}",
   "command": 1564274,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-sama. I'm so happy you came to see me!{page}Each time I meet you, I can feel the power of my soul growing.{page}How wonderful it is to live for someone! If you set me free from my bonds, my soul is yours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}アッサンブラージュを解き放ちマスか？{press}",
   "command": 1564489,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do you want to set Assemblage free?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:02}アッサンブラージュ：{br}分かりました。{br}また会いに来てください。{press}",
   "command": 1564550,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I understand. Please come and see me again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:02}アッサンブラージュ：{br}ああ、これで……{br}これで、ひとつの目的が果たせました。{br}さあ、ＩＰを受け取ってください。{press}{clear}また、お会いしましょう。{br}ブレイブハート様によく似たあなた………{press}",
   "command": 1564649,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ah, with this... With this, I have fulfilled one purpose. Now, please accept this IP.{page}Let us meet again. You who look so much like Braveheart-sama...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}呪文によって封じられていマス。{br}この呪文を解除するには、{br}特殊なキースペルが必要デス。{press}",
   "command": 1568180,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed by a spell! To undo this spell, we need a special keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}この花の向こうに扉がありマス。{br}でも、花が咲いてるカラ{br}通れないデス。{press}",
   "command": 1568414,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There's a door on the other side of these flowers! But the flowers are in bloom, so we can't get through.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:02}魔花リーリウム：{br}……ヒィッ……白き騎士？{br}……白、しろ……{press}",
   "command": 1568637,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Eek... White Knight? ...White, white...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}小屋の中から、カギがかけられてマス。{press}",
   "command": 1568958,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The hut's been locked from the inside!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:02}ロレンスの影：{br}よう来た。{br}これから、『追求の儀』を執り行う。{press}{clear}追求の儀に成功すれば、{br}キースペルの入った宝箱が出現する。{press}{clear}宝箱を出現させるには、３ヶ所のパネルに{br}順番に魔法を当てなければならない。{br}ワシが場所を教えよう。{br}ワシに向かって、魔法を放つのじゃ。{press}{clear}時間制限内に、ワシに向かって、{br}３回以上、魔法を当てるのじゃ。{br}…………まいる！{press}",
   "command": 1569125,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Welcome, my friend. We shall now hold the Rite of Pursuit.{page}If you succeed in the Rite of Pursuit, a treasure chest with a keyspell inside will appear.{page}To make the chest appear, you must hit 3 panels with magic, in order. I will show you where they are. Cast your magic at me.{page}Within the time limit, hit me with your magic 3 times or more. ...Here I come!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:02}ロレンスの影：{br}『追求の儀』を成功させ、{br}キースペルを手に入れるのじゃ。{press}{clear}制限時間内に、ワシが指定するパネル{br}３ヶ所以上に魔法を撃て。{br}その後、出現する宝箱を、{br}時間内に開けるのじゃ。まいる！{press}",
   "command": 1569471,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Succeed in the Rite of Pursuit, and get the keyspell.{page}Within the time limit, cast magic at 3 or more of the panels I point out. Then open the treasure chest that appears, before time runs out. Here I come!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:02}ロレンスの影：{br}お主は、もうキースペルを持っておる。{press}{clear}じゃが、同じ方法で、{br}ＩＰを獲得できるんじゃ。{br}まず、ＩＰを２０賭けてもらう。{press}{clear}そして、儀式と同じように、{br}移動するワシに向かって魔法を放つのじゃ{br}３回目を当てると、宝箱が出現する。{press}{clear}制限時間内に宝箱を開ければ、{br}賭けた以上のＩＰが獲得できるじゃろう。{br}失敗すれば、賭けたＩＰは戻らん。{br}やる気はあるかのお？{press}",
   "command": 1569668,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "You have the keyspell already.{page}But you can win IP in the same way, you see. First, you must wager 20 IP.{page}Then, just as in the rite, cast your magic at me as I move about. On the 3rd hit, a treasure chest appears.{page}Open the chest within the time limit, and you should win more IP than you wagered. Fail, and the IP you wagered will not come back. Well, are you willing, eh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:02}ロレンスの影：{br}では、さらばじゃ。{press}",
   "command": 1570037,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Then farewell to you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:02}ロレンスの影：{br}ＩＰが足りないようじゃな。{br}ＩＰを集めてから、また来るのじゃ。{press}",
   "command": 1570123,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It seems you do not have enough IP. Gather some IP, then come again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:02}ロレンスの影：{br}まいる！{press}",
   "command": 1570247,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Here I come!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:02}ロレンスの影：{br}なかなかやるのお。{press}{clear}今、現われたものは、キースペルじゃ。{br}キースペルは、{br}呪文で封じられた扉を開ける力がある。{br}この『人花界』のどこかで使えるじゃろう{press}{clear}この儀式は、ワシとお主との{br}コンビネーションが肝心。{br}うむ、息がぴったりで何よりじゃ！{press}",
   "command": 1573975,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You are rather good at this, eh?{page}What appeared just now is a keyspell. A keyspell has the power to open a door sealed by a spell. You can use it somewhere in this Human Flower Realm, I'd say.{page}What matters most in this rite is how well you and I work together. Yes, we were in perfect step, and nothing could be better!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:02}ロレンスの影：{br}素晴らしいのお！　時間制限内に{br}より多くのパネルに魔法を当てることで、{br}獲得できるＩＰを増やすことが可能じゃ。{press}{clear}また挑戦するがいい。{press}",
   "command": 1574233,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Splendid, splendid! By hitting more panels with your magic within the time limit, you can increase the IP you win.{page}Come and try again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『封印界』へ行きますカ？{press}",
   "command": 1574574,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Realm of Seals?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:02}ヨビコロン：{br}ぼくの身体は、六百年前に死にました。{br}……ってことは、{br}ぼくはオバケみたいなものなのかな？{press}",
   "command": 1575833,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My body died six hundred years ago. So... does that mean I'm kinda like a ghost?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:02}ヨビコロン：{br}なんなの？　『ここ』はなんなの？{press}",
   "command": 1575946,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What is it? What is this place?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:02}ヨビコロン：{br}１階に逃げた妹は大丈夫だったかな？{br}仲間は、みんな、クモに食べられた。{press}{clear}",
   "command": 1576008,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I wonder if my little sister who ran away to B1 is okay. All my friends got eaten by the spider.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:02}……今の音、何？{br}西の方から聞こえたけど…………{press}",
   "command": 1576102,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...What was that noise just now? It came from the west...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:02}ヨビコロン：{br}くそう！　もっと強ければ！{br}クモなんかに負けないで、{br}やっつけてやれたのに！{press}",
   "command": 1576168,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Darn it! If only I'd been stronger! I wouldn't have lost to some spider! I could've beaten it up good!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:02}ヨビコロン：{br}ちくしょう！{br}くやしいなあ、{br}くやしいなあ、くやしいなあ！{press}",
   "command": 1576266,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Darn it! It's not fair, it's not fair, it's not fair!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:02}ヨビコロー：{br}ブレイブハート様は、{br}ぼくたちの領主様だよ。{press}{clear}あれ？{br}{hero}さん、っていうの？{br}ブレイブハート様に似てるね？　なんで？{press}",
   "command": 1576553,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Braveheart-sama is the lord of our land.{page}Huh? Your name's {hero}-san? You look like Braveheart-sama, don't you? How come?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:02}ヨビコロー：{br}シリコちゃんは、天恩騎士団の騎士様！{br}てんおん、ってなに？{press}",
   "command": 1576688,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico-chan is a knight in the Knights of Grace! What's 'grace'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:02}ヨビコロー：{br}シリコちゃんのこと知ってるよ、{br}ぼく遊んでもらったことあるもん。{press}",
   "command": 1576775,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I know Cirico-chan! We've played together before!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:02}ヨビコロー：{br}シリコちゃんは、{br}ブレイブハート様のとこの{br}騎士様なんだよね！{press}",
   "command": 1576862,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico-chan is one of Braveheart-sama's knights, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:02}ヨビコロリー：{br}ねえ、ぼくたちって、{br}もう死んでるんだよね？{press}",
   "command": 1578061,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hey, we're already dead, aren't we?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:02}ヨビコロリー：{br}ねえ、『ここ』は、何なの？{br}死んだ人の魂が集まる『天国』なの？{press}",
   "command": 1578131,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hey, what is this place? Is it Heaven, where the souls of dead people go?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:02}ヨビコロリー：{br}ぼくたち、ずーっと昔に、{br}『ここ』に来たんだ。{press}",
   "command": 1578224,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We came here a long, long, looong time ago.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:02}ヨビコロリー：{br}ローブ着たこわいおじさんに、{br}変な本見せられて、{br}蛇のオバケみたいなのに殺されて……{press}{clear}こんな花になっちゃったんだ！{press}",
   "command": 1578300,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "A scary man in a robe showed us a weird book, and then a snake monster thing killed us...{page}And then we got turned into flowers like this!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:02}ヨビコロリー：{br}『転生』って言ってたけど、{br}てんせい、って何？　何なの？{press}",
   "command": 1578443,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They called it 'rebirth'. But what's 'rebirth'? What is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:02}ヨビコロリー：{br}よく分かんないよ…………{press}",
   "command": 1578524,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I don't really get it...",
+  "status": "done",
   "notes": ""
  }
 ]

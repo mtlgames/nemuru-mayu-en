@@ -8,8 +8,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての岩を{br}あたしの魔法で壊すことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5445411,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to break all the rocks with my magic. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:04}カソア：{color:14}{br}キースペルが発動したわ……{br}これで、もうひとつ{br}宝箱が回収できるようね。{press}",
   "command": 5445736,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The keyspell worked... Looks like you can help yourself to one more chest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 5448991,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 5449196,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『決闘界』へ行きたい？{press}",
   "command": 5451784,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Duel Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:04}魔甲冑ネーロロード：{br}封印界で、我が影に出会ったか？{br}リターンやクラッシュの練習は{br}十分にできているか？{press}{clear}だが、魔法を使わぬ相手との{br}決闘はどうかな？{br}腕前拝見といこうか！{press}",
   "command": 5458944,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Did you meet my shadow in the Realm of Seals? Have you practiced Return and Clash enough?{page}But how do you fare in a duel with a foe who uses no magic? Let's see what you can do!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:04}魔甲冑ネーロロード：{br}ふむ。……なるほど。{br}お主の腕前はわかった。{br}ＬＰは、元に戻しておいた。{press}{clear}闇に満ちた世界は、{br}カソアの魂を糧に作られている。{press}{clear}カソアの心にある、{br}深い闇がどうやって生まれたのか、{br}誰もしらない。{br}彼女も語ろうとはしない。{press}{clear}ただひとつ確かなことは、{br}闇の世界となって現われている{br}彼女の心があるということだけだ。{press}",
   "command": 5459176,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. ...I see. I've seen what you can do. I've restored your LP.{page}This world of darkness was created by feeding on Kasoa's soul.{page}How did the deep darkness in Kasoa's heart come to be? Nobody knows. And she will not speak of it.{page}Only one thing is certain. Her heart has taken the form of this world of darkness.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:04}魔甲冑ネーロロード：{br}このキースペルを持っていけ。{br}宝箱をひとつ余分に開けられるだろう。{br}俺は元黄昏騎士団にいた。{press}{clear}俺は、カソア団長に憧れた。{br}『ブレイブハート』様のために、{br}全てを捧げる彼女に憧れた…………{press}{clear}{hero}さん。{br}団長に力を貸してください。{press}",
   "command": 5459522,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this keyspell. It should let you open one extra chest. I was once in the Nocturne Knights.{page}I looked up to Commander Kasoa. She gave everything she had for Braveheart-sama, and I looked up to her for it...{page}{hero}-san. Please, lend the commander your strength.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:04}カソア：{color:14}{br}納骨堂に入れば{br}ドクロの地下墓地を吹き飛ばせるわ。{br}入りたい？{press}",
   "command": 5464380,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go into the ossuary, and you can blow away the catacombs of skulls. Want to go in?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:04}カソア：{color:14}{br}宝箱は、６つまで開けられる。{br}岩が邪魔なら、魔法で破壊できるわ。{press}",
   "command": 5465414,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can open up to 6 chests. If a rock's in the way, magic can destroy it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:04}カソア：{color:14}{br}納骨堂に入れば{br}ドクロの地下墓地を吹き飛ばせるわ。{br}入りたい？{press}",
   "command": 5466204,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go into the ossuary, and you can blow away the catacombs of skulls. Want to go in?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:04}カソア：{color:14}{br}宝箱は、６つまで開けられる。{br}岩が邪魔なら、魔法で破壊できるわ。{press}",
   "command": 5467238,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can open up to 6 chests. If a rock's in the way, magic can destroy it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:04}カソア：{color:14}{br}納骨堂に入れば{br}ドクロの地下墓地を吹き飛ばせるわ。{br}入りたい？{press}",
   "command": 5468552,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go into the ossuary, and you can blow away the catacombs of skulls. Want to go in?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:04}カソア：{color:14}{br}宝箱は、３つまで開けられる。{br}岩が邪魔なら、魔法で破壊できるわ。{press}",
   "command": 5468893,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can open up to 3 chests. If a rock's in the way, magic can destroy it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:04}カソア：{color:14}{br}納骨堂に入れば{br}ドクロの地下墓地を吹き飛ばせるわ。{br}入りたい？{press}",
   "command": 5469017,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go into the ossuary, and you can blow away the catacombs of skulls. Want to go in?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:04}カソア：{color:14}{br}宝箱は、３つまで開けられる。{br}岩が邪魔なら、魔法で破壊できるわ。{press}",
   "command": 5469358,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can open up to 3 chests. If a rock's in the way, magic can destroy it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:04}カソア：{color:14}{br}納骨堂に入れば{br}ドクロの地下墓地を吹き飛ばせるわ。{br}入りたい？{press}",
   "command": 5469956,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go into the ossuary, and you can blow away the catacombs of skulls. Want to go in?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:04}カソア：{color:14}{br}宝箱は、３つまで開けられる。{br}岩が邪魔なら、魔法で破壊できるわ。{press}",
   "command": 5470304,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can open up to 3 chests. If a rock's in the way, magic can destroy it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:04}カソア：{color:14}{br}納骨堂に入れば{br}ドクロの地下墓地を吹き飛ばせるわ。{br}入りたい？{press}",
   "command": 5470428,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go into the ossuary, and you can blow away the catacombs of skulls. Want to go in?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:04}カソア：{color:14}{br}宝箱は、３つまで開けられる。{br}岩が邪魔なら、魔法で破壊できるわ。{press}",
   "command": 5470776,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can open up to 3 chests. If a rock's in the way, magic can destroy it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『守護界』へ行きたい？{press}",
   "command": 5478940,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Guardian Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

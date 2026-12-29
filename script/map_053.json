@@ -8,8 +8,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、移動可能な場所を{br}全て歩くことだったらしい。{br}クエストのクリアにより{br}ＩＰが解放されたぜ。{press}",
   "command": 4009652,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to walk everywhere it's possible to go. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 4013238,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 4013443,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}何者かの力により封じられている。{press}",
   "command": 4015849,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed. Somebody's power at work.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『守護界』へ行くかい？{press}",
   "command": 4015900,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Guardian Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}…………ナンダ？　貴様？{press}{clear}オレは、{br}静かナル青き岩石王国の門番。{press}{clear}『封印界』で、{br}何を聞いてきたか知らないが……{br}ここは通さないぜ……{press}",
   "command": 4017127,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...WHAT? Who're you?{page}I'm the gatekeeper of the QUIET blue Kingdom of Stone.{page}I don't know what they told you in the Realm of Seals... but nobody gets past me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}…………覚えてろ………………{press}",
   "command": 4017304,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...You'll regret this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:03}剣王の声：{br}{hero}殿……か？{br}待っていた…………秘密を伝えるべく……{br}……私は、玉座の間で待っている………{press}",
   "command": 4017372,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-dono... is it you? I have been waiting... to tell you the secret... I await you... in the throne room...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}…………剣王の霊が、{br}貴様に味方しているのか…………{press}",
   "command": 4017707,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...The Sword King's ghost... He's on your side, is he...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}結局……俺の魂も……{br}この世界の糧となるの…………か……{press}",
   "command": 4017820,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So in the end... my soul too... turns into food for this world... huh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:03}剣王サッシカイアの霊：{br}これ以上の手助けはできそうもない……{br}『魔界』を破壊し、{br}『魔書』なき世界を…………{press}",
   "command": 4017964,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It seems I can help you no further... Destroy the Makai... and bring about a world without the grimoire...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}………………玉座の間へ、急ごう{br}手に入れたキースペルで扉が開くはずだ。{press}",
   "command": 4018085,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Let's hurry to the throne room. The keyspell we found should open the door.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}くそっ！　…………あまりにも強い……{press}",
   "command": 4018173,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Damn it! ...You're way too strong...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:03}剣王サッシカイアの霊：{br}ロニモルは、{br}Ｘ４ブロック、{br}Ｙ４ブロックへ逃げた……{press}",
   "command": 4018290,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Lonimol has fled to block X4, block Y4...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}…………もしや、剣王界の人々は、{br}生前の俺と何か関わりの深い{br}人だったのかもしれない……{press}{clear}…………この『魔剣』には、{br}彼の想いが込められている。{press}{clear}『魔剣』は、俺の魂で作られている。{br}『結界』へ持ち帰れば、{br}俺の魂を引き出せると思う。{press}",
   "command": 4021478,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Could be that the people of the Sword King Realm had deep ties to me when I was alive...{page}...His feelings are in this Demon Sword.{page}The Demon Sword's made from my soul. If you take it back to the Sanctuary, I think we can draw my soul out of it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:03}サッシカイア王子：{br}私は、まだ生まれたばかり……{br}この『魂の世界』の中で、生まれた……{br}あなたに殺された前王の生まれ変わりか？{press}{clear}たとえ、生まれ変わりでも、{br}私は、私でしかないし、私なのだ。{br}私は、私の故郷である{br}この『楽園』を守る！{press}",
   "command": 4021739,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I was only just born... Born here, in this World of Souls... Am I the old king you killed, born all over again?{page}Even if I am, I'm still me. I'm nobody else. This Eden is my home, and I will protect it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:03}サッシカイア王子：{br}………しょせん、私はこの程度なのか。{br}それなら、なぜ？　なぜ私は……{br}生まれなければならなかったんだ……{press}",
   "command": 4021990,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So this is all I amount to. Then why? Why did I... Why did I have to be born...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:03}ソレンゴ王子：{br}…………何だ？{br}『魔剣』が欲しいのか？{press}",
   "command": 4022138,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...What? You want the Demon Sword?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:03}ソレンゴ王子：{br}わからないのか？{br}『封印王』が言うように、ここは『楽園』{br}永遠に続く、『楽園』！{press}{clear}壊させやしない！{br}『魔剣』は、渡さない！{br}あなたも転生すればいいんだ！{press}",
   "command": 4022203,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Don't you get it? It's like the Sealing King says, this is Eden! Eden, forever and ever!{page}I won't let you wreck it! You're not getting the Demon Sword! You ought to just get yourself reborn!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:03}ソレンゴ王子：{br}いやだ、いやだよいやだよいやだよーー！{press}",
   "command": 4022385,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "No! No, no, no, no, nooo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:03}剣王ソレンゴ：{br}…………何だ？{br}『魔剣』が欲しいのか？{press}{clear}わからないのか？{br}『封印王』が言うように、ここは『楽園』{br}永遠に続く、『楽園』！{press}{clear}なにより、この『剣王界』は、{br}俺のものになったんだ！{br}壊させやしない！{press}{clear}『魔剣』は、渡さない！{br}あなたも転生すればいいんだ！{press}",
   "command": 4023428,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...What? You want the Demon Sword?{page}Don't you get it? It's like the Sealing King says, this is Eden! Eden, forever and ever!{page}And what's more, this Sword King Realm is mine now! I won't let you wreck it!{page}You're not getting the Demon Sword! You ought to just get yourself reborn!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:03}剣王ソレンゴ：{br}うるさい奴め……{br}転生させるぞ！{press}",
   "command": 4023695,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You're a real pest... I'll have you reborn!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:03}剣王ソレンゴ：{br}うわぁあああぁあああああぁぁぁあぁぁ！{press}",
   "command": 4023766,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Waaaaaaaaaaaaaaaah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:03}サッシカイア王子：{br}……魔剣は、魔剣はわたしの物だ！{press}",
   "command": 4023858,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...The Demon Sword... The Demon Sword is mine!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:03}剣王サッシカイア：{br}{hero}殿に、{br}伝えたい秘密がある。{press}{clear}だが、その前に、{br}私の手にする、この『魔剣』を見よ！{press}{clear}これは、ダクロ殿の魂で作った剣。{br}『魔界』を破壊できるかもしれぬ、{br}大いなる力を秘めた魔剣である。{press}{clear}{hero}殿の魂が、{br}この魔剣を扱える程の{br}強さを持っているかどうか、{br}確かめさせてほしい。{press}{clear}私との決闘の準備が整い次第、{br}声をかけて欲しい。{press}",
   "command": 4023966,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-dono, there is a secret I wish to tell you.{page}But before that, behold this Demon Sword in my hand!{page}It is a sword made from Dakuro-dono's soul. A demon sword with a great power hidden in it, one that may be able to destroy the Makai.{page}{hero}-dono, let me see for certain whether your soul is strong enough to wield this Demon Sword.{page}When you are ready to duel me, speak to me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:03}剣王サッシカイア：{br}この『魔剣』を使いこなせるか否か、{br}{hero}殿の力、{br}確かめさせてもらおう！{press}",
   "command": 4024307,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Can you master this Demon Sword, or can you not? {hero}-dono, allow me to test your strength!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:03}剣王サッシカイア：{br}……さすが、『連なる者』。{br}さすが、{hero}殿……{press}{clear}今こそ、秘密を伝えよう。{press}{clear}『錬金術師ドラゴーネ』と、{br}その妹『マシウル』の父{br}『老錬金術師ロレンス』こそ、{br}『魔書事件』の秘密を知る者。{press}{clear}多くの人々をだまし、たぶらかし、{br}たばかり、魔界の糧とするべく{br}魂を奪った張本人なのだ。{press}{clear}……ロレンスの影が{br}何故{hero}を導くのか？{br}その秘密は、君が解くのだ。{press}{clear}そこで、私は、{br}封じられたダクロ殿の魂を利用し、{br}この『魔剣』を作り上げた。{press}{clear}さあ、魔剣を受け取ってほしい。{br}{hero}殿に、{br}『魔界』を破壊する私の願いを委ねよう。{press}",
   "command": 4024418,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...Truly, you are the Linked One. Truly, {hero}-dono...{page}Now I shall tell you the secret.{page}The old alchemist Laurence, father of the Alchemist Dragone and his younger sister Mashiuru, is the one who knows the secret of the Grimoire Incident.{page}He deceived, beguiled and tricked a great many people, and stole their souls to make them food for the Makai. He is the very man behind it.{page}...Why does Laurence's Shadow guide {hero}? That secret is for you to solve.{page}And so I used the sealed soul of Dakuro-dono to forge this Demon Sword.{page}Now, I ask you to take the Demon Sword. To you, {hero}-dono, I entrust my wish for the destruction of the Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:03}ソレンゴ王子：{br}そうはいかない！　魔剣は俺の物だ！{press}",
   "command": 4024975,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Oh no you don't! The Demon Sword is mine!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『魔剣』の入った宝箱は、{br}王子と名乗る者の放ったキースペルにより{br}どこかへ飛ばされてしまった。{press}{clear}おそらく、{br}『ソレンゴ王子』のもとへ{br}飛んだんだのだろう。{br}王子は、どこにいるのか……{press}",
   "command": 4025059,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The chest with the Demon Sword's been sent flying somewhere. It was a keyspell, cast by somebody who calls himself a prince.{page}I'd say it flew to him, this 'Prince Solengo'. So where's the prince...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:03}ソレンゴ王子：{br}ここは『楽園』……{br}永遠に生きていける『楽園』……{br}秘密を探る必要なんてない…………{press}",
   "command": 4025705,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This is Eden... Eden, where you can live forever... There's no need to go digging up secrets...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}欲深き者は、{br}自らの首をしめるだろうよ！{press}",
   "command": 4026249,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The greedy end up with their own hands round their necks!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}………………開けるな、宝箱を開けるな。{press}",
   "command": 4026334,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Don't open it. Don't open the chest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:03}王国の門番ロニモルの声：{br}開けるなと言えば開ける…………{br}まったく…………どうしようもない……{br}…………どうなるか、楽しみだな。{press}",
   "command": 4026470,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Tell 'em not to open it, and they open it... Honestly... Hopeless... ...Can't wait to see what happens.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:03}剣王ソレンゴ：{br}！　……あなたは…………{press}",
   "command": 4027020,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "! ...You're...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:03}剣王サッシカイア：{br}{hero}殿……{br}よく来てくれた。{press}",
   "command": 4027070,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-dono... I am glad you have come.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}呪文で封じられている。{press}{clear}この扉を封じた門番を探さなければ……{press}",
   "command": 4027171,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed by a spell.{page}We've got to find the gatekeeper who sealed this door...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}俺は、『封印王』と契約した。{br}貴様を転生させれば、{br}この王国の支配者にしてくれるとな！{press}",
   "command": 4027568,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I cut a deal with the Sealing King. I get you reborn, and he makes me the ruler of this kingdom!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}これで俺もおしまい………………なのか？{br}……やだ！　やだやだやだヤダヤダヤダ！{press}",
   "command": 4027698,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So this is it for me too... is it? ...No! No, no, no, NO NO NO!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}まだ、遅くないぜ…………{br}見逃してやる…………{br}立ち去れ……立ち去れ！{press}",
   "command": 4027839,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's not too late yet... I'll let you off... Get out... Get out of here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}何が起こったか、わかるか？{br}貴様の驚く顔が目に浮かぶぜ…………{press}{clear}貴様がキースペルを{br}玉座の間へ持ち込んだおかげで{br}王国内の時が流れた。{press}{clear}かつての王子が新たな王となり、{br}新たな王子が生まれた。{br}もう、この『剣王界』で、{br}貴様を味方する者は誰一人としていない。{press}{clear}くっくっくっく……{br}覚悟しろよ。{press}",
   "command": 4028118,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Know what just happened? I can picture that shocked face of yours...{page}You took the keyspell into the throne room, and thanks to you, time has moved on in this kingdom.{page}The old prince is the new king, and a new prince has been born. There's not one soul left in this Sword King Realm who'll take your side.{page}Heh heh heh heh... Better brace yourself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}結局……俺の魂も……{br}この世界の糧となるの…………か……{press}",
   "command": 4028470,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So in the end... my soul too... turns into food for this world... huh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:03}剣王サッシカイアの霊：{br}これ以上の手助けはできそうもない……{br}『魔界』を破壊し、{br}『魔書』なき世界を…………{press}",
   "command": 4028614,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It seems I can help you no further... Destroy the Makai... and bring about a world without the grimoire...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}………………玉座の間へ、急ごう{br}手に入れたキースペルで扉が開くはずだ。{press}",
   "command": 4028735,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Let's hurry to the throne room. The keyspell we found should open the door.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}だが、貴様とまともに戦うのは{br}危険すぎるな……。{br}…………あばよ。{press}",
   "command": 4028823,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Still, fighting you head-on is too risky... ...See ya.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:03}剣王サッシカイアの霊：{br}ロニモルは、{br}居室の扉を呪文で封じ、{br}Ｘ８ブロック、Ｙ５ブロックへ逃げた……{press}{clear}{hero}殿……{br}私が委ねた『魔剣』を……{br}取り戻してほしい……{press}",
   "command": 4028968,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Lonimol has sealed the door of the living quarters with a spell, and fled to block X8, block Y5...{page}{hero}-dono... The Demon Sword I entrusted to you... I would have you win it back...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}…………今のは、剣王の魂…………{br}『魔界』を、{hero}殿に{br}渡せず、心残りなのだろう……{press}{clear}『Ｘ８、Ｙ５』という場所は{br}マップポジションで確認できる。{press}{clear}２Ｄマップを開いて、△ボタンを押せば、{br}左上の周辺マップを{br}ポジション表示に変更できる。{press}{clear}門番は『Ｘ８、Ｙ５』ブロックへ{br}逃げたと言っていた。{br}忘れないように、覚えておかなくては。{press}",
   "command": 4029136,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...That was the Sword King's soul... He never got to hand you the Demon Sword, {hero}-dono, and it must weigh on him...{page}You can find 'X8, Y5' using the map's position display.{page}Open the 2D map and press the △ button. The area map at the upper left will switch to a position display.{page}He said the gatekeeper fled to block 'X8, Y5'. Better keep that in mind.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}ココだけは！　ココ、だけは！{press}",
   "command": 4030422,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Not in HERE! Anywhere but in HERE!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}く…………この奥の、宝物だけは…………{press}",
   "command": 4030496,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ngh... Not the treasure back here... Anything but that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}…………剣王の霊が、{br}貴様に味方しているのか…………{press}",
   "command": 4031407,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...The Sword King's ghost... He's on your side, is he...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}結局……俺の魂も……{br}この世界の糧となるの…………か……{press}",
   "command": 4031523,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So in the end... my soul too... turns into food for this world... huh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:03}剣王サッシカイアの霊：{br}これ以上の手助けはできそうもない……{br}『魔界』を破壊し、{br}『魔書』なき世界を…………{press}",
   "command": 4031667,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It seems I can help you no further... Destroy the Makai... and bring about a world without the grimoire...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}………………玉座の間へ、急ごう{br}手に入れたキースペルで扉が開くはずだ。{press}",
   "command": 4031788,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Let's hurry to the throne room. The keyspell we found should open the door.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}くそっ！　…………あまりにも強い……{press}",
   "command": 4031876,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Damn it! ...You're way too strong...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:03}剣王サッシカイアの霊：{br}ロニモルは、{br}Ｘ２ブロック、{br}Ｙ２４ブロックへ逃げた……{press}",
   "command": 4031993,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Lonimol has fled to block X2, block Y24...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}ナンデ、奥に来るんだよオ！{br}ここから先は、王国の中枢。{br}貴様を見逃すのは、ココマデだ！{press}",
   "command": 4032159,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "WHY do you keep coming further in!? Beyond here lies the heart of the kingdom. I've let you off long enough. It ends HERE!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}………………せめて……{br}せめて、扉の奥の宝物だけは守らねば！{press}",
   "command": 4032289,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...At least... At least I've got to protect the treasure behind that door!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:03}剣王の声：{br}……{hero}殿よ……{br}魔書事件を起こした者の……秘密を………{br}……来たれ……私のもとへ……{press}",
   "command": 4032391,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...{hero}-dono... The secret... of the one who caused the Grimoire Incident... ...Come... to me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}…………ここも見つけられたか……{br}こうなれば、{br}貴様が死ぬまで逃げ回ってやる！{press}",
   "command": 4032775,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So you found me here too... Then I'll just keep on running till you drop dead!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:03}剣王サッシカイアの霊：{br}そうはいかぬぞ！{br}ロニモルよ！{press}{clear}私の最後の力を使い、{br}お前に『デスマッチ』を注入した{br}もう逃げられん！{press}",
   "command": 4032879,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That I will not allow! Lonimol!{page}With the last of my power, I have injected you with Death Match. You can run no more!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:03}王国の門番ロニモル：{br}結局……俺の魂も……{br}この世界の糧となるの…………か……{press}",
   "command": 4033029,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So in the end... my soul too... turns into food for this world... huh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:03}剣王サッシカイアの霊：{br}これ以上の手助けはできそうもない……{br}『魔界』を破壊し、{br}『魔書』なき世界を…………{press}",
   "command": 4033173,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It seems I can help you no further... Destroy the Makai... and bring about a world without the grimoire...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}………………玉座の間へ、急ごう{br}手に入れたキースペルで扉が開くはずだ。{press}",
   "command": 4033294,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Let's hurry to the throne room. The keyspell we found should open the door.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『深き氷寺院界』へ行くかい？{press}",
   "command": 4034912,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Deep Ice Temple Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

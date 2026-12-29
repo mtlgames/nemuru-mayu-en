@@ -8,8 +8,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠を全て{br}壊すことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5540565,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to break all the traps. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 5541761,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 5541966,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『決闘界』へ行きたい？{press}",
   "command": 5542876,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Duel Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:00}マシウル：{br}{hero}さんの魂は、{br}懐かしいものを感じさせる。{press}{clear}思い出すわ。{br}昔……なつかしい遠い昔を。{press}{clear}そう……あなたは、{br}まさか、本当に……お兄さまの……？{br}……あの方の……？{br}ならば、もっと深い所へ……お願い……{press}",
   "command": 5543613,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-san, there's something so familiar about your soul...{page}It brings it all back. The old days... the dear old days, so long ago.{page}Yes... You... It can't be... Are you really... my brother's...? ...His...? Then go deeper, to somewhere deeper... please...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『守護界』へ行きたい？{press}",
   "command": 5546872,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Guardian Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

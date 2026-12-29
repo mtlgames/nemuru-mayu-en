@@ -8,8 +8,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 3390491,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 3390696,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}キースペルが違うな。{press}",
   "command": 3392481,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Wrong keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}キースペルが違うな。{press}",
   "command": 3392567,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Wrong keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}キースペルが違うな。{press}",
   "command": 3392653,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Wrong keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『氷鎖界』へ行くかい？{press}",
   "command": 3392894,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Jeweled Chain Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:03}赤き巨兵：{br}魔界ヲ滅ボス！　オレカキサマガ！{press}",
   "command": 3395349,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "DESTROY MAKAI! ME OR YOU!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:03}マンクス：{br}ダクロの魂を解放しつつ、{br}自らの呪いを乗り越えようとする者よ。{br}教えよう。ダクロの過去を。{press}",
   "command": 3395746,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You who free the soul of Dakuro, and strive to overcome your own curse. We shall tell you. We shall tell you of Dakuro's past.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:03}マンクス：{br}ただし、条件がある。{br}赤き巨兵を２体倒してきてもらいたい。{br}巨兵は、キースペル扉の奥にいる。{press}",
   "command": 3395905,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There is, however, a condition. We would have you go and defeat 2 Red Colossi. The Colossi are beyond the keyspell door.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3397692,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この中に、俺の過去が封じられているのか{br}……『結界』へ戻ろう。{br}過去を取り戻すために。{press}",
   "command": 3397758,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Is my past sealed up in here? ...Let's go back to the Sanctuary. To get my past back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3400607,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3400830,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3401479,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3401702,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3402351,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3402574,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3403223,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3403446,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:03}マクスン：{br}我らの力を封じていた{br}『赤き巨兵』が消えました。{br}これで…………ククク。{press}",
   "command": 3403834,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Red Colossi that sealed our power are gone. Now, at last... Heh heh heh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:03}マクスン：{br}『赤き巨兵』がいると、{br}ダクロの過去を伝えられない。{br}理由？　いろんな事情があって……{press}",
   "command": 3403932,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "While the Red Colossi are here, we cannot tell you of Dakuro's past. Why not? Oh, there are all sorts of circumstances...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:03}マクスン：{br}ダクロの過去を知りたいなら、{br}２体の『赤き巨兵』を倒すのです。{press}",
   "command": 3404044,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you want to know Dakuro's past, you must defeat the 2 Red Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:03}マクスン：{br}２ライン目のスペルは……持っていますね{press}",
   "command": 3404157,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Line 2 of the spell... You do have it, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:03}マクスー：{br}さあ、ダクロの過去が知りたいでしょう？{br}司祭に話を聞くといい。{press}",
   "command": 3404298,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, you want to know Dakuro's past, don't you? Go and hear what the priest has to say.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:03}マクスー：{br}ダクロの過去を知りたいなら、{br}余計なことは考えずに、{br}２体の『赤き巨兵』を倒すのです。{press}",
   "command": 3404387,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you want to know Dakuro's past, don't trouble yourself with needless thoughts. Just defeat the 2 Red Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:03}マクスー：{br}ダクロの過去を教えたい……{br}しかし『赤き巨兵』が邪魔なのです。{press}",
   "command": 3404499,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We want to tell you Dakuro's past... But the Red Colossi are in the way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:03}マクスー：{br}４ライン目のスペルは……持っていますね{press}",
   "command": 3404612,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Line 4 of the spell... You do have it, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}キースペルが違うな。{press}",
   "command": 3406373,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Wrong keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}キースペルが違うな。{press}",
   "command": 3406459,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Wrong keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}キースペルが違うな。{press}",
   "command": 3406545,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Wrong keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:03}魔氷人グラッパ：{br}このままでは、済まさぬ……{press}",
   "command": 3406754,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This does not end here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:03}マンクス：{br}ダクロの過去の秘密は、{br}ダクロの記憶の中にある。{br}知りたければ、自分で探しだすことだな！{press}",
   "command": 3406903,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The secret of Dakuro's past lies in Dakuro's own memories. If you want to know it, you will have to find it yourself!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:03}マンクス：{br}うむ！　我らは、{br}ドラゴーネ錬金術工房で{br}楽園の研究をしていた者。{press}{clear}その我らの力を抑制する{br}『赤き巨兵』を滅ぼしてくれたこと、{br}礼を言う。{press}{clear}しかし、{br}ダクロの過去の秘密を教えるには、{br}もうひとつ条件がある。{press}{clear}それは、{hero}が、{br}この楽園に転生することだ！{press}",
   "command": 3407035,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Yes, indeed! We are the ones who studied Eden at the Dragone Alchemy Workshop.{page}The Red Colossi were holding our power in check. For destroying them, we give you our thanks.{page}However, before we tell you the secret of Dakuro's past, there is one more condition.{page}And that is for {hero} to be reborn in this Eden!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:03}マンクス：{br}２体の『赤き巨兵』を倒すのだ。{press}",
   "command": 3407346,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You must defeat the 2 Red Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:03}マンクス：{br}キースペルを完成させ、{br}『赤き巨兵』を倒すのだ。{press}",
   "command": 3407404,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Complete the keyspell and defeat the Red Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3408651,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3408874,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3409523,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3409746,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3410395,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3410618,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3411267,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3411490,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:03}マクスリー：{br}いよいよ、だ。{br}ダクロの過去を知りたいのだろう？{br}ククク。{press}",
   "command": 3412006,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The time has come. You want to know Dakuro's past, don't you? Heh heh heh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:03}マクスリー：{br}『赤き巨兵』さえいなければ……{press}",
   "command": 3412092,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If only it weren't for the Red Colossi...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:03}マクスリー：{br}『赤き巨兵』さえいなければ……{press}",
   "command": 3412152,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If only it weren't for the Red Colossi...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:03}マクスリー：{br}２ライン目のスペルは……持っているな。{press}",
   "command": 3412236,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Line 2 of the spell... You've got it, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:03}マクスォー：{br}さあ、司祭に話を聞くのだ。{br}ククク。{press}",
   "command": 3412378,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, hear what the priest has to say. Heh heh heh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:03}マクスォー：{br}我らを滅ぼすために送り込まれた{br}２体の『赤き巨兵』を倒してくれ。{br}さすれば、ダクロの秘密を話してやろう。{press}",
   "command": 3412443,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Defeat the 2 Red Colossi that were sent in to destroy us. Do that, and we will tell you Dakuro's secret.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:03}マクスォー：{br}２体の『赤き巨兵』を倒せ。{br}さすれば、ダクロの過去を伝えられよう。{press}",
   "command": 3412575,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Defeat the 2 Red Colossi. Do that, and we can tell you of Dakuro's past.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:03}マクスォー：{br}４ライン目のスペルは……持っているな。{press}",
   "command": 3412694,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Line 4 of the spell... You've got it, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3415147,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3415370,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3416019,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3416242,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3416891,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3417114,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3417763,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3417986,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3420695,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3420918,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3421567,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3421790,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3422439,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3422662,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3423311,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3423534,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3426019,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3426242,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3426891,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3427114,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての墓石を{br}調べることだったらしい。{br}クエストのクリアによって{br}ＩＰが手に入った。{press}",
   "command": 3427763,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to examine all the gravestones. With it cleared, the IP's ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この墓石は、すでに調べてある。{press}",
   "command": 3427986,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,8 +957,8 @@
   "jp": "{color:03}赤き巨兵：{br}楽園ヲ滅ボス！　キサマカオレガ！{press}",
   "command": 3430449,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "DESTROY EDEN! YOU OR ME!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3434136,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -983,8 +983,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この中に、俺の過去が封じられているのか{br}……『結界』へ戻ろう。{br}過去を取り戻すために。{press}",
   "command": 3434202,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Is my past sealed up in here? ...Let's go back to the Sanctuary. To get my past back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -996,8 +996,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3435892,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1009,8 +1009,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この中に、俺の過去が封じられているのか{br}……『結界』へ戻ろう。{br}過去を取り戻すために。{press}",
   "command": 3435958,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Is my past sealed up in here? ...Let's go back to the Sanctuary. To get my past back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1022,8 +1022,8 @@
   "jp": "{color:03}マクスイブ：{br}１階まで逃げ延びられたかな？{br}俺と一緒に脱走したあいつ。{br}結局、俺はつかまってしまったけれど……{press}{clear}『ローブの男』が言ってた。{br}赤き巨兵を送り込んだ者は、{br}鏡に封じた、と。……鏡って、何だ？{br}封じられたのは、誰なんだ？{press}",
   "command": 3442334,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I wonder if he got away to B1. The one who escaped with me. They caught me again in the end, though...{page}The man in the robe said he'd sealed someone in a mirror. The one who sent in the Red Colossi. ...What mirror? Who was it he sealed away?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1035,8 +1035,8 @@
   "jp": "{color:03}クルト：{br}ダクロ殿の奥方は、{br}黒死病を患い、亡くなられたと聞きました{br}ダクロ殿は、覚えておいででしょうか？{press}{clear}錬金術師ドラゴーネの妹マシウルもまた、{br}黒死病に犯されていたのです。{press}{clear}さあ、この部屋から通ずる{br}『回復の広間』をお使いください。{br}そして、この『魔界』を{br}滅ぼしてください。{press}",
   "command": 3443272,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "I have heard that Dakuro-dono's wife fell ill with the Black Death and passed away. Does Dakuro-dono remember it?{page}Mashiuru, the younger sister of the Alchemist Dragone, was also stricken with the Black Death.{page}Now, please use the Hall of Recovery, which you can reach from this room. And please, destroy this Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1048,8 +1048,8 @@
   "jp": "{color:03}クルト：{br}『回復の広間』をお使いください。{press}",
   "command": 3443574,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please use the Hall of Recovery.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,8 +1061,8 @@
   "jp": "{color:03}クルト：{br}『回復の広間』は、{br}この後、しばらく使えません。{br}広間に魔力がたまったころ、またどうぞ。{press}",
   "command": 3443654,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Hall of Recovery cannot be used for a while after this. Please come again when magic power has gathered in the hall.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,8 +1074,8 @@
   "jp": "{color:03}クルト：{br}……お話は、{br}邪魔者を決闘で始末してくださった後に。{press}",
   "command": 3443775,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...We shall talk after you have dealt with the intruder in a duel.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "jp": "{color:03}クル：{br}……あの時代。黒死病は不治の病でした。{br}かくいう私も、黒死病に犯されていました{br}死を目前に、魔界に転生したのであります{press}",
   "command": 3444002,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...In those days, the Black Death was a disease without a cure. I, too, was stricken with the Black Death. With death before my eyes, I was reborn in the Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1100,8 +1100,8 @@
   "jp": "{color:03}クル：{br}『回復の広間』の中央に立てば、{br}迷宮に満ちたライフエナジーを吸収でき、{br}ライフポイントが回復するでしょう。{press}",
   "command": 3444135,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you stand in the center of the Hall of Recovery, you can absorb the life energy that fills the labyrinth, and your Life Points will be restored.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1113,8 +1113,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}何者かの力で封じられているぜ。{press}",
   "command": 3447003,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed. Somebody's power at work.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1126,8 +1126,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『虹王界』へ行くかい？{press}",
   "command": 3447054,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Rainbow King Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

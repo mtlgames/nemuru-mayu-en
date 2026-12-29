@@ -8,8 +8,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『誘導界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、トラップを全て{br}壊すことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 2683781,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Guiding Realm!{page}It looks like the quest was to break all the traps. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 2685013,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 2685218,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『決闘界』へ行きますカ？{press}",
   "command": 2686128,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Duel Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:00}マシウル：{br}{hero}さんの魂は、{br}懐かしいものを感じさせる。{press}{clear}思い出すわ。{br}昔……なつかしい遠い昔を。{press}{clear}そう……あなたは、{br}まさか、本当に……お兄さまの……？{br}……あの方の……？{br}ならば、もっと深い所へ……お願い……{press}",
   "command": 2686873,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-san, there's something so familiar about your soul...{page}It brings it all back. The old days... the dear old days, so long ago.{page}Yes... You... It can't be... Are you really... my brother's...? ...His...? Then go deeper, to somewhere deeper... please...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『守護界』へ行きますカ？{press}",
   "command": 2690132,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Guardian Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

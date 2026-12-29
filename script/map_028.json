@@ -8,8 +8,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『幻霧界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、オリの中の魔物を{br}順番に全部やっつけることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 2019346,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Phantom Mist Realm!{page}It looks like the quest was to beat all the monsters in the cages in order. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2021110,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2021231,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2021355,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2021476,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2021597,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2021718,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 2022514,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 2022719,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『虹王界』へ行きますカ？{press}",
   "command": 2025914,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Rainbow King Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:02}霧王アンジェロ：{br}シリコの父『白き騎士』は、{br}錬金術師ロレンス・ドラゴーネと{br}古い友だったというわ。{press}{clear}『魔書事件』の真相を知る、{br}ドラゴーネ一族と{br}秘密のつながりがあったのよ。{press}{clear}ふふふ。そう、そうね、{br}{hero}も、{br}無関係ではないのかもしれないわね……{press}{clear}ふふふふふ。{br}さあ、今度こそ、転生の時間よ！{press}",
   "command": 2028438,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "I hear that Cirico's father, the White Knight, was an old friend of the alchemist Laurence Dragone.{page}He had a secret tie to the Dragone family, you see. They know the truth about the Grimoire Incident.{page}Hm hm hm. Why, now that I think about it, perhaps {hero} has something to do with it, too...{page}Hm hm hm hm hm. Now then, this time you really will be reborn!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}仕掛けられたキースペルの罠によって、{br}魂は、この幻霧界のどこかへ{br}ジャンプしてしまいました！{press}{clear}どこへ？{br}どこへ行っちゃったんでしょう？{br}……うーん、牢屋の中かなあ？{br}なんか、そんな気がしマス。{press}",
   "command": 2029089,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It was a keyspell trap! It made my soul jump away to somewhere in this Phantom Mist Realm!{page}Where? Where did it go? ...Hmm, inside a cell, maybe? I just kind of have that feeling!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:02}アンジェロの影：{br}生まれてくることを許されなかった者は、{br}何を信じて生きていけばいいのかしら。{press}{clear}『あの方』は、絶望の誕生の後、{br}あの『白き騎士』によって命を救われ、{br}錬金術師ロレンス・ドラゴーネに{br}預けられた。{press}{clear}『魔書事件』当時の{br}ドラゴーネ錬金術工房の主は、{br}『デジデリオ・ドラゴーネ』。{br}『ロレンス』は、その父親。{press}{clear}そう、{hero}を導く{br}ロレンスの影は、{br}このロレンス・ドラゴーネの影なのよ{press}{clear}…………さ、お話しは、もうおしまい{br}そろそろ、{br}{hero}の転生の時間よ。{press}",
   "command": 2031669,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "If you were never allowed to be born... What could you believe in to keep you going, I wonder?{page}For 'that person', life began in despair. Then along came the White Knight. He saved the child's life and left the little one in the care of the alchemist Laurence Dragone.{page}At the time of the Grimoire Incident, the master of the Dragone Alchemy Workshop was Desiderio Dragone. Laurence is his father.{page}And you know Laurence's Shadow, the one who guides {hero}? Yes, it's the shadow of that very same Laurence Dragone.{page}...Well, that's the end of my story. It's about time for {hero} to be reborn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:02}ロレンスの影：{br}厳重な扉…………牢屋…………{br}中と外　　　　檻。{br}出さぬ　　、入れ　　　　封じ　　る。{press}",
   "command": 2032905,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Heavily barred doors... Cells...{page}'A cage         in and out.\\nLet none      . Let none   .\\nIt seals,              .'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:02}ロレンスの影：{br}厳重な扉…………牢屋…………{br}中と外　　　　檻。{br}出さぬ　　、入れ　　　　封じ　　る。{press}",
   "command": 2033675,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Heavily barred doors... Cells...{page}'A cage         in and out.\\nLet none      . Let none   .\\nIt seals,              .'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:02}ロレンスの影：{br}厳重な扉…………牢屋…………{br}中と外を隔てる檻。{br}出さぬこと、入れぬこと。封じ、守る。{press}",
   "command": 2033784,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Heavily barred doors... Cells...{page}'A cage between in and out.\\nLet none leave. Let none in.\\nIt seals, and it guards.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2034649,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2034823,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2035294,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2035469,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2035946,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2036121,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2036602,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2036777,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2037258,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2037433,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2037914,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2038089,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2038570,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2038745,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2039226,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2039401,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2039882,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2040057,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2040538,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2040713,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2041194,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2041369,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2041850,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2042025,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2042506,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2042681,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2043162,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2043337,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2043818,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2043993,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2044474,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2044649,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2045130,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2045305,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2045786,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2045961,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}眠ってるみたいデスよ。{br}霧の魔力デスね。{press}",
   "command": 2046434,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It looks like it's asleep! It must be the magic of the mist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『ロレンス』って、ロレンスの影と{br}なんか関係があるんでしょうか？{br}それに、父上とロレンスの関係って……？{press}{clear}ボクは、{br}そのこと、知っていたんでしょうか？{br}『結界』へ戻りましょう！{br}何か、思い出せる筈ですよ！{press}",
   "command": 2046605,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'Laurence'... Does that have something to do with Laurence's Shadow? And what was there between Father and Laurence...?{page}Did I know about it, I wonder? Let's go back to the Sanctuary! I'm sure I can remember something!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2046984,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2047340,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2047696,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2048052,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2048408,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2048764,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2049120,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2049476,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2049832,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2050188,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2050544,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2050900,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2051256,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2051612,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2051968,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2052324,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2052680,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2053036,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2053392,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,8 +957,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}何かの力で、封じられていマス。{press}",
   "command": 2054763,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Some kind of power is keeping it sealed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『守護界』へ行きますカ？{press}",
   "command": 2054812,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Guardian Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

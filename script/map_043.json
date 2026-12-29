@@ -8,8 +8,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全インジェクションルームを{br}使用することだったらしい。{br}クエストクリアによって{br}ＩＰが解放されたぜ。{press}",
   "command": 3128204,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to use every Injection Room. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 3143693,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 3143898,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『守護界』へ行くかい？{press}",
   "command": 3152688,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Guardian Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:00}インジェクションルーム：{br}特殊能力を装備するためには{br}１００ＩＰが必要です。{press}",
   "command": 3153924,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Equipping a special ability requires 100 IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:00}インジェクションルーム：{br}１００ＩＰを消費して{br}特殊能力を装備しますか？{press}",
   "command": 3154006,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Spend 100 IP to equip a special ability?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:00}ロミオ：{br}チャーオ！　ちょっと待ってくれないか。{press}{clear}君、{hero}だろう？{br}いや、分かるさ。君のことならね。{press}{clear}かつて、一人だけ、呪われながらも{br}『魔界』に封じられなかった者がいる。{br}それが、『ブレイブハート』だ。{press}{clear}ディオ・ミーオ！（おやおや！）{br}ダクロは、そのいきさつを、{br}覚えていないみたいだ！{press}{clear}ずいぶんと魂が減っているから、{br}無理もないかな。{press}{clear}ベネ！（よし！）{br}僕も、君に力を貸そう。{br}何、遠慮はいらないさ。{press}",
   "command": 3157555,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Ciao! Hold on a moment, would you?{page}You're {hero}, aren't you? Oh, I can tell. When it comes to you, I can tell.{page}Once, there was just one person who was cursed and yet not sealed in the Makai. That was Braveheart.{page}Dio mio! It looks like Dakuro doesn't remember how it all happened!{page}Well, so much of his soul is gone, I suppose it's no wonder.{page}Bene! I'll lend you my strength, too. Oh, don't be shy about it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:00}ロミオ：{br}『結界』へ戻り、{br}コードトレーニングをしてごらん。{br}『雷空魔法』が習得できるはずさ。{press}{clear}君なら、かつての『ブレイブハート』と{br}同じように、『封印王』にたどり着ける。{br}少なくとも、僕より、その可能性が高い。{press}{clear}期待しているよ。{br}アリヴェデルチ！（さようなら！）{press}",
   "command": 3157970,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Go back to the Sanctuary and try some Code Training. You should be able to learn Bolt Air magic.{page}You can make it to the Sealing King, just as Braveheart once did. At the very least, you've a better chance of it than I have.{page}I'm counting on you. Arrivederci!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}……ロミオ様。{br}彼は、ブレイブハート様の従兄弟さ。{br}……彼のことは、覚えている。{press}{clear}俺は人間だったころ、{br}騎士としてブレイブハート様に仕えていた{press}{clear}しかし、この『魔界』に封じられた後、{br}ブレイブハート様がどうなったか、{br}まだ、思い出せないんだ。{press}{clear}俺の『魂のかけら』を取り戻せば、{br}その辺りのことも、思い出せるだろう。{br}…………たぶんな。{press}",
   "command": 3158265,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...Romeo-sama. He's Braveheart-sama's cousin. ...Him, I remember.{page}Back when I was human, I served Braveheart-sama as a knight.{page}But what became of Braveheart-sama after I was sealed in this Makai, I still can't remember.{page}Win back my Soul Fragments, and I should remember that part too. ...Probably.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:00}ロミオ：{br}チャーオ！{br}『雷空魔法』は役立っているかな？{br}その魔法を極めてみてくれないか。{press}{clear}アリヴェデルチ！{press}",
   "command": 3158683,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ciao! Is the Bolt Air magic coming in handy? Won't you try to master it?{page}Arrivederci!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:00}ロミオ：{br}チャーオ！{br}僕も、『封印王』に呪われ、{br}『魔界』に転生してしまった者さ。{press}{clear}ただね、ちょっと他の皆とは事情が違う。{br}いずれ、話せる時が来るかもしれないね。{br}アリヴェデルチ！{press}",
   "command": 3158804,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ciao! I, too, was cursed by the Sealing King and reborn in the Makai.{page}Only, my story's a little different from everyone else's. Maybe the time will come when I can tell you about it. Arrivederci!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:00}ロミオ：{br}君が、『雷空魔法』を極めてくれる時を{br}待っているよ。{br}アリヴェデルチ！{press}",
   "command": 3158992,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'll be waiting for the day you master Bolt Air magic. Arrivederci!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:00}ロミオ：{br}チャーオ！{br}ついに、この時が来た。{press}{clear}僕をこの『獣王界』から解放してほしい。{br}君にとっても危険なものとなるが、{br}解放してくれれば、君の力になるよ。{br}やってくれるかい？{press}",
   "command": 3159151,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ciao! The time has come at last.{page}I want you to free me from this Beast King Realm. It'll be dangerous for you, too, but if you free me, I'll lend you my strength. Will you do it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:00}ロミオ：{br}ディオ・ミーオ（おやおや）残念だ……。{br}……姉さんには、{br}まだ当分会えそうもないな……{press}{clear}また、会おう。{br}アリヴェデルチ！{press}",
   "command": 3159334,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Dio mio, what a shame... Looks like it'll be a good while yet before I can see my sister...{page}Let's meet again. Arrivederci!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:00}ロミオ：{br}グラッツェ！（ありがとう！）{br}それじゃあ、始めようか。{press}",
   "command": 3159481,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Grazie! Well then, shall we begin?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:00}ロミオ：{br}さあ、{press}{clear}正々堂々と決闘しよう。{br}君が勝てば、{br}僕はこの『獣王界』から解放される。{press}{clear}互いに真剣に闘わねば意味がない。{br}では、いかせてもらう！{press}",
   "command": 3159562,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now,{page}let's have a fair and honest duel. If you win, I'll be freed from this Beast King Realm.{page}There's no point unless we both fight in earnest. Well then, here I come!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:00}ロミオ：{br}ブラーヴォ！（すばらしい！）{press}{clear}これで、『魔界』での身体を{br}消し去ることができた。{br}僕の魂は、僕の剣とひとつになり、{br}君と共に『獣王界』から出ていける。{press}{clear}グラッツェ！（ありがとう！）{br}僕は『ブレイブハート』の従兄弟だった。{br}つまり、彼に似た血肉を持っていた。{press}{clear}このことは、『魔界』の中では{br}重要な意味があるらしい。{press}{clear}そして、君は、僕以上に{br}『ブレイブハート』に似ているんだ。{br}詳しいことは、僕には分からない。{press}{clear}もし、願いを聞いてもらえるなら、{br}僕の剣を持って、ジュリアを探してほしい{br}ジュリアは、僕の姉なんだ。{br}僕と同様に、どこかに転生したはずだ。{press}{clear}では、行こう。{press}",
   "command": 3159722,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Bravo!{page}Now I've shed the body I had in the Makai. My soul will become one with my sword, and I can leave the Beast King Realm with you.{page}Grazie! I was Braveheart's cousin. That means my flesh and blood were much like his.{page}Apparently, that means a great deal in the Makai.{page}And you resemble Braveheart even more than I do. I don't know the details.{page}If you'd grant me one wish, take my sword and look for Giulia. She's my elder sister. Like me, she must have been reborn somewhere.{page}Well then, let's go.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:00}ロミオ：{br}チャーオ！{br}マシウルは、生きている。{br}間違いない。{press}{clear}彼女を助け出し、霸王の剣を手に入れ{br}この『魔界』を消し去るんだ。{br}それができるのは、『ブレイブハート』と{br}同じ血肉を持った君だけなんだ！{press}",
   "command": 3160429,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ciao! Mashiuru is alive. There's no doubt about it.{page}Rescue her, get the Overlord Sword and wipe out this Makai. Only you can do it! You share Braveheart's own flesh and blood!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:00}ロミオ：{br}チャーオ！{br}僕の剣を装備してくれているね。{br}僕は剣と共に、君と共にいる。{press}{clear}このまま、ジュリア姉さんを探してほしい{br}姉さんも『魔界』のどこかに{br}転生しているはずなんだ。{br}頼んだよ。{press}",
   "command": 3160643,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ciao! I see you've equipped my sword. I'm with the sword, and I'm with you.{page}Keep on looking for my sister Giulia, would you? She must have been reborn somewhere in the Makai, too. I'm counting on you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:00}ロミオ：{br}チャーオ！{press}{clear}『封印王』と闘う時に、{br}僕の剣を役立ててくれれば{br}こんなにうれしいことはないよ。{press}{clear}君にかけられた『呪い』を解くために{br}力を貸そう。{press}",
   "command": 3160844,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ciao!{page}If you'd put my sword to use when you fight the Sealing King, nothing could make me happier.{page}I'll lend you my strength to break the curse that was put on you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:03}妖猫シット：{br}ワ　タ　サ　ナ　イ　！{press}",
   "command": 3168285,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I  W O N ' T  G I V E  I T !",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:03}妖猫シット：{br}ウラメシイ……{press}",
   "command": 3168355,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "CURSE YOU...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}たった今、手に入れたばかりの{br}獣の形をしたアイテムが盗まれたようだ。{press}",
   "command": 3168425,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Seems the beast-shaped item we got only a moment ago has been stolen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:03}妖猫シット：{br}オ　イ　テ　イ　ケ　！{press}",
   "command": 3168698,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "L E A V E  I T !",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:03}妖猫シット：{br}ウラメシイ……{press}",
   "command": 3168768,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "CURSE YOU...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}たった今、手に入れたばかりの{br}獣の形をしたアイテムが盗まれたようだ。{press}",
   "command": 3168844,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Seems the beast-shaped item we got only a moment ago has been stolen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:03}妖猫シット：{br}ワ　タ　サ　ナ　イ　！{press}",
   "command": 3169048,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I  W O N ' T  G I V E  I T !",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:03}妖猫シット：{br}ウラメシイ……{press}",
   "command": 3169118,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "CURSE YOU...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}たった今、手に入れたばかりの{br}獣の形をしたアイテムが盗まれたようだ。{press}",
   "command": 3169194,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Seems the beast-shaped item we got only a moment ago has been stolen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:03}妖猫シット：{br}カ　エ　セ　！{press}",
   "command": 3170919,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "G I V E  I T  B A C K !",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:03}妖猫シット：{br}オ　イ　テ　イ　ケ{press}",
   "command": 3170981,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "L E A V E  I T",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}たった今、手に入れたばかりの{br}獣の形をしたアイテムが盗まれたようだ。{press}",
   "command": 3171061,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Seems the beast-shaped item we got only a moment ago has been stolen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:00}インジェクションルーム：{br}特殊能力を装備するためには{br}１００ＩＰが必要です。{press}",
   "command": 3177752,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Equipping a special ability requires 100 IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:00}インジェクションルーム：{br}１００ＩＰを消費して{br}特殊能力を装備しますか？{press}",
   "command": 3177834,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Spend 100 IP to equip a special ability?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:00}インジェクションルーム：{br}特殊能力を装備するためには{br}１００ＩＰが必要です。{press}",
   "command": 3178536,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Equipping a special ability requires 100 IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:00}インジェクションルーム：{br}１００ＩＰを消費して{br}特殊能力を装備しますか？{press}",
   "command": 3178618,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Spend 100 IP to equip a special ability?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:00}インジェクションルーム：{br}特殊能力を装備するためには{br}１００ＩＰが必要です。{press}",
   "command": 3179084,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Equipping a special ability requires 100 IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:00}インジェクションルーム：{br}１００ＩＰを消費して{br}特殊能力を装備しますか？{press}",
   "command": 3179166,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Spend 100 IP to equip a special ability?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:00}インジェクションルーム：{br}特殊能力を装備するためには{br}１００ＩＰが必要です。{press}",
   "command": 3185080,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Equipping a special ability requires 100 IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:00}インジェクションルーム：{br}１００ＩＰを消費して{br}特殊能力を装備しますか？{press}",
   "command": 3185162,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Spend 100 IP to equip a special ability?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:03}妖猫シット：{br}オイテイケ！{br}ワタサナイ！{br}カエセ！{press}",
   "command": 3188174,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "LEAVE IT!\\nI WON'T GIVE IT!\\nGIVE IT BACK!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:03}妖猫シット：{br}オ　イ　テ　イ　ケ{press}",
   "command": 3188256,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "L E A V E  I T",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}たった今、手に入れたばかりの{br}獣の形をしたアイテムが盗まれたようだ。{press}",
   "command": 3188336,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Seems the beast-shaped item we got only a moment ago has been stolen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:03}ジェラシードア：{br}再入場ニハ　ＩＰガ１２３ポイント必要{br}退場シマスカ？{press}",
   "command": 3188429,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "RE-ENTRY REQUIRES 123 IP. EXIT?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:03}ジェラシードア：{br}ＩＰヲ　１２３ポイント　要求シマス{press}",
   "command": 3188552,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "123 IP DEMANDED.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:03}ジェラシードア：{br}ＩＰ確認　入場ヲ許可{br}コノ扉ヲ開ケルタビ　中ノ魔物ハ復活スル{press}",
   "command": 3188650,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "IP CONFIRMED. ENTRY PERMITTED. EACH TIME THIS DOOR OPENS, MONSTERS INSIDE REVIVE.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『魔転界』へ行くかい？{press}",
   "command": 3189880,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Rotating Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:03}ロレンスの影：{br}『嫉妬深き１３番目の獣{br}　妖猫が守りし、１２の獣の力{br}　得たくば獣の腕輪をこしらえよ』{press}{clear}お主の右にある扉、{br}『ジェラシードア』にまつわる言葉じゃよ{br}ま、お主には、無理じゃろうがな。{press}",
   "command": 3190898,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'The jealous 13th beast, the\\ndemon cat, guards the power{page}of 12 beasts. To win it,\\nmake the Beast Bracelet.'{page}Those are the words that go with the Envy Door, the door to your right. Well, it will be beyond you, I'd say.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -8,8 +8,8 @@
   "jp": "{color:00}封印王：{br}この『第２の魔書』も、もう限界だ。{br}貴様のせいでな！{br}そこで、ひとつ取り引きをしないか？{press}{clear}『ブレイブハート』と同じように、{br}『楽園』を受け入れよ。{br}貴様の肉体そのものを魂の器とせよ。{br}全ての魂を眠りにつかせる繭となれ。{press}{clear}さすれば、貴様の魂に刻んだ{br}『転生の烙印』を消してやろう。{press}{clear}貴様は、『楽園』を抱えたまま{br}何百年と生き続けられよう。{press}{clear}そして、いずれ、『第３の魔書』となり、{br}我らのように『楽園』に君臨するのだ。{press}{clear}勝ち目のない決闘を挑むことはない。{press}{clear}『連なる者』よ、{br}『楽園』を貴様の脳に受け入れるな？{press}",
   "command": 6136974,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "This Second Grimoire has already reached its limit. And that is your doing! Therefore, shall we not strike a bargain?{page}Accept Eden, as Braveheart did. Make your very flesh a vessel for souls. Become the cocoon that lays all souls to sleep.{page}Do so, and I shall erase the Brand of Rebirth that is carved into your soul.{page}You will live on for hundreds of years, with Eden held inside you.{page}And one day you shall become the Third Grimoire, and reign over Eden as we do.{page}There is no need to fight a duel you cannot win.{page}Linked One, you will accept Eden into your brain, will you not?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}封印王：{br}『楽園』を受け入れる気になったか？{press}",
   "command": 6137491,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Are you ready now to accept Eden?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}封印王：{br}それでいい！{br}ソノ　モルト　フェリーチェ（大満足だ）{press}{clear}貴様の記憶の中へ『魔書』を寄生させよう{br}そして、貴様の記憶の中で、{br}貴様の肉体が{br}『第３の魔書』となる日を待とう。{press}{clear}貴様の肉体が、{br}どのような『魔書』となるか楽しみだ。{press}{clear}ファッハッハッハッハッハッハ！{br}貴様の肉体に死が訪れるまで、{br}この『第２の魔書』を楽しむがいい。{br}これを与えてやろう。{press}",
   "command": 6137557,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "That is well! Sono molto felice! I am most content!{page}Let us plant the grimoire in your memory, to live there and feed. And there, in your memory, let us await the day when your flesh becomes the Third Grimoire.{page}I look forward to seeing what manner of grimoire your flesh will make.{page}Fwa ha ha ha ha ha ha! Until death comes to your flesh, enjoy this Second Grimoire. I give it to you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:00}マシウル・ドラゴーネ：{br}…………………………………どうして？{press}{clear}新たな『魔書事件』が始まってしまう……{press}{clear}……また……{br}呪われた歴史がくり返されてしまう………{press}",
   "command": 6138002,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Why?{page}A new Grimoire Incident will begin...{page}...Again... The cursed history will repeat itself all over again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:00}封印王：{br}裏切り者め！{press}",
   "command": 6138212,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Traitor!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:00}封印王：{br}…………あくまでも運命に逆らうのか……{br}……『連なる者』よ…………{press}",
   "command": 6138330,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So you defy your fate to the very end... ...Linked One...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:00}錬金術師ドラゴーネ：{br}これが、転生し、手に入れた{br}『楽園の王』の姿と力。{br}絶望と後悔に身を委ね、転生するがいい！{press}{clear}貴様の思い出の全てを、{br}我が『楽園』の糧としてやろう！{br}愛する妹マシウルが{br}永遠に生き続けるために！{press}",
   "command": 6138438,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Behold the King of Eden! This is the form, and this the power, that being reborn gave me. Abandon yourself to despair and regret, and be reborn!{page}I shall make every last one of your memories food for my Eden! So that my beloved sister Mashiuru may live for ever!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:00}錬金術師ドラゴーネ：{br}ファッハッハッハッハッハッハ！{press}",
   "command": 6138790,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Fwa ha ha ha ha ha ha!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:00}錬金術師ドラゴーネ：{br}愛の守護者・虹王がマシウルを守る限り{br}この楽園を消すことなどできぬ！{br}永遠の楽園は不滅なのだ！{press}",
   "command": 6139202,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "As long as the Rainbow Kings, the guardians of love, protect Mashiuru, you can never destroy this Eden! Eternal Eden shall not perish!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:00}マシウル・ドラゴーネ：{br}{hero}さん！{br}今よ！{br}この『霸王の剣』で、わたしを貫いて！{press}",
   "command": 6139580,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-san! Now! Take this Overlord Sword, and run me through!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:00}マシウル・ドラゴーネ：{br}兄さんは、わたしの魂を{br}永遠にこの世に留めておくために、{br}この『魂の世界』を作ったの！{press}{clear}だから、わたしの魂が消えてしまえば、{br}この世界も意味を失い、消えるはずよ！{press}{clear}わたしを殺して！{br}それができるのは、{br}『霸王の剣』を持つあなただけなの！{press}{clear}さあ、わたしを貫いて！{press}",
   "command": 6139703,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "My brother made this World of Souls to keep my soul in this world for ever!{page}So if my soul disappears, this world will lose its meaning, and it should disappear too!{page}Kill me! You have the Overlord Sword. You're the only one who can!{page}Now, run me through!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:00}マシウル・ドラゴーネ：{br}…………どうして…………{br}わかってくれないの…………{press}",
   "command": 6140006,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Why...?{page}Why won't you understand...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:00}錬金術師ドラゴーネ：{br}グラッツェ！　モルト　ジェンティーレ！{br}（ありがとう！　心やさしき者よ！）{press}{clear}それでいい。{br}これで、この『楽園』は、まだまだもつ。{press}{clear}再びここへ来るがいい。{br}その時こそ、『楽園』を受け入れよ。{br}待っているぞ。{press}",
   "command": 6140253,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Grazie! Molto gentile! I thank you, kind heart!{page}That is well. Now this Eden will last a good while longer.{page}Come here again. And when you do, accept Eden. I shall be waiting.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:00}マシウル・ドラゴーネ：{br}ケ　ジョイア！（うれしい！）{press}{clear}これで、これで『魔書事件』が終わる……{br}わたしのために多くの人々が犠牲になった{br}悪夢の事件が…………{press}",
   "command": 6140574,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Che gioia! I'm so happy!{page}Now it will end. Now, at last, the Grimoire Incident will end... So many people were sacrificed for my sake... in this nightmare...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "さようなら……{hero}さん{br}愛するお兄さま…デジデリオ・ドラゴーネ{br}愛する人……デジデリオ・ティグレ様……{br}……これでいいのよ……これで…………{press}",
   "command": 6140742,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Goodbye... {hero}-san...{page}My beloved brother... Desiderio Dragone...{page}The man I love... Desiderio Tigre-sama...{page}...It's all right now... It's all right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:00}錬金術師ドラゴーネ：{br}……マシウル……マシウル………{br}マシウルマシマシマシウルゥゥゥゥ………",
   "command": 6141056,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Mashiuru... Mashiuru... Mashi... Mashi... Mashiuruuu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:00}最後の扉：{br}『楽園の王室』に入りますか？{press}",
   "command": 6141314,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Enter the royal chamber of Eden?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}行こう。{br}この『魔界』を破壊するために。{br}二度と、『魔書事件』を起こさぬために。{press}",
   "command": 6141377,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Let us go. To destroy this Makai. So that the Grimoire Incident can never happen again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}行きましょう！　『魔界』を消すために。{br}六百年前から続く{br}『魔書事件』を終わらせるために！{press}",
   "command": 6141484,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Let's go! We'll make the Makai disappear! The Grimoire Incident's been going on for six hundred years, and we're going to end it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}行こう。{br}これ以上、悲しみをくり返さぬために。{br}『魔書事件』に決着を着けよう。{press}",
   "command": 6141599,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Let's go. So that nobody has to live through this sorrow again. Time we settled the Grimoire Incident.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:04}カソア：{color:14}{br}愛する心が生みだした{br}愚かな『魔書事件』を終わらせるのよ。{br}アタシも一緒に、行くわ。{press}",
   "command": 6141702,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Love gave rise to this foolish Grimoire Incident. We're going to end it. I'm coming, too. With you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:00}封印王：{br}コンプリメンティ！（おめでとう！）{br}貴様は、我らに『連なる者』として{br}『楽園』に認められた。{press}{clear}さあ、こっちへ来るのだ。{press}",
   "command": 6141836,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Complimenti! I congratulate you! Eden has acknowledged you as the Linked One, linked to us.{page}Now, come to me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:00}ヴァイスの声：{br}……過ちをくり返してはならない…………{press}",
   "command": 6142242,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...The mistake must not be repeated...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:00}ヴァイス：{br}……新たな『魔書』を作ってはならない。{br}…………心を鬼にするのだ…………{press}",
   "command": 6142360,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...A new grimoire must not be made.{page}...You must harden your heart...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:00}ルブルムの声：{br}…………イズィム…………{press}",
   "command": 6142506,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Izimu...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:00}ルブルム：{br}…………僕は間違えていたのか？{br}やはり、ここは『楽園』ではなく、{br}『魔界』なのか…………{press}",
   "command": 6142610,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Was I wrong?{page}Is this not Eden after all? Is it the Makai...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:00}ジュリア：{br}チャオ！{press}{clear}もう、何も言うことはないわ。{br}最後の決闘を、乗り越えましょう。{br}『魔書事件』を終わらせるために！{press}",
   "command": 6142827,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ciao!{page}There's nothing left to say. Let's win this last duel. Let's put an end to the Grimoire Incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:00}ジュリア：{br}チャオ！{press}{clear}まだよ！{br}まだ、最後の戦いを迎える準備が{br}できていないわ。{br}今なら、まだ戻れるわ。{press}{clear}虹王を倒して、マシウルを助け出して！{press}{clear}マシウルを助け出さなければ{br}『魔書事件』を解決できないわ。{press}",
   "command": 6142952,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ciao!{page}Not yet! You're not ready yet for the last battle. You can still turn back now.{page}Defeat the Rainbow Kings, and rescue Mashiuru!{page}Unless you rescue Mashiuru, we can't resolve the Grimoire Incident.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:00}アスールの声：{br}……気をつけてくれ…………{press}",
   "command": 6143366,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Please, be careful...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:00}アスール：{br}『封印王』の要求を受け入れてはいけない{br}…………気をつけてくれ…………{press}",
   "command": 6143472,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You must not accept what the Sealing King demands.{page}...Please, be careful...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:00}ロミオ：{br}チャーオ！{press}{clear}やはり、君はここまでたどり着けた。{br}僕が思った通り、君は{br}魔界に転生させられた者の救世主だ。{press}{clear}さあ、行こう！{br}魔界を消し去り{br}『魔書事件』終わらせるために！{press}",
   "command": 6143818,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ciao!{page}I knew you'd make it here. You're just what I took you for: the savior of all who were made to be reborn in the Makai.{page}Come on, let's go! Let's wipe out the Makai, and put an end to the Grimoire Incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:00}メランの声：{br}……アタシが間違っていた…………{press}",
   "command": 6144206,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I had it wrong...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:00}メラン：{br}…………カソア…………ごめんなさい……{br}……{hero}……{br}アタシたちの仇を討って…………{press}",
   "command": 6144316,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Kasoa... I'm sorry...{page}...{hero}... Avenge us, will you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:00}魂の扉：{br}最後の決闘をせずに、外へ出ますか？{press}",
   "command": 6144608,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Leave without fighting the final duel?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:00}魂の扉：{br}臆病者に用はありません。{press}",
   "command": 6144687,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have no use for cowards.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:00}魂の扉：{br}この扉の奥で{br}最後の決闘があなたを待っています。{press}{clear}最後の決闘に敗北すると、{br}全ての大精霊のスキルが初期値に戻ります{br}ゲームオーバーになることもあります。{br}それでも、入りますか？{press}",
   "command": 6144762,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Beyond this door, the final duel awaits you.{page}If you are defeated in the final duel, all Great Spirit skills will return to their initial values. It may also mean Game Over. Do you still wish to enter?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:00}魂の扉：{br}もう一度確認します。{press}{clear}最後の決闘に敗北すると、{br}全ての大精霊のスキルが初期値に戻ります{br}ゲームオーバーになることもあります。{br}それでも、入りますか？{press}",
   "command": 6144958,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please confirm once more.{page}If you are defeated in the final duel, all Great Spirit skills will return to their initial values. It may also mean Game Over. Do you still wish to enter?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}セイ　リーベラ　ドマーニ？{br}（明日、時間あるか？）{press}{clear}『封印王』と闘う気なんじゃろうが、{br}明日でも構わんじゃろう？{press}{clear}…………お主、本当にここにくるとはのお{br}『ブレイブハート』の再来とは、{br}本当のことじゃったな。{press}{clear}まあよい。{br}お主が『第３の魔書』となる{br}覚悟ができておるならよいんじゃ。{press}",
   "command": 6145636,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Hai tempo domani?{page}You mean to fight the Sealing King, I'd say, but tomorrow would do just as well, eh?{page}...To think that you really would come here. So it was true, then. Braveheart has come again.{page}Ah, well. So long as you are prepared to become the Third Grimoire, I've no complaint.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}『封印王』と闘う気があるかのお？{br}問題は、お主が『第３の魔書』となる{br}覚悟ができておるかどうかじゃよ。{press}",
   "command": 6145949,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do you have it in you to fight the Sealing King, I wonder? What matters is whether you are prepared to become the Third Grimoire, mind you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}『封印王』と闘う気があるかのお？{br}問題は、お主が『第３の魔書』となる{br}覚悟ができておるかどうかじゃよ。{press}",
   "command": 6146082,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do you have it in you to fight the Sealing King, I wonder? What matters is whether you are prepared to become the Third Grimoire, mind you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}……むう……お主の魂は、{br}まだ青い果実のようじゃ。{press}{clear}この『楽園』のためにも、{br}お主の魂はより強く熟さねばならん。{br}東の部屋から『結界』へ戻ることができる{br}出直してくるがいいじゃろう。{press}",
   "command": 6146225,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Hmm... Your soul is still a green fruit, by the look of it.{page}For the sake of this Eden, your soul must ripen and grow stronger. You can return to the Sanctuary from the room to the east. You had best come back another time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}ノン　チェ　マーレ（悪くないのお）。{br}……むう……お主の魂は{br}熟してきておるようじゃ。{press}{clear}そろそろ頃合いかのお。{br}『霸王の剣』もないようじゃし……{br}安心じゃな。{press}{clear}どうあがいても……{br}お主に『楽園』は消せぬよ……{br}行くがいい。『第３の魔書』となるために{press}{clear}イン　ポッカ　アル　ルーポ{br}（健闘を祈っておるぞい）{br}ファファファ…………{press}",
   "command": 6146436,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Non c'e' male... Hmm... Your soul is ripening nicely, by the look of it.{page}It must be nearly time, I'd say. And no Overlord Sword on you, either... That's a comfort.{page}Struggle all you like... you will never wipe out Eden... Go on, then. Go, and become the Third Grimoire...{page}In bocca al lupo. Fwa fwa fwa...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}……むう……お主『御剣』を……{br}『霸王の剣』を…………{press}{clear}じゃが、お主の魂は、まだ青い果実。{br}それでは『御剣』を{br}使いこなすことなどできまい……{press}{clear}この『楽園』のためにも、{br}お主の魂はより強く熟さねばならん。{br}東の部屋から『結界』へ戻ることができる{br}出直してくるがいいじゃろう。{press}",
   "command": 6146794,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...Hmm... You have the Holy Sword... The Overlord Sword...{page}But your soul is still a green fruit. You could never master the Holy Sword as you are...{page}For the sake of this Eden, your soul must ripen and grow stronger. You can return to the Sanctuary from the room to the east. You had best come back another time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}……むう……お主の魂は{br}熟してきておるようじゃ。{press}{clear}……ぬぬ……お主『御剣』を{br}……『霸王の剣』を……{br}なんとしたことか……{press}{clear}お主、我が娘マシウルを{br}殺すつもりではあるまいな……{br}分かっておるのか？{br}その『御剣』の意味を…………{press}{clear}……いや、知るまいよ。{br}…………このまま通すわけにはいかんな！{press}",
   "command": 6147096,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...Hmm... Your soul is ripening nicely, by the look of it.{page}...What's this... You have the Holy Sword... The Overlord Sword... How can this be...{page}You... You don't mean to kill my daughter Mashiuru, do you...? Do you understand? What that Holy Sword means...{page}...No, you couldn't possibly know. ...I cannot let you pass. Not with that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}ワシは六百年前に多くの血を流し、{br}『楽園』に魂をため込んだ。{br}『楽園』に時を与えるために。{press}",
   "command": 6147452,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Six hundred years ago, I spilled blood, a great deal of blood. I stored up souls in Eden, to give Eden time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}全ては、愛する我が子のために。{br}ワシの娘が何故、{br}黒死病ごときに殺されねばならんのだ！{press}",
   "command": 6147606,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "All of it was for the child I love. Why should my daughter be killed by a thing like the Black Death!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}身体が邪魔なら、{br}魂になって生きればいいんじゃ！{br}それをお主ごとき者に壊されてたまるか！{press}",
   "command": 6147756,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If her body gets in the way, she need only live on as a soul! Do you think I'll let the likes of you take that away from her!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}『楽園』の犠牲になった者たちじゃと？{br}ノン　ミ　インポルタ（どうでもいい）！{press}{clear}いや、転生したおかげで、{br}何百年と生きられた者もおるんじゃから、{br}感謝してほしいくらいじゃな！{press}",
   "command": 6147908,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The victims of Eden, you say? Non mi importa!{page}Why, some of them have lived for hundreds of years, all because they were reborn. They ought to be thanking me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}ワシは六百年前に多くの血を流し、{br}『楽園』に魂をため込んだ。{br}『楽園』に時を与えるために。{press}",
   "command": 6148127,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Six hundred years ago, I spilled blood, a great deal of blood. I stored up souls in Eden, to give Eden time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}全ては、愛する我が子のために。{br}ワシの娘が何故、{br}黒死病ごときに殺されねばならんのだ！{press}",
   "command": 6148250,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "All of it was for the child I love. Why should my daughter be killed by a thing like the Black Death!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}身体が邪魔なら、{br}魂になって生きればいいんじゃ！{br}それをお主ごとき者に壊されてたまるか！{press}",
   "command": 6148369,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If her body gets in the way, she need only live on as a soul! Do you think I'll let the likes of you take that away from her!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}『楽園』の犠牲になった者たちじゃと？{br}ノン　ミ　インポルタ（どうでもいい）！{press}{clear}いや、転生したおかげで、{br}何百年と生きられた者もおるんじゃから、{br}感謝してほしいくらいじゃな！{press}",
   "command": 6148490,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The victims of Eden, you say? Non mi importa!{page}Why, some of them have lived for hundreds of years, all because they were reborn. They ought to be thanking me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:00}ロレンス・ドラゴーネ：{br}バスタ！（やめろ！）{br}バスタ、バスタ、バスタ、バスタ！{br}『楽園』を壊すな！　壊さんでくれえぇ！{press}",
   "command": 6148692,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Basta! Basta, basta, basta, basta!{page}Don't destroy Eden! Please... please, don't!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:00}マシウル：{br}ここには、赤や白や青や黒の迷宮の{br}７階に隠されたカラクリと{br}同じものを作っておいたの。{press}{clear}よかったら、使ってみて。{br}……じゃ、またね。{press}",
   "command": 6149030,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I've made a device here just like the ones hidden on B7 of the red, white, blue and black labyrinths.{page}Use it if you like. ...Well, see you again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:00}マシウル：{br}ここには、『結界』へ戻ることのできる{br}夢の樹があるの。{press}{clear}よかったら、使ってみて。{br}……じゃ、またね。{press}",
   "command": 6149486,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "In here, there's a dream tree that can take you back to the Sanctuary.{page}Use it if you like. ...Well, see you again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:00}ロレンス：{br}ここには、『結界』へ戻ることのできる{br}夢の樹があるんじゃ。{press}{clear}……使うといい。{br}では、またな。{press}",
   "command": 6149685,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "In here, there's a dream tree that can take you back to the Sanctuary, you see.{page}...Do make use of it. Well, until next time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『結界』へ行くか？{press}",
   "command": 6149849,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Sanctuary?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『結界』へ行きますカ？{press}",
   "command": 6149894,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Sanctuary?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『結界』へ行くかい？{press}",
   "command": 6149941,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Sanctuary?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『結界』へ行きたい？{press}",
   "command": 6149986,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Sanctuary?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:00}姿なきマシウルの声：{br}とうとう、たどり着いたのね…………{br}最上階…錬金術師の『楽園』……{br}アルケミックパラダイスに。{press}",
   "command": 6150310,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So you've reached it at last...{page}The top floor... the alchemist's Eden... the alchemic paradise.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:00}マシウル・ドラゴーネ：{br}『魔書』を滅ぼせる最強の魂……{br}{hero}さんなら、{br}必ずここに来られると思っていたわ。{press}{clear}この奥に『封印王』がいます！{press}{clear}『霸王の剣』を装備していなくても{br}心配いらないわ。{br}必要な時に、{br}わたしが『結界』から呼び寄せるから。{press}{clear}フォルツァ！（がんばって！）{br}ア　ドーポ！（またね！）{press}",
   "command": 6150519,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "The strongest soul of all, the one that can destroy the grimoire... I always believed you'd make it here, {hero}-san.{page}The Sealing King is just beyond!{page}Don't worry if you don't have the Overlord Sword equipped. When we need it, I'll call it here from the Sanctuary.{page}Forza! Give it all you've got! A dopo! See you soon!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『魔界』へ行くか？{press}",
   "command": 6151065,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Makai?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『魔界』へ行きますカ？{press}",
   "command": 6151110,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Makai?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『魔界』へ行くかい？{press}",
   "command": 6151157,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Makai?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『魔界』へ行きたい？{press}",
   "command": 6151202,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Makai?",
+  "status": "done",
   "notes": ""
  }
 ]

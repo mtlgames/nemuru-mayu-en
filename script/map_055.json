@@ -8,8 +8,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての岩を{br}俺の魔法で破壊することだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 4146241,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to destroy all the rocks with my magic. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}キースペルが発動したぜ……{br}どうやら、もうひとつ{br}宝箱が回収できそうだ。{press}",
   "command": 4146577,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That keyspell did the trick... Looks like we can get one more chest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 4149368,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 4149573,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『決闘界』へ行くかい？{press}",
   "command": 4151888,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Duel Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:03}魔甲冑ブルロード：{br}封印界で、我が影に出会ったか？{br}リターンやクラッシュの練習は{br}十分にできているか？{press}{clear}だが、魔法を使わぬ相手との{br}決闘はどうかな？{br}腕前拝見といこうか！{press}",
   "command": 4158716,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Did you meet my shadow in the Realm of Seals? Have you practiced Return and Clash enough?{page}But how do you fare in a duel with a foe who uses no magic? Let's see what you can do!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:03}魔甲冑ブルロード：{br}ふむ。……なるほど。{br}お主の腕前はわかった。{br}ＬＰは、元に戻しておいた。{press}{clear}氷に満ちた世界は、{br}ダクロの魂を糧に作られている。{br}ダクロの心にある、冷えきった悲しみが、{br}凍結の世界となって現われているのだ。{press}",
   "command": 4158946,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. ...I see. Now I know what you can do. I've restored your LP.{page}This world of ice is fed by Dakuro's soul. The sorrow in his heart, cold as ice, has taken the form of a frozen world.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:03}魔甲冑ブルロード：{br}このキースペルを持っていけ。{br}宝箱をひとつ余分に開けられるだろう。{br}俺は元黄昏騎士団にいた。{press}{clear}俺は友達がいなかった。{br}だから、ダクロ団長とアスールのような{br}親友という関係に憧れたものだ。{press}{clear}あの二人の間に誤解があるなど、{br}残念でならない。{br}頼む、六百年に渡る誤解を{br}解いてはもらえなだろうか。{press}",
   "command": 4159184,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Take this keyspell. It should let you open one extra chest. I was once in the Dusk Knights.{page}I had no friends. I always wished I had a best friend, the way Commander Dakuro and Azul had each other.{page}It grieves me deeply that there should be a misunderstanding between those two. Please... Would you clear up the misunderstanding that's stood between them for six hundred years?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}山頂へ登れば{br}この雪山を粉々に砕けるぜ。{br}登るかい？{press}",
   "command": 4165272,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Climb to the summit, and we can smash this snowy mountain to pieces. Care to climb it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}宝箱は、６つまで開けられる。{br}岩が邪魔なら、魔法で破壊できるぜ。{press}",
   "command": 4166265,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can open 6 chests, tops. Rocks in the way? Just blast them with magic.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}山頂へ登れば{br}この雪山を粉々に砕けるぜ。{br}登るかい？{press}",
   "command": 4168888,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Climb to the summit, and we can smash this snowy mountain to pieces. Care to climb it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}宝箱は、３つまで開けられる。{br}岩が邪魔なら、魔法で破壊できるぜ。{press}",
   "command": 4169204,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can open 3 chests, tops. Rocks in the way? Just blast them with magic.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}山頂へ登れば{br}この雪山を粉々に砕けるぜ。{br}登るかい？{press}",
   "command": 4169564,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Climb to the summit, and we can smash this snowy mountain to pieces. Care to climb it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}宝箱は、３つまで開けられる。{br}岩が邪魔なら、魔法で破壊できるぜ。{press}",
   "command": 4169883,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can open 3 chests, tops. Rocks in the way? Just blast them with magic.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『守護界』へ行くかい？{press}",
   "command": 4183732,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Guardian Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護騎士界』の隠しクエストを{br}クリアした。{press}{clear}クエストは、隠された順番通りに{br}宝箱を開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5846399,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Knight Realm.{page}The quest was to open the treasure chests in the hidden order. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護騎士界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、秘密の順番通りに{br}宝箱を開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5846570,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Guardian Knight Realm!{page}It looks like the quest was to open the treasure chests in the secret order. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、隠された順番通りに{br}宝箱を開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5846794,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open the treasure chests in the hidden order. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、隠された順番通りに{br}宝箱を開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5846997,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open the treasure chests in the hidden order. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}何者かの力で封じられている。{press}",
   "command": 5852892,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is sealed by someone's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}何かの力で、封じられていマス。{press}",
   "command": 5852945,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Some kind of power is keeping it sealed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}何者かの力により封じられている。{press}",
   "command": 5852998,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed. Somebody's power at work.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:04}カソア：{color:14}{br}何者かによって封じられている。{press}",
   "command": 5853053,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Somebody's gone and sealed it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『月光寺院界』へ行くか？",
   "command": 5853107,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Moonlight Temple Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『月光寺院界』へ行きますカ？",
   "command": 5853154,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Moonlight Temple Realm, yes?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『月光寺院界』へ行くかい？",
   "command": 5853203,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Moonlight Temple Realm, eh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『月光寺院界』へ行きたい？{press}",
   "command": 5853250,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Moonlight Temple Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:00}怪しげな魂を手に入れました。{press}",
   "command": 5855104,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a strange soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:00}怪しげな魂を手に入れました。{press}",
   "command": 5855304,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a strange soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:00}怪しげな魂を手に入れました。{press}",
   "command": 5855504,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a strange soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:00}楽園守護騎士・四天王：{br}こっちへ来るんだ…………{press}",
   "command": 5855693,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Come over here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}{hero}殿には申し訳ないが{br}シリコと再会するまで、{br}消えるわけにはいかぬのだ…………{press}",
   "command": 5855773,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Forgive me, {hero}-dono.{page}Until I have seen Cirico again, I must not fade away...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}…………父上！{press}",
   "command": 5855883,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Father!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}シリコよ……よくぞ成長した…………{br}父にその力を見せてみよ……{press}",
   "command": 5855915,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico... Look how much you have grown... Show your father what you can do...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『封印王』…『錬金術師ドラゴーネ』様は{br}今も我らを見ておる……{br}闘いながら聞くのだ。{press}",
   "command": 5856076,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Sealing King... Alchemist Dragone-sama... is watching us even now... Listen to me as we fight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『錬金術師ドラゴーネ』様は、{br}我ら騎士の主『ブレイブハート』様の双子{press}",
   "command": 5856226,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We knights serve Braveheart-sama. Alchemist Dragone-sama is his twin.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『双子の迷信』により殺されるところを、{br}私が密かに友人の{br}『ロレンス・ドラゴーネ』に托したのだ。{press}",
   "command": 5856361,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "He was about to be killed because of the superstition about twins. In secret, I entrusted him to my friend Laurence Dragone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}共に『デジデリオ』と名付けられ成長した{br}領主『デジデリオ・ティグレ』様と{br}錬金術師『デジデリオ・ドラゴーネ』様。{press}",
   "command": 5856523,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Both were given the name Desiderio, and both grew up.{page}Desiderio Tigre-sama, the lord of the land. And Desiderio Dragone-sama, the alchemist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}ロレンスの実娘『マシウル・ドラゴーネ』{br}が黒死病にかかった時、{br}悪夢の研究が始まった。{press}",
   "command": 5856701,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence's own daughter, Mashiuru Dragone, fell ill with the Black Death. That was when the nightmarish research began.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『封印王』…『錬金術師ドラゴーネ』様は{br}今も我らを見ておる……{br}闘いながら聞くのだ。{press}",
   "command": 5856837,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Sealing King... Alchemist Dragone-sama... is watching us even now... Listen to me as we fight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『錬金術師ドラゴーネ』様は、{br}我ら騎士の主『ブレイブハート』様の双子{press}",
   "command": 5856956,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We knights serve Braveheart-sama. Alchemist Dragone-sama is his twin.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『双子の迷信』により殺されるところを、{br}私が密かに友人の{br}『ロレンス・ドラゴーネ』に托したのだ。{press}",
   "command": 5857060,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "He was about to be killed because of the superstition about twins. In secret, I entrusted him to my friend Laurence Dragone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}共に『デジデリオ』と名付けられ成長した{br}領主『デジデリオ・ティグレ』様と{br}錬金術師『デジデリオ・ドラゴーネ』様。{press}",
   "command": 5857191,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Both were given the name Desiderio, and both grew up.{page}Desiderio Tigre-sama, the lord of the land. And Desiderio Dragone-sama, the alchemist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}ロレンスの実娘『マシウル・ドラゴーネ』{br}が黒死病にかかった時、{br}悪夢の研究が始まった。{press}",
   "command": 5857338,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence's own daughter, Mashiuru Dragone, fell ill with the Black Death. That was when the nightmarish research began.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}…………{hero}殿{br}………シリコと会わせてくれぬか…………{press}",
   "command": 5857505,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...{hero}-dono...{page}...Will you not let me see Cirico...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}……シリコよ……{br}お前が封じられたのも、{br}私の責任なのかもしれぬ……すまぬ……{press}{clear}そして{hero}殿。{br}あなただけが、この『魔界』で、{br}デジデリオ・ドラゴーネ様を{br}止めることができる者なのだ。{press}{clear}転生せぬまま{br}『夢の塔』に入ることができるのは、{br}二人の『デジデリオ』様に連なる{br}あなただけなのだ。{press}{clear}シリコと力を合わせ、{br}この『魂の世界』を消し去るのだ。{press}{clear}人々の魂を糧に存在し続ける{br}この『魔界』を滅ぼすのだ。{press}{clear}それが、{br}{hero}殿の呪いを解く{br}唯一の方法でもあるのだ。{press}",
   "command": 5857590,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...Cirico...{page}That you were sealed away may well be my fault too... Forgive me...{page}And you, {hero}-dono. In all this Makai, you alone are able to stop Desiderio Dragone-sama.{page}You are linked to both men we call Desiderio-sama. You alone can enter the Tower of Dreams without being reborn.{page}Join your strength with Cirico's, and wipe out this World of Souls.{page}This Makai lives on by feeding on the souls of men. Destroy it.{page}That is also the only way, {hero}-dono, to break the curse upon you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}……父上…………わかりました。{br}{hero}さん、{br}お願いします！{press}{clear}六百年前から続く{br}『魔書事件』を終わらせるために、{br}ボクに力を貸してください！{press}",
   "command": 5858059,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Father... I understand.{page}{hero}-san, please!{page}The Grimoire Incident has gone on for six hundred years. Please, lend me your strength, so that we can end it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:00}ヴァイス：{br}シリコよ……{br}{hero}殿よ……{br}頼みます…………{press}",
   "command": 5858208,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico...{page}{hero}-dono...{page}I leave it in your hands...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}これは、誰の魂だろう？{br}おそらく……{br}かつて私に力を貸してくれた彼女の……{press}",
   "command": 5858298,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Whose soul is this? Perhaps... it belongs to the one who once lent me her strength...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}これ、誰の魂でしょう？{br}ボクのじゃないデス。{br}でも、父上は、これをボクに渡そうと……{press}",
   "command": 5858395,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Whose soul do you think this is? It's not mine! But Father was trying to give it to me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これは、俺の魂ではない。{br}あの古の精霊のものか…………{press}",
   "command": 5858500,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This isn't my soul. Does it belong to that Ancient Spirit...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:04}カソア：{color:14}{br}これは、あたしの魂じゃないわ。{br}感じる…………『結界』へ戻りなさい。{br}『彼女』に出会えるはずよ。{press}",
   "command": 5858576,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This isn't my soul. I can feel it... Go back to the Sanctuary. You should be able to meet 'her' there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:00}楽園守護騎士・四天王：{br}こっちへ来るんだ…………{press}",
   "command": 5858741,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Come over here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}{hero}殿には申し訳ないが{br}シリコと再会するまで、{br}消えるわけにはいかぬのだ…………{press}",
   "command": 5858821,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Forgive me, {hero}-dono.{page}Until I have seen Cirico again, I must not fade away...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}…………父上！{press}",
   "command": 5858931,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Father!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}シリコよ……よくぞ成長した…………{br}父にその力を見せてみよ……{press}",
   "command": 5858963,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico... Look how much you have grown... Show your father what you can do...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『封印王』…『錬金術師ドラゴーネ』様は{br}今も我らを見ておる……{br}闘いながら聞くのだ。{press}",
   "command": 5859124,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Sealing King... Alchemist Dragone-sama... is watching us even now... Listen to me as we fight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『錬金術師ドラゴーネ』様は、{br}我ら騎士の主『ブレイブハート』様の双子{press}",
   "command": 5859274,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We knights serve Braveheart-sama. Alchemist Dragone-sama is his twin.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『双子の迷信』により殺されるところを、{br}私が密かに友人の{br}『ロレンス・ドラゴーネ』に托したのだ。{press}",
   "command": 5859409,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "He was about to be killed because of the superstition about twins. In secret, I entrusted him to my friend Laurence Dragone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}共に『デジデリオ』と名付けられ成長した{br}領主『デジデリオ・ティグレ』様と{br}錬金術師『デジデリオ・ドラゴーネ』様。{press}",
   "command": 5859571,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Both were given the name Desiderio, and both grew up.{page}Desiderio Tigre-sama, the lord of the land. And Desiderio Dragone-sama, the alchemist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}ロレンスの実娘『マシウル・ドラゴーネ』{br}が黒死病にかかった時、{br}悪夢の研究が始まった。{press}",
   "command": 5859749,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence's own daughter, Mashiuru Dragone, fell ill with the Black Death. That was when the nightmarish research began.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『封印王』…『錬金術師ドラゴーネ』様は{br}今も我らを見ておる……{br}闘いながら聞くのだ。{press}",
   "command": 5859885,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Sealing King... Alchemist Dragone-sama... is watching us even now... Listen to me as we fight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『錬金術師ドラゴーネ』様は、{br}我ら騎士の主『ブレイブハート』様の双子{press}",
   "command": 5860004,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We knights serve Braveheart-sama. Alchemist Dragone-sama is his twin.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『双子の迷信』により殺されるところを、{br}私が密かに友人の{br}『ロレンス・ドラゴーネ』に托したのだ。{press}",
   "command": 5860108,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "He was about to be killed because of the superstition about twins. In secret, I entrusted him to my friend Laurence Dragone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}共に『デジデリオ』と名付けられ成長した{br}領主『デジデリオ・ティグレ』様と{br}錬金術師『デジデリオ・ドラゴーネ』様。{press}",
   "command": 5860239,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Both were given the name Desiderio, and both grew up.{page}Desiderio Tigre-sama, the lord of the land. And Desiderio Dragone-sama, the alchemist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}ロレンスの実娘『マシウル・ドラゴーネ』{br}が黒死病にかかった時、{br}悪夢の研究が始まった。{press}",
   "command": 5860386,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence's own daughter, Mashiuru Dragone, fell ill with the Black Death. That was when the nightmarish research began.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}…………{hero}殿{br}………シリコと会わせてくれぬか…………{press}",
   "command": 5860553,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...{hero}-dono...{page}...Will you not let me see Cirico...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}……シリコよ……{br}お前が封じられたのも、{br}私の責任なのかもしれぬ……すまぬ……{press}{clear}そして{hero}殿。{br}あなただけが、この『魔界』で、{br}デジデリオ・ドラゴーネ様を{br}止めることができる者なのだ。{press}{clear}転生せぬまま{br}『夢の塔』に入ることができるのは、{br}二人の『デジデリオ』様に連なる{br}あなただけなのだ。{press}{clear}シリコと力を合わせ、{br}この『魂の世界』を消し去るのだ。{press}{clear}人々の魂を糧に存在し続ける{br}この『魔界』を滅ぼすのだ。{press}{clear}それが、{br}{hero}殿の呪いを解く{br}唯一の方法でもあるのだ。{press}",
   "command": 5860638,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...Cirico...{page}That you were sealed away may well be my fault too... Forgive me...{page}And you, {hero}-dono. In all this Makai, you alone are able to stop Desiderio Dragone-sama.{page}You are linked to both men we call Desiderio-sama. You alone can enter the Tower of Dreams without being reborn.{page}Join your strength with Cirico's, and wipe out this World of Souls.{page}This Makai lives on by feeding on the souls of men. Destroy it.{page}That is also the only way, {hero}-dono, to break the curse upon you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}……父上…………わかりました。{br}{hero}さん、{br}お願いします！{press}{clear}六百年前から続く{br}『魔書事件』を終わらせるために、{br}ボクに力を貸してください！{press}",
   "command": 5861107,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Father... I understand.{page}{hero}-san, please!{page}The Grimoire Incident has gone on for six hundred years. Please, lend me your strength, so that we can end it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:00}ヴァイス：{br}シリコよ……{br}{hero}殿よ……{br}頼みます…………{press}",
   "command": 5861256,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico...{page}{hero}-dono...{page}I leave it in your hands...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}これは、誰の魂だろう？{br}おそらく……{br}かつて私に力を貸してくれた彼女の……{press}",
   "command": 5861346,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Whose soul is this? Perhaps... it belongs to the one who once lent me her strength...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}これ、誰の魂でしょう？{br}ボクのじゃないデス。{br}でも、父上は、これをボクに渡そうと……{press}",
   "command": 5861443,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Whose soul do you think this is? It's not mine! But Father was trying to give it to me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これは、俺の魂ではない。{br}あの古の精霊のものか…………{press}",
   "command": 5861548,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This isn't my soul. Does it belong to that Ancient Spirit...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:04}カソア：{color:14}{br}これは、あたしの魂じゃないわ。{br}感じる…………『結界』へ戻りなさい。{br}『彼女』に出会えるはずよ。{press}",
   "command": 5861624,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This isn't my soul. I can feel it... Go back to the Sanctuary. You should be able to meet 'her' there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:00}楽園守護騎士・四天王：{br}こっちへ来るんだ…………{press}",
   "command": 5861789,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Come over here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}{hero}殿には申し訳ないが{br}シリコと再会するまで、{br}消えるわけにはいかぬのだ…………{press}",
   "command": 5861869,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Forgive me, {hero}-dono.{page}Until I have seen Cirico again, I must not fade away...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}…………父上！{press}",
   "command": 5861979,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Father!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}シリコよ……よくぞ成長した…………{br}父にその力を見せてみよ……{press}",
   "command": 5862011,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico... Look how much you have grown... Show your father what you can do...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『封印王』…『錬金術師ドラゴーネ』様は{br}今も我らを見ておる……{br}闘いながら聞くのだ。{press}",
   "command": 5862172,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Sealing King... Alchemist Dragone-sama... is watching us even now... Listen to me as we fight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『錬金術師ドラゴーネ』様は、{br}我ら騎士の主『ブレイブハート』様の双子{press}",
   "command": 5862322,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We knights serve Braveheart-sama. Alchemist Dragone-sama is his twin.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『双子の迷信』により殺されるところを、{br}私が密かに友人の{br}『ロレンス・ドラゴーネ』に托したのだ。{press}",
   "command": 5862457,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "He was about to be killed because of the superstition about twins. In secret, I entrusted him to my friend Laurence Dragone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}共に『デジデリオ』と名付けられ成長した{br}領主『デジデリオ・ティグレ』様と{br}錬金術師『デジデリオ・ドラゴーネ』様。{press}",
   "command": 5862619,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Both were given the name Desiderio, and both grew up.{page}Desiderio Tigre-sama, the lord of the land. And Desiderio Dragone-sama, the alchemist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}ロレンスの実娘『マシウル・ドラゴーネ』{br}が黒死病にかかった時、{br}悪夢の研究が始まった。{press}",
   "command": 5862797,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence's own daughter, Mashiuru Dragone, fell ill with the Black Death. That was when the nightmarish research began.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『封印王』…『錬金術師ドラゴーネ』様は{br}今も我らを見ておる……{br}闘いながら聞くのだ。{press}",
   "command": 5862933,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Sealing King... Alchemist Dragone-sama... is watching us even now... Listen to me as we fight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『錬金術師ドラゴーネ』様は、{br}我ら騎士の主『ブレイブハート』様の双子{press}",
   "command": 5863052,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We knights serve Braveheart-sama. Alchemist Dragone-sama is his twin.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}『双子の迷信』により殺されるところを、{br}私が密かに友人の{br}『ロレンス・ドラゴーネ』に托したのだ。{press}",
   "command": 5863156,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "He was about to be killed because of the superstition about twins. In secret, I entrusted him to my friend Laurence Dragone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}共に『デジデリオ』と名付けられ成長した{br}領主『デジデリオ・ティグレ』様と{br}錬金術師『デジデリオ・ドラゴーネ』様。{press}",
   "command": 5863287,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Both were given the name Desiderio, and both grew up.{page}Desiderio Tigre-sama, the lord of the land. And Desiderio Dragone-sama, the alchemist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}ロレンスの実娘『マシウル・ドラゴーネ』{br}が黒死病にかかった時、{br}悪夢の研究が始まった。{press}",
   "command": 5863434,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence's own daughter, Mashiuru Dragone, fell ill with the Black Death. That was when the nightmarish research began.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,8 +957,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}…………{hero}殿{br}………シリコと会わせてくれぬか…………{press}",
   "command": 5863601,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...{hero}-dono...{page}...Will you not let me see Cirico...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}……シリコよ……{br}お前が封じられたのも、{br}私の責任なのかもしれぬ……すまぬ……{press}{clear}そして{hero}殿。{br}あなただけが、この『魔界』で、{br}デジデリオ・ドラゴーネ様を{br}止めることができる者なのだ。{press}{clear}転生せぬまま{br}『夢の塔』に入ることができるのは、{br}二人の『デジデリオ』様に連なる{br}あなただけなのだ。{press}{clear}シリコと力を合わせ、{br}この『魂の世界』を消し去るのだ。{press}{clear}人々の魂を糧に存在し続ける{br}この『魔界』を滅ぼすのだ。{press}{clear}それが、{br}{hero}殿の呪いを解く{br}唯一の方法でもあるのだ。{press}",
   "command": 5863686,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...Cirico...{page}That you were sealed away may well be my fault too... Forgive me...{page}And you, {hero}-dono. In all this Makai, you alone are able to stop Desiderio Dragone-sama.{page}You are linked to both men we call Desiderio-sama. You alone can enter the Tower of Dreams without being reborn.{page}Join your strength with Cirico's, and wipe out this World of Souls.{page}This Makai lives on by feeding on the souls of men. Destroy it.{page}That is also the only way, {hero}-dono, to break the curse upon you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -983,8 +983,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}……父上…………わかりました。{br}{hero}さん、{br}お願いします！{press}{clear}六百年前から続く{br}『魔書事件』を終わらせるために、{br}ボクに力を貸してください！{press}",
   "command": 5864155,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Father... I understand.{page}{hero}-san, please!{page}The Grimoire Incident has gone on for six hundred years. Please, lend me your strength, so that we can end it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -996,8 +996,8 @@
   "jp": "{color:00}ヴァイス：{br}シリコよ……{br}{hero}殿よ……{br}頼みます…………{press}",
   "command": 5864304,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico...{page}{hero}-dono...{page}I leave it in your hands...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1009,8 +1009,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}これは、誰の魂だろう？{br}おそらく……{br}かつて私に力を貸してくれた彼女の……{press}",
   "command": 5864394,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Whose soul is this? Perhaps... it belongs to the one who once lent me her strength...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1022,8 +1022,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}これ、誰の魂でしょう？{br}ボクのじゃないデス。{br}でも、父上は、これをボクに渡そうと……{press}",
   "command": 5864491,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Whose soul do you think this is? It's not mine! But Father was trying to give it to me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1035,8 +1035,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これは、俺の魂ではない。{br}あの古の精霊のものか…………{press}",
   "command": 5864596,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This isn't my soul. Does it belong to that Ancient Spirit...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1048,8 +1048,8 @@
   "jp": "{color:04}カソア：{color:14}{br}これは、あたしの魂じゃないわ。{br}感じる…………『結界』へ戻りなさい。{br}『彼女』に出会えるはずよ。{press}",
   "command": 5864672,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This isn't my soul. I can feel it... Go back to the Sanctuary. You should be able to meet 'her' there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,8 +1061,8 @@
   "jp": "{color:00}楽園守護騎士・四天王の声：{br}…………ようやく来たか…………{press}",
   "command": 5864879,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So you have come at last...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,8 +1074,8 @@
   "jp": "{color:00}楽園守護騎士・四天王の声：{br}…………ようやく来たか…………{press}",
   "command": 5865107,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So you have come at last...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "jp": "{color:00}楽園守護騎士・四天王の声：{br}…………ようやく来たか…………{press}",
   "command": 5865348,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So you have come at last...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1100,8 +1100,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『幽冥界』へ行くか？",
   "command": 5869627,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "To the Nether Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1113,8 +1113,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『幽冥界』へ行きますカ？",
   "command": 5869670,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, to the Nether Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1126,8 +1126,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『幽冥界』へ行くかい？",
   "command": 5869715,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "On to the Nether Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1139,8 +1139,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『幽冥界』へ行きたい？{press}",
   "command": 5869758,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Nether Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

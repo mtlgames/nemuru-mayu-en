@@ -12,8 +12,8 @@
     11920
    ]
   ],
-  "en": "",
-  "status": "todo",
+  "en": "none",
+  "status": "done",
   "notes": ""
  },
  {
@@ -26,8 +26,8 @@
   "ptr": [
    10072
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The special ability available for injection is as follows.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -40,8 +40,8 @@
   "ptr": [
    10076
   ],
-  "en": "",
-  "status": "todo",
+  "en": "A new special ability has been injected. Please check it on the status screen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -54,8 +54,8 @@
   "ptr": [
    10080
   ],
-  "en": "",
-  "status": "todo",
+  "en": "You have equipped the maximum number of special abilities. Select an ability to delete.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
   "ptr": [
    10084
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The selected special ability will be deleted. Proceed?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -82,8 +82,8 @@
   "ptr": [
    10088
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Special ability injection is complete. Please check it on the status screen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -96,8 +96,8 @@
   "ptr": [
    10092
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Please select an option.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -110,8 +110,8 @@
   "ptr": [
    10604
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Inject a new special ability",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,8 +124,8 @@
   "ptr": [
    10608
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Delete a special ability",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "ptr": [
    10096
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Select an ability to delete.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -152,8 +152,8 @@
   "ptr": [
    10100
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Special ability deletion is complete. Please check it on the status screen.",
+  "status": "done",
   "notes": ""
  }
 ]

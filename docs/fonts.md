@@ -10,3 +10,14 @@ per file; a font with no known licence doesn't go into a release.
 The build changes 34 glyphs in the player's executable. All other cells come from that disc.
 The engine uses the bottom row and rightmost column for shadow. The maximum ink is 7×11.
 See [the marker checks](re/markers.md) for the printable ASCII test.
+
+Fonts for the redrawn graphics (`tools/gfx.py`). All are under the SIL Open Font License 1.1, which allows pictures made with
+them in any release; the licence text sits beside each file.
+
+| File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
+|---|---|---|---|---|---|
+| `fonts/LiberationSans-Bold.ttf` | github.com/liberationfonts/liberation-fonts, 2.1.5 | OFL 1.1 | Yes | Prologue crawl, contest credits | none |
+| `fonts/LiberationSerif-Bold.ttf` | same release | OFL 1.1 | Yes | Prologue captions | none |
+| `fonts/IMFellEnglish-Regular.ttf` | github.com/google/fonts `ofl/imfellenglish` | OFL 1.1 | Yes | Opening movie sentences | none (struck twice for weight) |
+| `fonts/Cinzel-Variable.ttf` | github.com/google/fonts `ofl/cinzel` | OFL 1.1 | Yes | Opening movie questions | weight axis 800 |
+| `gfx/plaque_font.txt` | Original pixel capitals for this project | Repository licence | Yes | Dungeon plaque | |

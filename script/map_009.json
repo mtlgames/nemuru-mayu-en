@@ -8,8 +8,8 @@
   "jp": "{color:01}楽園守護者・テルツォ：{br}楽園守護騎士・四天王からの伝言がある。{press}{clear}『僕の名前を思い出してくれたようだね。{br}　そう、僕はルブルム…………{br}　この楽園の守護騎士に転生している。{press}{clear}　でも、僕のこと、覚えていなくていい。{br}　僕が君を覚えているから……{press}{clear}　{hero}など{br}　放っておけばいい……{br}　そいつは、どうせ助からない定め。』{br}……これが伝言だ。{press}{clear}{hero}の定め。{br}それは、ここで敗北し転生することだ！{press}",
   "command": 700604,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "I bear a message from an Eden Knight, one of the Four Heavenly Kings.{page}'It seems you've remembered my name. Yes, I'm Rubrum... I've been reborn as an Eden Knight.{page}But you don't have to remember me. I remember you, after all...{page}Just leave {hero} to their fate... There's no saving that one anyway.'{page}...Such is the message.{page}And what fate awaits {hero}? Defeat here, and rebirth!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:01}イズィム{color:11}：{br}…………ルブルムが……{br}あの人が……魔界に…………{br}……どうして…………{press}",
   "command": 700984,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Izimu{color:11}:\\n...Rubrum... He... is in the Makai... Why...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 705021,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 705226,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}私も魂をずいぶん抜き取られているけれど{br}魂の全てが『魔界』に飲み込まれると{br}転生した魂も死ぬということか。{press}",
   "command": 709202,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Much of my soul has been drained away, too. But once the whole of a soul is swallowed by the Makai, even a reborn soul dies. Is that it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}何者かの力で封じられている。{press}",
   "command": 709447,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is sealed by someone's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『赤花屋敷界』へ行くか？{press}",
   "command": 709498,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Red Flower Manor Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:01}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 710781,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}魔物の繭……空の繭……{br}魂を『魔界』に飲み込まれた繭……{br}転生しても永遠ではないということか……{press}",
   "command": 710998,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Monster cocoons... Empty cocoons... Cocoons whose souls were swallowed by the Makai... So even rebirth is not eternal...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:01}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 712837,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}魔物化した精霊の死体……{press}{clear}精霊として魔界に転生し、{br}この世界の悪しき空気に犯され、{br}魔物化した人の魂の抜け殻……{press}",
   "command": 713246,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The corpse of a spirit turned monster...{page}The husk of a human soul, reborn in the Makai as a spirit, tainted by the foul air of this world, and turned into a monster...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:00}マシウル：{br}全ては、あの時から始まったの。{press}{clear}１３４５年。{br}お父様とお兄さまが、{br}始めてしまったことなの。{br}わたしのために…………ゆるして……{press}",
   "command": 713851,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It all began back then.{page}1345. Father and my brother... They're the ones who started it all. They did it for me... Forgive me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}１３４５年。{br}あの朝……最初で最後の朝…………{br}私が魔界に転生させられた、あの朝……{press}",
   "command": 714019,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "1345. That morning... the first and last morning... The morning I was forced to be reborn in the Makai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての宝箱を回収する{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 714654,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to collect every treasure chest, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての宝箱を回収する{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 715474,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to collect every treasure chest, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:01}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 716709,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}転生した者は、最後には皆{br}『魔界』に全てを吸い取られ{br}脱殻になるということなのね…………{press}",
   "command": 716926,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So in the end, everyone who is reborn has everything sucked out of them by the Makai, and becomes an empty husk...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:01}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 717665,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}転生した者の、末路……{br}これが…………{press}",
   "command": 718534,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The fate of those who are reborn... So this is it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:01}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 719201,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この魔物の死体に触れると、{br}かすかな記憶の残り香が感じられるわ。{press}{clear}元人間だった魂……{br}呪われ、魔界に転生し、{br}魔物化してしまった者の{br}やり場のない怒りが感じられる。{press}",
   "command": 719418,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "When I touch this monster's corpse, I can feel a faint lingering scent of memory.{page}A soul that was once human... Cursed, reborn in the Makai and turned into a monster... I can feel its anger, with nowhere to go.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:01}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 720005,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 721100,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}ルブルムと魔界の関係…………{br}私が転生させられた、あの朝のことを{br}もう少し思い出せれば…………{press}",
   "command": 721178,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What Rubrum has to do with the Makai... If only I could remember a little more of that morning, when I was forced to be reborn...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 725608,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}ルブルムと魔界の関係…………{br}私が転生させられた、あの朝のことを{br}もう少し思い出せれば…………{press}",
   "command": 725686,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What Rubrum has to do with the Makai... If only I could remember a little more of that morning, when I was forced to be reborn...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 726480,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}ルブルムと魔界の関係…………{br}私が転生させられた、あの朝のことを{br}もう少し思い出せれば…………{press}",
   "command": 726558,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What Rubrum has to do with the Makai... If only I could remember a little more of that morning, when I was forced to be reborn...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての宝箱を回収する{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 729196,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to collect every treasure chest, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての宝箱を回収する{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 729600,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to collect every treasure chest, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての宝箱を回収する{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 731345,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to collect every treasure chest, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての宝箱を回収する{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 732044,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to collect every treasure chest, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:01}テプスォー：{br}こんにちは。{press}{clear}ここは『守護界』だね？{br}『深き炎寺院界』から来たんだけど、{br}階段が封じられちゃって{br}困っていたんだよ。{press}{clear}ここで会えたのも、何かの縁。{br}ボクのライフポイントを君に上げる。{br}少しだけど。{press}",
   "command": 732361,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hello!{page}This is the Guardian Realm, right? I came from the Deep Fire Temple Realm, but the stairs got sealed, and I was stuck.{page}It must be fate that we met here. I'll give you some of my Life Points. Just a few, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:01}テプスォー：{br}さようなら。{press}{clear}ボクはここに残るよ。{br}仲間から呼び出しがあるまで{br}ここで待機する。{br}それが、ボクの定められた役割なのさ。{press}",
   "command": 732593,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Goodbye!{page}I'm staying here. I'm on standby until my friends call for me. That's the part I was given.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:01}テプスォー：{br}仲間に呼ばれたら、歩いて戻るんだよ。{br}魔物と戦いながら。{press}{clear}キミと一緒だよ。{br}ボクには、ジャンプ能力がないからね。{press}",
   "command": 732747,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "When my friends call me, I'll walk back. Fighting monsters on the way.{page}Just like you. I don't have the power to jump, you see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:01}テプスォー：{br}キミにライフポイントを分けたから{br}ちょっと帰り道が心配だけど、{br}たぶん何とかなると思うよ。{press}",
   "command": 732896,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I gave you some of my Life Points, so I'm a little worried about the way home, but I think I'll manage somehow.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:01}テプスォー：{br}さあ、もう行きなよ。{press}",
   "command": 733023,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go on, off you go now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての宝箱を回収する{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 733623,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to collect every treasure chest, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての宝箱を回収する{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 735251,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to collect every treasure chest, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての宝箱を回収する{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 735884,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to collect every treasure chest, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての宝箱を回収する{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 737932,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to collect every treasure chest, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての宝箱を回収する{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 738916,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to collect every treasure chest, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『幻霧界』へ行くか？{press}",
   "command": 739342,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Phantom Mist Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

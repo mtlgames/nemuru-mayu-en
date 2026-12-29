@@ -46,8 +46,8 @@
     41224
    ]
   ],
-  "en": "",
-  "status": "todo",
+  "en": ".",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "ptr": [
    18512
   ],
-  "en": "",
-  "status": "todo",
+  "en": "This command is currently sealed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -74,8 +74,8 @@
   "ptr": [
    104172
   ],
-  "en": "",
-  "status": "todo",
+  "en": "soul",
+  "status": "done",
   "notes": ""
  },
  {
@@ -88,8 +88,8 @@
   "ptr": [
    104164
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Demon Sword",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
   "ptr": [
    104156
   ],
-  "en": "",
-  "status": "todo",
+  "en": "rainbow",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "ptr": [
    104148
   ],
-  "en": "",
-  "status": "todo",
+  "en": "hall",
+  "status": "done",
   "notes": ""
  },
  {
@@ -130,8 +130,8 @@
   "ptr": [
    104140
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Realm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -144,8 +144,8 @@
   "ptr": [
    104132
   ],
-  "en": "",
-  "status": "todo",
+  "en": "twin",
+  "status": "done",
   "notes": ""
  },
  {
@@ -158,8 +158,8 @@
   "ptr": [
    104124
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Princess",
+  "status": "done",
   "notes": ""
  },
  {
@@ -172,8 +172,8 @@
   "ptr": [
    104116
   ],
-  "en": "",
-  "status": "todo",
+  "en": "princess",
+  "status": "done",
   "notes": ""
  },
  {
@@ -186,8 +186,8 @@
   "ptr": [
    104108
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Prince",
+  "status": "done",
   "notes": ""
  },
  {
@@ -200,8 +200,8 @@
   "ptr": [
    104100
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Linked One",
+  "status": "done",
   "notes": ""
  },
  {
@@ -214,8 +214,8 @@
   "ptr": [
    104092
   ],
-  "en": "",
-  "status": "todo",
+  "en": "King",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,8 +228,8 @@
   "ptr": [
    104084
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Queen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "ptr": [
    104076
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Sanctuary",
+  "status": "done",
   "notes": ""
  },
  {
@@ -256,8 +256,8 @@
   "ptr": [
    104068
   ],
-  "en": "",
-  "status": "todo",
+  "en": "revenge",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "ptr": [
    104060
   ],
-  "en": "",
-  "status": "todo",
+  "en": "abominable",
+  "status": "done",
   "notes": ""
  },
  {
@@ -284,8 +284,8 @@
   "ptr": [
    104052
   ],
-  "en": "",
-  "status": "todo",
+  "en": "curse",
+  "status": "done",
   "notes": ""
  },
  {
@@ -298,8 +298,8 @@
   "ptr": [
    104044
   ],
-  "en": "",
-  "status": "todo",
+  "en": "labyrinth",
+  "status": "done",
   "notes": ""
  },
  {
@@ -312,8 +312,8 @@
   "ptr": [
    104036
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Makai",
+  "status": "done",
   "notes": ""
  },
  {
@@ -326,8 +326,8 @@
   "ptr": [
    104028
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Phantom",
+  "status": "done",
   "notes": ""
  },
  {
@@ -340,8 +340,8 @@
   "ptr": [
    104020
   ],
-  "en": "",
-  "status": "todo",
+  "en": "dream",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,8 +354,8 @@
   "ptr": [
    104012
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Dragone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -368,8 +368,8 @@
   "ptr": [
    104004
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Eden",
+  "status": "done",
   "notes": ""
  },
  {
@@ -382,8 +382,8 @@
   "ptr": [
    103996
   ],
-  "en": "",
-  "status": "todo",
+  "en": "warrior",
+  "status": "done",
   "notes": ""
  },
  {
@@ -396,8 +396,8 @@
   "ptr": [
    103988
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Knight",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,8 +410,8 @@
   "ptr": [
    103980
   ],
-  "en": "",
-  "status": "todo",
+  "en": "reborn",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "ptr": [
    103972
   ],
-  "en": "",
-  "status": "todo",
+  "en": "etern",
+  "status": "done",
   "notes": ""
  },
  {
@@ -438,8 +438,8 @@
   "ptr": [
    103964
   ],
-  "en": "",
-  "status": "todo",
+  "en": "secret",
+  "status": "done",
   "notes": ""
  },
  {
@@ -452,8 +452,8 @@
   "ptr": [
    103956
   ],
-  "en": "",
-  "status": "todo",
+  "en": "seal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -466,8 +466,8 @@
   "ptr": [
    103948
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Desiderio",
+  "status": "done",
   "notes": ""
  },
  {
@@ -480,8 +480,8 @@
   "ptr": [
    103940
   ],
-  "en": "",
-  "status": "todo",
+  "en": "doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -494,8 +494,8 @@
   "ptr": [
    103932
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -508,8 +508,8 @@
   "ptr": [
    103924
   ],
-  "en": "",
-  "status": "todo",
+  "en": "enem",
+  "status": "done",
   "notes": ""
  },
  {
@@ -522,8 +522,8 @@
   "ptr": [
    103916
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Seal",
+  "status": "done",
   "notes": ""
  },
  {
@@ -536,8 +536,8 @@
   "ptr": [
    103908
   ],
-  "en": "",
-  "status": "todo",
+  "en": "trap",
+  "status": "done",
   "notes": ""
  },
  {
@@ -550,8 +550,8 @@
   "ptr": [
    103900
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Trap",
+  "status": "done",
   "notes": ""
  },
  {
@@ -564,8 +564,8 @@
   "ptr": [
    103892
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Door",
+  "status": "done",
   "notes": ""
  },
  {
@@ -578,8 +578,8 @@
   "ptr": [
    103884
   ],
-  "en": "",
-  "status": "todo",
+  "en": "door",
+  "status": "done",
   "notes": ""
  },
  {
@@ -592,8 +592,8 @@
   "ptr": [
    103876
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Brave",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "ptr": [
    103868
   ],
-  "en": "",
-  "status": "todo",
+  "en": "grimoire",
+  "status": "done",
   "notes": ""
  },
  {
@@ -620,8 +620,8 @@
   "ptr": [
    103860
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Laurence",
+  "status": "done",
   "notes": ""
  },
  {
@@ -634,8 +634,8 @@
   "ptr": [
    103852
   ],
-  "en": "",
-  "status": "todo",
+  "en": "magic",
+  "status": "done",
   "notes": ""
  },
  {
@@ -648,8 +648,8 @@
   "ptr": [
    103844
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Injection",
+  "status": "done",
   "notes": ""
  },
  {
@@ -662,8 +662,8 @@
   "ptr": [
    103836
   ],
-  "en": "",
-  "status": "todo",
+  "en": "abilit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -676,8 +676,8 @@
   "ptr": [
    103828
   ],
-  "en": "",
-  "status": "todo",
+  "en": "sword",
+  "status": "done",
   "notes": ""
  },
  {
@@ -690,8 +690,8 @@
   "ptr": [
    103820
   ],
-  "en": "",
-  "status": "todo",
+  "en": "etsuke",
+  "status": "done",
   "notes": ""
  },
  {
@@ -704,8 +704,8 @@
   "ptr": [
    103812
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Cloak",
+  "status": "done",
   "notes": ""
  },
  {
@@ -718,8 +718,8 @@
   "ptr": [
    103804
   ],
-  "en": "",
-  "status": "todo",
+  "en": "racelet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -732,8 +732,8 @@
   "ptr": [
    103796
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Ring",
+  "status": "done",
   "notes": ""
  },
  {
@@ -746,8 +746,8 @@
   "ptr": [
    103788
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Weapon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -760,8 +760,8 @@
   "ptr": [
    103780
   ],
-  "en": "",
-  "status": "todo",
+  "en": "item",
+  "status": "done",
   "notes": ""
  },
  {
@@ -774,8 +774,8 @@
   "ptr": [
    103772
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Image",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "ptr": [
    103764
   ],
-  "en": "",
-  "status": "todo",
+  "en": "lack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -802,8 +802,8 @@
   "ptr": [
    103756
   ],
-  "en": "",
-  "status": "todo",
+  "en": "lue",
+  "status": "done",
   "notes": ""
  },
  {
@@ -816,8 +816,8 @@
   "ptr": [
    103748
   ],
-  "en": "",
-  "status": "todo",
+  "en": "hite",
+  "status": "done",
   "notes": ""
  },
  {
@@ -830,8 +830,8 @@
   "ptr": [
    103740
   ],
-  "en": "",
-  "status": "todo",
+  "en": " red",
+  "status": "done",
   "notes": ""
  },
  {
@@ -844,8 +844,8 @@
   "ptr": [
    103732
   ],
-  "en": "",
-  "status": "todo",
+  "en": "cocoon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -858,8 +858,8 @@
   "ptr": [
    103724
   ],
-  "en": "",
-  "status": "todo",
+  "en": "doppelganger",
+  "status": "done",
   "notes": ""
  },
  {
@@ -872,8 +872,8 @@
   "ptr": [
    103716
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Negative",
+  "status": "done",
   "notes": ""
  },
  {
@@ -886,8 +886,8 @@
   "ptr": [
    103708
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Spirit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -900,8 +900,8 @@
   "ptr": [
    103700
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Sealing King",
+  "status": "done",
   "notes": ""
  },
  {
@@ -914,8 +914,8 @@
   "ptr": [
    103692
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Overlord",
+  "status": "done",
   "notes": ""
  },
  {
@@ -928,8 +928,8 @@
   "ptr": [
    103684
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Mashiuru",
+  "status": "done",
   "notes": ""
  },
  {
@@ -942,8 +942,8 @@
   "ptr": [
    103676
   ],
-  "en": "",
-  "status": "todo",
+  "en": "robe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -956,8 +956,8 @@
   "ptr": [
    103668
   ],
-  "en": "",
-  "status": "todo",
+  "en": " him",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   "ptr": [
    103660
   ],
-  "en": "",
-  "status": "todo",
+  "en": "your",
+  "status": "done",
   "notes": ""
  },
  {
@@ -984,8 +984,8 @@
   "ptr": [
    103644
   ],
-  "en": "",
-  "status": "todo",
+  "en": "you",
+  "status": "done",
   "notes": ""
  },
  {
@@ -998,8 +998,8 @@
   "ptr": [
    103636
   ],
-  "en": "",
-  "status": "todo",
+  "en": "I'm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1012,8 +1012,8 @@
   "ptr": [
    103628
   ],
-  "en": "",
-  "status": "todo",
+  "en": "I'll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1026,8 +1026,8 @@
   "ptr": [
    103620
   ],
-  "en": "",
-  "status": "todo",
+  "en": "I'd",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1040,8 +1040,8 @@
   "ptr": [
    103612
   ],
-  "en": "",
-  "status": "todo",
+  "en": "I've",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1054,8 +1054,8 @@
   "ptr": [
    23200
   ],
-  "en": "",
-  "status": "todo",
+  "en": "This is a 'Code', the spell that sets off magic.{page}When a Code appears, press the button shown on it once. Light will start to trace the Code.{page}See the button marks partway along the Code and at the end? Press the button just as the light reaches each mark.{page}Hit the button at the right moment three times, and the spirit power is set free and the magic goes off. That's 'Coding' for you. Go on, give it a few tries first.",
+  "status": "done",
   "notes": ""
  }
 ]

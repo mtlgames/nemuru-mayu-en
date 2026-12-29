@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『御剣界』へ行くか？{press}",
   "command": 5746512,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Holy Sword Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 5747318,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:01}ラターシュ：{br}今度は、お前が負けるのよ……{press}",
   "command": 5747368,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This time, you're the one who loses...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:01}ラターシュ：{br}{hero}こそ{br}『錬金術師ドラゴーネ』が待ち望んだ{br}『連なる者』……{press}",
   "command": 5747434,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}, you are the very one Alchemist Dragone has been longing for... The Linked One...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}……これが、私の最後の魂…………{press}{clear}{hero}さんにとっては、{br}私の想いや、私とルブルムのことより、{br}あなたと『錬金術師ドラゴーネ』の関係が{br}気になるだろう。それは、当然のこと。{press}{clear}その謎を解くためにも、{br}この塔の上を目指さねば……{press}",
   "command": 5747548,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So this is the last of my soul...{page}{hero}-san, you must be more concerned with what ties you to Alchemist Dragone than with my feelings, or what happened between Rubrum and me. That is only natural.{page}To solve that mystery too, we must make for the top of this tower...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『花園界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}花の王族の霊を３体とも倒すことだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5747797,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Flower Garden Realm.{page}The quest was to defeat all three ghosts of the flower royals. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 5748558,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:01}マルゴー：{br}今度は、お前が敗北する番だ…………{press}",
   "command": 5748608,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This time, it's your turn to be defeated...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:01}マルゴー：{br}{hero}こそ{br}『錬金術師ドラゴーネ』が待ち望んだ{br}『連なる者』……{press}",
   "command": 5748678,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}, you are the very one Alchemist Dragone has been longing for... The Linked One...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}……これが、私の最後の魂…………{press}{clear}{hero}さんにとっては、{br}私の想いや、私とルブルムのことより、{br}あなたと『錬金術師ドラゴーネ』の関係が{br}気になるだろう。それは、当然のこと。{press}{clear}その謎を解くためにも、{br}この塔の上を目指さねば……{press}",
   "command": 5748790,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So this is the last of my soul...{page}{hero}-san, you must be more concerned with what ties you to Alchemist Dragone than with my feelings, or what happened between Rubrum and me. That is only natural.{page}To solve that mystery too, we must make for the top of this tower...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『花園界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}花の王族の霊を３体とも倒すことだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5749039,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Flower Garden Realm.{page}The quest was to defeat all three ghosts of the flower royals. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:01}ラターシュ：{br}近くへおいで……{press}",
   "command": 5749394,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Come closer...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:01}マルゴー：{br}こちらへ参れ……{press}",
   "command": 5749552,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Come here to me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:01}ラターシュ：{br}イズィムは、『楽園』を作るために{br}『楽園』を支えるために{br}利用されただけなのさ！{press}{clear}{hero}も、そう！{br}あんたたちは、皆！{br}『楽園』のために利用されてるのさ！{br}アハハハハ！　かわいそうにね！{press}",
   "command": 5749779,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Izimu was used, that's all! Used to build Eden, used to hold Eden up!{page}And {hero}, so are you! All of you, the whole lot! You're being used for Eden's sake! Ahahahaha! You poor things!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:01}ラターシュ：{br}くっ…………………………{press}",
   "command": 5749993,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ngh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}…………私を襲った、あの時の…………{br}いや……過去は、もういい！{press}{clear}それよりも、今の連中が{br}ルブルムの部下として、{br}『魔書事件』に関係していたことの方が{br}私の過去の傷などよりも、はるかに重要だ{press}{clear}ルブルムに会わなければ……{br}やはり、ルブルムは、{br}『魔書事件』の全てを知っている……{press}",
   "command": 5750044,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...The ones who attacked me, back then... No. The past is past. Enough!{page}What matters now is that those people served under Rubrum, and had a hand in the Grimoire Incident. That matters far more than an old wound of mine.{page}I must see Rubrum... It is as I thought. Rubrum knows everything about the Grimoire Incident...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:01}ラターシュ：{br}……『楽園』を支える糧、{br}イズィムの魂は渡さない…………{press}",
   "command": 5750393,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Izimu's soul is the food that sustains Eden. You shall not have it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}ルブルムに会うためにも、{br}私の魂を取り戻さなければ…………{press}{clear}奴等は、まだこの『花園界』にいる。{br}私の魂を持って……{press}",
   "command": 5750480,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If I am to face Rubrum, I must take back my soul...{page}They are still here, in this Flower Garden Realm. And they have my soul...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:01}ラターシュ：{br}イズィムは、何も知らない。{br}アハハハハ…………かわいそうにね。{press}",
   "command": 5750992,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Izimu doesn't know a thing. Ahahahaha... You poor dear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:01}マルゴー：{br}ドラゴーネ錬金術工房の{br}老錬金術師ロレンス殿に雇われ、{br}楽園守護者なる私設軍隊となった。{press}{clear}お前らが『魔書事件』と呼ぶ{br}あの出来事の、少し前のことだ。{press}{clear}イズィムが恋人だと思っていたルブルムが{br}オレたち楽園守護者を指揮していたのさ。{press}{clear}驚いたかい？{br}イズィムさんよ。{press}",
   "command": 5751951,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "The old alchemist of the Dragone Alchemy Workshop, Laurence-dono, took us on, and we became his private army. The Eden Wardens.{page}That was a little before the business you lot call the Grimoire Incident.{page}And the one giving us Eden Wardens our orders was Rubrum. The man Izimu thought was her lover.{page}Surprised? Eh, Izimu-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:01}マルゴー：{br}ロレンス殿…………済まぬ……{br}こいつは、強すぎる…………{press}",
   "command": 5752243,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence-dono... Forgive me... This one's too strong...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:01}マルゴー：{br}オレたちは、{br}かつてトスカーナの地を荒らし回った盗賊{press}{clear}イズィムにも出会っているぞ。{br}まだ可愛らしい娘だった頃に、{br}早朝の森で、な。{press}",
   "command": 5752704,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We were bandits once. We ran wild all over Tuscany.{page}We've met Izimu, too. Back when she was still a sweet young thing. In the woods, early one morning.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:01}ポンタリエ：{br}イズィムか？{br}オレを覚えているか？{br}いや、名前など知らねえだろうがな。{press}{clear}あの森の中のこと、オレは覚えてるぜ。{br}忘れちゃったかい？{br}かわいかったなあ、イズィムちゃん。{press}",
   "command": 5752891,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That you, Izimu? Remember me? Well, not that you'd ever have known my name.{page}I remember what went on in those woods. Forgotten, have you? You were so cute, little Izimu-chan.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:01}ポンタリエ：{br}くそったれが…………{br}このままじゃ、済まさねえ…………{press}",
   "command": 5753089,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Damn you to hell... You won't get away with this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:01}ポンタリエ：{br}ほう！　ここまで来るとはな……{press}",
   "command": 5753576,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hoh! Didn't think you'd get this far...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 5753902,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:01}ポンタリエ：{br}今度はお前が負ける番さ…………{press}",
   "command": 5753952,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now it's your turn to lose...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:01}ポンタリエ：{br}{hero}こそ{br}『錬金術師ドラゴーネ』が待ち望んだ{br}『連なる者』……{press}",
   "command": 5754020,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}, you are the very one Alchemist Dragone has been longing for... The Linked One...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}ドラゴーネ錬金術工房が{br}領内の賊までも雇って作ったという{br}楽園守護者なる私設軍隊。{press}{clear}それを統べていたルブルム……{br}それを組織したロレンス……{br}……ロレンス？{press}{clear}そう言えば、その名をどこかで聞いた……{br}いや、迷宮でではない。{br}生前、どこかで…………{press}",
   "command": 5754134,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Eden Wardens. A private army, raised by the Dragone Alchemy Workshop. They hired even the bandits of our own domain for it.{page}Rubrum, who commanded them... Laurence, who organized them... ...Laurence?{page}Now that I think of it, I have heard that name somewhere... No, not in the labyrinth. When I was alive, somewhere...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『花園界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}花の王族の霊を３体とも倒すことだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5754406,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Flower Garden Realm.{page}The quest was to defeat all three ghosts of the flower royals. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:01}ポンタリエ：{br}こっちへ来いよ…………{press}",
   "command": 5754752,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "C'mon over here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}何者かの力で封じられている。{press}",
   "command": 5755417,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is sealed by someone's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護騎士界』へ行くか？{press}",
   "command": 5755466,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Guardian Knight Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -1,0 +1,99 @@
+# id	why the reviewer's Critical/Important suggestion was not taken; read by `tools/review.py open`
+battle_names_7C661F8	The game's own name tables: docs/names.tsv is binding
+battle_names_7CA8952	The game's own name tables: docs/names.tsv is binding
+battle_names_7CEB5FA	The game's own name tables: docs/names.tsv is binding
+battle_names_82BA4AE	The game's own name tables: docs/names.tsv is binding
+battle_names_82D0B5A	The game's own name tables: docs/names.tsv is binding
+battle_names_968E7E0	The game's own name tables: docs/names.tsv is binding
+center_055F50	D16: the Japanese prints "Lv" in Latin letters
+dungeon_055828	The floor effect gives the doll an ability it did not have
+exe_002CDC	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002CFE	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002D1E	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002D3E	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002D7D	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002E0A	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002E15	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002E20	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002E2B	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002E36	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002E41	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002E4C	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002E57	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002E62	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002E6D	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002F2E	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002F5B	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002F6A	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_002F79	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_003057	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_003066	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_003075	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_003084	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_0032E9	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_0036B0	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_003884	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_003895	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_0038A6	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_0038B7	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_0038CA	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_0038DB	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_0038EC	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_0038FD	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_00390E	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_00391F	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_003930	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_003943	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_003956	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_003969	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_00397C	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_00398F	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_0039A4	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_0039B7	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_0039CA	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_0039DD	D16: the Japanese prints "min" in Latin letters; the long form does not fit
+exe_003A44	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_003B33	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_003B42	The suggestion does not fit the field (docs/boxes.tsv); no abbreviation is lost that the player needs
+exe_06C4B4	Six-cell category label; 薬 are the drinks of the drink menu
+exe_06C4BC	Six-cell category label; 薬 are the drinks of the drink menu
+game_004BAC	Word table that cues on dialogue, never shown: parts of words that match either capitalisation or inflection
+game_004BE0	Word table that cues on dialogue, never shown: parts of words that match either capitalisation or inflection
+game_004C44	Word table that cues on dialogue, never shown: parts of words that match either capitalisation or inflection
+game_004C94	Word table that cues on dialogue, never shown: parts of words that match either capitalisation or inflection
+game_004C98	Word table that cues on dialogue, never shown: parts of words that match either capitalisation or inflection
+game_004C9C	Word table that cues on dialogue, never shown: parts of words that match either capitalisation or inflection
+game_004CF8	Word table that cues on dialogue, never shown: parts of words that match either capitalisation or inflection
+game_004D04	Word table that cues on dialogue, never shown: parts of words that match either capitalisation or inflection
+game_004D0C	Word table that cues on dialogue, never shown: parts of words that match either capitalisation or inflection
+game_004D10	Word table that cues on dialogue, never shown: parts of words that match either capitalisation or inflection
+game_004D18	Word table that cues on dialogue, never shown: parts of words that match either capitalisation or inflection
+prolog_034AD1	性能値 is "stats" everywhere in the game, one word for one term
+prolog_034B0C	性能値 is "stats" everywhere in the game, one word for one term
+prolog_034B57	性能値 is "stats" everywhere in the game, one word for one term
+prolog_034BA0	性能値 is "stats" everywhere in the game, one word for one term
+prolog_034BE7	性能値 is "stats" everywhere in the game, one word for one term
+prolog_034C4E	性能値 is "stats" everywhere in the game, one word for one term
+prolog_034CBD	性能値 is "stats" everywhere in the game, one word for one term
+prolog_034D28	性能値 is "stats" everywhere in the game, one word for one term
+prolog_034E3D	性能値 is "stats" everywhere in the game, one word for one term
+prolog_034E69	性能値 is "stats" everywhere in the game, one word for one term
+prolog_034E93	性能値 is "stats" everywhere in the game, one word for one term
+prolog_034EBD	性能値 is "stats" everywhere in the game, one word for one term
+prolog_034EE9	性能値 is "stats" everywhere in the game, one word for one term
+prolog_034FC7	性能値 is "stats" everywhere in the game, one word for one term
+prolog_03502E	性能値 is "stats" everywhere in the game, one word for one term
+center_048084	Three rows of 24; twelve animals cannot be listed
+center_04E9C7	Four rows; the label already says Use Effect
+center_04E9F8	Four rows; the label already says Use Effect
+center_04EA29	Four rows; the label already says Use Effect
+map_594FB5	One-row question box of 28 characters
+map_594FE4	One-row question box of 28 characters
+map_595015	One-row question box of 28 characters
+lore_3148EF	Three rows of 25 (bestiary box)
+lore_319023	Three rows of 25 (bestiary box)
+lore_3220B3	Three rows of 25 (bestiary box)
+lore_326FA7	Three rows of 25 (bestiary box)
+lore_330C6B	Three rows of 25 (bestiary box)
+lore_3AF623	Three rows of 25 (bestiary box)
+lore_3B1BE7	Three rows of 25 (bestiary box)

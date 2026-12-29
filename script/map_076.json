@@ -8,8 +8,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての写真と決闘する{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5502244,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to duel all the photographs. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 5503501,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 5503706,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:04}ロレンスの影：{br}カソアのドッペルゲンガー{br}『ネガティブ・カソア』を倒したか……{press}{clear}ならば、夢の樹木に入り、{br}さらなる深みへと下りるがよい……{press}",
   "command": 5504926,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So you have defeated Kasoa's doppelganger, Negative Kasoa...{page}Then enter the dream tree, and go down to still greater depths...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『宝物界』へ行きたい？{press}",
   "command": 5505548,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Treasure Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:04}ロレンスの影：{br}カソアのドッペルゲンガー{br}『ネガティブ・カソア』を倒したか……{press}{clear}ならば、夢の樹木に入り、{br}ひとたび『結界』へ戻るがよい……{press}",
   "command": 5506478,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So you have defeated Kasoa's doppelganger, Negative Kasoa...{page}Then enter the dream tree, and return for now to the Sanctuary...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:04}カソア：{color:14}{br}何？　……この魔鏡は……？{press}",
   "command": 5507951,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What's this? ...This demon mirror...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:04}楽園守護騎士メランの声：{br}……これは、我が両親の仇カソアの{br}魂を利用して作り上げた封印人形、{br}『ネガティブ・カソア』……{press}{clear}あの夜、お前を貫いた時の快感は、{br}未だに忘れられない。{br}そして、お前の憎む気持ちも……{br}未だに忘れられない…………{press}",
   "command": 5508037,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...This is Negative Kasoa. It's a Sealing Doll made from the soul of Kasoa, who killed my parents...{page}That night, when I ran you through, the thrill of it... I still can't forget it. And that hatred of yours... I still can't forget that, either...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:04}カソア：{color:14}{br}…………憎むのは、かまわない……{br}けれど…………{press}",
   "command": 5508274,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Hate me. I don't mind... But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:04}楽園守護騎士メランの声：{br}ロレンス様に、{br}アンタがドラゴーネ錬金術工房を{br}狙っていると聞き、待ち伏せしていた！{press}{clear}カソアの背中から胸を貫けたのは、{br}デジデリオ様とロレンス様のお力なのさ！{br}それでも、まだしらばっくれる気なのか！{press}",
   "command": 5508351,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence-sama told me you were after the Dragone Alchemy Workshop, so I lay in wait for you!{page}I ran you through, Kasoa! In through your back and straight out through your chest! I had the power of Desiderio-sama and Laurence-sama to thank for that! And you're still gonna play innocent!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:04}カソア：{color:14}{br}……どういうこと…………デジデリオ様と{br}ドラゴーネ錬金術工房の関係は…………？{press}",
   "command": 5508610,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...What do you mean...? Desiderio-sama and the Dragone Alchemy Workshop... What ties them together...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:04}カソア：{color:14}{br}何者かによって封じられている。{press}",
   "command": 5509429,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Somebody's gone and sealed it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『誘導界』へ行きたい？{press}",
   "command": 5509478,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Guiding Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『結界』へ行きたい？{press}",
   "command": 5509816,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Sanctuary?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『宝石の剣王』{press}",
   "command": 5510069,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Gems'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『宝石の剣王』{press}",
   "command": 5510153,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Gems'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『花園界』{br}　　　　　『黒き花の王』{press}",
   "command": 5510394,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Flower Garden Realm\\n'King of Black Flowers'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『花園界』{br}　　　　　『黒き花の王』{press}",
   "command": 5510478,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Flower Garden Realm\\n'King of Black Flowers'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5510728,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:04}魔鏡：{br}キースペルを与える。{press}",
   "command": 5510777,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I grant you a keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:04}カソア：{color:14}{br}手に入れたキースペルで{br}写真の者たちと決闘できるわ。{press}",
   "command": 5510829,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "With the keyspell you got, you can duel the ones in the photographs.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『虹王界』{br}　　　　　　『虹の王』{press}",
   "command": 5511497,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Rainbow King Realm\\n'Rainbow King'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『虹王界』{br}　　　　　　『虹の王』{press}",
   "command": 5511579,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Rainbow King Realm\\n'Rainbow King'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『鋼鉄の剣王』{press}",
   "command": 5511975,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword Queen of Steel'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『鋼鉄の剣王』{press}",
   "command": 5512059,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword Queen of Steel'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:04}ソウル・ストーカー：{br}………………キサマニ　恐怖ヲ与エテヤル{br}夢ノ樹木ヲ使イ　オレヲ　解放シロ……{press}",
   "command": 5512666,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I WILL GIVE YOU TERROR. USE THE DREAM TREE. SET ME FREE...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:04}ソウル・ストーカー：{br}………………キサマニ　恐怖ヲ与エテヤル{press}",
   "command": 5512775,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I WILL GIVE YOU TERROR.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:04}カソア：{color:14}{br}……恐怖が、ここいた。{press}",
   "command": 5512844,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Terror was here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:04}ソウル・ストーカー：{br}………………オレヲ　解放シロ{br}夢ノ樹木ヲ使イ　オレヲ　解放シロ……{press}",
   "command": 5512934,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...SET ME FREE. USE THE DREAM TREE. SET ME FREE...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:04}ソウル・ストーカー：{br}夢ノ樹木ヲ使イ　オレヲ　解放シロ……{press}",
   "command": 5513033,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "USE THE DREAM TREE. SET ME FREE...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:04}カソア：{color:14}{br}……何かが、ここいた。{press}",
   "command": 5513100,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Something was here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『岩石の剣王』{press}",
   "command": 5513325,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Stone'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『岩石の剣王』{press}",
   "command": 5513409,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Stone'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『樹木の剣王』{press}",
   "command": 5513650,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Trees'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『樹木の剣王』{press}",
   "command": 5513734,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Trees'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:04}楽園守護騎士メランの声：{br}アタシはデジデリオ様に、{br}アタシの仇がカソアであると教えられた！{press}",
   "command": 5514654,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Desiderio-sama's the one who told me Kasoa killed my parents!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5515345,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5515429,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5515671,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5515755,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5516809,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5516893,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5517135,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5517219,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5518365,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5518449,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5518691,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5518775,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5519445,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5519529,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5519771,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 5519855,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『封印界』{br}　　　　　『楽園守護者』{press}",
   "command": 5520829,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Realm of Seals\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『封印界』{br}　　　　　『楽園守護者』{press}",
   "command": 5520913,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Realm of Seals\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『封印界』{br}　　　　　『楽園守護者』{press}",
   "command": 5521155,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Realm of Seals\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:04}額ぶち：{br}　　　　　　『封印界』{br}　　　　　『楽園守護者』{press}",
   "command": 5521239,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Realm of Seals\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:04}楽園守護騎士メランの声：{br}あたしの両親を殺したのは、{br}夜想騎士団の女団長！{press}",
   "command": 5522022,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The one who killed my parents is the woman who commands the Nocturne Knights!",
+  "status": "done",
   "notes": ""
  }
 ]

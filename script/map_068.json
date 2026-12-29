@@ -8,8 +8,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、牢屋を５つ開けるまでに{br}魂の宝箱を見つけることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4979340,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to find the treasure chest with the soul by the time you'd opened 5 cells. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 4980715,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 4980843,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 4980971,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 4981649,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 4981854,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『虹王界』へ行きたい？{press}",
   "command": 4984454,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Rainbow King Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:04}霧王ノスフェラトゥ：{br}しつこい奴じゃ…………{br}この幻霧界は、ワシのものじゃ。{br}『デジデリオ』と取り引きしたんじゃ。{press}{clear}カソアを魔界に閉じ込めるために、{br}カソアを憎む者を増やす。{br}その成功報酬として、{br}ここに転生したんじゃ！{press}{clear}……ん？　そういえば、{br}{hero}…………{br}貴様、『デジデリオ』に似ておるな……{br}いや、他人の空似じゃろうて！{press}",
   "command": 4986658,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "You don't give up, do you... This Phantom Mist Realm is mine. I struck a bargain with Desiderio, I did.{page}I was to make more people hate Kasoa so she'd be trapped in the Makai. And I did it! Being reborn here was my reward!{page}...Hm? Come to think of it, {hero}... You've a look of Desiderio about you... Bah, a chance likeness, nothing more!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:04}カソア：{color:14}{br}仕掛けられたキースペルの罠によって、{br}魂は、この幻霧界のどこかへ{br}ジャンプさせられたわ……{press}{clear}あの魂には、何かとんでもない記憶が{br}封じられているかも……{br}そんな気がするの……{br}気のせいかもしれないけれど……{press}{clear}なにかを隠そうとするとき、{br}たいがいの連中は、{br}カギのかかる場所を選ぶものよ。{br}……昔からそう。{press}",
   "command": 4987346,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "There was a keyspell trap set there. It made the soul jump somewhere in this Phantom Mist Realm...{page}There might be some terrible memory sealed in that soul... I have that feeling... Maybe it's just my imagination, but...{page}When people want to hide something, most of them pick a place that locks. ...It's always been that way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:04}カソア：{color:14}{br}このフロアのどこかへ{br}ジャンプした宝箱を開けると{br}魂の代わりに、ＩＰが手に入るわ。{press}",
   "command": 4987662,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Open the treasure chest that jumped somewhere on this floor, and you get IP in place of the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:04}ノスフェラトゥの影：{br}ん？　……カソア。{br}……まだ無事だったか…………{br}……『復讐者メラン』は何をしている？{press}{clear}…………ふん、ワシは、{br}あの男『デジデリオ』と約束したのだ。{press}{clear}「夜想騎士団が殺人集団だ」という{br}ウワサを流すかわりに、{br}『楽園』に転生させてもらうという約束を{press}{clear}ワシは、この永遠の世界で、{br}永遠に生き続けるんじゃ。{br}誰にも、邪魔はさせん。{press}",
   "command": 4989649,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Hm? ...Kasoa. ...So you're still in one piece... ...What is Melan the avenger doing?{page}...Hmph. I made a pact with that man, Desiderio.{page}I would spread the rumor that 'the Nocturne Knights are a band of murderers', and in exchange I would be reborn in Eden. That was the pact.{page}In this eternal world, I'll go on living eternally. And nobody is going to get in my way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:04}ロレンスの影：{br}厳重な扉…………牢屋…………{br}中と外　　　　檻。{br}出さぬ　　、入れ　　　　封じ　　る。{press}",
   "command": 4990853,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Heavily barred doors... Cells...{page}'A cage         in and out.\\nLet none      . Let none   .\\nIt seals,              .'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:04}ロレンスの影：{br}厳重な扉…………牢屋…………{br}中と外　　　　檻。{br}出さぬ　　、入れ　　　　封じ　　る。{press}",
   "command": 4991907,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Heavily barred doors... Cells...{page}'A cage         in and out.\\nLet none      . Let none   .\\nIt seals,              .'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:04}ロレンスの影：{br}厳重な扉…………牢屋…………{br}中と外を隔てる檻。{br}出さぬこと、入れぬこと。封じ、守る。{press}",
   "command": 4992016,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Heavily barred doors... Cells...{page}'A cage between in and out.\\nLet none leave. Let none in.\\nIt seals, and it guards.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 4992878,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 4993052,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 4993486,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 4993660,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 4994098,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 4994272,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 4994714,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 4994888,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 4995330,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 4995504,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 4995946,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 4996120,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 4996562,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 4996736,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 4997178,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 4997352,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 4997794,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 4997968,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 4998410,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 4998584,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 4999026,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 4999200,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 4999642,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 4999816,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 5000258,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 5000432,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 5000874,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 5001048,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 5001490,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 5001664,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 5002106,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 5002280,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 5002722,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 5002896,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 5003338,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 5003512,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:04}カソア：{color:14}{br}眠っている。{br}この霧で、眠らされているのね。{press}",
   "command": 5003950,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that's keeping them under.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この魂を持って、{br}すぐに、『結界』へ戻りなさい！{press}{clear}さっきの骸骨野郎の言っていた{br}『デジデリオ』とは、あの方のこと？{br}はっきりさせておかないと……{br}恐ろしいことになるわ…………{press}",
   "command": 5004124,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this soul and go back to the Sanctuary, right now!{page}That Desiderio the bag of bones was talking about... Did he mean... him?{page}If we don't find out for sure... something terrible's going to happen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5004480,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5004840,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5005200,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5005560,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5005920,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5006280,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5006640,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5007000,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5007257,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5007716,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5008076,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5008436,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5008796,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5009156,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5009516,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5009876,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5010236,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5010596,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 5010956,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "jp": "{color:04}カソア：{color:14}{br}何者かによって封じられている。{press}",
   "command": 5012243,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Somebody's gone and sealed it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『守護界』へ行きたい？{press}",
   "command": 5012292,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Guardian Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

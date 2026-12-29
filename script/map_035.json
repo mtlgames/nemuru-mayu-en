@@ -8,8 +8,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『宝物界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、全部の岩を{br}ボクの魔法で壊すことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 2560871,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Treasure Realm!{page}It looks like the quest was to break all the rocks with my magic. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルが発動しました。{br}もうひとつだけ、宝箱が回収できマスよ。{press}",
   "command": 2561224,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The keyspell worked! We can collect just one more chest!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 2564184,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 2564389,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『決闘界』へ行きますカ？{press}",
   "command": 2566926,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Duel Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}魔甲冑ビアンコロード：{br}封印界で、我が影に出会ったか？{br}リターンやクラッシュの練習は{br}十分にできているか？{press}{clear}だが、魔法を使わぬ相手との{br}決闘はどうかな？{br}腕前拝見といこうか！{press}",
   "command": 2573654,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Did you meet my shadow in the Realm of Seals? Have you practiced Return and Clash enough?{page}But how do you fare in a duel with a foe who uses no magic? Let's see what you can do!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:02}魔甲冑ビアンコロード：{br}ふむ。……なるほど。{br}お主の腕前はわかった。{br}ＬＰは、元に戻しておいた。{press}{clear}光に満ちた世界は、{br}シリコの魂を糧に作られている。{br}シリコの心にある、純真な輝きが、{br}美しき光の世界となって現われているのだ{press}",
   "command": 2573888,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. ...I see. Now I know what you can do. I have restored your LP.{page}This world full of light is fed by Cirico's soul. The pure radiance in Cirico's heart shows itself as a beautiful world of light.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:02}魔甲冑ビアンコロード：{br}このキースペルを持っていけ。{br}宝箱をひとつ余分に開けられるだろう。{br}俺は元天恩騎士団にいた。{press}{clear}俺は団長『白き騎士』様に{br}命を救われた恩がある。{press}{clear}その団長殿が『封印王』の{br}手先になったとは信じられない。{br}たのむ、団長の元へ行ってくれ。{press}",
   "command": 2574126,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this keyspell. It should let you open one extra chest. I was once in the Knights of Grace.{page}I owe my life to my commander, White Knight-sama.{page}I cannot believe Commander-dono has become a pawn of the Sealing King. Please. Go to my commander.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}この広間に入れば、{br}ステンドグラスが粉々に砕けマスよ。{br}入りますか？{press}",
   "command": 2579634,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If we go into this hall, the stained glass will shatter to pieces! Do you want to go in?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}宝箱は、６つまで開けられマス。{br}邪魔な岩は、魔法で破壊できるマス。{press}",
   "command": 2580659,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can open up to 6 chests! And you can smash any rocks in the way with magic!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}この広間に入れば、{br}ステンドグラスが粉々に砕けマスよ。{br}入りますか？{press}",
   "command": 2581486,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If we go into this hall, the stained glass will shatter to pieces! Do you want to go in?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}宝箱は、６つまで開けられマス。{br}邪魔な岩は、魔法で破壊できるマス。{press}",
   "command": 2582511,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can open up to 6 chests! And you can smash any rocks in the way with magic!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}この広間に入れば、{br}ステンドグラスが粉々に砕けマスよ。{br}入りますか？",
   "command": 2583594,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The stained glass will shatter if we enter this hall! Go in?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}宝箱は、３つまで開けられマス。{br}邪魔な岩は、魔法で破壊できるマス。{press}",
   "command": 2583943,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can open up to 3 chests! And you can smash any rocks in the way with magic!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}この広間に入れば、{br}ステンドグラスが粉々に砕けマスよ。{br}入りますか？",
   "command": 2584069,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The stained glass will shatter if we enter this hall! Go in?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}宝箱は、３つまで開けられマス。{br}邪魔な岩は、魔法で破壊できるマス。{press}",
   "command": 2584418,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can open up to 3 chests! And you can smash any rocks in the way with magic!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}この広間に入れば、{br}ステンドグラスが粉々に砕けマスよ。{br}入りますか？",
   "command": 2584810,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The stained glass will shatter if we enter this hall! Go in?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}宝箱は、３つまで開けられマス。{br}邪魔な岩は、魔法で破壊できるマス。{press}",
   "command": 2585162,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can open up to 3 chests! And you can smash any rocks in the way with magic!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}この広間に入れば、{br}ステンドグラスが粉々に砕けマスよ。{br}入りますか？",
   "command": 2585288,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The stained glass will shatter if we enter this hall! Go in?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}宝箱は、３つまで開けられマス。{br}邪魔な岩は、魔法で破壊できるマス。{press}",
   "command": 2585640,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can open up to 3 chests! And you can smash any rocks in the way with magic!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『守護界』へ行きますカ？{press}",
   "command": 2593726,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Guardian Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

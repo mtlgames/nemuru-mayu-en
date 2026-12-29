@@ -52,6 +52,8 @@ def group(r, columns=None, data=None):
             return "description"
         if 0x25F0E <= p < 0x25F8E:
             return "effect"
+        if 0x536E4 <= p < 0x5387F:
+            return "title"
         if p == 0x546D4:
             return "magic_caption"
     if key.startswith("evmenu06_") and 0x1C7E <= p < 0x222B:

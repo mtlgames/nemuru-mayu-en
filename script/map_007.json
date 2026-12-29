@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}もっと強い魔力でなければ、{br}反応しないようね。{press}",
   "command": 564406,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It seems it won't react to anything but stronger magic power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}私の魔力でなければ反応しないようね。{press}",
   "command": 564474,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It seems it won't react to any magic power but mine.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}幻の女：{br}……来てくれたのね…………{br}わたしの名は、マシウル。{press}{clear}マシウル：{br}あなたは？{press}{clear}…………そう。{br}{hero}さん、というの。{br}あなた……「お兄さま」や「あの方」と{br}どんな関係があるの？{press}{clear}……え？　知らない？　分からないの？{br}そう。……でも、あまりにも似ている。{br}きっと、ただの偶然じゃないわ。{press}{clear}ねえ、{hero}さん。{br}『魔書事件』というのを知っている？{br}あの事件は、わたしのせいなの。{br}あの悪夢の事件は、わたしのせいなの。{press}{clear}あなたが呪われたのも、{br}わたしのせいなの……{br}お願い、もっと深く、{br}もっと深くまで降りて。{press}{clear}今のこの『魂の世界』を救えるのは、{br}『魔書』の恐怖から人々を救えるのは、{br}あなただけだと思うの……お願い……{br}迷宮の底にある『夢の塔』を目指して。{press}",
   "command": 564638,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...You came for me... My name is Mashiuru.{page}Mashiuru:\\nAnd you?{page}...Oh. You're called {hero}-san. What are you... to \"my brother\" and to \"him\"?{page}...Huh? You don't know? You can't tell? I see. ...But you look so much like them. I'm sure it's not just chance.{page}{hero}-san, do you know about the Grimoire Incident? It was my fault. That nightmare was all my fault.{page}It's my fault you were cursed, too... Please, go deeper... Deeper still...{page}I think you're the only one who can save this World of Souls now... The only one who can save people from the terror of the grimoire... Please... Go to the Tower of Dreams at the bottom of the labyrinth.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 566301,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 566506,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『幻霧界』へ行くか？{press}",
   "command": 567616,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Phantom Mist Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}…………マシウルを殺すな……とは？{br}虹王は、一体何をしようとしていたのか？{press}{clear}今、手に入れた『武器』とは？{br}それに、この指輪は？{br}『結界』へ戻って解析してみよう。{press}",
   "command": 569164,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Do not kill Mashiuru...? What did that mean? What was the Rainbow King trying to do?{page}And what is the 'weapon' we just obtained? And this ring? Let us return to the Sanctuary and identify them.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}…………マシウルを殺すな……とは？{br}虹王は、一体何をしようとしていたのか？{press}{clear}ともかく……これで、虹の塊は２つ。{br}新しい指輪の効果を調べるために、{br}『結界』へ戻りましょう。{press}",
   "command": 569350,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Do not kill Mashiuru...? What did that mean? What was the Rainbow King trying to do?{page}In any case... this makes 2 Rainbow Shards. Let's go back to the Sanctuary, to find out what the new ring does.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:01}イズィム；{br}…………マシウルを殺すな……とは？{br}虹王は、一体何をしようとしていたのか？{press}{clear}もう、気づいているかもしれないけれど、{br}ロマンティックの指輪と{br}エキセントリックの指輪を同時にはめると{br}それまで入れなかった迷宮に入れるわ。{press}{clear}……最後に残った虹王を、倒すのよ。{press}",
   "command": 569546,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Izimu:\\n...Do not kill Mashiuru...? What did that mean? What was the Rainbow King trying to do?{page}You may have noticed it already, but if you wear the Romantic ring and the Eccentric ring together, you can enter a labyrinth that was closed to you until now.{page}...We will defeat the last Rainbow King.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}一度『結界』へ戻ろう。{press}{clear}４つの虹の塊を解析してから、{br}夢の塔の１階……{br}……マシウルが殺された場所へ行こう。{br}何かが、起こるはず。{press}",
   "command": 569822,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Let us return to the Sanctuary for now.{page}Once we have identified the 4 Rainbow Shards, let us go to 1F of the Tower of Dreams... to the place where Mashiuru was killed. Something should happen there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:01}レーゲン・ボーゲン：{br}虹は、愛を守るための、輝き……{br}虹は永遠の美、それは永遠の愛の美……{br}愛する者を守る心が、虹を生む……{press}{clear}『封印王』の愛する者を守る……{br}それが、虹の役目……{br}愛の邪魔をするな…………{press}",
   "command": 569984,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The rainbow shines to protect love... The rainbow is eternal beauty, the beauty of eternal love... The heart that protects a loved one gives birth to the rainbow...{page}To protect the one the Sealing King loves... That is the rainbow's duty... Do not stand in love's way...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:01}レーゲン・ボーゲン：{br}『封印王』の愛する者を守る……{br}それが、虹の役目……{br}愛の邪魔をするな…………{press}",
   "command": 570196,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "To protect the one the Sealing King loves... That is the rainbow's duty... Do not stand in love's way...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}虹の魔法『イーリス・ニケ』から{br}身を守る方法が、何かあるはず。{press}{clear}今のままでは、あの衝撃に耐えられない。{press}",
   "command": 570344,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There must be some way to protect ourselves from the rainbow magic Iris Nike.{page}As we are now, we cannot withstand that shock.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:01}レーゲン・ボーゲン：{br}マシウルを……マシウルを殺すな…………{press}",
   "command": 570504,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Mashiuru... Do not kill Mashiuru...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『虹王界』の隠しクエストをクリアした。{press}{clear}クエストは、虹族全員を一度に倒す{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 570577,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Rainbow King Realm.{page}The quest was to defeat all of the Rainbow Folk at once, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}虹の魔法『イーリス』から{br}身を守る方法が、何かあるはず。{press}{clear}今のままでは、あの衝撃に耐えられない。{press}",
   "command": 570776,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There must be some way to protect ourselves from the rainbow magic Iris.{page}As we are now, we cannot withstand that shock.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:01}レーゲン・ボーゲン：{br}マシウルを……マシウルを殺すな…………{press}",
   "command": 570912,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Mashiuru... Do not kill Mashiuru...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:00}ジュリアの声：{br}ロミオに会わせてくれたお礼。{press}{clear}『結界』のコードトレーニングへ{br}行ってみて。{br}わたしの魔法が覚えられる筈よ。{press}{clear}ああ、ロミオ。{br}また会えて、本当によかった……{br}{hero}さん、{br}ほんとうに、ありがとう。{press}",
   "command": 571319,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This is my thanks for letting me see Romeo.{page}Try going to Code Training at the Sanctuary. You should be able to learn my magic.{page}Oh, Romeo. I'm so glad I could see you again... {hero}-san, thank you. Truly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:00}ロミオの声：{br}グラッツェ！（ありがとう！）{br}{hero}さん。{press}",
   "command": 571525,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Grazie, {hero}-san!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:00}ジュリア：{br}…………ロミオ………………どこ？{press}",
   "command": 572122,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Romeo... Where are you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:00}ジュリア：{br}…………ロミオ………………どこ？{press}",
   "command": 572258,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Romeo... Where are you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:00}ジュリア：{br}　　　　　　　　！！{br}{press}{clear}それは…………ロミオの剣！{br}ロミオ！　ロミオ！　よくも…………{br}…………よくも！　ロミオを！{press}",
   "command": 572318,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "!!{page}That's... Romeo's sword! Romeo! Romeo! How dare... How dare you! My Romeo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:00}ジュリア：{br}？　ロミオ……あなた、生きているの？{press}",
   "command": 572529,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "? Romeo... You're alive?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:00}ロミオの声：{br}……そうさ、ジュリア姉さん。{br}やっと、僕の声に気づいてくれたね。{press}{clear}姉さん、{br}この、{hero}さんから{br}何か感じないかい？{press}",
   "command": 572583,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...That's right, Giulia. You finally recognized my voice!{page}Tell me, sister, don't you sense something about {hero}-san?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:00}ロミオの声：{br}……そう。{hero}さんは{br}僕たち以上に、{br}『ブレイブハート』に近い血肉を持ってる{press}{clear}この人なら、{br}この『魔界』を消すことが{br}出来るかもしれない。{press}",
   "command": 572792,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Yes. We're Braveheart's flesh and blood, but {hero}-san is even closer kin.{page}This may be the one who can wipe out this Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:00}ジュリア：{br}…………わかったわ。{br}ロミオ、あなたの言う通りかもしれない。{press}{clear}……{hero}さん。{br}わたしもロミオと同じように、{br}この鞭とひとつになり、{br}あなたに力を貸すわ…………{press}",
   "command": 572943,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...All right. Romeo, you may be right.{page}...{hero}-san. Just like Romeo, I'll become one with this whip and lend you my strength...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:00}ジュリア：{br}チャオ！{br}{hero}さん、{br}『霸王の剣』を手に入れて…………{press}{clear}あなたの『呪い』を消すために、{br}あなたの生きている現実世界から、{br}この『魔界』への入口である『魔書』を{br}完全に消し去るために……{press}{clear}『霸王の剣』を探しだして…………{press}",
   "command": 573208,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ciao! {hero}-san, get the Overlord Sword...{page}To lift your curse and rid the real world you live in of the grimoire once and for all... That book is the way into this Makai...{page}Find the Overlord Sword...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:00}ジュリア：{br}チャオ！{br}……わたしは、マシウルのこと{br}よく知ってるわ。{press}{clear}『ブレイブハート』から{br}よく聞かされていたから。{br}二人は、愛し合っていたのよ。{br}うらやましいくらいに、ね。{press}{clear}マシウルは、死んでいない。{br}わかるでしょう？{br}４つの『虹王界』に、{br}彼女の魂のかけらがあるのが分かる？{press}{clear}…………全てを集めて{br}彼女が殺された場所へ行くのよ。{br}あなたの手で、{br}彼女の魂を救い出して…………{press}",
   "command": 573444,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Ciao! ...I know all about Mashiuru.{page}Braveheart used to tell me about her so often. The two of them were in love. So much so that I envied them.{page}Mashiuru isn't dead. You understand, don't you? Can you sense her Soul Fragments in the 4 Rainbow King Realms?{page}...Gather them all and go to the place where she was killed. Save her soul with your own hands...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:00}ジュリア：{br}チャオ！{br}六百年間…………{br}あなたのような人を、待っていたわ。{press}{clear}この『魔界』に転生した{br}全ての魂を救うことができる人……{br}あなたは、本当に{br}『ブレイブハート』の再来のよう……{press}",
   "command": 573823,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ciao! For six hundred years... I've been waiting for someone like you.{page}Someone who can save every soul that was reborn in this Makai... It's truly as if Braveheart had come again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:01}虹人：{br}永遠の輝き…………{press}",
   "command": 574104,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Eternal radiance...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:01}虹人：{br}永遠の輝きのために、死ね！{press}",
   "command": 574139,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Die, for eternal radiance!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:01}虹人：{br}『楽園』の意味を知らぬ愚か者め…………{press}",
   "command": 574284,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Fool who does not know the meaning of Eden...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:01}虹人：{br}『楽園』の意味を知らぬ愚か者め、死ね！{press}",
   "command": 574339,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Fool who does not know the meaning of Eden, die!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:01}虹人：{br}転生せよ…………{press}",
   "command": 574712,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Be reborn...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:01}虹人：{br}転生せよ！　『楽園』の糧となれ！{press}",
   "command": 574745,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Be reborn! Become food for Eden!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:01}虹人：{br}虹は『封印王』の愛の力により生まれた。{press}",
   "command": 574896,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The rainbow was born from the power of the Sealing King's love.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:01}虹人：{br}虹は『封印王』の愛のため闘う！{press}",
   "command": 574951,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The rainbow fights for the Sealing King's love!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:01}虹人：{br}『楽園』は永遠…………{press}",
   "command": 575284,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Eden is eternal...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:01}虹人：{br}『楽園』の永遠を守る…………{press}",
   "command": 575323,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We protect Eden's eternity...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:01}虹人：{br}愛する者を守るために、虹はある……{press}",
   "command": 575468,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "To protect a loved one, the rainbow exists...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:01}虹人：{br}愛する者を守るために、虹は闘う！{press}",
   "command": 575519,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "To protect a loved one, the rainbow fights!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}私の魔力に反応しそうなカラクリだ。{br}かなりのプレッシャーを感じるわ。{press}{clear}大きな力を持った存在がいる。{br}このカラクリを通して感じられるわ。{press}",
   "command": 575668,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This is a mechanism that seems likely to react to my magic power. I feel a great pressure.{page}There is a being here with immense power. I can feel it through this mechanism.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}私の魔力に反応するカラクリだ。{press}",
   "command": 575826,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This is a mechanism that reacts to my magic power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:01}ロレンスの影：{br}転生を恐れる臆病者め……{br}逃げ帰るのか？{press}",
   "command": 576534,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Coward, afraid of rebirth... Running home already?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:01}ロレンスの影：{br}『楽園』の糧となる運命を背負う者よ……{br}無敵の虹王……大いなる力、永遠の象徴、{br}天の蛇に触れたいのか？{press}",
   "command": 576922,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You who bear the fate of becoming food for Eden... Would you touch the invincible Rainbow King... the great power, the symbol of eternity, the Heavenly Serpent?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:01}ロレンスの影：{br}『楽園』の糧となる運命を背負う者よ……{br}虹王に殺されに来たのか？{press}",
   "command": 577049,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You who bear the fate of becoming food for Eden... Have you come to be killed by the Rainbow King?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:01}ロレンスの影：{br}転生を恐れる臆病者め……{press}",
   "command": 577221,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Coward, afraid of rebirth...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』へ行くか？{press}",
   "command": 581820,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Fire Temple Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『魔界』へ行くか？{press}",
   "command": 6169255,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Makai?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『魔界』へ行きますカ？{press}",
   "command": 6169300,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Makai?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『魔界』へ行くかい？{press}",
   "command": 6169347,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Makai?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『魔界』へ行きたい？{press}",
   "command": 6169392,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Makai?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『過去界』へ行くか？{press}",
   "command": 6171339,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Realm of the Past?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『過去界』へ行きますカ？{press}",
   "command": 6171386,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Realm of the Past?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『過去界』へ行くかい？{press}",
   "command": 6171435,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Realm of the Past?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『過去界』へ行きたい？{press}",
   "command": 6171482,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Realm of the Past?",
+  "status": "done",
   "notes": ""
  }
 ]

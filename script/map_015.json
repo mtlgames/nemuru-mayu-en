@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『宝物界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての岩を私の力で破壊する{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 1128931,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The hidden quest of the Treasure Realm is cleared.{page}It seems the quest was to destroy every rock with my power. With the quest cleared, its IP has been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}キースペルが発動した。{br}もうひとつだけ、宝箱が回収できる。{press}",
   "command": 1129234,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The keyspell has taken effect. One more chest can be collected.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 1132304,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 1132509,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『決闘界』へ行くか？{press}",
   "command": 1134958,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Duel Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:01}魔甲冑ロッソロード：{br}封印界で、我が影に出会ったか？{br}リターンやクラッシュの練習は{br}十分にできているか？{press}{clear}だが、魔法を使わぬ相手との{br}決闘はどうかな？{br}腕前拝見といこうか！{press}",
   "command": 1142450,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Did you meet my shadow in the Realm of Seals? Have you practiced Return and Clash enough?{page}But how do you fare in a duel with a foe who uses no magic? Let's see what you can do!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:01}魔甲冑ロッソロード：{br}ふむ。……なるほど。{br}お主の腕前はわかった。{br}ＬＰは、元に戻しておいた。{press}{clear}炎に満ちた世界は、{br}イズィムの魂を糧に作られている。{br}イズィムの心にある、熱き想い、強き心が{br}火山となって現われているのだ。{press}",
   "command": 1142682,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. ...I see. I know your skill now. I have put your LP back as it was.{page}This world full of fire is fed by Izimu's soul. The burning passion and the strong will in Izimu's heart show themselves as a volcano.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:01}魔甲冑ロッソロード：{br}このキースペルを持っていけ。{br}宝箱をひとつ余分に開けられるだろう。{br}俺は元暁天騎士団にいた。{press}{clear}俺は団長が好きだった……{br}たのむ。団長の魂を解放してくれ。{press}",
   "command": 1142918,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Take this keyspell. It should let you open one extra chest. I was once in the Dawn Knights.{page}I loved my commander... Please. Free my commander's soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この火山の頂上に行けば、{br}全ての山を吹き飛ばすことができるわ。{br}山頂へ行きたい？{press}",
   "command": 1146758,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If we go to the top of this volcano, we can blow away all of the mountains. Do you want to go to the summit?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}宝箱は、６つまで回収できる。{br}邪魔な岩は、魔法で破壊できる。{press}",
   "command": 1147820,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Up to 6 chests can be collected. Rocks in the way can be destroyed with magic.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この火山の頂上に行けば、{br}この山を吹き飛ばすことができる。{br}山頂へ行きたい？{press}",
   "command": 1149638,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If we go to the top of this volcano, we can blow away this mountain. Do you want to go to the summit?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}宝箱は、３つまで回収できる。{br}邪魔な岩は、魔法で破壊できる。{press}",
   "command": 1149985,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Up to 3 chests can be collected. Rocks in the way can be destroyed with magic.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この火山の頂上に行けば、{br}この山を吹き飛ばすことができる。{br}山頂へ行きたい？{press}",
   "command": 1150302,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If we go to the top of this volcano, we can blow away this mountain. Do you want to go to the summit?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}宝箱は、３つまで回収できる。{br}邪魔な岩は、魔法で破壊できる。{press}",
   "command": 1150662,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Up to 3 chests can be collected. Rocks in the way can be destroyed with magic.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』へ行くか？{press}",
   "command": 1158174,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Guardian Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

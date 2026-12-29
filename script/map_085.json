@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護騎士界』へ行くか？{press}",
   "command": 5891793,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Guardian Knight Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『守護騎士界』へ行きますカ？{press}",
   "command": 5891844,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Guardian Knight Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『守護騎士界』へ行くかい？{press}",
   "command": 5891897,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Guardian Knight Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『守護騎士界』へ行きたい？{press}",
   "command": 5891948,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Guardian Knight Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}全ての宝箱を開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5893152,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Moonlight Temple Realm.{page}The quest was to open all the treasure chests. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、{br}全部の宝箱を開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5893306,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Moonlight Temple Realm!{page}It looks like the quest was to open all the treasure chests. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、隠された順番通りに{br}全ての宝箱を開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5893516,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the treasure chests in the hidden order. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、{br}全ての宝箱を開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5893725,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the treasure chests. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:00}プラォー：{br}狙った者の心にスキを作り、心に忍び込み{br}心を盗み、心を操り、心を封ずる者。{br}それこそが、月光魔人。{press}{clear}魔人に心を許してはならない。{br}どのような甘い誘いも、{br}まずは疑え。疑うようにするのだ。{press}{clear}…………ん？{br}魔人の気配がする。{br}魔人が、我々を、どこからか、見ている！{press}",
   "command": 5894027,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "It makes an opening in its prey's heart, and creeps in. It steals the heart, works the heart like a puppet, seals the heart shut. That is what the Moonlight Fiend is.{page}You must not open your heart to the fiend. However sweet its temptations, doubt them first. Make doubt your habit.{page}...Hm? I sense the fiend. From somewhere, the fiend is watching us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:00}ルーメン：{br}古の精霊……{br}この世界の最初の魂の生贄を{br}解放するわけにはいかない…………{press}{clear}取り引きをしよう。{press}{clear}願いを言え。{press}",
   "command": 5894346,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Ancient Spirit... The first soul ever sacrificed to this world... I cannot let it go free...{page}Let us make a bargain.{page}Name your wish.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "ＩＰが欲しい",
   "command": 5894469,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I want IP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "アイテムが欲しい",
   "command": 5894469,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I want an item",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "願いなどない",
   "command": 5894469,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I've no wish",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:00}ルーメン：{br}ふむ。{br}貴様の願い、確かに聞いた。{press}",
   "command": 5894554,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. I have heard your wish.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:00}ルーメン：{br}ふむ。{br}貴様の願い、確かに聞いた。{press}",
   "command": 5894616,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. I have heard your wish.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:00}ルーメン：{br}ウソを言うな……。{press}",
   "command": 5894670,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do not lie to me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:00}プラォー：{br}……今……魔人が私の中に入っていた！{br}恐ろしい……　なんて恐ろしい体験だ……{press}{clear}月の姿のように、ころころと心を変える。{br}いいかげんな言葉、嘘、偽り……{press}{clear}ああ、魔人に汚された私の魂が……{br}……消えていく…………{br}ああ…………消えていく…………{press}",
   "command": 5894706,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Just now... the fiend was inside me! It was horrible... What a horrible thing to feel...{page}Its heart changes as readily as the face of the moon. Idle words, lies, deceit...{page}Ah, my soul, defiled by the fiend... is fading... Ah... it is fading away...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:00}プラリー：{br}いけない！{br}今！　ここへ来ては、いけない！{press}",
   "command": 5895423,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "No! You mustn't! Not now! You mustn't come here now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:00}ルーメン：{br}……我…………我は…………{br}我は、月光魔人、ルーメン。{press}{clear}古の精霊……{br}この世界の最初の魂の生贄を{br}解放するわけにはいかない…………{press}",
   "command": 5895528,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I... I am...{page}I am the Moonlight Fiend, Lumen.{page}The Ancient Spirit... The first soul ever sacrificed to this world... I cannot let it go free...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:00}ルーメン：{br}では、参る…………{press}",
   "command": 5895739,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Then let us begin...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:00}ルーメン：{br}少々あなどっていたようだ……{br}だが、まだ恐れるほどではないな……{press}",
   "command": 5895793,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It seems I underestimated you a little...{page}But you are nothing to fear. Not yet...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:00}プラリー：{br}……今！　魔人が私の中に入っていた！{press}{clear}魔人は、他人の心に入り込み{br}そこに巣を作り、心を操る……{br}恐ろしい、なんて恐ろしい……{press}{clear}……このキースペルを持ち、{br}月光魔人召喚団の団長・プラータのもとへ{br}急いで…………{press}",
   "command": 5895881,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Just now! The fiend was inside me!{page}The fiend creeps into other people's hearts, builds its nest there, and works them like puppets... Horrible, how horrible...{page}...Take this keyspell to Plata, the head of the Moonlight Fiend Summoners... Hurry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:00}プラータ：{br}天空に輝く銀の穴。{br}時の半分を支配する天体。{br}月光の妖術を使役する妖術士・イン。{press}{clear}我らの主は、西洋の錬金術に興味を持ち、{br}ドラゴーネ錬金術工房に身を寄せた。{press}{clear}しかし…………すでに御存知のように、{br}『錬金術師ドラゴーネ』の手にかかり、{br}『魔界』を支える最初の魂として{br}封じられてしまったのです。{press}{clear}インの魂は、月光魔人が封じています。{br}魔人を召喚するキースペルを{br}手に入れてきてください。{press}",
   "command": 5896262,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "The silver hole that shines in the heavens. The celestial body that rules one half of time. The sorcerer In, who commands the sorcery of moonlight.{page}Our master took an interest in the alchemy of the West, and came to stay at the Dragone Alchemy Workshop.{page}But... as you already know, Alchemist Dragone laid hands on our master. That soul was sealed away, the first of those that hold up the Makai.{page}It is the Moonlight Fiend that keeps the soul of In sealed. Please, go and find the keyspell that summons the fiend.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}全ての宝箱を開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5896844,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Moonlight Temple Realm.{page}The quest was to open all the treasure chests. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、{br}全部の宝箱を開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5896998,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Moonlight Temple Realm!{page}It looks like the quest was to open all the treasure chests. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、隠された順番通りに{br}全ての宝箱を開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5897208,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the treasure chests in the hidden order. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、{br}全ての宝箱を開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5897417,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the treasure chests. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:00}怪しげな魂を手に入れました。{press}",
   "command": 5897714,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a strange soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}妖術士・インの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるはず。{press}",
   "command": 5897784,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer In...{page}If we return to the Sanctuary, a little more of the truth of the Grimoire Incident should be revealed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}妖術士・インの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずデス。{press}",
   "command": 5897897,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer In!{page}If we go back to the Sanctuary, we'll get to hear a little more of the truth about the Grimoire Incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}妖術士・インの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるだろう。{press}",
   "command": 5898016,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer In...{page}Head back to the Sanctuary, and I'd say a little more of the truth of the Grimoire Incident will come to light.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:04}カソア：{color:14}{br}妖術士・インの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずよ。{press}",
   "command": 5898129,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer In...{page}Go back to the Sanctuary, and we should be told a little more of the truth about the Grimoire Incident.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:00}プラータ：{br}月光魔人召喚のキースペルを{br}手に入れましたね。{press}{clear}魔人を倒し、{br}妖術士・インの魂を解放してください。{press}{clear}…………さて、では、そろそろ{br}月光魔人を呼び出します。{press}",
   "command": 5898783,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have found the keyspell to summon the Moonlight Fiend, I see.{page}Please, defeat the fiend, and free the soul of the sorcerer In.{page}...And now, it is time. I shall call forth the Moonlight Fiend.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:00}ルーメン・ルナーエ：{br}古の精霊……{br}この世界の最初の魂の生贄を{br}解放するわけにはいかない…………{press}",
   "command": 5899036,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Ancient Spirit... The first soul ever sacrificed to this world... I cannot let it go free...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:00}ルーメン・ルナーエ：{br}貴様の望みは知っているぞ……{press}{clear}その願いこそが、貴様の心のスキなり。{br}願いがかなわぬ時、{br}心は弱くなる……{press}",
   "command": 5899153,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I know what you desire...{page}That very wish is the opening in your heart. When a wish cannot come true, the heart grows weak...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:00}ルーメン・ルナーエ：{br}月は貴様の願いをのぞき込む。{br}さあ、今度こそ{br}我が真の力と戦わせてやろう！{press}",
   "command": 5899377,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The moon gazes down into your wish. Come, this time I will let you fight my true power!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:00}ルーメン・ルナーエ：{br}月は永遠に輝く……貴様の心の中で……{press}",
   "command": 5899498,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The moon shines for ever... within your heart...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:00}プラータ：{br}素晴らしい！{press}{clear}我らの主、妖術士・インを{br}解放してください。{press}",
   "command": 5899563,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Magnificent!{page}Please, set our master free. Free the sorcerer In.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:00}プラータ：{br}我がＩＰを授けましょう。{br}さらば。{press}",
   "command": 5899651,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I bestow my IP upon you. Farewell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:00}プラータ：{br}我らのＩＰと共に封じられた魂を獲得せよ{press}",
   "command": 5899711,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Claim the soul that was sealed away with our IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:00}プラン：{br}月は裏切りの支配者、{br}月は移ろいの支配者。{press}{clear}精霊・インの魂を封ずる魔人も{br}裏切りと移ろいの力を持っている。{press}{clear}…………ん？{br}魔人の気配がする。{br}魔人が、我々を、どこからか、見ている！{press}",
   "command": 5899899,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The moon is the ruler of betrayal. The moon is the ruler of change.{page}The fiend that seals the soul of the spirit In has those same powers, betrayal and change.{page}...Hm? I sense the fiend. From somewhere, the fiend is watching us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:00}ルーメン：{br}古の精霊……{br}この世界の最初の魂の生贄を{br}解放するわけにはいかない…………{press}{clear}取り引きをしよう。{press}{clear}願いを言え。{press}",
   "command": 5900137,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Ancient Spirit... The first soul ever sacrificed to this world... I cannot let it go free...{page}Let us make a bargain.{page}Name your wish.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "ＩＰが欲しい",
   "command": 5900260,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I want IP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "アイテムが欲しい",
   "command": 5900260,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I want an item",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "願いなどない",
   "command": 5900260,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I've no wish",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:00}ルーメン：{br}ふむ。{br}貴様の願い、確かに聞いた。{press}",
   "command": 5900345,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. I have heard your wish.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:00}ルーメン：{br}ふむ。{br}貴様の願い、確かに聞いた。{press}",
   "command": 5900407,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. I have heard your wish.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:00}ルーメン：{br}ウソを言うな……。{press}",
   "command": 5900461,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do not lie to me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:00}プラン：{br}……今……魔人が私の中に入っていた！{br}奴は、裏切りと移ろいの月光魔人！{br}心を見せるな！{press}{clear}ああ、魔人に汚された私の魂が……{br}……消えていく…………{br}ああ…………消えていく…………{press}",
   "command": 5900497,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Just now... the fiend was inside me! That is the Moonlight Fiend, the fiend of betrayal and change! Do not let it see your heart!{page}Ah, my soul, defiled by the fiend... is fading... Ah... it is fading away...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:00}プラー：{br}望みを思い描くとき{br}心にスキが生まれる。{press}{clear}心のスキは、魔人の罠。{br}スキを見せると、魂を奪われる。{br}魔人の手が、心に忍び込む。{br}気をつけろ……気をつけろ…………{press}{clear}…………ん？{br}魔人の気配がする。{br}魔人が、我々を、どこからか、見ている！{press}",
   "command": 5900999,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "When you picture what you long for, an opening is born in your heart.{page}An opening in the heart is the fiend's trap. Show it one, and it will take your soul. The fiend's hand creeps into your heart. Be careful... be careful...{page}...Hm? I sense the fiend. From somewhere, the fiend is watching us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:00}ルーメン：{br}古の精霊……{br}この世界の最初の魂の生贄を{br}解放するわけにはいかない…………{press}{clear}取り引きをしよう。{press}{clear}願いを言え。{press}",
   "command": 5901287,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Ancient Spirit... The first soul ever sacrificed to this world... I cannot let it go free...{page}Let us make a bargain.{page}Name your wish.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "ＩＰが欲しい",
   "command": 5901410,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I want IP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "アイテムが欲しい",
   "command": 5901410,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I want an item",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "願いなどない",
   "command": 5901410,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I've no wish",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:00}ルーメン：{br}ふむ。{br}貴様の願い、確かに聞いた。{press}",
   "command": 5901492,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. I have heard your wish.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:00}ルーメン：{br}ふむ。{br}貴様の願い、確かに聞いた。{press}",
   "command": 5901554,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. I have heard your wish.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:00}ルーメン：{br}ウソを言うな……。{press}",
   "command": 5901611,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do not lie to me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:00}プラー：{br}奴は、魂のスキに手を入れてくる……{br}私が、魔人の出現を望んだことで{br}魂にスキを作ってしまったのか……{press}{clear}ああ、魂が魔人に食われていく……{br}消えていく……ああ……消えていく……{press}",
   "command": 5901647,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It reaches into the openings in the soul... Did I leave an opening in my own soul by wishing for the fiend to appear...?{page}Ah, the fiend is eating my soul... It is fading... ah... fading away...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}全ての宝箱を開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5902052,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Moonlight Temple Realm.{page}The quest was to open all the treasure chests. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、{br}全部の宝箱を開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5902206,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Moonlight Temple Realm!{page}It looks like the quest was to open all the treasure chests. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、隠された順番通りに{br}全ての宝箱を開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5902416,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the treasure chests in the hidden order. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、{br}全ての宝箱を開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5902625,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the treasure chests. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}全ての宝箱を開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5902900,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Moonlight Temple Realm.{page}The quest was to open all the treasure chests. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、{br}全部の宝箱を開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5903054,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Moonlight Temple Realm!{page}It looks like the quest was to open all the treasure chests. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、隠された順番通りに{br}全ての宝箱を開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5903264,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the treasure chests in the hidden order. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、{br}全ての宝箱を開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5903473,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the treasure chests. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}全ての宝箱を開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5903748,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Moonlight Temple Realm.{page}The quest was to open all the treasure chests. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、{br}全部の宝箱を開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5903902,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Moonlight Temple Realm!{page}It looks like the quest was to open all the treasure chests. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、隠された順番通りに{br}全ての宝箱を開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5904112,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the treasure chests in the hidden order. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、{br}全ての宝箱を開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5904321,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the treasure chests. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}全ての宝箱を開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5904596,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Moonlight Temple Realm.{page}The quest was to open all the treasure chests. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、{br}全部の宝箱を開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5904750,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Moonlight Temple Realm!{page}It looks like the quest was to open all the treasure chests. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、隠された順番通りに{br}全ての宝箱を開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5904960,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the treasure chests in the hidden order. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,8 +957,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、{br}全ての宝箱を開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5905169,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the treasure chests. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}全ての宝箱を開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5906244,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Moonlight Temple Realm.{page}The quest was to open all the treasure chests. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -983,8 +983,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、{br}全部の宝箱を開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5906398,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Moonlight Temple Realm!{page}It looks like the quest was to open all the treasure chests. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -996,8 +996,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、隠された順番通りに{br}全ての宝箱を開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5906608,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the treasure chests in the hidden order. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1009,8 +1009,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、{br}全ての宝箱を開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5906817,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the treasure chests. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1022,8 +1022,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}全ての宝箱を開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5907092,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Moonlight Temple Realm.{page}The quest was to open all the treasure chests. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1035,8 +1035,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、{br}全部の宝箱を開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5907246,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Moonlight Temple Realm!{page}It looks like the quest was to open all the treasure chests. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1048,8 +1048,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、隠された順番通りに{br}全ての宝箱を開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5907456,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the treasure chests in the hidden order. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,8 +1061,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、{br}全ての宝箱を開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5907665,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the treasure chests. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,8 +1074,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}全ての宝箱を開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5907940,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Moonlight Temple Realm.{page}The quest was to open all the treasure chests. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、{br}全部の宝箱を開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5908094,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Moonlight Temple Realm!{page}It looks like the quest was to open all the treasure chests. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1100,8 +1100,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、隠された順番通りに{br}全ての宝箱を開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5908304,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the treasure chests in the hidden order. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1113,8 +1113,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、{br}全ての宝箱を開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5908513,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the treasure chests. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1126,8 +1126,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}全ての宝箱を開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5908788,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Moonlight Temple Realm.{page}The quest was to open all the treasure chests. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1139,8 +1139,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、{br}全部の宝箱を開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5908942,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Moonlight Temple Realm!{page}It looks like the quest was to open all the treasure chests. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1152,8 +1152,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、隠された順番通りに{br}全ての宝箱を開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5909152,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the treasure chests in the hidden order. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1165,8 +1165,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、{br}全ての宝箱を開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5909361,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the treasure chests. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,8 +1178,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}何者かの力で封じられている。{press}",
   "command": 5910274,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is sealed by someone's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1191,8 +1191,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}何かの力で、封じられていマス。{press}",
   "command": 5910327,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Some kind of power is keeping it sealed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,8 +1204,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}何者かの力により封じられている。{press}",
   "command": 5910380,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed. Somebody's power at work.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,8 +1217,8 @@
   "jp": "{color:04}カソア：{color:14}{br}何者かによって封じられている。{press}",
   "command": 5910435,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Somebody's gone and sealed it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,8 +1230,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護騎士界』へ行くか？{press}",
   "command": 5910489,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Guardian Knight Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,8 +1243,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『守護騎士界』へ行きますカ？{press}",
   "command": 5910540,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Guardian Knight Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,8 +1256,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『守護騎士界』へ行くかい？{press}",
   "command": 5910593,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Guardian Knight Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,8 +1269,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『守護騎士界』へ行きたい？{press}",
   "command": 5910644,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Guardian Knight Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

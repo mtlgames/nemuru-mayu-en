@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}私の『魂のかけら』は、{br}この階のどこかに飛ばされてしまった。{br}探し出してほしい。{press}",
   "command": 348548,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My Soul Fragment has been flung somewhere on this floor. I want you to find it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:01}楽園守護者・セコンド：{br}楽園守護騎士・四天王からの伝言がある。{br}心して聞かれよ！{press}{clear}『イズィムよ。君は、繭の中で{br}　大人しくしていればいい。{br}　君の眠りを妨げる者は、{br}　僕の力で転生させるよ。』{press}{clear}これが、楽園守護騎士様のお考え。{br}我が力で、イズィムを眠りから覚ます{br}{hero}を転生させる！{press}",
   "command": 348763,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "I bear a message from an Eden Knight, one of the Four Heavenly Kings. Hear it well!{page}'Izimu. You need only stay quietly in your cocoon. If anyone disturbs your sleep, I'll use my power to have them reborn.'{page}Such is the will of Eden Knight-sama. {hero}, who would wake Izimu from her sleep, shall be reborn by my power!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 349205,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 349579,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 349953,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 350327,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 350701,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 351082,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 351463,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 351844,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 352225,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 352606,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 352987,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 353361,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 353742,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 354123,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 354504,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 354885,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 355266,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 355647,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 356028,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 356409,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 356790,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 357171,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした{press}{clear}クエストは、罠にかからずに{br}魔物を５体倒すことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 357552,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Guardian Realm.{page}The quest was to defeat 5 monsters without being caught in a trap, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 357853,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 358058,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 360070,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}楽園守護者が言っていた、{br}楽園守護騎士からの伝言……{press}{clear}なぜ、私の名前を知っているのか？{br}楽園守護騎士とは、何者なのか？{press}{clear}この魂に封じられた記憶に、{br}何かヒントが隠されているかもしれない。{br}『結界』へ戻ろう。{br}記憶を取り戻そう。{press}",
   "command": 360315,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The message the Eden Warden delivered from an Eden Knight...{page}How does this knight know my name? Who is this Eden Knight?{page}The memory sealed in this soul may hold a clue. Let us return to the Sanctuary and recover my memory.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『獣王界』へ行くか？{press}",
   "command": 360876,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Beast King Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:01}ロレンスの影：{br}解けぬ謎に行き詰まった時は、{br}再び、謎の場所へ{br}行ってみることも大切じゃ。{press}",
   "command": 363494,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "When a riddle has you stumped, mind you, it pays to go back to where you found it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:01}ロレンスの影：{br}『歩みを阻む罠の壁。{br}　永遠に消えぬ楽園の守護。{br}　呪文知る者のみを選ぶ。』{press}",
   "command": 365638,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'A wall of traps bars the\\nway, Eden's ward unfading.{page}It chooses only those who\\nknow the spell.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:01}ロレンスの影：{br}ふむ。{br}謎を解くには、歩くのが一番じゃ。{br}分かっておるようじゃの。{press}",
   "command": 369146,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hmm. To solve a riddle, walking is best. Seems you know that already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:01}ロレンスの影：{br}未だ肉の中にいるお主は、{br}この『魂の世界』では無力な存在じゃ。{press}{clear}じゃから、イズィムら、４大精霊や{br}ワシの協力がなければ、何もできん。{br}まあ、お主も転生して『精霊』になれば、{br}こんな苦労はしなくても済むじゃろうよ。{press}",
   "command": 370168,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You are still bound to your flesh. Here in the World of Souls, you are powerless.{page}Without my help and that of the 4 Great Spirits, Izimu and the others, you can do nothing. Well, if you too were reborn as a spirit, you'd be spared all this trouble, I'd say.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:01}ロレンスの影：{br}この『守護界』も{br}昔は、美しい花が咲いていたもんじゃ。{br}今ではこのような炎だらけじゃがな。{press}",
   "command": 373364,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Beautiful flowers used to bloom here in the Guardian Realm too, you know. Now look at it. Nothing but flames.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 373842,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}楽園守護者が言っていた、{br}楽園守護騎士からの伝言……{press}{clear}なぜ、私の名前を知っているのか？{br}楽園守護騎士とは、何者なのか？{press}{clear}この魂に封じられた記憶に、{br}何かヒントが隠されているかもしれない。{br}『結界』へ戻ろう。{br}記憶を取り戻そう。{press}",
   "command": 374087,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The message the Eden Warden delivered from an Eden Knight...{page}How does this knight know my name? Who is this Eden Knight?{page}The memory sealed in this soul may hold a clue. Let us return to the Sanctuary and recover my memory.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}見えないかもしれないが、{br}前方に消えない罠がある。{press}",
   "command": 378839,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You may not be able to see it, but there is a trap ahead that does not vanish.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:01}ロレンスの影：{br}うむ…………消えぬ罠、じゃな。{br}さて、お主は、どうするかな？{press}",
   "command": 378982,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Yes... A trap that does not vanish, eh? Now then, what will you do?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:01}ロレンスの影：{br}ワシは影。{br}お主を導くべく定められし時をくり返す影{br}ワシに任せるんじゃ。{press}",
   "command": 379098,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I am a shadow. A shadow that repeats its appointed time, so as to guide you. Leave it to me, now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 379922,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}楽園守護者が言っていた、{br}楽園守護騎士からの伝言……{press}{clear}なぜ、私の名前を知っているのか？{br}楽園守護騎士とは、何者なのか？{press}{clear}この魂に封じられた記憶に、{br}何かヒントが隠されているかもしれない。{br}『結界』へ戻ろう。{br}記憶を取り戻そう。{press}",
   "command": 380167,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The message the Eden Warden delivered from an Eden Knight...{page}How does this knight know my name? Who is this Eden Knight?{page}The memory sealed in this soul may hold a clue. Let us return to the Sanctuary and recover my memory.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}ここの罠は、{br}普通の方法では消せないようね。{press}",
   "command": 381563,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It seems the traps here can't be removed by ordinary means.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}ここの罠は、{br}普通の方法では消せないようね。{press}",
   "command": 381771,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It seems the traps here can't be removed by ordinary means.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}ここの罠は、{br}普通の方法では消せないようね。{press}",
   "command": 381979,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It seems the traps here can't be removed by ordinary means.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}ここの罠は、{br}普通の方法では消せないようね。{press}",
   "command": 382187,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It seems the traps here can't be removed by ordinary means.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}ここの罠は、{br}普通の方法では消せないようね。{press}",
   "command": 382395,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It seems the traps here can't be removed by ordinary means.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 386182,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}楽園守護者が言っていた、{br}楽園守護騎士からの伝言……{press}{clear}なぜ、私の名前を知っているのか？{br}楽園守護騎士とは、何者なのか？{press}{clear}この魂に封じられた記憶に、{br}何かヒントが隠されているかもしれない。{br}『結界』へ戻ろう。{br}記憶を取り戻そう。{press}",
   "command": 386427,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The message the Eden Warden delivered from an Eden Knight...{page}How does this knight know my name? Who is this Eden Knight?{page}The memory sealed in this soul may hold a clue. Let us return to the Sanctuary and recover my memory.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 392914,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}楽園守護者が言っていた、{br}楽園守護騎士からの伝言……{press}{clear}なぜ、私の名前を知っているのか？{br}楽園守護騎士とは、何者なのか？{press}{clear}この魂に封じられた記憶に、{br}何かヒントが隠されているかもしれない。{br}『結界』へ戻ろう。{br}記憶を取り戻そう。{press}",
   "command": 393159,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The message the Eden Warden delivered from an Eden Knight...{page}How does this knight know my name? Who is this Eden Knight?{page}The memory sealed in this soul may hold a clue. Let us return to the Sanctuary and recover my memory.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}何者かの力で封じられている。{press}",
   "command": 395957,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is sealed by someone's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『豪剣界』へ行くか？{press}",
   "command": 396008,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Mighty Sword Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

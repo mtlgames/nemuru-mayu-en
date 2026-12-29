@@ -9,8 +9,8 @@
   "ptr": [
    61
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Logic Memory Sense Wits Vision Focus Craft Speed Adapt Gained",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23,8 +23,8 @@
   "ptr": [
    102
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Total",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "ptr": [
    5980
   ],
-  "en": "",
-  "status": "todo",
+  "en": "UNIT (Unit Parameters)\\nSee the parameters of the Great Spirit and doll when connected.\\nSee what the Great Spirit looks like.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "ptr": [
    5984
   ],
-  "en": "",
-  "status": "todo",
+  "en": "SPIRIT (Great Spirit Parameters)\\nSee the form and parameters of Great Spirits you have connected with.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "ptr": [
    5988
   ],
-  "en": "",
-  "status": "todo",
+  "en": "DOLL (Doll Parameters)\\nSee the parameters of the doll now in use.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "ptr": [
    5992
   ],
-  "en": "",
-  "status": "todo",
+  "en": "EXIT\\nLeaves the parameter menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "ptr": [
    6008
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Shows the unit's current level. The level is set by the four skill ranks and is a rough measure of strength.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "ptr": [
    6012
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The names of the parameters. These nine parameters decide the four skill ranks.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "ptr": [
    6016
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The unit's parameter values. Each is the sum of the Great Spirit's value and the doll's value.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "ptr": [
    6020
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Parameter values of the Great Spirit you are connected with.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "ptr": [
    6024
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The doll's parameter values.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "ptr": [
    6028
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The four skill ranks, set by the unit's parameter values.{page}POWER affects the strength of magic. LIFE affects Life Points.{page}TECH affects how well you perform coding. SPEED affects the length of Blank Time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "ptr": [
    6032
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Total IP gained in the Sanctuary or brought back from the labyrinth.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "ptr": [
    6056
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Longer window to Return magic with the same magic.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "ptr": [
    6060
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Great bluffing power. Enemy fails coding 10% of the time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "ptr": [
    6064
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Enemy waits till you act. 40% chance as a duel starts.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "ptr": [
    6068
   ],
-  "en": "",
-  "status": "todo",
+  "en": "5% chance to block any damage.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "ptr": [
    6072
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Only connected spirit's magic can be equipped. All skills +30%.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "ptr": [
    6076
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Boosts Return ability: its window grows even longer.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "ptr": [
    6080
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Under 25% LP, attack power drops 25%.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "ptr": [
    6084
   ],
-  "en": "",
-  "status": "todo",
+  "en": "At 75% LP or more, attack power rises 25%.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "ptr": [
    6088
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Under 25% LP,\\nattack -25%.\\n75% LP or more,\\nattack +25%.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "ptr": [
    6092
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Under 25% LP,\\nattack +25%.\\n75% LP or more,\\nattack -25%.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "ptr": [
    6096
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Abilities that work by chance trigger 10% more often.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -345,8 +345,8 @@
   "ptr": [
    6100
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Lets you cast magic for less LP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "ptr": [
    6104
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Better luck. Cancels Bad Luck if both are equipped.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,8 +373,8 @@
   "ptr": [
    6108
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Worse luck. Cancels Smart Luck if both are equipped.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,8 +387,8 @@
   "ptr": [
    6112
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Small chance to shorten Blank Time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,8 +401,8 @@
   "ptr": [
    6116
   ],
-  "en": "",
-  "status": "todo",
+  "en": "More IP gained after duels.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "ptr": [
    6120
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Less IP gained after duels.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -429,8 +429,8 @@
   "ptr": [
    6124
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Magic power tends to run low.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -443,8 +443,8 @@
   "ptr": [
    6128
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Magic power tends to stay near average.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   "ptr": [
    6132
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Magic power tends to run high.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -471,8 +471,8 @@
   "ptr": [
    6136
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Magic power becomes unstable.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,8 +485,8 @@
   "ptr": [
    6140
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Neither you nor the enemy can flee the Duel Space.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -514,8 +514,8 @@
   "ptr": [
    6148
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Coding is forced to cancel. High level: Code is hard to see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "ptr": [
    6152
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Weapons cannot be used. High level: weapon uses drop.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -542,8 +542,8 @@
   "ptr": [
    6156
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Rings and bracelets cannot be used.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -556,8 +556,8 @@
   "ptr": [
    6160
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Consumable items cannot be used.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -570,8 +570,8 @@
   "ptr": [
    6164
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Damage taken increases.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -584,8 +584,8 @@
   "ptr": [
    6168
   ],
-  "en": "",
-  "status": "todo",
+  "en": "You cannot move. High level: you cannot act.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -598,8 +598,8 @@
   "ptr": [
    6172
   ],
-  "en": "",
-  "status": "todo",
+  "en": "All 4 ranks are lowered.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -612,8 +612,8 @@
   "ptr": [
    11785
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Logic",
+  "status": "done",
   "notes": ""
  },
  {
@@ -626,8 +626,8 @@
   "ptr": [
    11793
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Memory",
+  "status": "done",
   "notes": ""
  },
  {
@@ -640,8 +640,8 @@
   "ptr": [
    11801
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Sense",
+  "status": "done",
   "notes": ""
  },
  {
@@ -654,8 +654,8 @@
   "ptr": [
    11809
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Wits",
+  "status": "done",
   "notes": ""
  },
  {
@@ -668,8 +668,8 @@
   "ptr": [
    11817
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Vision",
+  "status": "done",
   "notes": ""
  },
  {
@@ -682,8 +682,8 @@
   "ptr": [
    11825
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Focus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -696,8 +696,8 @@
   "ptr": [
    11833
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Craft",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "ptr": [
    11841
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Speed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -724,8 +724,8 @@
   "ptr": [
    11849
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Adapt",
+  "status": "done",
   "notes": ""
  },
  {
@@ -738,8 +738,8 @@
   "ptr": [
    13912
   ],
-  "en": "",
-  "status": "todo",
+  "en": "A doll has been born that will drag you into the Makai, the world inside this grimoire. Listen to me, and listen well.{page}Any moment now, 'it' will appear. ...It was the same for me. Lose the duel with 'it', and you'll be reborn in the Makai, like the rest of us.{page}If you want to go on living as a human being, you can't afford to lose that duel.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -752,8 +752,8 @@
   "ptr": [
    13920
   ],
-  "en": "",
-  "status": "todo",
+  "en": "We must set the doll's stats. Shall I decide them?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -766,8 +766,8 @@
   "ptr": [
    13924
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Please set the doll's stats! Or would it be better if I decided them?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -780,8 +780,8 @@
   "ptr": [
    13928
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Time to set the doll's stats. Or would you rather I decided them?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -794,8 +794,8 @@
   "ptr": [
    13932
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Go on, set the doll's stats. Well? Shall I decide them for you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -808,8 +808,8 @@
   "ptr": [
    13944
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Press ○ to set each stat. If you are lost, press SELECT.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -822,8 +822,8 @@
   "ptr": [
    13948
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Please press ○ to set each stat! If you get lost, please press SELECT!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -836,8 +836,8 @@
   "ptr": [
    13952
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Press ○ to set each stat. If you get lost, just hit SELECT.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -850,8 +850,8 @@
   "ptr": [
    13956
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Now press ○ and set each stat. If there's something you don't understand, press SELECT.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -864,8 +864,8 @@
   "ptr": [
    13968
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Controls:\\nPress ○ twice to set each stat. Use the up and down directional buttons to select a stat.{page}Set a value for every stat.{page}Do you want a Great Spirit to set them for you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -878,8 +878,8 @@
   "ptr": [
    13972
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Are these stats acceptable?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "ptr": [
    13976
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Are these stats okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -906,8 +906,8 @@
   "ptr": [
    13980
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Happy to go with these stats?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -920,8 +920,8 @@
   "ptr": [
    13984
   ],
-  "en": "",
-  "status": "todo",
+  "en": "So these stats satisfy you, do they?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -932,8 +932,8 @@
   "box": "dialogue",
   "jp": "{reset}{color:01}イズィム：{br}{color:11}性能値のバランスが良かった。{br}",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "The stats are well balanced.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "box": "dialogue",
   "jp": "{color:00}{sound:0C}{item:0080}{color:01}が手に入った{br}これは、私がドールに装備しておく。{press}{clear}",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "{item:0080}{color:01} obtained.\\nI will put it on the doll.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -956,8 +956,8 @@
   "box": "dialogue",
   "jp": "{reset}{color:02}シリコ：{br}{color:12}ボクたちは、運命に祝福されていマスね。{br}",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "Fate's smiling on us!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -968,8 +968,8 @@
   "box": "dialogue",
   "jp": "{color:00}{sound:0C}{item:0080}{color:02}が手に入りました{br}ボクが、ドールに装備しておきマス。{press}{clear}",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "{item:0080}{color:02} is ours!\\nI'll put it on the doll!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -980,8 +980,8 @@
   "box": "dialogue",
   "jp": "{reset}{color:03}ダクロ：{br}{color:13}性能値のバランスに応じて{br}",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "With stats that well balanced,",
+  "status": "done",
   "notes": ""
  },
  {
@@ -992,8 +992,8 @@
   "box": "dialogue",
   "jp": "{color:00}{sound:0C}{item:0080}{color:03}が手に入ったぜ{br}これは、俺がドールに装備しておこう。{press}{clear}",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "{item:0080}{color:03} is yours.\\nI'll fit it on the doll.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1004,8 +1004,8 @@
   "box": "dialogue",
   "jp": "{reset}{color:04}カソア：{br}{color:14}性能値がちょうどいい具合だったから{br}",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "Your stats were just right:",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1016,8 +1016,8 @@
   "box": "dialogue",
   "jp": "{color:00}{sound:0C}{item:0080}{color:04}が手に入ったわ。{br}あたしがドールに装備しておいてあげる。{press}{clear}",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "{item:0080}{color:04} is yours.\\nI'll even put it on the doll for you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1030,8 +1030,8 @@
   "ptr": [
    15784
   ],
-  "en": "",
-  "status": "todo",
+  "en": "War God Doll\\n(POWER DOLL)\\nMainly raises the Power skill.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1044,8 +1044,8 @@
   "ptr": [
    15788
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Pontiff Doll\\n(LIFE DOLL)\\nMainly raises the Life skill.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1058,8 +1058,8 @@
   "ptr": [
    15792
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Sage Doll\\n(TECH DOLL)\\nMainly raises the Technique skill.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1072,8 +1072,8 @@
   "ptr": [
    15796
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Demon King Doll\\n(SPEED DOLL)\\nMainly raises the Speed skill.",
+  "status": "done",
   "notes": ""
  }
 ]

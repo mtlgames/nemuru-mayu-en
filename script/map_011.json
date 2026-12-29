@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『虚無界』の隠しクエストをクリアした。{press}{clear}クエストは、足場を特定の回数{br}出現させることだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 819583,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Void Realm.{page}The quest was to make footholds appear a set number of times, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 829416,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 829621,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}何者かの力で封じられている。{press}",
   "command": 835395,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is sealed by someone's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『深き炎寺院界』へ行くか？{press}",
   "command": 835446,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Deep Fire Temple Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}私が、虚無の穴の上に魔力の道を作る。{br}ただし、魔力がかき消される場所には、{br}道を作れそうもない。{press}{clear}少しずつしか、道は作れないわ。{br}迷わぬように、気をつけて。{press}",
   "command": 841671,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I will make a path of magic over the pits of the void. But where magic is erased, I do not think I can make one.{page}I can only make the path a little at a time. Be careful not to lose your way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 846264,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}虚無の穴に、魂が飲み込まれる前に{br}取り戻すことができて、よかった。{press}{clear}これでまた、過去を取り戻せる……{press}",
   "command": 846329,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I am glad we recovered my soul before the pits of the void swallowed it.{page}Now I can win back more of my past...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}！{br}魂を飛ばすキースペルの罠が！{press}",
   "command": 846452,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...A keyspell trap. It sends the soul flying.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}……？{press}{clear}ああ、なるほど。{br}この虚無空間の上では、{br}『封印王』の魔力すらも届かないようだ。{br}この『魔界』自体が崩壊しているのか……{press}",
   "command": 846537,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...?{page}Ah. I see. Over this empty void, not even the Sealing King's magic can reach. Is the Makai itself falling apart...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}私が、虚無の穴の上に魔力の道を作る。{br}ただし、魔力がかき消される場所には、{br}道を作れそうもない。{press}{clear}少しずつしか、道は作れないわ。{br}迷わぬように、気をつけて。{press}",
   "command": 847556,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I will make a path of magic over the pits of the void. But where magic is erased, I do not think I can make one.{page}I can only make the path a little at a time. Be careful not to lose your way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}私が、虚無の穴の上に魔力の道を作る。{br}ただし、魔力がかき消される場所には、{br}道を作れそうもない。{press}{clear}少しずつしか、道は作れないわ。{br}迷わぬように、気をつけて。{press}",
   "command": 850347,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I will make a path of magic over the pits of the void. But where magic is erased, I do not think I can make one.{page}I can only make the path a little at a time. Be careful not to lose your way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}私が、虚無の穴の上に魔力の道を作る。{br}ただし、魔力がかき消される場所には、{br}道を作れそうもない。{press}{clear}少しずつしか、道は作れないわ。{br}迷わぬように、気をつけて。{press}",
   "command": 860795,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I will make a path of magic over the pits of the void. But where magic is erased, I do not think I can make one.{page}I can only make the path a little at a time. Be careful not to lose your way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}私が、虚無の穴の上に魔力の道を作る。{br}ただし、魔力がかき消される場所には、{br}道を作れそうもない。{press}{clear}少しずつしか、道は作れないわ。{br}迷わぬように、気をつけて。{press}",
   "command": 861194,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I will make a path of magic over the pits of the void. But where magic is erased, I do not think I can make one.{page}I can only make the path a little at a time. Be careful not to lose your way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}私が、虚無の穴の上に魔力の道を作る。{br}ただし、魔力がかき消される場所には、{br}道を作れそうもない。{press}{clear}少しずつしか、道は作れないわ。{br}迷わぬように、気をつけて。{press}",
   "command": 862076,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I will make a path of magic over the pits of the void. But where magic is erased, I do not think I can make one.{page}I can only make the path a little at a time. Be careful not to lose your way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}私が、虚無の穴の上に魔力の道を作る。{br}ただし、魔力がかき消される場所には、{br}道を作れそうもない。{press}{clear}少しずつしか、道は作れないわ。{br}迷わぬように、気をつけて。{press}",
   "command": 862779,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I will make a path of magic over the pits of the void. But where magic is erased, I do not think I can make one.{page}I can only make the path a little at a time. Be careful not to lose your way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}私が、虚無の穴の上に魔力の道を作る。{br}ただし、魔力がかき消される場所には、{br}道を作れそうもない。{press}{clear}少しずつしか、道は作れないわ。{br}迷わぬように、気をつけて。{press}",
   "command": 863307,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I will make a path of magic over the pits of the void. But where magic is erased, I do not think I can make one.{page}I can only make the path a little at a time. Be careful not to lose your way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『赤花屋敷界』へ行くか？{press}",
   "command": 865070,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Red Flower Manor Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

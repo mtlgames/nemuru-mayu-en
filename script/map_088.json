@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}何者かの力で封じられている。{press}",
   "command": 6000866,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is sealed by someone's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}何かの力で、封じられていマス。{press}",
   "command": 6000919,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Some kind of power is keeping it sealed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}何者かの力により封じられている。{press}",
   "command": 6000972,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed. Somebody's power at work.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:04}カソア：{color:14}{br}何者かによって封じられている。{press}",
   "command": 6001027,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Somebody's gone and sealed it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『過去界』へ行くか？{press}",
   "command": 6001081,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Realm of the Past?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『過去界』へ行きますカ？{press}",
   "command": 6001128,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Realm of the Past?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『過去界』へ行くかい？{press}",
   "command": 6001177,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Realm of the Past?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『過去界』へ行きたい？{press}",
   "command": 6001224,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Realm of the Past?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:00}妖術人形セレーネ：{br}ようやく、この時がやってきた。{press}{clear}妖術士・インの魂の裏側の存在{br}私が生まれた意味……{press}",
   "command": 6003440,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "At last, the hour has come.{page}I exist on the far side of the sorcerer In's soul. The reason I was born...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:00}セレーネ：{br}貴様を倒したかった……{br}倒して倒して倒して倒して倒す。{br}そうすれば、私を忘れないだろう？{press}",
   "command": 6003616,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I wanted to beat you...{page}Beat you and beat you and beat you and beat you and beat you. Then you would never forget me, would you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}妖術士・インの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるはず。{press}",
   "command": 6003746,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer In...{page}If we return to the Sanctuary, a little more of the truth of the Grimoire Incident should be revealed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}妖術士・インの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずデス。{press}",
   "command": 6003861,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer In!{page}If we go back to the Sanctuary, we'll get to hear a little more of the truth about the Grimoire Incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}妖術士・インの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるだろう。{press}",
   "command": 6003982,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer In...{page}Head back to the Sanctuary, and I'd say a little more of the truth of the Grimoire Incident will come to light.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:04}カソア：{color:14}{br}妖術士・インの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずよ。{press}",
   "command": 6004097,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer In...{page}Go back to the Sanctuary, and we should be told a little more of the truth about the Grimoire Incident.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:00}怪しげな魂を手に入れました。{press}",
   "command": 6004262,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a strange soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:00}怪しげな魂を手に入れました。{press}",
   "command": 6005270,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a strange soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:00}妖術人形ヘリオス：{br}我はヘリオス。{br}我が名を忘れることなかれ……{press}",
   "command": 6005416,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I am Helios. Never forget my name...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:00}妖術人形ヘリオス：{br}我は、妖術士・ヨウの魂を封ずる者。{br}封ずる者なくば、解放もなし。{br}我と貴様は、互いに互いを必要とした。{press}{clear}我は妖術人形・ヘリオス。{br}我が名を忘れることなかれ……{press}",
   "command": 6005554,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I am the one who seals the soul of the sorcerer You. Without one to seal, there can be no release. You and I had need of each other.{page}I am the Sorcery Doll Helios. Never forget my name...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるはず。{press}",
   "command": 6005761,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}If we return to the Sanctuary, a little more of the truth of the Grimoire Incident should be revealed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずデス。{press}",
   "command": 6005876,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You!{page}If we go back to the Sanctuary, we'll get to hear a little more of the truth about the Grimoire Incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるだろう。{press}",
   "command": 6005997,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}Head back to the Sanctuary, and I'd say a little more of the truth of the Grimoire Incident will come to light.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:04}カソア：{color:14}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずよ。{press}",
   "command": 6006112,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}Go back to the Sanctuary, and we should be told a little more of the truth about the Grimoire Incident.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:00}妖術人形セレーネ：{br}ようやく、この時がやってきた。{press}{clear}妖術士・インの魂の裏側の存在{br}私が生まれた意味……{press}",
   "command": 6006404,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "At last, the hour has come.{page}I exist on the far side of the sorcerer In's soul. The reason I was born...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:00}セレーネ：{br}貴様を倒したかった……{br}倒して倒して倒して倒して倒す。{br}そうすれば、私を忘れないだろう？{press}",
   "command": 6006580,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I wanted to beat you...{page}Beat you and beat you and beat you and beat you and beat you. Then you would never forget me, would you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}妖術士・インの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるはず。{press}",
   "command": 6006710,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer In...{page}If we return to the Sanctuary, a little more of the truth of the Grimoire Incident should be revealed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}妖術士・インの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずデス。{press}",
   "command": 6006825,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer In!{page}If we go back to the Sanctuary, we'll get to hear a little more of the truth about the Grimoire Incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}妖術士・インの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるだろう。{press}",
   "command": 6006946,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer In...{page}Head back to the Sanctuary, and I'd say a little more of the truth of the Grimoire Incident will come to light.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:04}カソア：{color:14}{br}妖術士・インの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずよ。{press}",
   "command": 6007061,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer In...{page}Go back to the Sanctuary, and we should be told a little more of the truth about the Grimoire Incident.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:00}怪しげな魂を手に入れました。{press}",
   "command": 6007226,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a strange soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:00}怪しげな魂を手に入れました。{press}",
   "command": 6007386,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a strange soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:00}妖術人形ヘリオス：{br}我はヘリオス。{br}我が名を忘れることなかれ……{press}",
   "command": 6007532,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I am Helios. Never forget my name...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:00}妖術人形ヘリオス：{br}我は、妖術士・ヨウの魂を封ずる者。{br}封ずる者なくば、解放もなし。{br}我と貴様は、互いに互いを必要とした。{press}{clear}我は妖術人形・ヘリオス。{br}我が名を忘れることなかれ……{press}",
   "command": 6007670,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I am the one who seals the soul of the sorcerer You. Without one to seal, there can be no release. You and I had need of each other.{page}I am the Sorcery Doll Helios. Never forget my name...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるはず。{press}",
   "command": 6007877,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}If we return to the Sanctuary, a little more of the truth of the Grimoire Incident should be revealed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずデス。{press}",
   "command": 6007992,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You!{page}If we go back to the Sanctuary, we'll get to hear a little more of the truth about the Grimoire Incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるだろう。{press}",
   "command": 6008113,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}Head back to the Sanctuary, and I'd say a little more of the truth of the Grimoire Incident will come to light.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:04}カソア：{color:14}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずよ。{press}",
   "command": 6008228,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}Go back to the Sanctuary, and we should be told a little more of the truth about the Grimoire Incident.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての罠を破壊する{br}ことだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 6008492,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Sorcery Doll Realm.{page}The quest was to destroy all the traps. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、全部の罠を壊す{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 6008649,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Sorcery Doll Realm!{page}It looks like the quest was to break all the traps. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての罠を破壊する{br}ことだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 6008858,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to destroy all the traps. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての罠を壊す{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 6009052,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to break all the traps. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての罠を破壊する{br}ことだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 6009384,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Sorcery Doll Realm.{page}The quest was to destroy all the traps. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、全部の罠を壊す{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 6009541,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Sorcery Doll Realm!{page}It looks like the quest was to break all the traps. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての罠を破壊する{br}ことだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 6009750,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to destroy all the traps. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての罠を壊す{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 6009944,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to break all the traps. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての罠を破壊する{br}ことだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 6010276,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Sorcery Doll Realm.{page}The quest was to destroy all the traps. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、全部の罠を壊す{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 6010433,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Sorcery Doll Realm!{page}It looks like the quest was to break all the traps. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての罠を破壊する{br}ことだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 6010642,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to destroy all the traps. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての罠を壊す{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 6010836,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to break all the traps. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての罠を破壊する{br}ことだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 6011168,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Sorcery Doll Realm.{page}The quest was to destroy all the traps. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、全部の罠を壊す{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 6011325,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Sorcery Doll Realm!{page}It looks like the quest was to break all the traps. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての罠を破壊する{br}ことだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 6011534,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to destroy all the traps. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての罠を壊す{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 6011728,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to break all the traps. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての罠を破壊する{br}ことだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 6012060,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Sorcery Doll Realm.{page}The quest was to destroy all the traps. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、全部の罠を壊す{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 6012217,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Sorcery Doll Realm!{page}It looks like the quest was to break all the traps. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての罠を破壊する{br}ことだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 6012426,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to destroy all the traps. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての罠を壊す{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 6012620,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to break all the traps. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての罠を破壊する{br}ことだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 6012952,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Sorcery Doll Realm.{page}The quest was to destroy all the traps. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、全部の罠を壊す{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 6013109,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Sorcery Doll Realm!{page}It looks like the quest was to break all the traps. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての罠を破壊する{br}ことだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 6013318,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to destroy all the traps. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての罠を壊す{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 6013512,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to break all the traps. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:00}セレーネ・ガードの声：{br}真月の妖術人形・セレーネ様……{br}この者を通します…………{press}",
   "command": 6013806,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sorcery Doll Selene-sama, of the true moon... I will let this one pass...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:00}セレーネ・ガード：{br}月の裏側の秘密……{br}人がそれを知る必要はない。{br}立ち去りたまえ……。{press}",
   "command": 6014148,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The secret of the far side of the moon... Humans have no need to know it. Kindly leave...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:00}セレーネ・ガード：{br}月の裏側の秘密……{br}人がそれを知る必要はない。{br}立ち去りたまえ……。{press}{clear}もしや、この私を倒すつもりか？{press}",
   "command": 6014246,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The secret of the far side of the moon... Humans have no need to know it. Kindly leave...{page}Or can it be that you intend to defeat me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:00}セレーネ・ガード：{br}では、立ち去るのだ……{press}",
   "command": 6014377,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Then leave...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:00}セレーネ・ガード：{br}やってみるがいい！{press}",
   "command": 6014428,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Try it, if you can!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:00}セレーネ・ガード：{br}美しく強き妖術人形こそ……{br}我らのアイドル……憧れの偶像…………{press}",
   "command": 6014501,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Sorcery Dolls, beautiful and strong... They are our idols... the images we adore...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "jp": "{color:00}ヘリオス・ガード：{br}妖術士・ヨウの魂は{br}金の魔鏡に眠る{br}太陽の内に秘められている。{press}{clear}立ち去れ……{press}",
   "command": 6014712,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "In the golden demon mirror sleeps the sun. Inside that sun is hidden the soul of the sorcerer You.{page}Leave this place...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "jp": "{color:00}ヘリオス・ガード：{br}妖術士・ヨウの魂は{br}金の魔鏡に眠る{br}太陽の内に秘められている。{press}{clear}立ち去るのだ……{br}もしや、この僕を倒すつもりなのかい？{press}",
   "command": 6014818,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "In the golden demon mirror sleeps the sun. Inside that sun is hidden the soul of the sorcerer You.{page}Off you go, then... Unless you've got your heart set on beating me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "jp": "{color:00}ヘリオス・ガード：{br}君との思い出こそ、僕が求めるもの。{br}そのためだけに、{br}君の歩みを妨げているのさ……{press}",
   "command": 6014966,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Memories with you are what I'm after. That's the one and only reason I'm standing in your way...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{color:00}ヘリオス・ガード：{br}うれしいよ。{press}",
   "command": 6015075,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've made me happy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "jp": "{color:00}ヘリオス・ガード：{br}これまで君と戦った者は{br}どれだけ君の記憶に残っているのかな。{press}",
   "command": 6015142,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Of all those who've fought you so far... how many do you still remember, I wonder?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての罠を破壊する{br}ことだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 6015392,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Sorcery Doll Realm.{page}The quest was to destroy all the traps. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、全部の罠を壊す{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 6015549,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Sorcery Doll Realm!{page}It looks like the quest was to break all the traps. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,8 +957,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての罠を破壊する{br}ことだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 6015758,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to destroy all the traps. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての罠を壊す{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 6015952,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to break all the traps. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -983,8 +983,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての罠を破壊する{br}ことだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 6016284,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Sorcery Doll Realm.{page}The quest was to destroy all the traps. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -996,8 +996,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、全部の罠を壊す{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 6016441,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Sorcery Doll Realm!{page}It looks like the quest was to break all the traps. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1009,8 +1009,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての罠を破壊する{br}ことだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 6016650,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to destroy all the traps. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1022,8 +1022,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての罠を壊す{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 6016844,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to break all the traps. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1035,8 +1035,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての罠を破壊する{br}ことだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 6017176,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Sorcery Doll Realm.{page}The quest was to destroy all the traps. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1048,8 +1048,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、全部の罠を壊す{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 6017333,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Sorcery Doll Realm!{page}It looks like the quest was to break all the traps. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,8 +1061,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての罠を破壊する{br}ことだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 6017542,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to destroy all the traps. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,8 +1074,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての罠を壊す{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 6017736,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to break all the traps. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての罠を破壊する{br}ことだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 6018068,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Sorcery Doll Realm.{page}The quest was to destroy all the traps. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1100,8 +1100,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、全部の罠を壊す{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 6018225,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Sorcery Doll Realm!{page}It looks like the quest was to break all the traps. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1113,8 +1113,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての罠を破壊する{br}ことだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 6018434,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to destroy all the traps. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1126,8 +1126,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての罠を壊す{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 6018628,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to break all the traps. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1139,8 +1139,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『陽光寺院界』へ行くか？{press}",
   "command": 6019349,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Sunlight Temple Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1152,8 +1152,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『陽光寺院界』へ行きますカ？{press}",
   "command": 6019400,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Sunlight Temple Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1165,8 +1165,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『陽光寺院界』へ行くかい？{press}",
   "command": 6019453,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Sunlight Temple Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,8 +1178,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『陽光寺院界』へ行きたい？{press}",
   "command": 6019504,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Sunlight Temple Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

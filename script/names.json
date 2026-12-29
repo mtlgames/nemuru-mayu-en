@@ -7,8 +7,8 @@
   "box": "enemy",
   "jp": "敵000",
   "enemy": 0,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 000",
+  "status": "done",
   "notes": ""
  },
  {
@@ -19,8 +19,8 @@
   "box": "enemy",
   "jp": "ネガティブ・イズィム",
   "enemy": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Negative Izimu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -31,8 +31,8 @@
   "box": "enemy",
   "jp": "ネガティブ・シリコ",
   "enemy": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Negative Cirico",
+  "status": "done",
   "notes": ""
  },
  {
@@ -43,8 +43,8 @@
   "box": "enemy",
   "jp": "ネガティブ・ダクロ",
   "enemy": 3,
-  "en": "",
-  "status": "todo",
+  "en": "Negative Dakuro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -55,8 +55,8 @@
   "box": "enemy",
   "jp": "ネガティブ・カソア",
   "enemy": 4,
-  "en": "",
-  "status": "todo",
+  "en": "Negative Kasoa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -67,8 +67,8 @@
   "box": "enemy",
   "jp": "妖術人形・ヘリオス",
   "enemy": 5,
-  "en": "",
-  "status": "todo",
+  "en": "Sorcery Doll Helios",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "box": "enemy",
   "jp": "妖術人形・セレーネ",
   "enemy": 6,
-  "en": "",
-  "status": "todo",
+  "en": "Sorcery Doll Selene",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "box": "enemy",
   "jp": "楽園守護者・プリーモ",
   "enemy": 7,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Primo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -103,8 +103,8 @@
   "box": "enemy",
   "jp": "楽園守護者・プリーモ",
   "enemy": 8,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Primo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -115,8 +115,8 @@
   "box": "enemy",
   "jp": "楽園守護者・プリーモ",
   "enemy": 9,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Primo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "enemy",
   "jp": "楽園守護者・プリーモ",
   "enemy": 10,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Primo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -139,8 +139,8 @@
   "box": "enemy",
   "jp": "楽園守護者・セコンド",
   "enemy": 11,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Secondo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "box": "enemy",
   "jp": "楽園守護者・セコンド",
   "enemy": 12,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Secondo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "box": "enemy",
   "jp": "楽園守護者・セコンド",
   "enemy": 13,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Secondo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -175,8 +175,8 @@
   "box": "enemy",
   "jp": "楽園守護者・セコンド",
   "enemy": 14,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Secondo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
   "box": "enemy",
   "jp": "楽園守護者・テルツォ",
   "enemy": 15,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Terzo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -199,8 +199,8 @@
   "box": "enemy",
   "jp": "楽園守護者・テルツォ",
   "enemy": 16,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Terzo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -211,8 +211,8 @@
   "box": "enemy",
   "jp": "楽園守護者・テルツォ",
   "enemy": 17,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Terzo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -223,8 +223,8 @@
   "box": "enemy",
   "jp": "楽園守護者・テルツォ",
   "enemy": 18,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Terzo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -235,8 +235,8 @@
   "box": "enemy",
   "jp": "楽園守護者・クアルト",
   "enemy": 19,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Quarto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "box": "enemy",
   "jp": "楽園守護者・クアルト",
   "enemy": 20,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Quarto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "enemy",
   "jp": "楽園守護者・クアルト",
   "enemy": 21,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Quarto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -271,8 +271,8 @@
   "box": "enemy",
   "jp": "楽園守護者・クアルト",
   "enemy": 22,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Quarto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -283,8 +283,8 @@
   "box": "enemy",
   "jp": "楽園守護者・クイント",
   "enemy": 23,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Quinto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -295,8 +295,8 @@
   "box": "enemy",
   "jp": "楽園守護者・クイント",
   "enemy": 24,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Quinto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "box": "enemy",
   "jp": "楽園守護者・クイント",
   "enemy": 25,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Quinto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,8 +319,8 @@
   "box": "enemy",
   "jp": "楽園守護者・クイント",
   "enemy": 26,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Warden Quinto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "box": "enemy",
   "jp": "楽園守護騎士メラン",
   "enemy": 27,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Knight Melan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -343,8 +343,8 @@
   "box": "enemy",
   "jp": "楽園守護騎士アスール",
   "enemy": 28,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Knight Azul",
+  "status": "done",
   "notes": ""
  },
  {
@@ -355,8 +355,8 @@
   "box": "enemy",
   "jp": "楽園守護騎士ヴァイス",
   "enemy": 29,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Knight Weiss",
+  "status": "done",
   "notes": ""
  },
  {
@@ -367,8 +367,8 @@
   "box": "enemy",
   "jp": "楽園守護騎士ルブルム",
   "enemy": 30,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Knight Rubrum",
+  "status": "done",
   "notes": ""
  },
  {
@@ -379,8 +379,8 @@
   "box": "enemy",
   "jp": "封印王",
   "enemy": 31,
-  "en": "",
-  "status": "todo",
+  "en": "Sealing King",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "box": "enemy",
   "jp": "マッキナ・ロッソ",
   "enemy": 32,
-  "en": "",
-  "status": "todo",
+  "en": "Macchina Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -403,8 +403,8 @@
   "box": "enemy",
   "jp": "マッキナ・アズーロ",
   "enemy": 33,
-  "en": "",
-  "status": "todo",
+  "en": "Macchina Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "box": "enemy",
   "jp": "マッキナ・ビアンコ",
   "enemy": 34,
-  "en": "",
-  "status": "todo",
+  "en": "Macchina Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -427,8 +427,8 @@
   "box": "enemy",
   "jp": "マッキナ・ネーロ",
   "enemy": 35,
-  "en": "",
-  "status": "todo",
+  "en": "Macchina Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -439,8 +439,8 @@
   "box": "enemy",
   "jp": "ホーラ・ロッソ",
   "enemy": 36,
-  "en": "",
-  "status": "todo",
+  "en": "Hora Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -451,8 +451,8 @@
   "box": "enemy",
   "jp": "ホーラ・アズーロ",
   "enemy": 37,
-  "en": "",
-  "status": "todo",
+  "en": "Hora Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "box": "enemy",
   "jp": "ホーラ・ビアンコ",
   "enemy": 38,
-  "en": "",
-  "status": "todo",
+  "en": "Hora Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,8 +475,8 @@
   "box": "enemy",
   "jp": "ホーラ・ネーロ",
   "enemy": 39,
-  "en": "",
-  "status": "todo",
+  "en": "Hora Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -487,8 +487,8 @@
   "box": "enemy",
   "jp": "ホーラ・オーロ",
   "enemy": 40,
-  "en": "",
-  "status": "todo",
+  "en": "Hora Oro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "box": "enemy",
   "jp": "ホーラ・アルジェント",
   "enemy": 41,
-  "en": "",
-  "status": "todo",
+  "en": "Hora Argento",
+  "status": "done",
   "notes": ""
  },
  {
@@ -511,8 +511,8 @@
   "box": "enemy",
   "jp": "闘神人形",
   "enemy": 42,
-  "en": "",
-  "status": "todo",
+  "en": "War God Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "box": "enemy",
   "jp": "賢者人形",
   "enemy": 43,
-  "en": "",
-  "status": "todo",
+  "en": "Sage Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -535,8 +535,8 @@
   "box": "enemy",
   "jp": "法皇人形",
   "enemy": 44,
-  "en": "",
-  "status": "todo",
+  "en": "Pontiff Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -547,8 +547,8 @@
   "box": "enemy",
   "jp": "魔王人形",
   "enemy": 45,
-  "en": "",
-  "status": "todo",
+  "en": "Demon King Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -559,8 +559,8 @@
   "box": "enemy",
   "jp": "闘神人形",
   "enemy": 46,
-  "en": "",
-  "status": "todo",
+  "en": "War God Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -571,8 +571,8 @@
   "box": "enemy",
   "jp": "賢者人形",
   "enemy": 47,
-  "en": "",
-  "status": "todo",
+  "en": "Sage Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,8 +583,8 @@
   "box": "enemy",
   "jp": "法皇人形",
   "enemy": 48,
-  "en": "",
-  "status": "todo",
+  "en": "Pontiff Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -595,8 +595,8 @@
   "box": "enemy",
   "jp": "魔王人形",
   "enemy": 49,
-  "en": "",
-  "status": "todo",
+  "en": "Demon King Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -607,8 +607,8 @@
   "box": "enemy",
   "jp": "水晶人形",
   "enemy": 50,
-  "en": "",
-  "status": "todo",
+  "en": "Crystal Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "box": "enemy",
   "jp": "水晶人形",
   "enemy": 51,
-  "en": "",
-  "status": "todo",
+  "en": "Crystal Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -631,8 +631,8 @@
   "box": "enemy",
   "jp": "炎寺院の者",
   "enemy": 52,
-  "en": "",
-  "status": "todo",
+  "en": "Fire Acolyte",
+  "status": "done",
   "notes": ""
  },
  {
@@ -643,8 +643,8 @@
   "box": "enemy",
   "jp": "深き炎寺院の者",
   "enemy": 53,
-  "en": "",
-  "status": "todo",
+  "en": "Deep Fire Acolyte",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,8 +655,8 @@
   "box": "enemy",
   "jp": "炎寺院の司祭",
   "enemy": 54,
-  "en": "",
-  "status": "todo",
+  "en": "Fire Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -667,8 +667,8 @@
   "box": "enemy",
   "jp": "魔炎人マール",
   "enemy": 55,
-  "en": "",
-  "status": "todo",
+  "en": "Flamefiend Marc",
+  "status": "done",
   "notes": ""
  },
  {
@@ -679,8 +679,8 @@
   "box": "enemy",
   "jp": "魔炎人フィーヌ",
   "enemy": 56,
-  "en": "",
-  "status": "todo",
+  "en": "Flamefiend Fine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -691,8 +691,8 @@
   "box": "enemy",
   "jp": "氷寺院の者",
   "enemy": 57,
-  "en": "",
-  "status": "todo",
+  "en": "Ice Acolyte",
+  "status": "done",
   "notes": ""
  },
  {
@@ -703,8 +703,8 @@
   "box": "enemy",
   "jp": "深き氷寺院の者",
   "enemy": 58,
-  "en": "",
-  "status": "todo",
+  "en": "Deep Ice Acolyte",
+  "status": "done",
   "notes": ""
  },
  {
@@ -715,8 +715,8 @@
   "box": "enemy",
   "jp": "氷寺院の司祭",
   "enemy": 59,
-  "en": "",
-  "status": "todo",
+  "en": "Ice Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -727,8 +727,8 @@
   "box": "enemy",
   "jp": "魔氷人グラッパ",
   "enemy": 60,
-  "en": "",
-  "status": "todo",
+  "en": "Icefiend Grappa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -739,8 +739,8 @@
   "box": "enemy",
   "jp": "魔氷人アクアヴィーテ",
   "enemy": 61,
-  "en": "",
-  "status": "todo",
+  "en": "Icefiend Acquavite",
+  "status": "done",
   "notes": ""
  },
  {
@@ -751,8 +751,8 @@
   "box": "enemy",
   "jp": "光寺院の者",
   "enemy": 62,
-  "en": "",
-  "status": "todo",
+  "en": "Light Acolyte",
+  "status": "done",
   "notes": ""
  },
  {
@@ -763,8 +763,8 @@
   "box": "enemy",
   "jp": "深き光寺院の者",
   "enemy": 63,
-  "en": "",
-  "status": "todo",
+  "en": "Deep Light Acolyte",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "box": "enemy",
   "jp": "光寺院の司祭",
   "enemy": 64,
-  "en": "",
-  "status": "todo",
+  "en": "Light Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -787,8 +787,8 @@
   "box": "enemy",
   "jp": "魔光人シェリー",
   "enemy": 65,
-  "en": "",
-  "status": "todo",
+  "en": "Lightfiend Sherry",
+  "status": "done",
   "notes": ""
  },
  {
@@ -799,8 +799,8 @@
   "box": "enemy",
   "jp": "魔光人スプマンテ",
   "enemy": 66,
-  "en": "",
-  "status": "todo",
+  "en": "Lightfiend Spumante",
+  "status": "done",
   "notes": ""
  },
  {
@@ -811,8 +811,8 @@
   "box": "enemy",
   "jp": "闇寺院の者",
   "enemy": 67,
-  "en": "",
-  "status": "todo",
+  "en": "Dark Acolyte",
+  "status": "done",
   "notes": ""
  },
  {
@@ -823,8 +823,8 @@
   "box": "enemy",
   "jp": "深き闇寺院の者",
   "enemy": 68,
-  "en": "",
-  "status": "todo",
+  "en": "Deep Dark Acolyte",
+  "status": "done",
   "notes": ""
  },
  {
@@ -835,8 +835,8 @@
   "box": "enemy",
   "jp": "闇寺院の司祭",
   "enemy": 69,
-  "en": "",
-  "status": "todo",
+  "en": "Dark Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -847,8 +847,8 @@
   "box": "enemy",
   "jp": "魔闇人マディラ",
   "enemy": 70,
-  "en": "",
-  "status": "todo",
+  "en": "Darkfiend Madeira",
+  "status": "done",
   "notes": ""
  },
  {
@@ -859,8 +859,8 @@
   "box": "enemy",
   "jp": "魔闇人ポルト",
   "enemy": 71,
-  "en": "",
-  "status": "todo",
+  "en": "Darkfiend Porto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -871,8 +871,8 @@
   "box": "enemy",
   "jp": "陽光寺院の者",
   "enemy": 72,
-  "en": "",
-  "status": "todo",
+  "en": "Sunlight Acolyte",
+  "status": "done",
   "notes": ""
  },
  {
@@ -883,8 +883,8 @@
   "box": "enemy",
   "jp": "陽光寺院の者",
   "enemy": 73,
-  "en": "",
-  "status": "todo",
+  "en": "Sunlight Acolyte",
+  "status": "done",
   "notes": ""
  },
  {
@@ -895,8 +895,8 @@
   "box": "enemy",
   "jp": "陽光寺院の司祭",
   "enemy": 74,
-  "en": "",
-  "status": "todo",
+  "en": "Sunlight Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -907,8 +907,8 @@
   "box": "enemy",
   "jp": "ソーリス",
   "enemy": 75,
-  "en": "",
-  "status": "todo",
+  "en": "Solis",
+  "status": "done",
   "notes": ""
  },
  {
@@ -919,8 +919,8 @@
   "box": "enemy",
   "jp": "ソーリス・ルクス",
   "enemy": 76,
-  "en": "",
-  "status": "todo",
+  "en": "Solis Lux",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "box": "enemy",
   "jp": "月光寺院の者",
   "enemy": 77,
-  "en": "",
-  "status": "todo",
+  "en": "Moonlight Acolyte",
+  "status": "done",
   "notes": ""
  },
  {
@@ -943,8 +943,8 @@
   "box": "enemy",
   "jp": "月光寺院の者",
   "enemy": 78,
-  "en": "",
-  "status": "todo",
+  "en": "Moonlight Acolyte",
+  "status": "done",
   "notes": ""
  },
  {
@@ -955,8 +955,8 @@
   "box": "enemy",
   "jp": "月光寺院の司祭",
   "enemy": 79,
-  "en": "",
-  "status": "todo",
+  "en": "Moonlight Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -967,8 +967,8 @@
   "box": "enemy",
   "jp": "ルーメン",
   "enemy": 80,
-  "en": "",
-  "status": "todo",
+  "en": "Lumen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -979,8 +979,8 @@
   "box": "enemy",
   "jp": "ルーメン・ルナーエ",
   "enemy": 81,
-  "en": "",
-  "status": "todo",
+  "en": "Lumen Lunae",
+  "status": "done",
   "notes": ""
  },
  {
@@ -991,8 +991,8 @@
   "box": "enemy",
   "jp": "魔花パパルナ",
   "enemy": 82,
-  "en": "",
-  "status": "todo",
+  "en": "Hexbloom Paparuna",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1003,8 +1003,8 @@
   "box": "enemy",
   "jp": "魔花ロッサ・ロッサ",
   "enemy": 83,
-  "en": "",
-  "status": "todo",
+  "en": "Hexbloom Rossa Rossa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1015,8 +1015,8 @@
   "box": "enemy",
   "jp": "魔花リーリウム",
   "enemy": 84,
-  "en": "",
-  "status": "todo",
+  "en": "Hexbloom Lilium",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1027,8 +1027,8 @@
   "box": "enemy",
   "jp": "魔花ロアロア",
   "enemy": 85,
-  "en": "",
-  "status": "todo",
+  "en": "Hexbloom Loa Loa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1039,8 +1039,8 @@
   "box": "enemy",
   "jp": "魔花パパルナ",
   "enemy": 86,
-  "en": "",
-  "status": "todo",
+  "en": "Hexbloom Paparuna",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1051,8 +1051,8 @@
   "box": "enemy",
   "jp": "魔花ロッサ・ロッサ",
   "enemy": 87,
-  "en": "",
-  "status": "todo",
+  "en": "Hexbloom Rossa Rossa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1063,8 +1063,8 @@
   "box": "enemy",
   "jp": "魔花リーリウム",
   "enemy": 88,
-  "en": "",
-  "status": "todo",
+  "en": "Hexbloom Lilium",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1075,8 +1075,8 @@
   "box": "enemy",
   "jp": "魔花ロアロア",
   "enemy": 89,
-  "en": "",
-  "status": "todo",
+  "en": "Hexbloom Loa Loa",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "box": "enemy",
   "jp": "バリック",
   "enemy": 90,
-  "en": "",
-  "status": "todo",
+  "en": "Barrique",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1099,8 +1099,8 @@
   "box": "enemy",
   "jp": "マセラシオン",
   "enemy": 91,
-  "en": "",
-  "status": "todo",
+  "en": "Maceration",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1111,8 +1111,8 @@
   "box": "enemy",
   "jp": "アッサンブラージュ",
   "enemy": 92,
-  "en": "",
-  "status": "todo",
+  "en": "Assemblage",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1123,8 +1123,8 @@
   "box": "enemy",
   "jp": "テロワール",
   "enemy": 93,
-  "en": "",
-  "status": "todo",
+  "en": "Terroir",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1135,8 +1135,8 @@
   "box": "enemy",
   "jp": "幻霧人ソルダート",
   "enemy": 94,
-  "en": "",
-  "status": "todo",
+  "en": "Mistwraith Soldato",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1147,8 +1147,8 @@
   "box": "enemy",
   "jp": "幻霧人トルペディネ",
   "enemy": 95,
-  "en": "",
-  "status": "todo",
+  "en": "Mistwraith Torpedine",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1159,8 +1159,8 @@
   "box": "enemy",
   "jp": "幻霧人アックザード",
   "enemy": 96,
-  "en": "",
-  "status": "todo",
+  "en": "Mistwraith Acquzard",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1171,8 +1171,8 @@
   "box": "enemy",
   "jp": "幻霧人オッソ",
   "enemy": 97,
-  "en": "",
-  "status": "todo",
+  "en": "Mistwraith Osso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1183,8 +1183,8 @@
   "box": "enemy",
   "jp": "霧王イグニス",
   "enemy": 98,
-  "en": "",
-  "status": "todo",
+  "en": "Mist King Ignis",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1195,8 +1195,8 @@
   "box": "enemy",
   "jp": "霧王ローレライ",
   "enemy": 99,
-  "en": "",
-  "status": "todo",
+  "en": "Mist King Lorelei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1207,8 +1207,8 @@
   "box": "enemy",
   "jp": "霧王アンジェロ",
   "enemy": 100,
-  "en": "",
-  "status": "todo",
+  "en": "Mist King Angelo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1219,8 +1219,8 @@
   "box": "enemy",
   "jp": "霧王ノスフェラトゥ",
   "enemy": 101,
-  "en": "",
-  "status": "todo",
+  "en": "Mist King Nosferatu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1231,8 +1231,8 @@
   "box": "enemy",
   "jp": "妖猫シット",
   "enemy": 102,
-  "en": "",
-  "status": "todo",
+  "en": "Demon Cat Envy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,8 +1243,8 @@
   "box": "enemy",
   "jp": "アズーロ・サポーネ",
   "enemy": 103,
-  "en": "",
-  "status": "todo",
+  "en": "Azzurro Sapone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1255,8 +1255,8 @@
   "box": "enemy",
   "jp": "ビアンコ・サポーネ",
   "enemy": 104,
-  "en": "",
-  "status": "todo",
+  "en": "Bianco Sapone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1267,8 +1267,8 @@
   "box": "enemy",
   "jp": "オーロ・サポーネ",
   "enemy": 105,
-  "en": "",
-  "status": "todo",
+  "en": "Oro Sapone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1279,8 +1279,8 @@
   "box": "enemy",
   "jp": "アーゴ・ロッソ",
   "enemy": 106,
-  "en": "",
-  "status": "todo",
+  "en": "Ago Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1291,8 +1291,8 @@
   "box": "enemy",
   "jp": "アーゴ・ネーロ",
   "enemy": 107,
-  "en": "",
-  "status": "todo",
+  "en": "Ago Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1303,8 +1303,8 @@
   "box": "enemy",
   "jp": "アーゴ・アルジェント",
   "enemy": 108,
-  "en": "",
-  "status": "todo",
+  "en": "Ago Argento",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1315,8 +1315,8 @@
   "box": "enemy",
   "jp": "ウメボ・ロッソ",
   "enemy": 109,
-  "en": "",
-  "status": "todo",
+  "en": "Prunello Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1327,8 +1327,8 @@
   "box": "enemy",
   "jp": "ウメボ・アズーロ",
   "enemy": 110,
-  "en": "",
-  "status": "todo",
+  "en": "Prunello Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1339,8 +1339,8 @@
   "box": "enemy",
   "jp": "ウメボ・ビアンコ",
   "enemy": 111,
-  "en": "",
-  "status": "todo",
+  "en": "Prunello Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1351,8 +1351,8 @@
   "box": "enemy",
   "jp": "ウメボ・ネーロ",
   "enemy": 112,
-  "en": "",
-  "status": "todo",
+  "en": "Prunello Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1363,8 +1363,8 @@
   "box": "enemy",
   "jp": "ソラマ・ロッソ",
   "enemy": 113,
-  "en": "",
-  "status": "todo",
+  "en": "Favabeano Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1375,8 +1375,8 @@
   "box": "enemy",
   "jp": "ソラマ・アズーロ",
   "enemy": 114,
-  "en": "",
-  "status": "todo",
+  "en": "Favabeano Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1387,8 +1387,8 @@
   "box": "enemy",
   "jp": "ソラマ・ビアンコ",
   "enemy": 115,
-  "en": "",
-  "status": "todo",
+  "en": "Favabeano Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1399,8 +1399,8 @@
   "box": "enemy",
   "jp": "ソラマ・ネーロ",
   "enemy": 116,
-  "en": "",
-  "status": "todo",
+  "en": "Favabeano Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1411,8 +1411,8 @@
   "box": "enemy",
   "jp": "ロッソ・イーモ",
   "enemy": 117,
-  "en": "",
-  "status": "todo",
+  "en": "Rosso Spuddo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1423,8 +1423,8 @@
   "box": "enemy",
   "jp": "アズーロ・イーモ",
   "enemy": 118,
-  "en": "",
-  "status": "todo",
+  "en": "Azzurro Spuddo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1435,8 +1435,8 @@
   "box": "enemy",
   "jp": "ビアンコ・イーモ",
   "enemy": 119,
-  "en": "",
-  "status": "todo",
+  "en": "Bianco Spuddo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1447,8 +1447,8 @@
   "box": "enemy",
   "jp": "ネーロ・イーモ",
   "enemy": 120,
-  "en": "",
-  "status": "todo",
+  "en": "Nero Spuddo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1459,8 +1459,8 @@
   "box": "enemy",
   "jp": "ミーギ・ロッソ",
   "enemy": 121,
-  "en": "",
-  "status": "todo",
+  "en": "Rightarmo Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1471,8 +1471,8 @@
   "box": "enemy",
   "jp": "ミーギ・アズーロ",
   "enemy": 122,
-  "en": "",
-  "status": "todo",
+  "en": "Rightarmo Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1483,8 +1483,8 @@
   "box": "enemy",
   "jp": "ミーギ・ビアンコ",
   "enemy": 123,
-  "en": "",
-  "status": "todo",
+  "en": "Rightarmo Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1495,8 +1495,8 @@
   "box": "enemy",
   "jp": "ミーギ・ネーロ",
   "enemy": 124,
-  "en": "",
-  "status": "todo",
+  "en": "Rightarmo Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1507,8 +1507,8 @@
   "box": "enemy",
   "jp": "クードデ・ロッソ",
   "enemy": 125,
-  "en": "",
-  "status": "todo",
+  "en": "Barefisto Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1519,8 +1519,8 @@
   "box": "enemy",
   "jp": "クードデ・アズーロ",
   "enemy": 126,
-  "en": "",
-  "status": "todo",
+  "en": "Barefisto Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1531,8 +1531,8 @@
   "box": "enemy",
   "jp": "クードデ・ビアンコ",
   "enemy": 127,
-  "en": "",
-  "status": "todo",
+  "en": "Barefisto Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1543,8 +1543,8 @@
   "box": "enemy",
   "jp": "クードデ・ネーロ",
   "enemy": 128,
-  "en": "",
-  "status": "todo",
+  "en": "Barefisto Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1555,8 +1555,8 @@
   "box": "enemy",
   "jp": "ロッソ・オノマ",
   "enemy": 129,
-  "en": "",
-  "status": "todo",
+  "en": "Rosso Axemano",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1567,8 +1567,8 @@
   "box": "enemy",
   "jp": "アズーロ・オノマ",
   "enemy": 130,
-  "en": "",
-  "status": "todo",
+  "en": "Azzurro Axemano",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1579,8 +1579,8 @@
   "box": "enemy",
   "jp": "ビアンコ・オノマ",
   "enemy": 131,
-  "en": "",
-  "status": "todo",
+  "en": "Bianco Axemano",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1591,8 +1591,8 @@
   "box": "enemy",
   "jp": "ネーロ・オノマ",
   "enemy": 132,
-  "en": "",
-  "status": "todo",
+  "en": "Nero Axemano",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1603,8 +1603,8 @@
   "box": "enemy",
   "jp": "岩石の王子",
   "enemy": 133,
-  "en": "",
-  "status": "todo",
+  "en": "Prince of Stone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1615,8 +1615,8 @@
   "box": "enemy",
   "jp": "岩石の王",
   "enemy": 134,
-  "en": "",
-  "status": "todo",
+  "en": "King of Stone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1627,8 +1627,8 @@
   "box": "enemy",
   "jp": "ニンジ・ロッソ",
   "enemy": 135,
-  "en": "",
-  "status": "todo",
+  "en": "Carroto Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1639,8 +1639,8 @@
   "box": "enemy",
   "jp": "ニンジ・アズーロ",
   "enemy": 136,
-  "en": "",
-  "status": "todo",
+  "en": "Carroto Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1651,8 +1651,8 @@
   "box": "enemy",
   "jp": "ニンジ・ビアンコ",
   "enemy": 137,
-  "en": "",
-  "status": "todo",
+  "en": "Carroto Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1663,8 +1663,8 @@
   "box": "enemy",
   "jp": "ニンジ・ネーロ",
   "enemy": 138,
-  "en": "",
-  "status": "todo",
+  "en": "Carroto Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1675,8 +1675,8 @@
   "box": "enemy",
   "jp": "ジュモ・ロッソ",
   "enemy": 139,
-  "en": "",
-  "status": "todo",
+  "en": "Treeno Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1687,8 +1687,8 @@
   "box": "enemy",
   "jp": "ジュモ・アズーロ",
   "enemy": 140,
-  "en": "",
-  "status": "todo",
+  "en": "Treeno Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1699,8 +1699,8 @@
   "box": "enemy",
   "jp": "ジュモ・ビアンコ",
   "enemy": 141,
-  "en": "",
-  "status": "todo",
+  "en": "Treeno Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1711,8 +1711,8 @@
   "box": "enemy",
   "jp": "ジュモ・ネーロ",
   "enemy": 142,
-  "en": "",
-  "status": "todo",
+  "en": "Treeno Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1723,8 +1723,8 @@
   "box": "enemy",
   "jp": "カーレッキ・ロッソ",
   "enemy": 143,
-  "en": "",
-  "status": "todo",
+  "en": "Deadwoodo Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1735,8 +1735,8 @@
   "box": "enemy",
   "jp": "カーレッキ・アズーロ",
   "enemy": 144,
-  "en": "",
-  "status": "todo",
+  "en": "Deadwoodo Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1747,8 +1747,8 @@
   "box": "enemy",
   "jp": "カーレッキ・ビアンコ",
   "enemy": 145,
-  "en": "",
-  "status": "todo",
+  "en": "Deadwoodo Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1759,8 +1759,8 @@
   "box": "enemy",
   "jp": "カーレッキ・ネーロ",
   "enemy": 146,
-  "en": "",
-  "status": "todo",
+  "en": "Deadwoodo Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1771,8 +1771,8 @@
   "box": "enemy",
   "jp": "コーネ・ロッソ",
   "enemy": 147,
-  "en": "",
-  "status": "todo",
+  "en": "Rootino Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1783,8 +1783,8 @@
   "box": "enemy",
   "jp": "コーネ・アズーロ",
   "enemy": 148,
-  "en": "",
-  "status": "todo",
+  "en": "Rootino Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1795,8 +1795,8 @@
   "box": "enemy",
   "jp": "コーネ・ビアンコ",
   "enemy": 149,
-  "en": "",
-  "status": "todo",
+  "en": "Rootino Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1807,8 +1807,8 @@
   "box": "enemy",
   "jp": "コーネ・ネーロ",
   "enemy": 150,
-  "en": "",
-  "status": "todo",
+  "en": "Rootino Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1819,8 +1819,8 @@
   "box": "enemy",
   "jp": "クラブ・ロッソ",
   "enemy": 151,
-  "en": "",
-  "status": "todo",
+  "en": "Clubbo Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1831,8 +1831,8 @@
   "box": "enemy",
   "jp": "クラブ・アズーロ",
   "enemy": 152,
-  "en": "",
-  "status": "todo",
+  "en": "Clubbo Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1843,8 +1843,8 @@
   "box": "enemy",
   "jp": "クラブ・ビアンコ",
   "enemy": 153,
-  "en": "",
-  "status": "todo",
+  "en": "Clubbo Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1855,8 +1855,8 @@
   "box": "enemy",
   "jp": "クラブ・ネーロ",
   "enemy": 154,
-  "en": "",
-  "status": "todo",
+  "en": "Clubbo Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1867,8 +1867,8 @@
   "box": "enemy",
   "jp": "ハンマ・ロッソ",
   "enemy": 155,
-  "en": "",
-  "status": "todo",
+  "en": "Hammero Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1879,8 +1879,8 @@
   "box": "enemy",
   "jp": "ハンマ・アズーロ",
   "enemy": 156,
-  "en": "",
-  "status": "todo",
+  "en": "Hammero Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1891,8 +1891,8 @@
   "box": "enemy",
   "jp": "ハンマ・ビアンコ",
   "enemy": 157,
-  "en": "",
-  "status": "todo",
+  "en": "Hammero Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1903,8 +1903,8 @@
   "box": "enemy",
   "jp": "ハンマ・ネーロ",
   "enemy": 158,
-  "en": "",
-  "status": "todo",
+  "en": "Hammero Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1915,8 +1915,8 @@
   "box": "enemy",
   "jp": "樹木の王子",
   "enemy": 159,
-  "en": "",
-  "status": "todo",
+  "en": "Prince of Trees",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1927,8 +1927,8 @@
   "box": "enemy",
   "jp": "樹木の王",
   "enemy": 160,
-  "en": "",
-  "status": "todo",
+  "en": "King of Trees",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1939,8 +1939,8 @@
   "box": "enemy",
   "jp": "ゴツ・ロッソ",
   "enemy": 161,
-  "en": "",
-  "status": "todo",
+  "en": "Ruggedo Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1951,8 +1951,8 @@
   "box": "enemy",
   "jp": "ゴツ・アズーロ",
   "enemy": 162,
-  "en": "",
-  "status": "todo",
+  "en": "Ruggedo Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1963,8 +1963,8 @@
   "box": "enemy",
   "jp": "ゴツ・ビアンコ",
   "enemy": 163,
-  "en": "",
-  "status": "todo",
+  "en": "Ruggedo Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1975,8 +1975,8 @@
   "box": "enemy",
   "jp": "ゴツ・ネーロ",
   "enemy": 164,
-  "en": "",
-  "status": "todo",
+  "en": "Ruggedo Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1987,8 +1987,8 @@
   "box": "enemy",
   "jp": "ヌル・ロッソ",
   "enemy": 165,
-  "en": "",
-  "status": "todo",
+  "en": "Slimo Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1999,8 +1999,8 @@
   "box": "enemy",
   "jp": "ヌル・アズーロ",
   "enemy": 166,
-  "en": "",
-  "status": "todo",
+  "en": "Slimo Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2011,8 +2011,8 @@
   "box": "enemy",
   "jp": "ヌル・ビアンコ",
   "enemy": 167,
-  "en": "",
-  "status": "todo",
+  "en": "Slimo Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2023,8 +2023,8 @@
   "box": "enemy",
   "jp": "ヌル・ネーロ",
   "enemy": 168,
-  "en": "",
-  "status": "todo",
+  "en": "Slimo Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2035,8 +2035,8 @@
   "box": "enemy",
   "jp": "メ・ロッソ",
   "enemy": 169,
-  "en": "",
-  "status": "todo",
+  "en": "Eyeballo Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2047,8 +2047,8 @@
   "box": "enemy",
   "jp": "メ・アズーロ",
   "enemy": 170,
-  "en": "",
-  "status": "todo",
+  "en": "Eyeballo Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2059,8 +2059,8 @@
   "box": "enemy",
   "jp": "メ・ビアンコ",
   "enemy": 171,
-  "en": "",
-  "status": "todo",
+  "en": "Eyeballo Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2071,8 +2071,8 @@
   "box": "enemy",
   "jp": "メ・ネーロ",
   "enemy": 172,
-  "en": "",
-  "status": "todo",
+  "en": "Eyeballo Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2083,8 +2083,8 @@
   "box": "enemy",
   "jp": "カツ・ロッソ",
   "enemy": 173,
-  "en": "",
-  "status": "todo",
+  "en": "Wallopo Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2095,8 +2095,8 @@
   "box": "enemy",
   "jp": "カツ・アズーロ",
   "enemy": 174,
-  "en": "",
-  "status": "todo",
+  "en": "Wallopo Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2107,8 +2107,8 @@
   "box": "enemy",
   "jp": "カツ・ビアンコ",
   "enemy": 175,
-  "en": "",
-  "status": "todo",
+  "en": "Wallopo Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2119,8 +2119,8 @@
   "box": "enemy",
   "jp": "カツ・ネーロ",
   "enemy": 176,
-  "en": "",
-  "status": "todo",
+  "en": "Wallopo Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2131,8 +2131,8 @@
   "box": "enemy",
   "jp": "ソド・ロッソ",
   "enemy": 177,
-  "en": "",
-  "status": "todo",
+  "en": "Swordo Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2143,8 +2143,8 @@
   "box": "enemy",
   "jp": "ソド・アズーロ",
   "enemy": 178,
-  "en": "",
-  "status": "todo",
+  "en": "Swordo Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2155,8 +2155,8 @@
   "box": "enemy",
   "jp": "ソド・ビアンコ",
   "enemy": 179,
-  "en": "",
-  "status": "todo",
+  "en": "Swordo Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2167,8 +2167,8 @@
   "box": "enemy",
   "jp": "ソド・ネーロ",
   "enemy": 180,
-  "en": "",
-  "status": "todo",
+  "en": "Swordo Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2179,8 +2179,8 @@
   "box": "enemy",
   "jp": "テッジン・ロッソ",
   "enemy": 181,
-  "en": "",
-  "status": "todo",
+  "en": "Ironmano Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2191,8 +2191,8 @@
   "box": "enemy",
   "jp": "テッジン・アズーロ",
   "enemy": 182,
-  "en": "",
-  "status": "todo",
+  "en": "Ironmano Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2203,8 +2203,8 @@
   "box": "enemy",
   "jp": "テッジン・ビアンコ",
   "enemy": 183,
-  "en": "",
-  "status": "todo",
+  "en": "Ironmano Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2215,8 +2215,8 @@
   "box": "enemy",
   "jp": "テッジン・ネーロ",
   "enemy": 184,
-  "en": "",
-  "status": "todo",
+  "en": "Ironmano Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2227,8 +2227,8 @@
   "box": "enemy",
   "jp": "鋼鉄の姫",
   "enemy": 185,
-  "en": "",
-  "status": "todo",
+  "en": "Princess of Steel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2239,8 +2239,8 @@
   "box": "enemy",
   "jp": "鋼鉄の女王",
   "enemy": 186,
-  "en": "",
-  "status": "todo",
+  "en": "Queen of Steel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2251,8 +2251,8 @@
   "box": "enemy",
   "jp": "ハーパ・ロッソ",
   "enemy": 187,
-  "en": "",
-  "status": "todo",
+  "en": "Leafa Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2263,8 +2263,8 @@
   "box": "enemy",
   "jp": "ハーパ・アズーロ",
   "enemy": 188,
-  "en": "",
-  "status": "todo",
+  "en": "Leafa Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2275,8 +2275,8 @@
   "box": "enemy",
   "jp": "ハーパ・ビアンコ",
   "enemy": 189,
-  "en": "",
-  "status": "todo",
+  "en": "Leafa Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2287,8 +2287,8 @@
   "box": "enemy",
   "jp": "ハーパ・ネーロ",
   "enemy": 190,
-  "en": "",
-  "status": "todo",
+  "en": "Leafa Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2299,8 +2299,8 @@
   "box": "enemy",
   "jp": "ハービラ・ロッソ",
   "enemy": 191,
-  "en": "",
-  "status": "todo",
+  "en": "Petala Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2311,8 +2311,8 @@
   "box": "enemy",
   "jp": "ハービラ・アズーロ",
   "enemy": 192,
-  "en": "",
-  "status": "todo",
+  "en": "Petala Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2323,8 +2323,8 @@
   "box": "enemy",
   "jp": "ハービラ・ビアンコ",
   "enemy": 193,
-  "en": "",
-  "status": "todo",
+  "en": "Petala Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2335,8 +2335,8 @@
   "box": "enemy",
   "jp": "ハービラ・ネーロ",
   "enemy": 194,
-  "en": "",
-  "status": "todo",
+  "en": "Petala Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2347,8 +2347,8 @@
   "box": "enemy",
   "jp": "バンビーナ・ロッソ",
   "enemy": 195,
-  "en": "",
-  "status": "todo",
+  "en": "Bambina Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2359,8 +2359,8 @@
   "box": "enemy",
   "jp": "バンビーナ・アズーロ",
   "enemy": 196,
-  "en": "",
-  "status": "todo",
+  "en": "Bambina Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2371,8 +2371,8 @@
   "box": "enemy",
   "jp": "バンビーナ・ビアンコ",
   "enemy": 197,
-  "en": "",
-  "status": "todo",
+  "en": "Bambina Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2383,8 +2383,8 @@
   "box": "enemy",
   "jp": "バンビーナ・ネーロ",
   "enemy": 198,
-  "en": "",
-  "status": "todo",
+  "en": "Bambina Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2395,8 +2395,8 @@
   "box": "enemy",
   "jp": "マダム・ロッソ",
   "enemy": 199,
-  "en": "",
-  "status": "todo",
+  "en": "Madame Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2407,8 +2407,8 @@
   "box": "enemy",
   "jp": "マダム・アズーロ",
   "enemy": 200,
-  "en": "",
-  "status": "todo",
+  "en": "Madame Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2419,8 +2419,8 @@
   "box": "enemy",
   "jp": "マダム・ビアンコ",
   "enemy": 201,
-  "en": "",
-  "status": "todo",
+  "en": "Madame Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2431,8 +2431,8 @@
   "box": "enemy",
   "jp": "マダム・ネーロ",
   "enemy": 202,
-  "en": "",
-  "status": "todo",
+  "en": "Madame Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2443,8 +2443,8 @@
   "box": "enemy",
   "jp": "ポンタリエ",
   "enemy": 203,
-  "en": "",
-  "status": "todo",
+  "en": "Pontallier",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2455,8 +2455,8 @@
   "box": "enemy",
   "jp": "ロラン",
   "enemy": 204,
-  "en": "",
-  "status": "todo",
+  "en": "Rolland",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2467,8 +2467,8 @@
   "box": "enemy",
   "jp": "フィリップ",
   "enemy": 205,
-  "en": "",
-  "status": "todo",
+  "en": "Philippe",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2479,8 +2479,8 @@
   "box": "enemy",
   "jp": "モンダヴィ",
   "enemy": 206,
-  "en": "",
-  "status": "todo",
+  "en": "Mondavi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2491,8 +2491,8 @@
   "box": "enemy",
   "jp": "マルゴー",
   "enemy": 207,
-  "en": "",
-  "status": "todo",
+  "en": "Margaux",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2503,8 +2503,8 @@
   "box": "enemy",
   "jp": "ハーラン",
   "enemy": 208,
-  "en": "",
-  "status": "todo",
+  "en": "Harlan",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2515,8 +2515,8 @@
   "box": "enemy",
   "jp": "ムートン",
   "enemy": 209,
-  "en": "",
-  "status": "todo",
+  "en": "Mouton",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2527,8 +2527,8 @@
   "box": "enemy",
   "jp": "オーパス",
   "enemy": 210,
-  "en": "",
-  "status": "todo",
+  "en": "Opus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2539,8 +2539,8 @@
   "box": "enemy",
   "jp": "ラターシュ",
   "enemy": 211,
-  "en": "",
-  "status": "todo",
+  "en": "La Tache",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2551,8 +2551,8 @@
   "box": "enemy",
   "jp": "リシュブール",
   "enemy": 212,
-  "en": "",
-  "status": "todo",
+  "en": "Richebourg",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2563,8 +2563,8 @@
   "box": "enemy",
   "jp": "サンヴィバン",
   "enemy": 213,
-  "en": "",
-  "status": "todo",
+  "en": "Saint-Vivant",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2575,8 +2575,8 @@
   "box": "enemy",
   "jp": "クリュグ",
   "enemy": 214,
-  "en": "",
-  "status": "todo",
+  "en": "Krug",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2587,8 +2587,8 @@
   "box": "enemy",
   "jp": "ジェム・ロッソ",
   "enemy": 215,
-  "en": "",
-  "status": "todo",
+  "en": "Gem Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2599,8 +2599,8 @@
   "box": "enemy",
   "jp": "ジェム・アズーロ",
   "enemy": 216,
-  "en": "",
-  "status": "todo",
+  "en": "Gem Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2611,8 +2611,8 @@
   "box": "enemy",
   "jp": "ジェム・ビアンコ",
   "enemy": 217,
-  "en": "",
-  "status": "todo",
+  "en": "Gem Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2623,8 +2623,8 @@
   "box": "enemy",
   "jp": "ジェム・ネーロ",
   "enemy": 218,
-  "en": "",
-  "status": "todo",
+  "en": "Gem Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2635,8 +2635,8 @@
   "box": "enemy",
   "jp": "ロッソ・ズボーソ",
   "enemy": 219,
-  "en": "",
-  "status": "todo",
+  "en": "Rosso Slendero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2647,8 +2647,8 @@
   "box": "enemy",
   "jp": "アズーロ・ズボーソ",
   "enemy": 220,
-  "en": "",
-  "status": "todo",
+  "en": "Azzurro Slendero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2659,8 +2659,8 @@
   "box": "enemy",
   "jp": "ビアンコ・ズボーソ",
   "enemy": 221,
-  "en": "",
-  "status": "todo",
+  "en": "Bianco Slendero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2671,8 +2671,8 @@
   "box": "enemy",
   "jp": "ネーロ・ズボーソ",
   "enemy": 222,
-  "en": "",
-  "status": "todo",
+  "en": "Nero Slendero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2683,8 +2683,8 @@
   "box": "enemy",
   "jp": "ジェリービ・ロッソ",
   "enemy": 223,
-  "en": "",
-  "status": "todo",
+  "en": "Jellybeano Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2695,8 +2695,8 @@
   "box": "enemy",
   "jp": "ジェリービ・アズーロ",
   "enemy": 224,
-  "en": "",
-  "status": "todo",
+  "en": "Jellybeano Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2707,8 +2707,8 @@
   "box": "enemy",
   "jp": "ジェリービ・ビアンコ",
   "enemy": 225,
-  "en": "",
-  "status": "todo",
+  "en": "Jellybeano Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2719,8 +2719,8 @@
   "box": "enemy",
   "jp": "ジェリービ・ネーロ",
   "enemy": 226,
-  "en": "",
-  "status": "todo",
+  "en": "Jellybeano Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2731,8 +2731,8 @@
   "box": "enemy",
   "jp": "ロッソ・ジュエラー",
   "enemy": 227,
-  "en": "",
-  "status": "todo",
+  "en": "Rosso Jeweler",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2743,8 +2743,8 @@
   "box": "enemy",
   "jp": "アズーロ・ジュエラー",
   "enemy": 228,
-  "en": "",
-  "status": "todo",
+  "en": "Azzurro Jeweler",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2755,8 +2755,8 @@
   "box": "enemy",
   "jp": "ビアンコ・ジュエラー",
   "enemy": 229,
-  "en": "",
-  "status": "todo",
+  "en": "Bianco Jeweler",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2767,8 +2767,8 @@
   "box": "enemy",
   "jp": "ネーロ・ジュエラー",
   "enemy": 230,
-  "en": "",
-  "status": "todo",
+  "en": "Nero Jeweler",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2779,8 +2779,8 @@
   "box": "enemy",
   "jp": "ロッソ・バット",
   "enemy": 231,
-  "en": "",
-  "status": "todo",
+  "en": "Rosso Bat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2791,8 +2791,8 @@
   "box": "enemy",
   "jp": "アズーロ・バット",
   "enemy": 232,
-  "en": "",
-  "status": "todo",
+  "en": "Azzurro Bat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2803,8 +2803,8 @@
   "box": "enemy",
   "jp": "ビアンコ・バット",
   "enemy": 233,
-  "en": "",
-  "status": "todo",
+  "en": "Bianco Bat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2815,8 +2815,8 @@
   "box": "enemy",
   "jp": "ネーロ・バット",
   "enemy": 234,
-  "en": "",
-  "status": "todo",
+  "en": "Nero Bat",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2827,8 +2827,8 @@
   "box": "enemy",
   "jp": "ルビ・ロッソ",
   "enemy": 235,
-  "en": "",
-  "status": "todo",
+  "en": "Rubi Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2839,8 +2839,8 @@
   "box": "enemy",
   "jp": "サファー・アズーロ",
   "enemy": 236,
-  "en": "",
-  "status": "todo",
+  "en": "Sapphir Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2851,8 +2851,8 @@
   "box": "enemy",
   "jp": "パル・ビアンコ",
   "enemy": 237,
-  "en": "",
-  "status": "todo",
+  "en": "Pearlo Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2863,8 +2863,8 @@
   "box": "enemy",
   "jp": "オニキ・ネーロ",
   "enemy": 238,
-  "en": "",
-  "status": "todo",
+  "en": "Onyxo Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2875,8 +2875,8 @@
   "box": "enemy",
   "jp": "宝石の姫",
   "enemy": 239,
-  "en": "",
-  "status": "todo",
+  "en": "Princess of Gems",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2887,8 +2887,8 @@
   "box": "enemy",
   "jp": "宝石の女王",
   "enemy": 240,
-  "en": "",
-  "status": "todo",
+  "en": "Queen of Gems",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2899,8 +2899,8 @@
   "box": "enemy",
   "jp": "宝石の王",
   "enemy": 241,
-  "en": "",
-  "status": "todo",
+  "en": "King of Gems",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2911,8 +2911,8 @@
   "box": "enemy",
   "jp": "イークラ・ロッソ",
   "enemy": 242,
-  "en": "",
-  "status": "todo",
+  "en": "Salmonroe Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2923,8 +2923,8 @@
   "box": "enemy",
   "jp": "イークラ・アズーロ",
   "enemy": 243,
-  "en": "",
-  "status": "todo",
+  "en": "Salmonroe Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2935,8 +2935,8 @@
   "box": "enemy",
   "jp": "イークラ・ビアンコ",
   "enemy": 244,
-  "en": "",
-  "status": "todo",
+  "en": "Salmonroe Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2947,8 +2947,8 @@
   "box": "enemy",
   "jp": "イークラ・ネーロ",
   "enemy": 245,
-  "en": "",
-  "status": "todo",
+  "en": "Salmonroe Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2959,8 +2959,8 @@
   "box": "enemy",
   "jp": "アメマ・ロッソ",
   "enemy": 246,
-  "en": "",
-  "status": "todo",
+  "en": "Candyballo Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2971,8 +2971,8 @@
   "box": "enemy",
   "jp": "アメマ・アズーロ",
   "enemy": 247,
-  "en": "",
-  "status": "todo",
+  "en": "Candyballo Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2983,8 +2983,8 @@
   "box": "enemy",
   "jp": "アメマ・ビアンコ",
   "enemy": 248,
-  "en": "",
-  "status": "todo",
+  "en": "Candyballo Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2995,8 +2995,8 @@
   "box": "enemy",
   "jp": "アメマ・ネーロ",
   "enemy": 249,
-  "en": "",
-  "status": "todo",
+  "en": "Candyballo Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3007,8 +3007,8 @@
   "box": "enemy",
   "jp": "ボリング・ロッソ",
   "enemy": 250,
-  "en": "",
-  "status": "todo",
+  "en": "Bowlino Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3019,8 +3019,8 @@
   "box": "enemy",
   "jp": "ボリング・ブル",
   "enemy": 251,
-  "en": "",
-  "status": "todo",
+  "en": "Bowlino Blu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3031,8 +3031,8 @@
   "box": "enemy",
   "jp": "ボリング・ビアンコ",
   "enemy": 252,
-  "en": "",
-  "status": "todo",
+  "en": "Bowlino Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3043,8 +3043,8 @@
   "box": "enemy",
   "jp": "ボリング・ネーロ",
   "enemy": 253,
-  "en": "",
-  "status": "todo",
+  "en": "Bowlino Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3055,8 +3055,8 @@
   "box": "enemy",
   "jp": "ビッダマ・ロッソ",
   "enemy": 254,
-  "en": "",
-  "status": "todo",
+  "en": "Marblo Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3067,8 +3067,8 @@
   "box": "enemy",
   "jp": "ビッダマ・アズーロ",
   "enemy": 255,
-  "en": "",
-  "status": "todo",
+  "en": "Marblo Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3079,8 +3079,8 @@
   "box": "enemy",
   "jp": "ビッダマ・ビアンコ",
   "enemy": 256,
-  "en": "",
-  "status": "todo",
+  "en": "Marblo Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3091,8 +3091,8 @@
   "box": "enemy",
   "jp": "ビッダマ・ネーロ",
   "enemy": 257,
-  "en": "",
-  "status": "todo",
+  "en": "Marblo Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3103,8 +3103,8 @@
   "box": "enemy",
   "jp": "デス・ジャッグ",
   "enemy": 258,
-  "en": "",
-  "status": "todo",
+  "en": "Death Juggle",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3115,8 +3115,8 @@
   "box": "enemy",
   "jp": "ヘルズ・クラウン",
   "enemy": 259,
-  "en": "",
-  "status": "todo",
+  "en": "Hell's Clown",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3127,8 +3127,8 @@
   "box": "enemy",
   "jp": "キューピグ",
   "enemy": 260,
-  "en": "",
-  "status": "todo",
+  "en": "Cupig",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3139,8 +3139,8 @@
   "box": "enemy",
   "jp": "ペットン・アンジェロ",
   "enemy": 261,
-  "en": "",
-  "status": "todo",
+  "en": "Petporko Angelo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3151,8 +3151,8 @@
   "box": "enemy",
   "jp": "ビー・バギー",
   "enemy": 262,
-  "en": "",
-  "status": "todo",
+  "en": "Bee Buggy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3163,8 +3163,8 @@
   "box": "enemy",
   "jp": "ロード・インセクト",
   "enemy": 263,
-  "en": "",
-  "status": "todo",
+  "en": "Lord Insect",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3175,8 +3175,8 @@
   "box": "enemy",
   "jp": "ギロッチョ・ナマク",
   "enemy": 264,
-  "en": "",
-  "status": "todo",
+  "en": "Guillotino Severo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3187,8 +3187,8 @@
   "box": "enemy",
   "jp": "ムッシャ・クビッカリ",
   "enemy": 265,
-  "en": "",
-  "status": "todo",
+  "en": "Warrioro Headhunto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3199,8 +3199,8 @@
   "box": "enemy",
   "jp": "ソラマ・アニマ",
   "enemy": 266,
-  "en": "",
-  "status": "todo",
+  "en": "Favabeano Anima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3211,8 +3211,8 @@
   "box": "enemy",
   "jp": "ジュモ・アニマ",
   "enemy": 267,
-  "en": "",
-  "status": "todo",
+  "en": "Treeno Anima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3223,8 +3223,8 @@
   "box": "enemy",
   "jp": "ジェリービ・アニマ",
   "enemy": 268,
-  "en": "",
-  "status": "todo",
+  "en": "Jellybeano Anima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3235,8 +3235,8 @@
   "box": "enemy",
   "jp": "ソラマ・アニマ",
   "enemy": 269,
-  "en": "",
-  "status": "todo",
+  "en": "Favabeano Anima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3247,8 +3247,8 @@
   "box": "enemy",
   "jp": "ジュモ・アニマ",
   "enemy": 270,
-  "en": "",
-  "status": "todo",
+  "en": "Treeno Anima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3259,8 +3259,8 @@
   "box": "enemy",
   "jp": "ジェリービ・アニマ",
   "enemy": 271,
-  "en": "",
-  "status": "todo",
+  "en": "Jellybeano Anima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3271,8 +3271,8 @@
   "box": "enemy",
   "jp": "ソラマ・アニマ",
   "enemy": 272,
-  "en": "",
-  "status": "todo",
+  "en": "Favabeano Anima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3283,8 +3283,8 @@
   "box": "enemy",
   "jp": "ジュモ・アニマ",
   "enemy": 273,
-  "en": "",
-  "status": "todo",
+  "en": "Treeno Anima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3295,8 +3295,8 @@
   "box": "enemy",
   "jp": "ジェリービ・アニマ",
   "enemy": 274,
-  "en": "",
-  "status": "todo",
+  "en": "Jellybeano Anima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3307,8 +3307,8 @@
   "box": "enemy",
   "jp": "ソラマ・アニマ",
   "enemy": 275,
-  "en": "",
-  "status": "todo",
+  "en": "Favabeano Anima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3319,8 +3319,8 @@
   "box": "enemy",
   "jp": "ジュモ・アニマ",
   "enemy": 276,
-  "en": "",
-  "status": "todo",
+  "en": "Treeno Anima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3331,8 +3331,8 @@
   "box": "enemy",
   "jp": "ジェリービ・アニマ",
   "enemy": 277,
-  "en": "",
-  "status": "todo",
+  "en": "Jellybeano Anima",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3343,8 +3343,8 @@
   "box": "enemy",
   "jp": "亡霊ツーラ",
   "enemy": 278,
-  "en": "",
-  "status": "todo",
+  "en": "Ghost Tsura",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3355,8 +3355,8 @@
   "box": "enemy",
   "jp": "亡霊シナーシア",
   "enemy": 279,
-  "en": "",
-  "status": "todo",
+  "en": "Ghost Sinarcia",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3367,8 +3367,8 @@
   "box": "enemy",
   "jp": "亡霊ボジャーツ",
   "enemy": 280,
-  "en": "",
-  "status": "todo",
+  "en": "Ghost Bojartz",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3379,8 +3379,8 @@
   "box": "enemy",
   "jp": "太陽と月のしもべ",
   "enemy": 281,
-  "en": "",
-  "status": "todo",
+  "en": "Sun & Moon Servant",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3391,8 +3391,8 @@
   "box": "enemy",
   "jp": "太陽と月のしもべ",
   "enemy": 282,
-  "en": "",
-  "status": "todo",
+  "en": "Sun & Moon Servant",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3403,8 +3403,8 @@
   "box": "enemy",
   "jp": "太陽と月のしもべ",
   "enemy": 283,
-  "en": "",
-  "status": "todo",
+  "en": "Sun & Moon Servant",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3415,8 +3415,8 @@
   "box": "enemy",
   "jp": "太陽と月のしもべ",
   "enemy": 284,
-  "en": "",
-  "status": "todo",
+  "en": "Sun & Moon Servant",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3427,8 +3427,8 @@
   "box": "enemy",
   "jp": "太陽を呪う者",
   "enemy": 285,
-  "en": "",
-  "status": "todo",
+  "en": "Curser of the Sun",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3439,8 +3439,8 @@
   "box": "enemy",
   "jp": "月を呪う者",
   "enemy": 286,
-  "en": "",
-  "status": "todo",
+  "en": "Curser of the Moon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3451,8 +3451,8 @@
   "box": "enemy",
   "jp": "太陽と月の司祭",
   "enemy": 287,
-  "en": "",
-  "status": "todo",
+  "en": "Sun & Moon Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3463,8 +3463,8 @@
   "box": "enemy",
   "jp": "太陽と月の司祭",
   "enemy": 288,
-  "en": "",
-  "status": "todo",
+  "en": "Sun & Moon Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3475,8 +3475,8 @@
   "box": "enemy",
   "jp": "太陽と月の司祭",
   "enemy": 289,
-  "en": "",
-  "status": "todo",
+  "en": "Sun & Moon Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3487,8 +3487,8 @@
   "box": "enemy",
   "jp": "太陽と月の司祭",
   "enemy": 290,
-  "en": "",
-  "status": "todo",
+  "en": "Sun & Moon Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3499,8 +3499,8 @@
   "box": "enemy",
   "jp": "太陽を呪う司祭",
   "enemy": 291,
-  "en": "",
-  "status": "todo",
+  "en": "Sun-Cursing Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3511,8 +3511,8 @@
   "box": "enemy",
   "jp": "月を呪う司祭",
   "enemy": 292,
-  "en": "",
-  "status": "todo",
+  "en": "Moon-Cursing Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3523,8 +3523,8 @@
   "box": "enemy",
   "jp": "妖術士のしもべ",
   "enemy": 293,
-  "en": "",
-  "status": "todo",
+  "en": "Sorcerer's Servant",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3535,8 +3535,8 @@
   "box": "enemy",
   "jp": "妖術士のしもべ",
   "enemy": 294,
-  "en": "",
-  "status": "todo",
+  "en": "Sorcerer's Servant",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3547,8 +3547,8 @@
   "box": "enemy",
   "jp": "妖術士のしもべ",
   "enemy": 295,
-  "en": "",
-  "status": "todo",
+  "en": "Sorcerer's Servant",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3559,8 +3559,8 @@
   "box": "enemy",
   "jp": "妖術士のしもべ",
   "enemy": 296,
-  "en": "",
-  "status": "todo",
+  "en": "Sorcerer's Servant",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3571,8 +3571,8 @@
   "box": "enemy",
   "jp": "妖術士のしもべ",
   "enemy": 297,
-  "en": "",
-  "status": "todo",
+  "en": "Sorcerer's Servant",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3583,8 +3583,8 @@
   "box": "enemy",
   "jp": "妖術士のしもべ",
   "enemy": 298,
-  "en": "",
-  "status": "todo",
+  "en": "Sorcerer's Servant",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3595,8 +3595,8 @@
   "box": "enemy",
   "jp": "妖術士のしもべ",
   "enemy": 299,
-  "en": "",
-  "status": "todo",
+  "en": "Sorcerer's Servant",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3607,8 +3607,8 @@
   "box": "enemy",
   "jp": "妖術士のしもべ",
   "enemy": 300,
-  "en": "",
-  "status": "todo",
+  "en": "Sorcerer's Servant",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3619,8 +3619,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の右足",
   "enemy": 301,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Right Greave",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3631,8 +3631,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の左足",
   "enemy": 302,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Left Greave",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3643,8 +3643,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の右腕",
   "enemy": 303,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Right Gauntlet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3655,8 +3655,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の左腕",
   "enemy": 304,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Left Gauntlet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3667,8 +3667,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の胴",
   "enemy": 305,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Cuirass",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3679,8 +3679,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の兜",
   "enemy": 306,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Helm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3691,8 +3691,8 @@
   "box": "enemy",
   "jp": "炎の魔法甲冑",
   "enemy": 307,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Armor of Fire",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3703,8 +3703,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の右足",
   "enemy": 308,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Right Greave",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3715,8 +3715,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の左足",
   "enemy": 309,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Left Greave",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3727,8 +3727,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の右腕",
   "enemy": 310,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Right Gauntlet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3739,8 +3739,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の左腕",
   "enemy": 311,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Left Gauntlet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3751,8 +3751,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の胴",
   "enemy": 312,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Cuirass",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3763,8 +3763,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の兜",
   "enemy": 313,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Helm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3775,8 +3775,8 @@
   "box": "enemy",
   "jp": "氷の魔法甲冑",
   "enemy": 314,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Armor of Ice",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3787,8 +3787,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の右足",
   "enemy": 315,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Right Greave",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3799,8 +3799,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の左足",
   "enemy": 316,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Left Greave",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3811,8 +3811,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の右腕",
   "enemy": 317,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Right Gauntlet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3823,8 +3823,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の左腕",
   "enemy": 318,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Left Gauntlet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3835,8 +3835,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の胴",
   "enemy": 319,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Cuirass",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3847,8 +3847,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の兜",
   "enemy": 320,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Helm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3859,8 +3859,8 @@
   "box": "enemy",
   "jp": "光の魔法甲冑",
   "enemy": 321,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Armor of Light",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3871,8 +3871,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の右足",
   "enemy": 322,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Right Greave",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3883,8 +3883,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の左足",
   "enemy": 323,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Left Greave",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3895,8 +3895,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の右腕",
   "enemy": 324,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Right Gauntlet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3907,8 +3907,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の左腕",
   "enemy": 325,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Left Gauntlet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3919,8 +3919,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の胴体",
   "enemy": 326,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Cuirass",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3931,8 +3931,8 @@
   "box": "enemy",
   "jp": "魔法甲冑の兜",
   "enemy": 327,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Helm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3943,8 +3943,8 @@
   "box": "enemy",
   "jp": "闇の魔法甲冑",
   "enemy": 328,
-  "en": "",
-  "status": "todo",
+  "en": "Magic Armor of Dark",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3955,8 +3955,8 @@
   "box": "enemy",
   "jp": "暁天・イズィムの幻影",
   "enemy": 329,
-  "en": "",
-  "status": "todo",
+  "en": "Dawn Izimu Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3967,8 +3967,8 @@
   "box": "enemy",
   "jp": "暁天・イズィムの幻影",
   "enemy": 330,
-  "en": "",
-  "status": "todo",
+  "en": "Dawn Izimu Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3979,8 +3979,8 @@
   "box": "enemy",
   "jp": "暁天・イズィムの幻影",
   "enemy": 331,
-  "en": "",
-  "status": "todo",
+  "en": "Dawn Izimu Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3991,8 +3991,8 @@
   "box": "enemy",
   "jp": "暁天・イズィムの幻影",
   "enemy": 332,
-  "en": "",
-  "status": "todo",
+  "en": "Dawn Izimu Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4003,8 +4003,8 @@
   "box": "enemy",
   "jp": "暁天・イズィムの幻影",
   "enemy": 333,
-  "en": "",
-  "status": "todo",
+  "en": "Dawn Izimu Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4015,8 +4015,8 @@
   "box": "enemy",
   "jp": "暁天・イズィムの幻影",
   "enemy": 334,
-  "en": "",
-  "status": "todo",
+  "en": "Dawn Izimu Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4027,8 +4027,8 @@
   "box": "enemy",
   "jp": "黄昏・ダクロの幻影",
   "enemy": 335,
-  "en": "",
-  "status": "todo",
+  "en": "Dusk Dakuro Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4039,8 +4039,8 @@
   "box": "enemy",
   "jp": "黄昏・ダクロの幻影",
   "enemy": 336,
-  "en": "",
-  "status": "todo",
+  "en": "Dusk Dakuro Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4051,8 +4051,8 @@
   "box": "enemy",
   "jp": "黄昏・ダクロの幻影",
   "enemy": 337,
-  "en": "",
-  "status": "todo",
+  "en": "Dusk Dakuro Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4063,8 +4063,8 @@
   "box": "enemy",
   "jp": "黄昏・ダクロの幻影",
   "enemy": 338,
-  "en": "",
-  "status": "todo",
+  "en": "Dusk Dakuro Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4075,8 +4075,8 @@
   "box": "enemy",
   "jp": "黄昏・ダクロの幻影",
   "enemy": 339,
-  "en": "",
-  "status": "todo",
+  "en": "Dusk Dakuro Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4087,8 +4087,8 @@
   "box": "enemy",
   "jp": "黄昏・ダクロの幻影",
   "enemy": 340,
-  "en": "",
-  "status": "todo",
+  "en": "Dusk Dakuro Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4099,8 +4099,8 @@
   "box": "enemy",
   "jp": "天恩・シリコの幻影",
   "enemy": 341,
-  "en": "",
-  "status": "todo",
+  "en": "Grace Cirico Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4111,8 +4111,8 @@
   "box": "enemy",
   "jp": "天恩・シリコの幻影",
   "enemy": 342,
-  "en": "",
-  "status": "todo",
+  "en": "Grace Cirico Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4123,8 +4123,8 @@
   "box": "enemy",
   "jp": "天恩・シリコの幻影",
   "enemy": 343,
-  "en": "",
-  "status": "todo",
+  "en": "Grace Cirico Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4135,8 +4135,8 @@
   "box": "enemy",
   "jp": "天恩・シリコの幻影",
   "enemy": 344,
-  "en": "",
-  "status": "todo",
+  "en": "Grace Cirico Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4147,8 +4147,8 @@
   "box": "enemy",
   "jp": "天恩・シリコの幻影",
   "enemy": 345,
-  "en": "",
-  "status": "todo",
+  "en": "Grace Cirico Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4159,8 +4159,8 @@
   "box": "enemy",
   "jp": "天恩・シリコの幻影",
   "enemy": 346,
-  "en": "",
-  "status": "todo",
+  "en": "Grace Cirico Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4171,8 +4171,8 @@
   "box": "enemy",
   "jp": "夜想・カソアの幻影",
   "enemy": 347,
-  "en": "",
-  "status": "todo",
+  "en": "Nocturne Kasoa Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4183,8 +4183,8 @@
   "box": "enemy",
   "jp": "夜想・カソアの幻影",
   "enemy": 348,
-  "en": "",
-  "status": "todo",
+  "en": "Nocturne Kasoa Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4195,8 +4195,8 @@
   "box": "enemy",
   "jp": "夜想・カソアの幻影",
   "enemy": 349,
-  "en": "",
-  "status": "todo",
+  "en": "Nocturne Kasoa Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4207,8 +4207,8 @@
   "box": "enemy",
   "jp": "夜想・カソアの幻影",
   "enemy": 350,
-  "en": "",
-  "status": "todo",
+  "en": "Nocturne Kasoa Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4219,8 +4219,8 @@
   "box": "enemy",
   "jp": "夜想・カソアの幻影",
   "enemy": 351,
-  "en": "",
-  "status": "todo",
+  "en": "Nocturne Kasoa Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4231,8 +4231,8 @@
   "box": "enemy",
   "jp": "夜想・カソアの幻影",
   "enemy": 352,
-  "en": "",
-  "status": "todo",
+  "en": "Nocturne Kasoa Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4243,8 +4243,8 @@
   "box": "enemy",
   "jp": "妖精・ヨウの幻影",
   "enemy": 353,
-  "en": "",
-  "status": "todo",
+  "en": "Fairy You Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4255,8 +4255,8 @@
   "box": "enemy",
   "jp": "妖精・ヨウの幻影",
   "enemy": 354,
-  "en": "",
-  "status": "todo",
+  "en": "Fairy You Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4267,8 +4267,8 @@
   "box": "enemy",
   "jp": "妖精・インの幻影",
   "enemy": 355,
-  "en": "",
-  "status": "todo",
+  "en": "Fairy In Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4279,8 +4279,8 @@
   "box": "enemy",
   "jp": "妖精・インの幻影",
   "enemy": 356,
-  "en": "",
-  "status": "todo",
+  "en": "Fairy In Shade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4291,8 +4291,8 @@
   "box": "enemy",
   "jp": "幻の女",
   "enemy": 357,
-  "en": "",
-  "status": "todo",
+  "en": "Phantom Woman",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4303,8 +4303,8 @@
   "box": "enemy",
   "jp": "精霊・ロミオ",
   "enemy": 358,
-  "en": "",
-  "status": "todo",
+  "en": "Spirit Romeo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4315,8 +4315,8 @@
   "box": "enemy",
   "jp": "精霊・ジュリア",
   "enemy": 359,
-  "en": "",
-  "status": "todo",
+  "en": "Spirit Giulia",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4327,8 +4327,8 @@
   "box": "enemy",
   "jp": "魔精霊パパーヴル",
   "enemy": 360,
-  "en": "",
-  "status": "todo",
+  "en": "Demon Spirit Papaver",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4339,8 +4339,8 @@
   "box": "enemy",
   "jp": "魔精霊ロドン",
   "enemy": 361,
-  "en": "",
-  "status": "todo",
+  "en": "Demon Spirit Rhodon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4351,8 +4351,8 @@
   "box": "enemy",
   "jp": "魔精霊クリノン",
   "enemy": 362,
-  "en": "",
-  "status": "todo",
+  "en": "Demon Spirit Krinon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4363,8 +4363,8 @@
   "box": "enemy",
   "jp": "魔精霊グルナード",
   "enemy": 363,
-  "en": "",
-  "status": "todo",
+  "en": "Demon Spirit Grenade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4375,8 +4375,8 @@
   "box": "enemy",
   "jp": "魔精霊パパーヴル",
   "enemy": 364,
-  "en": "",
-  "status": "todo",
+  "en": "Demon Spirit Papaver",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4387,8 +4387,8 @@
   "box": "enemy",
   "jp": "魔精霊ロドン",
   "enemy": 365,
-  "en": "",
-  "status": "todo",
+  "en": "Demon Spirit Rhodon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4399,8 +4399,8 @@
   "box": "enemy",
   "jp": "魔精霊クリノン",
   "enemy": 366,
-  "en": "",
-  "status": "todo",
+  "en": "Demon Spirit Krinon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4411,8 +4411,8 @@
   "box": "enemy",
   "jp": "魔精霊グルナード",
   "enemy": 367,
-  "en": "",
-  "status": "todo",
+  "en": "Demon Spirit Grenade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4423,8 +4423,8 @@
   "box": "enemy",
   "jp": "天空の赤",
   "enemy": 368,
-  "en": "",
-  "status": "todo",
+  "en": "Celestial Red",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4435,8 +4435,8 @@
   "box": "enemy",
   "jp": "天空の青",
   "enemy": 369,
-  "en": "",
-  "status": "todo",
+  "en": "Celestial Blue",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4447,8 +4447,8 @@
   "box": "enemy",
   "jp": "天空の緑",
   "enemy": 370,
-  "en": "",
-  "status": "todo",
+  "en": "Celestial Green",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4459,8 +4459,8 @@
   "box": "enemy",
   "jp": "天空の黄",
   "enemy": 371,
-  "en": "",
-  "status": "todo",
+  "en": "Celestial Yellow",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4471,8 +4471,8 @@
   "box": "enemy",
   "jp": "レーゲン・ボーゲン",
   "enemy": 372,
-  "en": "",
-  "status": "todo",
+  "en": "Regenbogen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4483,8 +4483,8 @@
   "box": "enemy",
   "jp": "アルコバレーノ",
   "enemy": 373,
-  "en": "",
-  "status": "todo",
+  "en": "Arcobaleno",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4495,8 +4495,8 @@
   "box": "enemy",
   "jp": "アルカンシェル",
   "enemy": 374,
-  "en": "",
-  "status": "todo",
+  "en": "Arc-en-ciel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4507,8 +4507,8 @@
   "box": "enemy",
   "jp": "ラードゥガ",
   "enemy": 375,
-  "en": "",
-  "status": "todo",
+  "en": "Raduga",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4519,8 +4519,8 @@
   "box": "enemy",
   "jp": "執事リヴォルノ",
   "enemy": 376,
-  "en": "",
-  "status": "todo",
+  "en": "Butler Livorno",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4531,8 +4531,8 @@
   "box": "enemy",
   "jp": "執事シエナ",
   "enemy": 377,
-  "en": "",
-  "status": "todo",
+  "en": "Butler Siena",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4543,8 +4543,8 @@
   "box": "enemy",
   "jp": "執事セッシーナ",
   "enemy": 378,
-  "en": "",
-  "status": "todo",
+  "en": "Butler Cecina",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4555,8 +4555,8 @@
   "box": "enemy",
   "jp": "執事ピオンビーノ",
   "enemy": 379,
-  "en": "",
-  "status": "todo",
+  "en": "Butler Piombino",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4567,8 +4567,8 @@
   "box": "enemy",
   "jp": "館の主アイスーマ",
   "enemy": 380,
-  "en": "",
-  "status": "todo",
+  "en": "Lord Ai Suma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4579,8 +4579,8 @@
   "box": "enemy",
   "jp": "館の主マッセート",
   "enemy": 381,
-  "en": "",
-  "status": "todo",
+  "en": "Lord Masseto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4591,8 +4591,8 @@
   "box": "enemy",
   "jp": "館の主テッレブルーネ",
   "enemy": 382,
-  "en": "",
-  "status": "todo",
+  "en": "Lord Terre Brune",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4603,8 +4603,8 @@
   "box": "enemy",
   "jp": "館の主ヴァッラミスタ",
   "enemy": 383,
-  "en": "",
-  "status": "todo",
+  "en": "Lord Varramista",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4615,8 +4615,8 @@
   "box": "enemy",
   "jp": "バルベーラ",
   "enemy": 384,
-  "en": "",
-  "status": "todo",
+  "en": "Barbera",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4627,8 +4627,8 @@
   "box": "enemy",
   "jp": "メルロー",
   "enemy": 385,
-  "en": "",
-  "status": "todo",
+  "en": "Merlot",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4639,8 +4639,8 @@
   "box": "enemy",
   "jp": "カリニャーノ",
   "enemy": 386,
-  "en": "",
-  "status": "todo",
+  "en": "Carignano",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4651,8 +4651,8 @@
   "box": "enemy",
   "jp": "シラー",
   "enemy": 387,
-  "en": "",
-  "status": "todo",
+  "en": "Syrah",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4663,8 +4663,8 @@
   "box": "enemy",
   "jp": "サンジョベーゼ",
   "enemy": 388,
-  "en": "",
-  "status": "todo",
+  "en": "Sangiovese",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4675,8 +4675,8 @@
   "box": "enemy",
   "jp": "ブルネッロ",
   "enemy": 389,
-  "en": "",
-  "status": "todo",
+  "en": "Brunello",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4687,8 +4687,8 @@
   "box": "enemy",
   "jp": "ピノグリージョ",
   "enemy": 390,
-  "en": "",
-  "status": "todo",
+  "en": "Pinot Grigio",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4699,8 +4699,8 @@
   "box": "enemy",
   "jp": "ネロダヴォラ",
   "enemy": 391,
-  "en": "",
-  "status": "todo",
+  "en": "Nero d'Avola",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4711,8 +4711,8 @@
   "box": "enemy",
   "jp": "アッリアニコ",
   "enemy": 392,
-  "en": "",
-  "status": "todo",
+  "en": "Aglianico",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4723,8 +4723,8 @@
   "box": "enemy",
   "jp": "フラッパート",
   "enemy": 393,
-  "en": "",
-  "status": "todo",
+  "en": "Frappato",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4735,8 +4735,8 @@
   "box": "enemy",
   "jp": "トレッビアーノ",
   "enemy": 394,
-  "en": "",
-  "status": "todo",
+  "en": "Trebbiano",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4747,8 +4747,8 @@
   "box": "enemy",
   "jp": "ドルチェト",
   "enemy": 395,
-  "en": "",
-  "status": "todo",
+  "en": "Dolcetto",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4759,8 +4759,8 @@
   "box": "enemy",
   "jp": "赤花屋敷の門番",
   "enemy": 396,
-  "en": "",
-  "status": "todo",
+  "en": "Red Manor Guard",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4771,8 +4771,8 @@
   "box": "enemy",
   "jp": "青花屋敷の門番",
   "enemy": 397,
-  "en": "",
-  "status": "todo",
+  "en": "Blue Manor Guard",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4783,8 +4783,8 @@
   "box": "enemy",
   "jp": "白花屋敷の門番",
   "enemy": 398,
-  "en": "",
-  "status": "todo",
+  "en": "White Manor Guard",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4795,8 +4795,8 @@
   "box": "enemy",
   "jp": "黒花屋敷の門番",
   "enemy": 399,
-  "en": "",
-  "status": "todo",
+  "en": "Black Manor Guard",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4807,8 +4807,8 @@
   "box": "enemy",
   "jp": "ヘリオス・ガード",
   "enemy": 400,
-  "en": "",
-  "status": "todo",
+  "en": "Helios Guard",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4819,8 +4819,8 @@
   "box": "enemy",
   "jp": "セレーネ・ガード",
   "enemy": 401,
-  "en": "",
-  "status": "todo",
+  "en": "Selene Guard",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4831,8 +4831,8 @@
   "box": "enemy",
   "jp": "敵402",
   "enemy": 402,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 402",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4843,8 +4843,8 @@
   "box": "enemy",
   "jp": "敵403",
   "enemy": 403,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 403",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4855,8 +4855,8 @@
   "box": "enemy",
   "jp": "ネッビオーロ",
   "enemy": 404,
-  "en": "",
-  "status": "todo",
+  "en": "Nebbiolo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4867,8 +4867,8 @@
   "box": "enemy",
   "jp": "カナイオーロ",
   "enemy": 405,
-  "en": "",
-  "status": "todo",
+  "en": "Canaiolo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4879,8 +4879,8 @@
   "box": "enemy",
   "jp": "ヴェルディッキオ",
   "enemy": 406,
-  "en": "",
-  "status": "todo",
+  "en": "Verdicchio",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4891,8 +4891,8 @@
   "box": "enemy",
   "jp": "アヴィニョネージ",
   "enemy": 407,
-  "en": "",
-  "status": "todo",
+  "en": "Avignonesi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4903,8 +4903,8 @@
   "box": "enemy",
   "jp": "潜む者",
   "enemy": 408,
-  "en": "",
-  "status": "todo",
+  "en": "Lurker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4915,8 +4915,8 @@
   "box": "enemy",
   "jp": "潜む者",
   "enemy": 409,
-  "en": "",
-  "status": "todo",
+  "en": "Lurker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4927,8 +4927,8 @@
   "box": "enemy",
   "jp": "ゼーアネモーネ",
   "enemy": 410,
-  "en": "",
-  "status": "todo",
+  "en": "Seeanemone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4939,8 +4939,8 @@
   "box": "enemy",
   "jp": "セメタリ・ロッソ",
   "enemy": 411,
-  "en": "",
-  "status": "todo",
+  "en": "Cemetery Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4951,8 +4951,8 @@
   "box": "enemy",
   "jp": "セメタリ・アズ―ロ",
   "enemy": 412,
-  "en": "",
-  "status": "todo",
+  "en": "Cemetery Azzurro",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4963,8 +4963,8 @@
   "box": "enemy",
   "jp": "セメタリ・ビアンコ",
   "enemy": 413,
-  "en": "",
-  "status": "todo",
+  "en": "Cemetery Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4975,8 +4975,8 @@
   "box": "enemy",
   "jp": "セメタリ・ネーロ",
   "enemy": 414,
-  "en": "",
-  "status": "todo",
+  "en": "Cemetery Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4987,8 +4987,8 @@
   "box": "enemy",
   "jp": "ソウルストーカー",
   "enemy": 415,
-  "en": "",
-  "status": "todo",
+  "en": "Soul Stalker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -4999,8 +4999,8 @@
   "box": "enemy",
   "jp": "ソウルストーカー",
   "enemy": 416,
-  "en": "",
-  "status": "todo",
+  "en": "Soul Stalker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5011,8 +5011,8 @@
   "box": "enemy",
   "jp": "ソウルストーカー",
   "enemy": 417,
-  "en": "",
-  "status": "todo",
+  "en": "Soul Stalker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5023,8 +5023,8 @@
   "box": "enemy",
   "jp": "ソウルストーカー",
   "enemy": 418,
-  "en": "",
-  "status": "todo",
+  "en": "Soul Stalker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5035,8 +5035,8 @@
   "box": "enemy",
   "jp": "ソウルストーカー",
   "enemy": 419,
-  "en": "",
-  "status": "todo",
+  "en": "Soul Stalker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5047,8 +5047,8 @@
   "box": "enemy",
   "jp": "ソウルストーカー",
   "enemy": 420,
-  "en": "",
-  "status": "todo",
+  "en": "Soul Stalker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5059,8 +5059,8 @@
   "box": "enemy",
   "jp": "ソウルストーカー",
   "enemy": 421,
-  "en": "",
-  "status": "todo",
+  "en": "Soul Stalker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5071,8 +5071,8 @@
   "box": "enemy",
   "jp": "ソウルストーカー",
   "enemy": 422,
-  "en": "",
-  "status": "todo",
+  "en": "Soul Stalker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5083,8 +5083,8 @@
   "box": "enemy",
   "jp": "研究者ジャコモ",
   "enemy": 423,
-  "en": "",
-  "status": "todo",
+  "en": "Researcher Giacomo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5095,8 +5095,8 @@
   "box": "enemy",
   "jp": "研究者ルカ",
   "enemy": 424,
-  "en": "",
-  "status": "todo",
+  "en": "Researcher Luca",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5107,8 +5107,8 @@
   "box": "enemy",
   "jp": "研究者イル",
   "enemy": 425,
-  "en": "",
-  "status": "todo",
+  "en": "Researcher Il",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5119,8 +5119,8 @@
   "box": "enemy",
   "jp": "研究者ピエルルイジ",
   "enemy": 426,
-  "en": "",
-  "status": "todo",
+  "en": "Researcher Pierluigi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5131,8 +5131,8 @@
   "box": "enemy",
   "jp": "研究者タキス",
   "enemy": 427,
-  "en": "",
-  "status": "todo",
+  "en": "Researcher Tachis",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5143,8 +5143,8 @@
   "box": "enemy",
   "jp": "研究者ダットーマ",
   "enemy": 428,
-  "en": "",
-  "status": "todo",
+  "en": "Researcher D'Attoma",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5155,8 +5155,8 @@
   "box": "enemy",
   "jp": "研究者ティトラーレ",
   "enemy": 429,
-  "en": "",
-  "status": "todo",
+  "en": "Researcher Titolare",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5167,8 +5167,8 @@
   "box": "enemy",
   "jp": "研究者タレンティ",
   "enemy": 430,
-  "en": "",
-  "status": "todo",
+  "en": "Researcher Talenti",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5179,8 +5179,8 @@
   "box": "enemy",
   "jp": "助手クインタレッリ",
   "enemy": 431,
-  "en": "",
-  "status": "todo",
+  "en": "Aide Quintarelli",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5191,8 +5191,8 @@
   "box": "enemy",
   "jp": "助手スタディリーニ",
   "enemy": 432,
-  "en": "",
-  "status": "todo",
+  "en": "Aide Stadirini",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5203,8 +5203,8 @@
   "box": "enemy",
   "jp": "助手フェリーニ",
   "enemy": 433,
-  "en": "",
-  "status": "todo",
+  "en": "Aide Fellini",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5215,8 +5215,8 @@
   "box": "enemy",
   "jp": "助手チプレッソ",
   "enemy": 434,
-  "en": "",
-  "status": "todo",
+  "en": "Aide Cipresso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5227,8 +5227,8 @@
   "box": "enemy",
   "jp": "ストーカー・ドール",
   "enemy": 435,
-  "en": "",
-  "status": "todo",
+  "en": "Stalker Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5239,8 +5239,8 @@
   "box": "enemy",
   "jp": "ストーカー・ドール",
   "enemy": 436,
-  "en": "",
-  "status": "todo",
+  "en": "Stalker Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5251,8 +5251,8 @@
   "box": "enemy",
   "jp": "ストーカー・ドール",
   "enemy": 437,
-  "en": "",
-  "status": "todo",
+  "en": "Stalker Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5263,8 +5263,8 @@
   "box": "enemy",
   "jp": "ストーカー・ドール",
   "enemy": 438,
-  "en": "",
-  "status": "todo",
+  "en": "Stalker Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5275,8 +5275,8 @@
   "box": "enemy",
   "jp": "研究者ジョンソン",
   "enemy": 439,
-  "en": "",
-  "status": "todo",
+  "en": "Researcher Johnson",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5287,8 +5287,8 @@
   "box": "enemy",
   "jp": "研究者パーカー",
   "enemy": 440,
-  "en": "",
-  "status": "todo",
+  "en": "Researcher Parker",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5299,8 +5299,8 @@
   "box": "enemy",
   "jp": "研究者ブロードベント",
   "enemy": 441,
-  "en": "",
-  "status": "todo",
+  "en": "Researcher Broadbent",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5311,8 +5311,8 @@
   "box": "enemy",
   "jp": "研究者コーツ",
   "enemy": 442,
-  "en": "",
-  "status": "todo",
+  "en": "Researcher Coates",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5323,8 +5323,8 @@
   "box": "enemy",
   "jp": "プープラ",
   "enemy": 443,
-  "en": "",
-  "status": "todo",
+  "en": "Pupula",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5335,8 +5335,8 @@
   "box": "enemy",
   "jp": "プープラ",
   "enemy": 444,
-  "en": "",
-  "status": "todo",
+  "en": "Pupula",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5347,8 +5347,8 @@
   "box": "enemy",
   "jp": "オクルス",
   "enemy": 445,
-  "en": "",
-  "status": "todo",
+  "en": "Oculus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5359,8 +5359,8 @@
   "box": "enemy",
   "jp": "オクルス",
   "enemy": 446,
-  "en": "",
-  "status": "todo",
+  "en": "Oculus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5371,8 +5371,8 @@
   "box": "enemy",
   "jp": "クリスタルソウル",
   "enemy": 447,
-  "en": "",
-  "status": "todo",
+  "en": "Crystal Soul",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5383,8 +5383,8 @@
   "box": "enemy",
   "jp": "クリスタルスペクター",
   "enemy": 448,
-  "en": "",
-  "status": "todo",
+  "en": "Crystal Specter",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5395,8 +5395,8 @@
   "box": "enemy",
   "jp": "赤花の子供",
   "enemy": 449,
-  "en": "",
-  "status": "todo",
+  "en": "Red Flower Child",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5407,8 +5407,8 @@
   "box": "enemy",
   "jp": "青花の子供",
   "enemy": 450,
-  "en": "",
-  "status": "todo",
+  "en": "Blue Flower Child",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5419,8 +5419,8 @@
   "box": "enemy",
   "jp": "白花の子供",
   "enemy": 451,
-  "en": "",
-  "status": "todo",
+  "en": "White Flower Child",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5431,8 +5431,8 @@
   "box": "enemy",
   "jp": "黒花の子供",
   "enemy": 452,
-  "en": "",
-  "status": "todo",
+  "en": "Black Flower Child",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5443,8 +5443,8 @@
   "box": "enemy",
   "jp": "ロレンスの影",
   "enemy": 453,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence's Shadow",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5455,8 +5455,8 @@
   "box": "enemy",
   "jp": "ロレンスの影",
   "enemy": 454,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence's Shadow",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5467,8 +5467,8 @@
   "box": "enemy",
   "jp": "ロレンスの影",
   "enemy": 455,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence's Shadow",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5479,8 +5479,8 @@
   "box": "enemy",
   "jp": "ロレンスの影",
   "enemy": 456,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence's Shadow",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5491,8 +5491,8 @@
   "box": "enemy",
   "jp": "深き炎寺院界の司祭",
   "enemy": 457,
-  "en": "",
-  "status": "todo",
+  "en": "Deep Fire Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5503,8 +5503,8 @@
   "box": "enemy",
   "jp": "深き氷寺院界の司祭",
   "enemy": 458,
-  "en": "",
-  "status": "todo",
+  "en": "Deep Ice Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5515,8 +5515,8 @@
   "box": "enemy",
   "jp": "深き光寺院界の司祭",
   "enemy": 459,
-  "en": "",
-  "status": "todo",
+  "en": "Deep Light Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5527,8 +5527,8 @@
   "box": "enemy",
   "jp": "深き闇寺院界の司祭",
   "enemy": 460,
-  "en": "",
-  "status": "todo",
+  "en": "Deep Dark Priest",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5539,8 +5539,8 @@
   "box": "enemy",
   "jp": "赤き巨兵",
   "enemy": 461,
-  "en": "",
-  "status": "todo",
+  "en": "Red Colossus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5551,8 +5551,8 @@
   "box": "enemy",
   "jp": "青き巨兵",
   "enemy": 462,
-  "en": "",
-  "status": "todo",
+  "en": "Blue Colossus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5563,8 +5563,8 @@
   "box": "enemy",
   "jp": "白き巨兵",
   "enemy": 463,
-  "en": "",
-  "status": "todo",
+  "en": "White Colossus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5575,8 +5575,8 @@
   "box": "enemy",
   "jp": "黒き巨兵",
   "enemy": 464,
-  "en": "",
-  "status": "todo",
+  "en": "Black Colossus",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5587,8 +5587,8 @@
   "box": "enemy",
   "jp": "オーロ・ジェム",
   "enemy": 465,
-  "en": "",
-  "status": "todo",
+  "en": "Oro Gem",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5599,8 +5599,8 @@
   "box": "enemy",
   "jp": "アルジェント・ジェム",
   "enemy": 466,
-  "en": "",
-  "status": "todo",
+  "en": "Argento Gem",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5611,8 +5611,8 @@
   "box": "enemy",
   "jp": "デビルウェブ",
   "enemy": 467,
-  "en": "",
-  "status": "todo",
+  "en": "Devil Web",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5623,8 +5623,8 @@
   "box": "enemy",
   "jp": "ヘルスパイク",
   "enemy": 468,
-  "en": "",
-  "status": "todo",
+  "en": "Hell Spike",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5635,8 +5635,8 @@
   "box": "enemy",
   "jp": "亡霊ポルポ",
   "enemy": 469,
-  "en": "",
-  "status": "todo",
+  "en": "Ghost Polpo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5647,8 +5647,8 @@
   "box": "enemy",
   "jp": "闘神人形",
   "enemy": 470,
-  "en": "",
-  "status": "todo",
+  "en": "War God Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5659,8 +5659,8 @@
   "box": "enemy",
   "jp": "賢者人形",
   "enemy": 471,
-  "en": "",
-  "status": "todo",
+  "en": "Sage Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5671,8 +5671,8 @@
   "box": "enemy",
   "jp": "法皇人形",
   "enemy": 472,
-  "en": "",
-  "status": "todo",
+  "en": "Pontiff Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5683,8 +5683,8 @@
   "box": "enemy",
   "jp": "魔王人形",
   "enemy": 473,
-  "en": "",
-  "status": "todo",
+  "en": "Demon King Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5695,8 +5695,8 @@
   "box": "enemy",
   "jp": "バリック",
   "enemy": 474,
-  "en": "",
-  "status": "todo",
+  "en": "Barrique",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5707,8 +5707,8 @@
   "box": "enemy",
   "jp": "マセラシオン",
   "enemy": 475,
-  "en": "",
-  "status": "todo",
+  "en": "Maceration",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5719,8 +5719,8 @@
   "box": "enemy",
   "jp": "アッサンブラージュ",
   "enemy": 476,
-  "en": "",
-  "status": "todo",
+  "en": "Assemblage",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5731,8 +5731,8 @@
   "box": "enemy",
   "jp": "テロワール",
   "enemy": 477,
-  "en": "",
-  "status": "todo",
+  "en": "Terroir",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5743,8 +5743,8 @@
   "box": "enemy",
   "jp": "天空の緑",
   "enemy": 478,
-  "en": "",
-  "status": "todo",
+  "en": "Celestial Green",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5755,8 +5755,8 @@
   "box": "enemy",
   "jp": "天空の橙",
   "enemy": 479,
-  "en": "",
-  "status": "todo",
+  "en": "Celestial Orange",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5767,8 +5767,8 @@
   "box": "enemy",
   "jp": "天空の紫",
   "enemy": 480,
-  "en": "",
-  "status": "todo",
+  "en": "Celestial Violet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5779,8 +5779,8 @@
   "box": "enemy",
   "jp": "天空の黄緑",
   "enemy": 481,
-  "en": "",
-  "status": "todo",
+  "en": "Celestial Lime",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5791,8 +5791,8 @@
   "box": "enemy",
   "jp": "天空の黄",
   "enemy": 482,
-  "en": "",
-  "status": "todo",
+  "en": "Celestial Yellow",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5803,8 +5803,8 @@
   "box": "enemy",
   "jp": "レーゲン・ボーゲン",
   "enemy": 483,
-  "en": "",
-  "status": "todo",
+  "en": "Regenbogen",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5815,8 +5815,8 @@
   "box": "enemy",
   "jp": "アルコバレーノ",
   "enemy": 484,
-  "en": "",
-  "status": "todo",
+  "en": "Arcobaleno",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5827,8 +5827,8 @@
   "box": "enemy",
   "jp": "アルカンシェル",
   "enemy": 485,
-  "en": "",
-  "status": "todo",
+  "en": "Arc-en-ciel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5839,8 +5839,8 @@
   "box": "enemy",
   "jp": "ラードゥガ",
   "enemy": 486,
-  "en": "",
-  "status": "todo",
+  "en": "Raduga",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5851,8 +5851,8 @@
   "box": "enemy",
   "jp": "ロレンスの影",
   "enemy": 487,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence's Shadow",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5863,8 +5863,8 @@
   "box": "enemy",
   "jp": "ロレンスの影",
   "enemy": 488,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence's Shadow",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5875,8 +5875,8 @@
   "box": "enemy",
   "jp": "ロレンスの影",
   "enemy": 489,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence's Shadow",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5887,8 +5887,8 @@
   "box": "enemy",
   "jp": "ロレンスの影",
   "enemy": 490,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence's Shadow",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5899,8 +5899,8 @@
   "box": "enemy",
   "jp": "闘神人形",
   "enemy": 491,
-  "en": "",
-  "status": "todo",
+  "en": "War God Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5911,8 +5911,8 @@
   "box": "enemy",
   "jp": "賢者人形",
   "enemy": 492,
-  "en": "",
-  "status": "todo",
+  "en": "Sage Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5923,8 +5923,8 @@
   "box": "enemy",
   "jp": "法皇人形",
   "enemy": 493,
-  "en": "",
-  "status": "todo",
+  "en": "Pontiff Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5935,8 +5935,8 @@
   "box": "enemy",
   "jp": "魔王人形",
   "enemy": 494,
-  "en": "",
-  "status": "todo",
+  "en": "Demon King Doll",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5947,8 +5947,8 @@
   "box": "enemy",
   "jp": "魔甲冑ロッソロード",
   "enemy": 495,
-  "en": "",
-  "status": "todo",
+  "en": "Armorlord Rosso",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5959,8 +5959,8 @@
   "box": "enemy",
   "jp": "魔甲冑ビアンコロード",
   "enemy": 496,
-  "en": "",
-  "status": "todo",
+  "en": "Armorlord Bianco",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5971,8 +5971,8 @@
   "box": "enemy",
   "jp": "魔甲冑ブルロード",
   "enemy": 497,
-  "en": "",
-  "status": "todo",
+  "en": "Armorlord Blu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5983,8 +5983,8 @@
   "box": "enemy",
   "jp": "魔甲冑ネーロロード",
   "enemy": 498,
-  "en": "",
-  "status": "todo",
+  "en": "Armorlord Nero",
+  "status": "done",
   "notes": ""
  },
  {
@@ -5995,8 +5995,8 @@
   "box": "enemy",
   "jp": "霧王イグニス",
   "enemy": 499,
-  "en": "",
-  "status": "todo",
+  "en": "Mist King Ignis",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6007,8 +6007,8 @@
   "box": "enemy",
   "jp": "霧王ローレライ",
   "enemy": 500,
-  "en": "",
-  "status": "todo",
+  "en": "Mist King Lorelei",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6019,8 +6019,8 @@
   "box": "enemy",
   "jp": "霧王アンジェロ",
   "enemy": 501,
-  "en": "",
-  "status": "todo",
+  "en": "Mist King Angelo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6031,8 +6031,8 @@
   "box": "enemy",
   "jp": "霧王ノスフェラトゥ",
   "enemy": 502,
-  "en": "",
-  "status": "todo",
+  "en": "Mist King Nosferatu",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6043,8 +6043,8 @@
   "box": "enemy",
   "jp": "錬金術師ドラゴーネ",
   "enemy": 503,
-  "en": "",
-  "status": "todo",
+  "en": "Alchemist Dragone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6055,8 +6055,8 @@
   "box": "enemy",
   "jp": "封印王",
   "enemy": 504,
-  "en": "",
-  "status": "todo",
+  "en": "Sealing King",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6067,8 +6067,8 @@
   "box": "enemy",
   "jp": "ロレンス・ドラゴーネ",
   "enemy": 505,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence Dragone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6079,8 +6079,8 @@
   "box": "enemy",
   "jp": "錬金術師ドラゴーネ",
   "enemy": 506,
-  "en": "",
-  "status": "todo",
+  "en": "Alchemist Dragone",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6091,8 +6091,8 @@
   "box": "enemy",
   "jp": "敵507",
   "enemy": 507,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 507",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6103,8 +6103,8 @@
   "box": "enemy",
   "jp": "敵508",
   "enemy": 508,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 508",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6115,8 +6115,8 @@
   "box": "enemy",
   "jp": "敵509",
   "enemy": 509,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 509",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6127,8 +6127,8 @@
   "box": "enemy",
   "jp": "敵510",
   "enemy": 510,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 510",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6139,8 +6139,8 @@
   "box": "enemy",
   "jp": "敵511",
   "enemy": 511,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 511",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6151,8 +6151,8 @@
   "box": "enemy",
   "jp": "敵512",
   "enemy": 512,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 512",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6163,8 +6163,8 @@
   "box": "enemy",
   "jp": "敵513",
   "enemy": 513,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 513",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6175,8 +6175,8 @@
   "box": "enemy",
   "jp": "敵514",
   "enemy": 514,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 514",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6187,8 +6187,8 @@
   "box": "enemy",
   "jp": "敵515",
   "enemy": 515,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 515",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6199,8 +6199,8 @@
   "box": "enemy",
   "jp": "敵516",
   "enemy": 516,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 516",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6211,8 +6211,8 @@
   "box": "enemy",
   "jp": "敵517",
   "enemy": 517,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 517",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6223,8 +6223,8 @@
   "box": "enemy",
   "jp": "敵518",
   "enemy": 518,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 518",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6235,8 +6235,8 @@
   "box": "enemy",
   "jp": "敵519",
   "enemy": 519,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 519",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6247,8 +6247,8 @@
   "box": "enemy",
   "jp": "敵520",
   "enemy": 520,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 520",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6259,8 +6259,8 @@
   "box": "enemy",
   "jp": "敵521",
   "enemy": 521,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 521",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6271,8 +6271,8 @@
   "box": "enemy",
   "jp": "敵522",
   "enemy": 522,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 522",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6283,8 +6283,8 @@
   "box": "enemy",
   "jp": "敵523",
   "enemy": 523,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 523",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6295,8 +6295,8 @@
   "box": "enemy",
   "jp": "敵524",
   "enemy": 524,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 524",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6307,8 +6307,8 @@
   "box": "enemy",
   "jp": "敵525",
   "enemy": 525,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 525",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6319,8 +6319,8 @@
   "box": "enemy",
   "jp": "敵526",
   "enemy": 526,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 526",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6331,8 +6331,8 @@
   "box": "enemy",
   "jp": "敵527",
   "enemy": 527,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 527",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6343,8 +6343,8 @@
   "box": "enemy",
   "jp": "敵528",
   "enemy": 528,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 528",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6355,8 +6355,8 @@
   "box": "enemy",
   "jp": "敵529",
   "enemy": 529,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 529",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6367,8 +6367,8 @@
   "box": "enemy",
   "jp": "敵530",
   "enemy": 530,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 530",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6379,8 +6379,8 @@
   "box": "enemy",
   "jp": "敵531",
   "enemy": 531,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 531",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6391,8 +6391,8 @@
   "box": "enemy",
   "jp": "敵532",
   "enemy": 532,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 532",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6403,8 +6403,8 @@
   "box": "enemy",
   "jp": "敵533",
   "enemy": 533,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 533",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6415,8 +6415,8 @@
   "box": "enemy",
   "jp": "敵534",
   "enemy": 534,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 534",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6427,8 +6427,8 @@
   "box": "enemy",
   "jp": "敵535",
   "enemy": 535,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 535",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6439,8 +6439,8 @@
   "box": "enemy",
   "jp": "敵536",
   "enemy": 536,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 536",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6451,8 +6451,8 @@
   "box": "enemy",
   "jp": "敵537",
   "enemy": 537,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 537",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6463,8 +6463,8 @@
   "box": "enemy",
   "jp": "敵538",
   "enemy": 538,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 538",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6475,8 +6475,8 @@
   "box": "enemy",
   "jp": "敵539",
   "enemy": 539,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 539",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6487,8 +6487,8 @@
   "box": "enemy",
   "jp": "敵540",
   "enemy": 540,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 540",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6499,8 +6499,8 @@
   "box": "enemy",
   "jp": "敵541",
   "enemy": 541,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 541",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6511,8 +6511,8 @@
   "box": "enemy",
   "jp": "敵542",
   "enemy": 542,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 542",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6523,8 +6523,8 @@
   "box": "enemy",
   "jp": "敵543",
   "enemy": 543,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 543",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6535,8 +6535,8 @@
   "box": "enemy",
   "jp": "敵544",
   "enemy": 544,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 544",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6547,8 +6547,8 @@
   "box": "enemy",
   "jp": "敵545",
   "enemy": 545,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 545",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6559,8 +6559,8 @@
   "box": "enemy",
   "jp": "敵546",
   "enemy": 546,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 546",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6571,8 +6571,8 @@
   "box": "enemy",
   "jp": "敵547",
   "enemy": 547,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 547",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6583,8 +6583,8 @@
   "box": "enemy",
   "jp": "敵548",
   "enemy": 548,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 548",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6595,8 +6595,8 @@
   "box": "enemy",
   "jp": "敵549",
   "enemy": 549,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 549",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6607,8 +6607,8 @@
   "box": "enemy",
   "jp": "敵550",
   "enemy": 550,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 550",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6619,8 +6619,8 @@
   "box": "enemy",
   "jp": "敵551",
   "enemy": 551,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 551",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6631,8 +6631,8 @@
   "box": "enemy",
   "jp": "敵552",
   "enemy": 552,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 552",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6643,8 +6643,8 @@
   "box": "enemy",
   "jp": "敵553",
   "enemy": 553,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 553",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6655,8 +6655,8 @@
   "box": "enemy",
   "jp": "敵554",
   "enemy": 554,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 554",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6667,8 +6667,8 @@
   "box": "enemy",
   "jp": "敵555",
   "enemy": 555,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 555",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6679,8 +6679,8 @@
   "box": "enemy",
   "jp": "敵556",
   "enemy": 556,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 556",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6691,8 +6691,8 @@
   "box": "enemy",
   "jp": "敵557",
   "enemy": 557,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 557",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6703,8 +6703,8 @@
   "box": "enemy",
   "jp": "敵558",
   "enemy": 558,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 558",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6715,8 +6715,8 @@
   "box": "enemy",
   "jp": "敵559",
   "enemy": 559,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 559",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6727,8 +6727,8 @@
   "box": "enemy",
   "jp": "敵560",
   "enemy": 560,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 560",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6739,8 +6739,8 @@
   "box": "enemy",
   "jp": "敵561",
   "enemy": 561,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 561",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6751,8 +6751,8 @@
   "box": "enemy",
   "jp": "敵562",
   "enemy": 562,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 562",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6763,8 +6763,8 @@
   "box": "enemy",
   "jp": "敵563",
   "enemy": 563,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 563",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6775,8 +6775,8 @@
   "box": "enemy",
   "jp": "敵564",
   "enemy": 564,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 564",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6787,8 +6787,8 @@
   "box": "enemy",
   "jp": "敵565",
   "enemy": 565,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 565",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6799,8 +6799,8 @@
   "box": "enemy",
   "jp": "敵566",
   "enemy": 566,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 566",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6811,8 +6811,8 @@
   "box": "enemy",
   "jp": "敵567",
   "enemy": 567,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 567",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6823,8 +6823,8 @@
   "box": "enemy",
   "jp": "敵568",
   "enemy": 568,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 568",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6835,8 +6835,8 @@
   "box": "enemy",
   "jp": "敵569",
   "enemy": 569,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 569",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6847,8 +6847,8 @@
   "box": "enemy",
   "jp": "敵570",
   "enemy": 570,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 570",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6859,8 +6859,8 @@
   "box": "enemy",
   "jp": "敵571",
   "enemy": 571,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 571",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6871,8 +6871,8 @@
   "box": "enemy",
   "jp": "敵572",
   "enemy": 572,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 572",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6883,8 +6883,8 @@
   "box": "enemy",
   "jp": "敵573",
   "enemy": 573,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 573",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6895,8 +6895,8 @@
   "box": "enemy",
   "jp": "敵574",
   "enemy": 574,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 574",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6907,8 +6907,8 @@
   "box": "enemy",
   "jp": "敵575",
   "enemy": 575,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 575",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6919,8 +6919,8 @@
   "box": "enemy",
   "jp": "敵576",
   "enemy": 576,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 576",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6931,8 +6931,8 @@
   "box": "enemy",
   "jp": "敵577",
   "enemy": 577,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 577",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6943,8 +6943,8 @@
   "box": "enemy",
   "jp": "敵578",
   "enemy": 578,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 578",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6955,8 +6955,8 @@
   "box": "enemy",
   "jp": "敵579",
   "enemy": 579,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 579",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6967,8 +6967,8 @@
   "box": "enemy",
   "jp": "敵580",
   "enemy": 580,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 580",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6979,8 +6979,8 @@
   "box": "enemy",
   "jp": "敵581",
   "enemy": 581,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 581",
+  "status": "done",
   "notes": ""
  },
  {
@@ -6991,8 +6991,8 @@
   "box": "enemy",
   "jp": "敵582",
   "enemy": 582,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 582",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7003,8 +7003,8 @@
   "box": "enemy",
   "jp": "敵583",
   "enemy": 583,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 583",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7015,8 +7015,8 @@
   "box": "enemy",
   "jp": "敵584",
   "enemy": 584,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 584",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7027,8 +7027,8 @@
   "box": "enemy",
   "jp": "敵585",
   "enemy": 585,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 585",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7039,8 +7039,8 @@
   "box": "enemy",
   "jp": "敵586",
   "enemy": 586,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 586",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7051,8 +7051,8 @@
   "box": "enemy",
   "jp": "敵587",
   "enemy": 587,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 587",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7063,8 +7063,8 @@
   "box": "enemy",
   "jp": "敵588",
   "enemy": 588,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 588",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7075,8 +7075,8 @@
   "box": "enemy",
   "jp": "敵589",
   "enemy": 589,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 589",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7087,8 +7087,8 @@
   "box": "enemy",
   "jp": "敵590",
   "enemy": 590,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 590",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7099,8 +7099,8 @@
   "box": "enemy",
   "jp": "敵591",
   "enemy": 591,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 591",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7111,8 +7111,8 @@
   "box": "enemy",
   "jp": "敵592",
   "enemy": 592,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 592",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7123,8 +7123,8 @@
   "box": "enemy",
   "jp": "敵593",
   "enemy": 593,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 593",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7135,8 +7135,8 @@
   "box": "enemy",
   "jp": "敵594",
   "enemy": 594,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 594",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7147,8 +7147,8 @@
   "box": "enemy",
   "jp": "敵595",
   "enemy": 595,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 595",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7159,8 +7159,8 @@
   "box": "enemy",
   "jp": "敵596",
   "enemy": 596,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 596",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7171,8 +7171,8 @@
   "box": "enemy",
   "jp": "敵597",
   "enemy": 597,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 597",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7183,8 +7183,8 @@
   "box": "enemy",
   "jp": "敵598",
   "enemy": 598,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 598",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7195,8 +7195,8 @@
   "box": "enemy",
   "jp": "敵599",
   "enemy": 599,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 599",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7207,8 +7207,8 @@
   "box": "enemy",
   "jp": "敵600",
   "enemy": 600,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 600",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7219,8 +7219,8 @@
   "box": "enemy",
   "jp": "魔精霊パパーヴル",
   "enemy": 601,
-  "en": "",
-  "status": "todo",
+  "en": "Demon Spirit Papaver",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7231,8 +7231,8 @@
   "box": "enemy",
   "jp": "魔精霊ロドン",
   "enemy": 602,
-  "en": "",
-  "status": "todo",
+  "en": "Demon Spirit Rhodon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7243,8 +7243,8 @@
   "box": "enemy",
   "jp": "魔精霊クリノン",
   "enemy": 603,
-  "en": "",
-  "status": "todo",
+  "en": "Demon Spirit Krinon",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7255,8 +7255,8 @@
   "box": "enemy",
   "jp": "魔精霊グルナード",
   "enemy": 604,
-  "en": "",
-  "status": "todo",
+  "en": "Demon Spirit Grenade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7267,8 +7267,8 @@
   "box": "enemy",
   "jp": "楽園守護騎士ヴァイス",
   "enemy": 605,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Knight Weiss",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7279,8 +7279,8 @@
   "box": "enemy",
   "jp": "楽園守護騎士ヴァイス",
   "enemy": 606,
-  "en": "",
-  "status": "todo",
+  "en": "Eden Knight Weiss",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7291,8 +7291,8 @@
   "box": "enemy",
   "jp": "敵607",
   "enemy": 607,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 607",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7303,8 +7303,8 @@
   "box": "enemy",
   "jp": "敵608",
   "enemy": 608,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 608",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7315,8 +7315,8 @@
   "box": "enemy",
   "jp": "敵609",
   "enemy": 609,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 609",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7327,8 +7327,8 @@
   "box": "enemy",
   "jp": "敵610",
   "enemy": 610,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 610",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7339,8 +7339,8 @@
   "box": "enemy",
   "jp": "敵611",
   "enemy": 611,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 611",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7351,8 +7351,8 @@
   "box": "enemy",
   "jp": "敵612",
   "enemy": 612,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 612",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7363,8 +7363,8 @@
   "box": "enemy",
   "jp": "敵613",
   "enemy": 613,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 613",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7375,8 +7375,8 @@
   "box": "enemy",
   "jp": "敵614",
   "enemy": 614,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 614",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7387,8 +7387,8 @@
   "box": "enemy",
   "jp": "敵615",
   "enemy": 615,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 615",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7399,8 +7399,8 @@
   "box": "enemy",
   "jp": "敵616",
   "enemy": 616,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 616",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7411,8 +7411,8 @@
   "box": "enemy",
   "jp": "敵617",
   "enemy": 617,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 617",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7423,8 +7423,8 @@
   "box": "enemy",
   "jp": "敵618",
   "enemy": 618,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 618",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7435,8 +7435,8 @@
   "box": "enemy",
   "jp": "敵619",
   "enemy": 619,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 619",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7447,8 +7447,8 @@
   "box": "enemy",
   "jp": "敵620",
   "enemy": 620,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 620",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7459,8 +7459,8 @@
   "box": "enemy",
   "jp": "敵621",
   "enemy": 621,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 621",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7471,8 +7471,8 @@
   "box": "enemy",
   "jp": "敵622",
   "enemy": 622,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 622",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7483,8 +7483,8 @@
   "box": "enemy",
   "jp": "敵623",
   "enemy": 623,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 623",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7495,8 +7495,8 @@
   "box": "enemy",
   "jp": "敵624",
   "enemy": 624,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 624",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7507,8 +7507,8 @@
   "box": "enemy",
   "jp": "敵625",
   "enemy": 625,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 625",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7519,8 +7519,8 @@
   "box": "enemy",
   "jp": "敵626",
   "enemy": 626,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 626",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7531,8 +7531,8 @@
   "box": "enemy",
   "jp": "敵627",
   "enemy": 627,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 627",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7543,8 +7543,8 @@
   "box": "enemy",
   "jp": "敵628",
   "enemy": 628,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 628",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7555,8 +7555,8 @@
   "box": "enemy",
   "jp": "敵629",
   "enemy": 629,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 629",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7567,8 +7567,8 @@
   "box": "enemy",
   "jp": "敵630",
   "enemy": 630,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 630",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7579,8 +7579,8 @@
   "box": "enemy",
   "jp": "敵631",
   "enemy": 631,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 631",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7591,8 +7591,8 @@
   "box": "enemy",
   "jp": "敵632",
   "enemy": 632,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 632",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7603,8 +7603,8 @@
   "box": "enemy",
   "jp": "敵633",
   "enemy": 633,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 633",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7615,8 +7615,8 @@
   "box": "enemy",
   "jp": "敵634",
   "enemy": 634,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 634",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7627,8 +7627,8 @@
   "box": "enemy",
   "jp": "敵635",
   "enemy": 635,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 635",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7639,8 +7639,8 @@
   "box": "enemy",
   "jp": "敵636",
   "enemy": 636,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 636",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7651,8 +7651,8 @@
   "box": "enemy",
   "jp": "敵637",
   "enemy": 637,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 637",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7663,8 +7663,8 @@
   "box": "enemy",
   "jp": "敵638",
   "enemy": 638,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 638",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7675,8 +7675,8 @@
   "box": "enemy",
   "jp": "敵639",
   "enemy": 639,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 639",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7687,8 +7687,8 @@
   "box": "enemy",
   "jp": "敵640",
   "enemy": 640,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 640",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7699,8 +7699,8 @@
   "box": "enemy",
   "jp": "敵641",
   "enemy": 641,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 641",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7711,8 +7711,8 @@
   "box": "enemy",
   "jp": "敵642",
   "enemy": 642,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 642",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7723,8 +7723,8 @@
   "box": "enemy",
   "jp": "敵643",
   "enemy": 643,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 643",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7735,8 +7735,8 @@
   "box": "enemy",
   "jp": "敵644",
   "enemy": 644,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 644",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7747,8 +7747,8 @@
   "box": "enemy",
   "jp": "敵645",
   "enemy": 645,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 645",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7759,8 +7759,8 @@
   "box": "enemy",
   "jp": "敵646",
   "enemy": 646,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 646",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7771,8 +7771,8 @@
   "box": "enemy",
   "jp": "敵647",
   "enemy": 647,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 647",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7783,8 +7783,8 @@
   "box": "enemy",
   "jp": "敵648",
   "enemy": 648,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 648",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7795,8 +7795,8 @@
   "box": "enemy",
   "jp": "敵649",
   "enemy": 649,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 649",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7807,8 +7807,8 @@
   "box": "enemy",
   "jp": "敵650",
   "enemy": 650,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 650",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7819,8 +7819,8 @@
   "box": "enemy",
   "jp": "敵651",
   "enemy": 651,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 651",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7831,8 +7831,8 @@
   "box": "enemy",
   "jp": "敵652",
   "enemy": 652,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 652",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7843,8 +7843,8 @@
   "box": "enemy",
   "jp": "敵653",
   "enemy": 653,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 653",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7855,8 +7855,8 @@
   "box": "enemy",
   "jp": "敵654",
   "enemy": 654,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 654",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7867,8 +7867,8 @@
   "box": "enemy",
   "jp": "敵655",
   "enemy": 655,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 655",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7879,8 +7879,8 @@
   "box": "enemy",
   "jp": "敵656",
   "enemy": 656,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 656",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7891,8 +7891,8 @@
   "box": "enemy",
   "jp": "敵657",
   "enemy": 657,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 657",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7903,8 +7903,8 @@
   "box": "enemy",
   "jp": "敵658",
   "enemy": 658,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 658",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7915,8 +7915,8 @@
   "box": "enemy",
   "jp": "敵659",
   "enemy": 659,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 659",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7927,8 +7927,8 @@
   "box": "enemy",
   "jp": "敵660",
   "enemy": 660,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 660",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7939,8 +7939,8 @@
   "box": "enemy",
   "jp": "敵661",
   "enemy": 661,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 661",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7951,8 +7951,8 @@
   "box": "enemy",
   "jp": "敵662",
   "enemy": 662,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 662",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7963,8 +7963,8 @@
   "box": "enemy",
   "jp": "敵663",
   "enemy": 663,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 663",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7975,8 +7975,8 @@
   "box": "enemy",
   "jp": "敵664",
   "enemy": 664,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 664",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7987,8 +7987,8 @@
   "box": "enemy",
   "jp": "敵665",
   "enemy": 665,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 665",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7999,8 +7999,8 @@
   "box": "enemy",
   "jp": "敵666",
   "enemy": 666,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 666",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8011,8 +8011,8 @@
   "box": "enemy",
   "jp": "敵667",
   "enemy": 667,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 667",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8023,8 +8023,8 @@
   "box": "enemy",
   "jp": "敵668",
   "enemy": 668,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 668",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8035,8 +8035,8 @@
   "box": "enemy",
   "jp": "敵669",
   "enemy": 669,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 669",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8047,8 +8047,8 @@
   "box": "enemy",
   "jp": "敵670",
   "enemy": 670,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 670",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8059,8 +8059,8 @@
   "box": "enemy",
   "jp": "敵671",
   "enemy": 671,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 671",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8071,8 +8071,8 @@
   "box": "enemy",
   "jp": "敵672",
   "enemy": 672,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 672",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8083,8 +8083,8 @@
   "box": "enemy",
   "jp": "敵673",
   "enemy": 673,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 673",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8095,8 +8095,8 @@
   "box": "enemy",
   "jp": "敵674",
   "enemy": 674,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 674",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8107,8 +8107,8 @@
   "box": "enemy",
   "jp": "敵675",
   "enemy": 675,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 675",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8119,8 +8119,8 @@
   "box": "enemy",
   "jp": "敵676",
   "enemy": 676,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 676",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8131,8 +8131,8 @@
   "box": "enemy",
   "jp": "敵677",
   "enemy": 677,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 677",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8143,8 +8143,8 @@
   "box": "enemy",
   "jp": "敵678",
   "enemy": 678,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 678",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8155,8 +8155,8 @@
   "box": "enemy",
   "jp": "敵679",
   "enemy": 679,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 679",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8167,8 +8167,8 @@
   "box": "enemy",
   "jp": "敵680",
   "enemy": 680,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 680",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8179,8 +8179,8 @@
   "box": "enemy",
   "jp": "敵681",
   "enemy": 681,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 681",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8191,8 +8191,8 @@
   "box": "enemy",
   "jp": "敵682",
   "enemy": 682,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 682",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8203,8 +8203,8 @@
   "box": "enemy",
   "jp": "敵683",
   "enemy": 683,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 683",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8215,8 +8215,8 @@
   "box": "enemy",
   "jp": "敵684",
   "enemy": 684,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 684",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8227,8 +8227,8 @@
   "box": "enemy",
   "jp": "敵685",
   "enemy": 685,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 685",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8239,8 +8239,8 @@
   "box": "enemy",
   "jp": "敵686",
   "enemy": 686,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 686",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8251,8 +8251,8 @@
   "box": "enemy",
   "jp": "敵687",
   "enemy": 687,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 687",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8263,8 +8263,8 @@
   "box": "enemy",
   "jp": "敵688",
   "enemy": 688,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 688",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8275,8 +8275,8 @@
   "box": "enemy",
   "jp": "敵689",
   "enemy": 689,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 689",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8287,8 +8287,8 @@
   "box": "enemy",
   "jp": "敵690",
   "enemy": 690,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 690",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8299,8 +8299,8 @@
   "box": "enemy",
   "jp": "敵691",
   "enemy": 691,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 691",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8311,8 +8311,8 @@
   "box": "enemy",
   "jp": "敵692",
   "enemy": 692,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 692",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8323,8 +8323,8 @@
   "box": "enemy",
   "jp": "敵693",
   "enemy": 693,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 693",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8335,8 +8335,8 @@
   "box": "enemy",
   "jp": "敵694",
   "enemy": 694,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 694",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8347,8 +8347,8 @@
   "box": "enemy",
   "jp": "敵695",
   "enemy": 695,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 695",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8359,8 +8359,8 @@
   "box": "enemy",
   "jp": "敵696",
   "enemy": 696,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 696",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8371,8 +8371,8 @@
   "box": "enemy",
   "jp": "敵697",
   "enemy": 697,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 697",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8383,8 +8383,8 @@
   "box": "enemy",
   "jp": "敵698",
   "enemy": 698,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 698",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8395,8 +8395,8 @@
   "box": "enemy",
   "jp": "敵699",
   "enemy": 699,
-  "en": "",
-  "status": "todo",
+  "en": "Enemy 699",
+  "status": "done",
   "notes": ""
  }
 ]

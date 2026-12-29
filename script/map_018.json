@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、隠された順番通りに{br}全ての宝箱を開けることだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 1294668,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The hidden quest of the Guardian Realm is cleared.{page}It seems the quest was to open every chest in a hidden order. With the quest cleared, its IP has been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:01}ストーカー・ドール：{br}モット　ツヨイ　マリョク　ヒツヨウ{press}",
   "command": 1298356,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "STRONGER MAGIC NEEDED.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:01}ストーカー・ドール：{br}キエル　イナクナル{br}デモ　ソレハ　ペテン{br}ジカン　タツ　アラワレル{press}",
   "command": 1298421,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "VANISH. GONE. ONLY A TRICK. TIME PASSES. REAPPEAR.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:01}楽園守護者：{br}楽園守護騎士・四天王からの伝言がある。{press}{clear}『イズィム……聞き分けのない娘だ……{br}　仕方がない。{press}{clear}　{hero}を転生させ、{br}　イズィムには、再び{br}　繭の中で眠ってもらうしかあるまい』{br}……これがルブルム様のお言葉である。{press}{clear}さあ、{hero}よ！{br}覚悟を決めよ！{br}貴様の未来は、この楽園と共にあるのだ！{press}",
   "command": 1298542,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "I bring a message from an Eden Knight, one of the Four Heavenly Kings.{page}'Izimu... Such a willful girl... It can't be helped.{page}I'll just have to see to {hero}'s rebirth and put Izimu back to sleep in the cocoon.' ...Such are the words of Rubrum-sama.{page}Now, {hero}! Prepare yourself! Your future lies with this Eden!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}楽園守護者：{br}行くがいい！{br}そして、{br}『楽園』の真の姿を見るがいい！{press}",
   "command": 1298856,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go! And see the true form of Eden!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:01}楽園守護者：{br}行くがいい！{br}そして、塔の頂上に君臨する{br}『封印王』様の手で転生させられるがいい{press}",
   "command": 1298931,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go! And be reborn at the hands of the Sealing King-sama, who reigns at the top of the Tower!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 1300925,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 1301130,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}何者かの力で封じられている。{press}",
   "command": 1306746,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is sealed by someone's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『夢の塔』へ行くか？{press}",
   "command": 1306797,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Tower of Dreams?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:00}インジェクションルーム：{br}特殊能力を装備するためには{br}１４００ＩＰが必要です。{press}",
   "command": 1307500,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "1400 IP is required to equip a special ability.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:00}インジェクションルーム：{br}１４００ＩＰを消費して{br}特殊能力を装備しますか？{press}",
   "command": 1307584,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Spend 1400 IP to equip a special ability?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:01}研究者ジョンソン：{br}封印界で、{br}僕らの仲間に会ったみたいだね。{br}言わなくてもわかる。{press}{clear}{hero}の魂が{br}伝わってくるんだ。{press}",
   "command": 1308048,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Looks like you met our friend in the Realm of Seals. No need to tell me.{page}I can sense your soul, {hero}.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:01}研究者ジョンソン：{br}ふむ。{br}自分が犠牲者となるやもしれぬ危険を犯し{br}最後まで闘うことを止めぬのだな。{press}{clear}夢の塔の頂上でも、{br}その考えを変えずにいられるかな？{press}",
   "command": 1308173,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. So you'll fight to the bitter end, even at the risk of becoming a victim yourself.{page}Will you still feel that way at the top of the Tower of Dreams?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:01}研究者ジョンソン：{br}ふむ。{br}他の犠牲者を攻撃する側に立ち、{br}我が身の平安を選ぶか。{press}{clear}夢の塔の頂上でも、{br}その考えを変える気はないかな？{press}",
   "command": 1308333,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. So you'd side with those who attack the other victims to keep yourself safe.{page}Wouldn't you reconsider, even at the top of the Tower of Dreams?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:01}研究者ジャコモ：{br}知っているか？{br}１４世紀の『魔書事件』。{press}",
   "command": 1320641,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ever heard of the Grimoire Incident of the 14th century?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:01}研究者ジャコモ：{br}魔書を覗いた者の魂に{br}呪いの烙印が打たれる。{press}",
   "command": 1320713,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Look into the grimoire, and the brand of the curse is stamped on your soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:01}研究者ジャコモ：{br}かつて、烙印を打たれ、{br}魔界に転生しなかった者は、ただ一人。{br}４人の騎士を従えたブレイブハートのみ。{press}",
   "command": 1320789,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Only one person was ever branded and not reborn in the Makai. Braveheart, who had four knights at his command.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:01}研究者ジャコモ：{br}『ブレイブハート』の伝説は……{br}本当のことかな……？{press}",
   "command": 1320915,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The legend of Braveheart... Is it really true, I wonder...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:01}研究者ジャコモ：{br}キースペルを探し出せたか。{br}君ならば、我ら以上に、{br}この『魔界』の秘密に近づけるやもしれん{press}{clear}君とよく似た『ブレイブハート』もまた、{br}この世界のどこかに……{press}",
   "command": 1320998,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So you tracked down the keyspell. You might just get closer to the secrets of this Makai than we have.{page}Braveheart, who looks so much like you, is somewhere in this world too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:01}研究者ジャコモ：{br}君とよく似た『ブレイブハート』もまた、{br}この世界のどこかに……{press}",
   "command": 1321177,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Braveheart, who looks so much like you, is somewhere in this world too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:01}助手クインタレッリ：{br}ここに来たということは、{br}決闘界に封じてあったソウルストーカーが{br}解き放たれたということ。{press}{clear}夢の樹を使うと、{br}呪縛が解ける仕掛けなんです。{press}",
   "command": 1321880,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you're here, that means the Soul Stalker sealed in the Duel Realm has been set loose.{page}It's rigged so that using the dream tree breaks the spell that binds it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:01}助手クインタレッリ：{br}今後、この炎の魔界を歩く時には、{br}気をつけた方がいいですよ。{press}{clear}ソウルストーカーは、{br}狙った獲物を追い回し、相手が弱った時に{br}襲いかかってくる卑怯な魔物ですから。{press}",
   "command": 1322052,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "From now on, you'd better be careful when you walk this Makai of fire.{page}The Soul Stalker is a cowardly monster. It chases its prey around, then attacks when the prey is weak.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:01}助手クインタレッリ：{br}今後、この炎の魔界を歩く時には、{br}気をつけた方がいいですよ。{press}",
   "command": 1322243,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "From now on, you'd better be careful when you walk this Makai of fire.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:01}助手クインタレッリ：{br}ソウルストーカーは、{br}狙った獲物を追い回し、相手が弱った時に{br}襲いかかってくる卑怯な魔物です。{press}{clear}残りＬＰが２５％を切るとヤバイです……{press}",
   "command": 1322351,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Soul Stalker is a cowardly monster. It chases its prey around, then attacks when the prey is weak.{page}Once you're below 25% LP, that's when it gets nasty...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:01}助手クインタレッリ：{br}合言葉を見つけたようですね。{br}では、秘密をひとつ教えましょう。{press}{clear}ストーカー退治には、{br}幽霊が決め手になります。{press}{clear}あとは、自分で考えてください。{press}",
   "command": 1322532,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Looks like you found the password. Then I'll tell you a secret.{page}A ghost is the key to defeating a Stalker.{page}The rest is for you to work out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:01}ストーカー・ドール：{br}マリョク　アテル　キエル{br}ジカン　タツ　アラワレル{br}ストーカー　フッカツノカラクリ{press}",
   "command": 1324238,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "HIT WITH MAGIC. VANISH. TIME PASSES. REAPPEAR. TRICK OF STALKER REVIVAL.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:01}研究者タキス：{br}知らないだろ？{br}『魔書』は、{br}人間の肉体を利用して作られるんだ。{press}",
   "command": 1324493,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Bet you didn't know? A grimoire is made using a human body.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:01}研究者タキス：{br}１４世紀に生まれた魔書は、{br}錬金術師ドラゴーネの肉体で{br}作られたんだ……{press}",
   "command": 1324586,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The grimoire born in the 14th century was made from the body of the Alchemist Dragone...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:01}研究者タキス：{br}『魔書』は、血と肉で出来てるのさ……{press}",
   "command": 1324687,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "A grimoire is made of flesh and blood, you see...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:01}研究者タキス：{br}不気味な話……{press}",
   "command": 1324749,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Creepy, isn't it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:01}研究者タキス：{br}最初に生まれた魔書と{br}同じ肉体を持った者だけが……{press}{clear}『魔界』を受け継ぎ、{br}次なる魔書になる資格を持っているんだ。{br}君は、{br}『ブレイブハート』に似ているな……{press}",
   "command": 1324793,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Only someone with the same flesh as the very first grimoire...{page}has the right to inherit the Makai and become the next grimoire. You look like Braveheart, you know...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:01}研究者タキス：{br}君は、{br}『ブレイブハート』に似ているな……{press}",
   "command": 1324971,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You look like Braveheart, you know...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『誘導界』へ行くか？{press}",
   "command": 1331960,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Guiding Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

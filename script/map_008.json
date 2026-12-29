@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『幻霧界』の隠しクエストをクリアした。{press}{clear}クエストは、檻の中の魔物を{br}定められた順に全て倒すことだったようね{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 607074,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Phantom Mist Realm.{page}The quest was to defeat all the monsters in the cages in the set order, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 608908,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 609041,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 609174,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 609307,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 609440,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 609573,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 609657,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 609916,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 610175,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 610434,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 610693,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 610952,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 611211,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 611470,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 611729,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 611988,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 612247,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 612506,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 612765,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 613024,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 613283,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 613542,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 613801,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 614060,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 614319,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 615302,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 615507,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『虹王界』へ行くか？{press}",
   "command": 620756,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Rainbow King Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 624016,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 624199,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 624940,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 625127,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:01}霧王イグニス：{br}{hero}……{br}君はイズィムのことが好きか？{br}私はイズィムを憎んでいた。{press}{clear}持って生まれた才能。{br}恵まれた環境。{br}何ひとつ不自由のない生活。{br}うらやましかった。嫉ましかった。{press}{clear}私は、いつも劣等感を持っていた。{br}イズィムが、私を友達と言うたびに{br}私はイズィムを憎んだ。{press}{clear}だから、森に賊がいる事を知って、{br}わざとイズィムを呼び出した。{br}イズィムを傷つけるために！{press}{clear}今こそ、私はイズィムを越える！{br}『封印王』にもらった、この力で！{press}",
   "command": 625632,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}... Are you fond of Izimu? I hated Izimu.{page}The talent she was born with. The privileged life. She never wanted for a thing. I envied her. I was jealous of her.{page}I always felt inferior. Every time Izimu called me her friend, I hated her.{page}So when I learned there were bandits in the forest, I called Izimu there on purpose. To hurt her!{page}Now I'll surpass Izimu! With this power the Sealing King gave me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}…………イグニス………………{press}{clear}……………………{br}…………{hero}さん{br}魂は、この幻霧界のどこかへ{br}飛ばされてしまった。{press}{clear}感じる……{br}どこかの……牢屋の中に…………{press}",
   "command": 626418,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Ignis...{page}...{hero}-san. My soul has been flung away somewhere in this Phantom Mist Realm.{page}I can feel it... It is inside a cell... somewhere...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 627572,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 627759,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 628528,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 628715,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 629564,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 629751,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 630820,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 631007,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 631660,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 631847,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 632532,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 632719,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 633796,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 633983,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 635064,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 635251,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 636160,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 636347,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 637384,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 637571,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 638460,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 638647,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:01}イグニスの影：{br}……あなた、イズィム？{br}そう、来たのね…………{br}それなら、もう知っているんでしょう？{press}{clear}あの森の真相……{br}あなたが傷ついた、あの朝の森のこと……{br}賊がいる森に、{br}あなたを呼び出した朝のこと……{press}{clear}でも、あれは私のせいじゃない！{br}あなたが悪いのよ！！{br}いつもすました顔して、{br}何でもできちゃう、あんたが悪いのよ！{press}",
   "command": 639387,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...You... Izimu? So, you've come... Then you already know, don't you?{page}The truth about that forest... That morning you were hurt... The morning I called you into the forest, knowing there were bandits there...{page}But that wasn't my fault! It's your fault!! You could do anything and never lose that cool look on your face! It's all your fault!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}…………イグニス……{br}あなた、一体、何を…………{press}",
   "command": 639708,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Ignis... What... What have you done...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:01}ロレンスの影：{br}厳重な扉…………牢屋…………{br}中と外　　　　檻。{br}出さぬ　　、入れ　　　　封じ　　る。{press}",
   "command": 640323,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Heavily barred doors... Cells...{page}'A cage         in and out.\\nLet none      . Let none   .\\nIt seals,              .'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:01}ロレンスの影：{br}厳重な扉…………牢屋…………{br}中と外　　　　檻。{br}出さぬ　　、入れ　　　　封じ　　る。{press}",
   "command": 640505,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Heavily barred doors... Cells...{page}'A cage         in and out.\\nLet none      . Let none   .\\nIt seals,              .'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:01}ロレンスの影：{br}厳重な扉…………牢屋…………{br}中と外を隔てる檻。{br}出さぬこと、入れぬこと。封じ、守る。{press}",
   "command": 640614,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Heavily barred doors... Cells...{page}'A cage between in and out.\\nLet none leave. Let none in.\\nIt seals, and it guards.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 641004,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 641191,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 642036,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 642223,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 643152,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 643339,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 644520,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 644707,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 645320,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 645507,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この熱い霧に耐えきれずに、{br}繭の中で眠っているわ。{press}",
   "command": 646216,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "They can't endure this hot mist. They are asleep in their cocoons.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,8 +957,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニスは……{br}イグニスは、私のどんな思い出を{br}封じていたのか？{press}{clear}『結界』へ戻ろう。{br}『魔書事件』にまつわる記憶なら、{br}{hero}さんの『呪い』にも{br}無関係ではない筈。{press}",
   "command": 646407,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis... What memory of mine did Ignis have sealed away?{page}Let us return to the Sanctuary. If it is a memory of the Grimoire Incident, it should have some bearing on your curse as well, {hero}-san.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}何者かの力で封じられている。{press}",
   "command": 649429,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is sealed by someone's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -983,8 +983,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』へ行くか？{press}",
   "command": 649478,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Guardian Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

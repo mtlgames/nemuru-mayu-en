@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『陽光寺院界』の隠しクエストを{br}クリアした。{press}{clear}クエストは、罠にかからずに{br}全ての宝箱を開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5964395,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Sunlight Temple Realm.{page}The quest was to open all the treasure chests without being caught in a trap. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『陽光寺院界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、罠にかからないで{br}全部の宝箱を開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5964568,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Sunlight Temple Realm!{page}It looks like the quest was to open all the treasure chests without being caught in a trap. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、罠にかかることなく{br}全ての宝箱を開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5964798,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the treasure chests without being caught in a trap. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠にかからずに{br}全ての宝箱を開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5965007,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the treasure chests without being caught in a trap. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護騎士界』へ行くか？",
   "command": 5968231,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Guardian Knight Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『守護騎士界』へ行きますカ？{press}",
   "command": 5968278,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Guardian Knight Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『守護騎士界』へ行くかい？{press}",
   "command": 5968328,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Guardian Knight Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『守護騎士界』へ行きたい？{press}",
   "command": 5968376,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Guardian Knight Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:00}アウルム：{br}天空に輝く金の穴。{br}時の半分を支配する天体。{br}陽光の妖術を使役する妖術士・ヨウ。{press}{clear}我らの主は、妖術士・インと共に、{br}西洋の錬金術に興味を持ち、{br}ドラゴーネ錬金術工房に身を寄せた。{press}{clear}しかし…………すでに御存知のように、{br}『錬金術師ドラゴーネ』の手にかかり、{br}『魔界』を支える最初の魂として{br}封じられてしまったのです。{press}{clear}ヨウの魂を封じた魔人を呼びだすために{br}キースペルを集めてきてください。{press}",
   "command": 5970220,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "The golden hole that shines in the heavens. The celestial body that rules one half of time. The sorcerer You, who commands the sorcery of sunlight.{page}Our master took an interest in the alchemy of the West, as did the sorcerer In. Together they came to stay at the Dragone Alchemy Workshop.{page}But... as you already know, Alchemist Dragone seized them both. Theirs were the first souls sealed away to sustain the Makai.{page}Please, go and collect the keyspell. With it we can call forth the fiend that sealed the soul of the sorcerer You.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:00}アウルム：{br}…………仲間は、皆、死にましたか……{br}けれど、彼らの死は無駄ではない。{br}魔人を呼び出すキースペルがそろったのだ{press}{clear}さあ、妖術士・ヨウの魂を封じた{br}魔人ソーリス・ルクスを倒すのです！{br}『魔書事件』の真相をつかむために！{press}",
   "command": 5970784,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So my companions are all dead...{page}But they did not die in vain. We have the whole of the keyspell that calls the fiend.{page}Now, defeat the fiend Solis Lux, who sealed the soul of the sorcerer You! And grasp the truth of the Grimoire Incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:00}ソーリス・ルクス：{br}無駄なことを…………{press}",
   "command": 5971056,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is useless...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:00}ソーリス・ルクス：{br}……なんと…………{br}貴様…………本当に…………{br}連なる血と肉を…………{press}",
   "command": 5971114,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...What is this...{page}You... You truly are... You have the linked blood and flesh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:00}アウルム：{br}六百年は、永かった…………{br}けれど、これでようやく自由になれる……{br}あなたのお陰です……{press}{clear}我らの主、妖術士のお二方も、{br}あなたに力を貸して下さるでしょう……{br}………………さようなら…………{br}……ありがとう…………{press}",
   "command": 5971259,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Six hundred years... It was so long, an eternity... But now, at last, we can be free... We owe it to you...{page}Our masters, the two sorcerers, will surely lend you their strength...{page}...Farewell...{page}...Thank you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるはず。{press}",
   "command": 5971506,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}If we return to the Sanctuary, a little more of the truth of the Grimoire Incident should be revealed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずデス。{press}",
   "command": 5971619,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You!{page}If we go back to the Sanctuary, we'll get to hear a little more of the truth about the Grimoire Incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるだろう。{press}",
   "command": 5971738,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}Head back to the Sanctuary, and I'd say a little more of the truth of the Grimoire Incident will come to light.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:04}カソア：{color:14}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずよ。{press}",
   "command": 5971851,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}Go back to the Sanctuary, and we should be told a little more of the truth about the Grimoire Incident.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:00}アウン：{br}妖術士・ヨウを{br}繭から解き放つために、{br}呪文の一部を受け取ってください……{press}",
   "command": 5972041,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please, take this part of the spell. With it, the sorcerer You can be freed from the cocoon...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:00}アウン：{br}！　な、何かが……{br}何者かが、私をあやあやつつあやつるるる{br}き、気をつけて！{press}",
   "command": 5972147,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ah! S-something is...{page}Someone is con-con-con-trolling me-e-e! B-be careful!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:00}アウン：{br}…………ああ…………{br}……私は、何ということを…………{press}{clear}……そうだ、{br}私の仲間が、南の方にいるはず……{br}もう会いましたか？{press}",
   "command": 5972255,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Ah...{page}...What have I done...{page}...Oh, yes. A companion of mine should be somewhere to the south... Have you met yet?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:00}アウルム：{br}…………仲間は、皆、死にましたか……{br}けれど、彼らの死は無駄ではない。{br}魔人を呼び出すキースペルがそろったのだ{press}{clear}さあ、妖術士・ヨウの魂を封じた{br}魔人ソーリス・ルクスを倒すのです！{br}『魔書事件』の真相をつかむために！{press}",
   "command": 5972712,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So my companions are all dead...{page}But they did not die in vain. We have the whole of the keyspell that calls the fiend.{page}Now, defeat the fiend Solis Lux, who sealed the soul of the sorcerer You! And grasp the truth of the Grimoire Incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:00}ソーリス・ルクス：{br}無駄なことを…………{press}",
   "command": 5972984,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is useless...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:00}ソーリス・ルクス：{br}……なんと…………{br}貴様…………本当に…………{br}連なる血と肉を…………{press}",
   "command": 5973042,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...What is this...{page}You... You truly are... You have the linked blood and flesh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:00}アウルム：{br}六百年は、永かった…………{br}けれど、これでようやく自由になれる……{br}あなたのお陰です……{press}{clear}我らの主、妖術士のお二方も、{br}あなたに力を貸して下さるでしょう……{br}………………さようなら…………{br}……ありがとう…………{press}",
   "command": 5973187,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Six hundred years... It was so long, an eternity... But now, at last, we can be free... We owe it to you...{page}Our masters, the two sorcerers, will surely lend you their strength...{page}...Farewell...{page}...Thank you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるはず。{press}",
   "command": 5973434,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}If we return to the Sanctuary, a little more of the truth of the Grimoire Incident should be revealed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずデス。{press}",
   "command": 5973547,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You!{page}If we go back to the Sanctuary, we'll get to hear a little more of the truth about the Grimoire Incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるだろう。{press}",
   "command": 5973666,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}Head back to the Sanctuary, and I'd say a little more of the truth of the Grimoire Incident will come to light.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:04}カソア：{color:14}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずよ。{press}",
   "command": 5973779,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}Go back to the Sanctuary, and we should be told a little more of the truth about the Grimoire Incident.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:00}怪しげな魂を手に入れました。{press}",
   "command": 5973948,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a strange soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:00}アウルム：{br}…………仲間は、皆、死にましたか……{br}けれど、彼らの死は無駄ではない。{br}魔人を呼び出すキースペルがそろったのだ{press}{clear}さあ、妖術士・ヨウの魂を封じた{br}魔人ソーリス・ルクスを倒すのです！{br}『魔書事件』の真相をつかむために！{press}",
   "command": 5974176,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So my companions are all dead...{page}But they did not die in vain. We have the whole of the keyspell that calls the fiend.{page}Now, defeat the fiend Solis Lux, who sealed the soul of the sorcerer You! And grasp the truth of the Grimoire Incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:00}ソーリス・ルクス：{br}無駄なことを…………{press}",
   "command": 5974448,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is useless...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:00}ソーリス・ルクス：{br}……なんと…………{br}貴様…………本当に…………{br}連なる血と肉を…………{press}",
   "command": 5974506,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...What is this...{page}You... You truly are... You have the linked blood and flesh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:00}アウルム：{br}六百年は、永かった…………{br}けれど、これでようやく自由になれる……{br}あなたのお陰です……{press}{clear}我らの主、妖術士のお二方も、{br}あなたに力を貸して下さるでしょう……{br}………………さようなら…………{br}……ありがとう…………{press}",
   "command": 5974651,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Six hundred years... It was so long, an eternity... But now, at last, we can be free... We owe it to you...{page}Our masters, the two sorcerers, will surely lend you their strength...{page}...Farewell...{page}...Thank you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるはず。{press}",
   "command": 5974898,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}If we return to the Sanctuary, a little more of the truth of the Grimoire Incident should be revealed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずデス。{press}",
   "command": 5975011,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You!{page}If we go back to the Sanctuary, we'll get to hear a little more of the truth about the Grimoire Incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるだろう。{press}",
   "command": 5975130,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}Head back to the Sanctuary, and I'd say a little more of the truth of the Grimoire Incident will come to light.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:04}カソア：{color:14}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずよ。{press}",
   "command": 5975243,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}Go back to the Sanctuary, and we should be told a little more of the truth about the Grimoire Incident.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:00}アウルム：{br}…………仲間は、皆、死にましたか……{br}けれど、彼らの死は無駄ではない。{br}魔人を呼び出すキースペルがそろったのだ{press}{clear}さあ、妖術士・ヨウの魂を封じた{br}魔人ソーリス・ルクスを倒すのです！{br}『魔書事件』の真相をつかむために！{press}",
   "command": 5975808,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So my companions are all dead...{page}But they did not die in vain. We have the whole of the keyspell that calls the fiend.{page}Now, defeat the fiend Solis Lux, who sealed the soul of the sorcerer You! And grasp the truth of the Grimoire Incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:00}ソーリス・ルクス：{br}無駄なことを…………{press}",
   "command": 5976080,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is useless...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:00}ソーリス・ルクス：{br}……なんと…………{br}貴様…………本当に…………{br}連なる血と肉を…………{press}",
   "command": 5976138,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...What is this...{page}You... You truly are... You have the linked blood and flesh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:00}アウルム：{br}六百年は、永かった…………{br}けれど、これでようやく自由になれる……{br}あなたのお陰です……{press}{clear}我らの主、妖術士のお二方も、{br}あなたに力を貸して下さるでしょう……{br}………………さようなら…………{br}……ありがとう…………{press}",
   "command": 5976283,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Six hundred years... It was so long, an eternity... But now, at last, we can be free... We owe it to you...{page}Our masters, the two sorcerers, will surely lend you their strength...{page}...Farewell...{page}...Thank you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるはず。{press}",
   "command": 5976530,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}If we return to the Sanctuary, a little more of the truth of the Grimoire Incident should be revealed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずデス。{press}",
   "command": 5976643,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You!{page}If we go back to the Sanctuary, we'll get to hear a little more of the truth about the Grimoire Incident!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し明かされるだろう。{press}",
   "command": 5976762,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}Head back to the Sanctuary, and I'd say a little more of the truth of the Grimoire Incident will come to light.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:04}カソア：{color:14}{br}妖術士・ヨウの魂…………{br}『結界』へ戻れば、『魔書事件』の真相が{br}また少し話してもらえるはずよ。{press}",
   "command": 5976875,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The soul of the sorcerer You...{page}Go back to the Sanctuary, and we should be told a little more of the truth about the Grimoire Incident.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:00}アウォー：{br}やっと見つけてくれたかい。{br}早く、これをキミに渡したくて……{press}",
   "command": 5978085,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So you've found me at last. I could hardly wait to hand you this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:00}アウォー：{br}これを手に入れた途端、{br}この広間に閉じ込められ、{br}魔物が襲ってきて……もうボロボロ……{press}{clear}そういえば、仲間が西で{br}キースペルを見つけたとか…………{press}",
   "command": 5978180,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The moment I got hold of it, I was locked in this hall, and monsters came at me... I'm in tatters...{page}Oh, that's right. I heard that a companion of mine found a keyspell in the west...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:00}アウリー：{br}魔人が道に壁をつくってしまいました！{br}魔法で道をふさいだ壁を壊し、{br}私のもとへ来てください！{press}",
   "command": 5979114,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The fiend has put up walls across the path! Use magic to break the walls that block the way, and come to me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:00}アウリー：{br}助けてください！{br}壁の裏にいます！{br}ここでキースペルを見つけました！{press}{clear}しかし、魔人によって{br}帰り道をふさがれてしまったのです！{press}{clear}キースペルは、壁ごしには渡せません。{br}精霊の魔法をつかえば、{br}道をふさいだ壁が壊せるはずです！{br}なんとか私のところまで来てください！{press}",
   "command": 5979231,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Help me, please! I'm behind the wall! I found a keyspell here!{page}But the fiend has blocked my way back!{page}I can't hand you the keyspell through a wall. If you use a spirit's magic, you should be able to break the walls that block the way! Please, find some way to reach me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:00}アウリー：{br}ああ、よかった。{br}このキースペルを渡せないかと思いました{press}",
   "command": 5979877,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Oh, thank goodness. I was afraid I'd never be able to give you this keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:00}アウリー：{br}ああ、助かりました。{br}そうそう、私の仲間が、東の方で{br}キースペルを見つけたはずです。{press}{clear}これで………………ん？{press}",
   "command": 5979968,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Oh, you've saved me.{page}That reminds me, a companion of mine should have found a keyspell over to the east.{page}And now... Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:00}魔人！？　何！？{press}",
   "command": 5980162,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The fiend!? What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:00}アウリー：{br}ギャアアアアアアアアア！{press}",
   "command": 5980194,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "GYAAAAAAAAAAAH!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:00}陽光魔人の声：{br}我を呼び出したところで、{br}待っているのは貴様の敗北だけだ！{press}",
   "command": 5980267,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Call me forth if you will. All that awaits you is defeat!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:00}アウー：{br}近づくな！{press}",
   "command": 5980749,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Keep away!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:00}陽光魔人・ソーリス：{br}カカカカカ！{press}{clear}妖術士・ヨウの魂を封ずる我が力、{br}貴様の脳みそに、ねじ込んでやる！{press}",
   "command": 5980781,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Kakakakaka!{page}My power seals the soul of the sorcerer You, and I'm going to screw it right into your brain!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:00}ソーリス：{br}なかなかやるな。{br}そうでなくては……な。{press}",
   "command": 5980900,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've got some fight in you! Now that's more like it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:00}アウー：{br}びっくりしたか？{br}いや、オレは、びっくりした……{press}{clear}まさか、オレが、魔人にとりつかれ、{br}操られてしまうとは……{press}",
   "command": 5981024,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Did that scare you? It sure scared me...{page}Me, of all people, possessed by the fiend and worked like a puppet...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:00}アウー：{br}オレの仲間が、ここから北の方角で、{br}キースペルの一部を見つけた後{br}行方不明になったんだが、もう会ったか？{press}{clear}…………ああ、ダメだ……{br}もう…………オレは限界だ…………{press}",
   "command": 5981164,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "A companion of mine went missing after finding part of the keyspell to the north of here. Have you met them yet?{page}...Ah, it's no good... I'm... I'm done for...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}何者かの力で封じられている。{press}",
   "command": 5981892,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is sealed by someone's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}何かの力で、封じられていマス。{press}",
   "command": 5981945,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Some kind of power is keeping it sealed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}何者かの力により封じられている。{press}",
   "command": 5981998,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed. Somebody's power at work.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:04}カソア：{color:14}{br}何者かによって封じられている。{press}",
   "command": 5982053,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Somebody's gone and sealed it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『妖術人形界』へ行くか？",
   "command": 5982109,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "To the Sorcery Doll Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『妖術人形界』へ行きますカ？",
   "command": 5982156,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, the Sorcery Doll Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『妖術人形界』へ行くかい？",
   "command": 5982205,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sorcery Doll Realm, eh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『妖術人形界』へ行きたい？{press}",
   "command": 5982252,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Sorcery Doll Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

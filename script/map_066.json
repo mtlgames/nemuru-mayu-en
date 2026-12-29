@@ -8,8 +8,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 4882615,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 4882820,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『魔爪界』へ行きたい？{press}",
   "command": 4884186,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Demon Claw Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 4885652,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あたしの魂の中に、{br}ドラゴーネ錬金術工房の秘密が{br}あるというの？　……本当なの？{press}{clear}『結界』へ戻りなさい。{br}過去を知るために。{br}あなたにかけられた『呪い』のことも{br}分かるかもしれないわ。{press}",
   "command": 4885718,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The secret of the Dragone Alchemy Workshop is inside my soul...? ...Is that true?{page}Go back to the Sanctuary. It's time we found out what happened. We might even learn something about your curse.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:04}白き巨兵：{br}魔界ヲ滅ボス！　オレカキサマガ！{press}",
   "command": 4886637,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "DESTROY MAKAI! ME OR YOU!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 4886796,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あたしの魂の中に、{br}ドラゴーネ錬金術工房の秘密が{br}あるというの？　……本当なの？{press}{clear}『結界』へ戻りなさい。{br}過去を知るために。{br}あなたにかけられた『呪い』のことも{br}分かるかもしれないわ。{press}",
   "command": 4886862,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The secret of the Dragone Alchemy Workshop is inside my soul...? ...Is that true?{page}Go back to the Sanctuary. It's time we found out what happened. We might even learn something about your curse.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4887763,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4887977,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4888627,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4888841,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4889491,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4889705,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4890355,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4890569,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4891599,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4891813,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4892463,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4892677,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4893327,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4893541,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4894191,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4894405,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:04}白き巨兵：{br}楽園ヲ滅ボス！　キサマカオレガ！{press}",
   "command": 4894781,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "DESTROY EDEN! YOU OR ME!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4895531,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4895745,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4896395,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4896609,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4897259,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4897473,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4898123,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4898337,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:04}カソア：{color:14}{br}キースペルが違うわ。{press}",
   "command": 4898608,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Wrong keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:04}バンバラ：{br}カソアの魂を解放しつつ、{br}自らの呪いを乗り越えようとする者よ。{br}教えよう。ドラゴーネ錬金術工房の秘密を{press}",
   "command": 4898806,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You who free the soul of Kasoa, and strive to overcome your own curse. We shall tell you the secret of the Dragone Alchemy Workshop.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:04}バンバラ：{br}ただし、条件がある。{br}白き巨兵を２体倒してきてもらいたい。{br}巨兵は、キースペル扉の奥にいる。{press}",
   "command": 4898977,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There is, however, a condition. We would have you go and defeat 2 White Colossi. The Colossi are beyond the keyspell door.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4899891,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4900105,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4900755,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4900969,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4901619,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4901833,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4902483,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4902697,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:04}ババラン：{br}我らの力を封じていた{br}『白き巨兵』が消えました。{br}これで…………ククク。{press}",
   "command": 4904274,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The White Colossi that sealed our power are gone. Now, at last... Heh heh heh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:04}ババラン：{br}ドラゴーネ錬金術工房の研究の秘密……{br}知りたくはないか？{press}",
   "command": 4904372,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The secret of what the Dragone Alchemy Workshop was researching... Would you not like to know it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:04}ババラン：{br}我らは、かつて錬金術士だった。{br}我らドラゴーネ錬金術工房の秘密を{br}知りたくば、『白き巨兵』を２体、倒せ。{press}",
   "command": 4904455,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We were once alchemists. If you want to know the secret of our Dragone Alchemy Workshop, defeat 2 White Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:04}ババラン：{br}２ライン目のスペルは、もう持っているな{press}",
   "command": 4904609,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You already have line 2 of the spell, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:04}ババラー：{br}これで、我らの研究の秘密{br}ドラゴーネ錬金術工房の研究の秘密が{br}分かりますよ……ククク。{press}",
   "command": 4904750,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now you will learn the secret of our research, the secret of what the Dragone Alchemy Workshop was researching... Heh heh heh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:04}ババラー：{br}『白き巨兵』は２体いる……{press}",
   "command": 4904862,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There are 2 White Colossi...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:04}ババラー：{br}知りたいだろう？{br}かつて、１４世紀のトスカーナにあった{br}我らドラゴーネ錬金術工房の秘密。{press}",
   "command": 4904916,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to know, don't you? The secret of our Dragone Alchemy Workshop, which once stood in 14th-century Tuscany.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:04}ババラー：{br}４ライン目のスペルは、もう持っているな{press}",
   "command": 4905054,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You already have line 4 of the spell, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4906835,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4907049,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4907699,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4907913,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、全ての墓石を調べる{br}ことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 4908563,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to examine all the gravestones. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:04}カソア：{color:14}{br}この墓石は、もう調べてあるわよ。{press}",
   "command": 4908777,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've examined this gravestone already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:04}魔闇人マディラ：{br}このままでは、済まさぬ……{press}",
   "command": 4908898,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This does not end here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:04}バンバラ：{br}ドラゴーネ錬金術工房の研究の秘密は、{br}カソアの記憶の中にある。{br}知りたければ、自分で探しだすことだな！{press}",
   "command": 4909047,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The secret of what the Dragone Alchemy Workshop was researching lies in Kasoa's memories. If you want to know it, find it for yourself!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:04}バンバラ：{br}うむ！　我らは、{br}ドラゴーネ錬金術工房で{br}楽園の研究をしていた者。{press}{clear}その我らの力を抑制する{br}『白き巨兵』を滅ぼしてくれたこと、{br}礼を言う。{press}{clear}しかし、ドラゴーネ錬金術工房の{br}研究の秘密を教えるには、{br}もうひとつ条件がある。{press}{clear}それは、{hero}が、{br}この楽園に転生することだ！{press}",
   "command": 4909193,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Yes, indeed! We are the ones who studied Eden at the Dragone Alchemy Workshop.{page}The White Colossi were holding our power in check. For destroying them, we give you our thanks.{page}However, before we tell you the secret of what the Dragone Alchemy Workshop was researching, there is one more condition.{page}And that is for {hero} to be reborn in this Eden!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:04}バンバラ：{br}２体の『白き巨兵』を倒すのだ。{press}",
   "command": 4909518,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You must defeat the 2 White Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:04}バンバラ：{br}キースペルを完成させ、{br}『白き巨兵』を倒すのだ。{press}",
   "command": 4909576,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Complete the keyspell and defeat the White Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:04}カソア：{color:14}{br}キースペルが違うわ。{press}",
   "command": 4909932,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Wrong keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:04}ババラリー：{br}さ、司祭に話を聞いて下さい。{press}",
   "command": 4910450,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, please hear what the priest has to say.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:04}ババラリー：{br}ドラゴーネ錬金術工房の秘密は、{br}『白き巨兵』を倒した後に……{press}",
   "command": 4910508,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The secret of the Dragone Alchemy Workshop comes after you defeat the White Colossi...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "jp": "{color:04}ババラリー：{br}『白き巨兵』を２体、倒すのだ。{press}",
   "command": 4910597,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Defeat two White Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "jp": "{color:04}ババラリー：{br}２ライン目のスペルは、もう持っているな{press}",
   "command": 4910681,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You already have line 2 of the spell, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "jp": "{color:04}ババラォー：{br}『白き巨兵』が消えたこと、{br}わかります。{press}",
   "command": 4910822,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The White Colossi are gone. I can tell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{color:04}ラビクォー：{br}２体の『白き巨兵』を倒すのだ。{press}",
   "command": 4910891,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You must defeat the 2 White Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "jp": "{color:04}ババラォー：{br}『白き巨兵』……何者かの手先……{br}『楽園』の平和を乱す者……{press}",
   "command": 4910951,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The White Colossi... Somebody's pawns... They disturb the peace of Eden...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "jp": "{color:04}ババラォー：{br}４ライン目のスペルは、もう持っているな{press}",
   "command": 4911064,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You already have line 4 of the spell, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "jp": "{color:00}暗く沈んだ魂を手に入れました。{press}",
   "command": 4912368,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dark, sunken soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,8 +957,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あたしの魂の中に、{br}ドラゴーネ錬金術工房の秘密が{br}あるというの？　……本当なの？{press}{clear}『結界』へ戻りなさい。{br}過去を知るために。{br}あなたにかけられた『呪い』のことも{br}分かるかもしれないわ。{press}",
   "command": 4912434,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The secret of the Dragone Alchemy Workshop is inside my soul...? ...Is that true?{page}Go back to the Sanctuary. It's time we found out what happened. We might even learn something about your curse.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   "jp": "{color:04}クリニカ：{br}憎しみは、すぐに心を満たします。{press}{clear}愛と憎しみ、喜びと怒り、{br}心の動き『感情』が持つ強さこそ、{br}永遠に通ずる力ではないか、{br}という仮説に基づく研究をしていた。{press}{clear}それが、{br}ドラゴーネ錬金術工房の研究でした。{press}{clear}さあ、この部屋から通ずる{br}『回復の広間』をお使いください。{br}そして、この『魔界』を{br}滅ぼしてください。{press}",
   "command": 4913932,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Hatred is quick to fill the heart.{page}Love and hate, joy and anger. Might the strength of our emotions, those movements of the heart, be the very power that leads to eternity?{page}They carried out research based on that hypothesis. That was the research of the Dragone Alchemy Workshop.{page}Now, please use the Hall of Recovery, which you can enter from this room. And please, destroy this Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -983,8 +983,8 @@
   "jp": "{color:04}クリニカ：{br}『回復の広間』をお使いください。{press}",
   "command": 4914271,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please use the Hall of Recovery.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -996,8 +996,8 @@
   "jp": "{color:04}クリニカ：{br}『回復の広間』は、{br}この後、しばらく使えません。{br}広間に魔力がたまったころ、またどうぞ。{press}",
   "command": 4914353,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Hall of Recovery cannot be used for a while after this. Please come again when magic power has gathered in the hall.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1009,8 +1009,8 @@
   "jp": "{color:04}クリニカ：{br}……お話は、{br}邪魔者を決闘で始末してくださった後に。{press}",
   "command": 4914476,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...We shall talk after you have dealt with the intruder in a duel.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1022,8 +1022,8 @@
   "jp": "{color:04}ババライブ：{br}１階まで逃げ延びられたかな？{br}俺と一緒に脱走したあいつ。{br}結局、俺はつかまってしまったけれど……{press}{clear}我らドラゴーネ錬金術工房にいた者は、{br}ある答えにたどり着いた。{br}永遠の扉を開く力{press}{clear}…………だが、俺はもう、{br}永遠など求めない。{br}俺の心はもう動かない…………。{press}",
   "command": 4914934,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "I wonder if he got away to B1. The one who escaped with me. They caught me again in the end, though...{page}We of the Dragone Alchemy Workshop arrived at a certain answer. The power that opens the door to eternity...{page}...But I don't want eternity any more. My heart doesn't stir any more...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1035,8 +1035,8 @@
   "jp": "{color:04}リニカ：{br}憎しみを抱く者は、{br}憎む相手と自分自身を{br}過去に縛りつける力を持っています。{press}{clear}たとえば、カソア殿は、{br}誰かに憎まれてはいませんか？{br}そして、{hero}殿は？{press}",
   "command": 4915302,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Those who carry hatred have the power to bind the one they hate, and themselves, to the past.{page}Kasoa-dono, for example. Is there no one who hates her? And what of you, {hero}-dono?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1048,8 +1048,8 @@
   "jp": "{color:04}リニカ：{br}憎しみを抱く者は、{br}憎む相手と自分自身を{br}過去に縛りつける力を持っています。{press}{clear}たとえば、カソア殿は、{br}誰かに憎まれてはいませんか？{br}そして、{hero}殿は？{press}",
   "command": 4915464,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Those who carry hatred have the power to bind the one they hate, and themselves, to the past.{page}Kasoa-dono, for example. Is there no one who hates her? And what of you, {hero}-dono?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,8 +1061,8 @@
   "jp": "{color:04}カソア：{color:14}{br}何者かの力で封じられているわ。{press}",
   "command": 4917263,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed by somebody's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,8 +1074,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『虹王界』へ行きたい？{press}",
   "command": 4917314,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Rainbow King Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

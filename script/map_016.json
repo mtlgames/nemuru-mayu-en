@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『決闘界』の隠しクエストクリアした。{press}{clear}クエストは、全ての写真の敵を倒す{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 1192068,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The hidden quest of the Duel Realm is cleared.{page}It seems the quest was to defeat every enemy in the photographs. With the quest cleared, its IP has been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 1193303,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 1193508,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:01}ロレンスの影：{br}イズィムのドッペルゲンガー{br}『ネガティブ・イズィム』を倒したか……{press}{clear}ならば、夢の樹木に入り、{br}さらなる深みへと下りるがよい……{press}",
   "command": 1194726,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So you have defeated Izimu's doppelganger, Negative Izimu...{page}Then enter the dream tree, and go down to still greater depths...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『宝物界』へ行くか？{press}",
   "command": 1195352,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Treasure Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:01}ロレンスの影：{br}イズィムのドッペルゲンガー{br}『ネガティブ・イズィム』を倒したか……{press}{clear}ならば、夢の樹木に入り、{br}ひとたび『結界』へ戻るがよい……{press}",
   "command": 1196238,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So you have defeated Izimu's doppelganger, Negative Izimu...{page}Then enter the dream tree, and return for now to the Sanctuary...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この……魔鏡は…………？{press}",
   "command": 1197755,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This... demon mirror...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:01}楽園守護騎士ルブルムの声：{br}……これは、イズィムの魂を使い{br}作り上げた封印人形{br}『ネガティブ・イズィム』……{press}{clear}今からでも遅くはない{br}{hero}など放っておけ{br}僕と共に、この楽園で永遠に生きよう。{br}イズィム……それで、いいだろう？{press}",
   "command": 1197841,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...This is Negative Izimu, a Sealing Doll I made using Izimu's soul...{page}Even now, it's not too late. Forget about {hero}. Live with me forever in this Eden. Izimu... You'd be happy with that, wouldn't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}…………ルブルム……{br}あなたは、どこにいるの！？{br}姿を見せなさい！！{press}",
   "command": 1198061,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Rubrum... Where are you!? Show yourself!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:01}楽園守護騎士ルブルムの声：{br}やはり、こんな人形では駄目か……{press}{clear}錬金術師ドラゴーネ様は、{br}愛する妹マシウルを不治の病から救い出し{br}共に永遠に生きるために、{br}この楽園を作った。{press}{clear}『魔書』は、楽園に転生するための{br}錬金術的装置なんだ。{press}{clear}共に永遠に生きる。{br}僕もイズィムと共に{br}永遠に生きたいと願った。{br}それが、何故わからないんだ！{press}",
   "command": 1198159,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "So a mere doll like this won't do...{page}The Alchemist Dragone-sama made this Eden to save his beloved sister Mashiuru from an incurable illness, so that they could live together forever.{page}The grimoire is an alchemical device for being reborn in Eden.{page}To live together forever. I wished for that too, Izimu. To live forever with you. Why can't you see that!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}…………ルブルムを探さなければ……{br}あの人を、止めなければ…………{br}こんな世界は、在ってはいけない…………{press}",
   "command": 1198516,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...We have to find Rubrum... I have to stop him... A world like this must not exist...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}何者かの力で封じられている。{press}",
   "command": 1199385,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is sealed by someone's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『誘導界』へ行くか？{press}",
   "command": 1199434,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Guiding Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『結界』へ行くか？{press}",
   "command": 1199808,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Sanctuary?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『宝石の剣王』{press}",
   "command": 1200061,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Gems'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『宝石の剣王』{press}",
   "command": 1200145,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Gems'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『花園界』{br}　　　　　『赤き花の王』{press}",
   "command": 1200386,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Flower Garden Realm\\n'King of Red Flowers'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『花園界』{br}　　　　　『赤き花の王』{press}",
   "command": 1200470,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Flower Garden Realm\\n'King of Red Flowers'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 1200720,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:01}魔鏡：{br}キースペルを与える。{press}",
   "command": 1200771,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I grant you a keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}このキースペルで{br}写真の敵と戦える筈よ。{br}力を高めたければ、戦うといい。{press}",
   "command": 1200823,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "With this keyspell, you should be able to fight the enemies in the photographs. If you want to raise your power, fight them.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『虹王界』{br}　　　　　　『虹の王』{press}",
   "command": 1201513,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Rainbow King Realm\\n'Rainbow King'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『虹王界』{br}　　　　　　『虹の王』{press}",
   "command": 1201595,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Rainbow King Realm\\n'Rainbow King'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『鋼鉄の剣王』{press}",
   "command": 1201991,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword Queen of Steel'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『鋼鉄の剣王』{press}",
   "command": 1202075,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword Queen of Steel'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:01}ソウル・ストーカー：{br}………………キサマニ　恐怖ヲ与エテヤル{br}夢ノ樹木ヲ使イ　オレヲ　解放シロ……{press}",
   "command": 1202598,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I WILL GIVE YOU TERROR. USE THE DREAM TREE. SET ME FREE...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:01}ソウル・ストーカー：{br}………………キサマニ　恐怖ヲ与エテヤル{press}",
   "command": 1202707,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I WILL GIVE YOU TERROR.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}ここにいたソウル・ストーカーは、{br}迷宮内をさまよっている。{press}",
   "command": 1202776,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Soul Stalker that was here now roams the labyrinth.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:01}ソウル・ストーカー：{br}………………オレヲ　解放シロ{br}夢ノ樹木ヲ使イ　オレヲ　解放シロ……{press}",
   "command": 1203146,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...SET ME FREE. USE THE DREAM TREE. SET ME FREE...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:01}ソウル・ストーカー：{br}夢ノ樹木ヲ使イ　オレヲ　解放シロ……{press}",
   "command": 1203245,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "USE THE DREAM TREE. SET ME FREE...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}ここにいたソウル・ストーカーは、{br}迷宮内をさまよっているわ。{press}",
   "command": 1203312,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Soul Stalker that was here now roams the labyrinth.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『岩石の剣王』{press}",
   "command": 1203573,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Stone'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『岩石の剣王』{press}",
   "command": 1203657,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Stone'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『樹木の剣王』{press}",
   "command": 1203898,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Trees'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『樹木の剣王』{press}",
   "command": 1203982,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Trees'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:01}楽園守護騎士ルブルムの声：{br}僕の師である、{br}錬金術師ドラゴーネ様が言った。{press}{clear}命に限りのある肉体を捨て{br}永遠に生きられる魂だけの世界……{br}魂の楽園を作ろう、と。{press}{clear}魔書によって転生するこの世界こそ{br}永遠なる魂の楽園なんだ。{press}",
   "command": 1204822,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My teacher, the Alchemist Dragone-sama, once said this.{page}'Let us cast off our mortal flesh and make a world of souls alone, where we can live forever... An Eden of souls.'{page}This world, where we are reborn through the grimoire, is that Eden of eternal souls.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1205637,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1205721,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1205963,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1206047,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1207021,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1207105,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1207347,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1207431,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1208573,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1208657,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1208899,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1208983,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1209733,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1209817,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1210059,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 1210143,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『封印界』{br}　　　　　『楽園守護者』{press}",
   "command": 1211125,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Realm of Seals\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『封印界』{br}　　　　　『楽園守護者』{press}",
   "command": 1211209,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Realm of Seals\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『封印界』{br}　　　　　『楽園守護者』{press}",
   "command": 1211451,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Realm of Seals\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:01}額ぶち：{br}　　　　　　『封印界』{br}　　　　　『楽園守護者』{press}",
   "command": 1211535,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Realm of Seals\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:01}楽園守護騎士ルブルムの声：{br}……こんな所まで来てしまったのか。{press}{clear}繭は、魂の器。{br}イズィムよ……{br}……君は、何も分かっていない{press}",
   "command": 1212322,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...So you've come all this way.{page}The cocoon is the vessel of the soul. Izimu... ...You don't understand anything.",
+  "status": "done",
   "notes": ""
  }
 ]

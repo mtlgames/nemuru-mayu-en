@@ -8,8 +8,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『御剣界』へ行くかい？{press}",
   "command": 6220082,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Holy Sword Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 6220888,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:03}リシュブール：{br}今度こそ、お前が負けるのよ…………{press}",
   "command": 6220936,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This time, you will be the one who loses...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:03}リシュブール：{br}お前こそ、『ローブの男』……{br}『ロレンス・ドラゴーネ』の予言した{br}『連なる者』に違いあるまい。{press}",
   "command": 6221010,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can only be the Linked One foretold by the man in the robe... by Laurence Dragone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『連なる者』……{br}{hero}殿は、{br}誰に……何に……連なるというのか？{press}",
   "command": 6221161,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Linked One...{page}{hero}-dono, who are you linked to...? Or what...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、花の王族を３体とも倒す{br}ことだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 6221252,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to defeat all three of the flower royals. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 6222016,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:03}ハーラン：{br}今度は、お前が敗北する番だ…………{press}",
   "command": 6222064,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This time, it's your turn to be defeated...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:03}ハーラン：{br}お前こそ、『ローブの男』……{br}『ロレンス・ドラゴーネ』の予言した{br}『連なる者』に違いあるまい。{press}",
   "command": 6222134,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can only be the Linked One foretold by the man in the robe... by Laurence Dragone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『連なる者』……{br}{hero}殿は、{br}誰に……何に……連なるというのか？{press}",
   "command": 6222281,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Linked One...{page}{hero}-dono, who are you linked to...? Or what...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、花の王族を３体とも倒す{br}ことだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 6222372,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to defeat all three of the flower royals. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:03}リシュブール：{br}近くへおいで……{press}",
   "command": 6222760,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Come closer...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:03}ハーラン：{br}こちらへ参れ……{press}",
   "command": 6222922,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Come here to me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:03}ハーラン：{br}六百年前に、{br}ダクロの妻を殺したのは、我々。{press}{clear}ダクロを悲しみの底に叩き込み、{br}その絶望の中で魔界に転生させるために。{press}{clear}ダクロの妻は、治らぬ病にかかっていた。{br}死は、本人の望みでもあった。{br}だから、頭をたたき割ってやったのさ。{br}一瞬で死ねるようにな。{press}",
   "command": 6223149,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Six hundred years ago, it was we who killed Dakuro's wife.{page}We meant to plunge Dakuro into the depths of grief and use his despair to force him to be reborn in the Makai.{page}Dakuro's wife had an incurable illness. Death was what she herself wished for. And so I split her skull for her. That way she could die in an instant.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:03}ハーラン：{br}……お前の頭もたたき割ってやりたい……{press}",
   "command": 6223429,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I should like to split your skull, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}……なんてことだ…………{press}",
   "command": 6223492,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...My God... No...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:03}ハーラン：{br}……『楽園』を支える糧、{br}ダクロの魂は渡さない…………{press}",
   "command": 6223592,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Dakuro's soul is the food that sustains Eden. You shall not have it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}妻の仇……{br}奴等は、まだこの『花園界』にいる。{br}俺の魂を持って……{press}",
   "command": 6223675,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The ones who killed my wife... They're still here, in this Flower Garden Realm. And they have my soul...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:03}ハーラン：{br}我が息子、我が妻を殺した者め……{press}",
   "command": 6224138,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You who killed my son, you who killed my wife...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:03}リシュブール：{br}あなたも、{br}ダクロの妻と同じように、殺してあげる。{press}",
   "command": 6225065,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'll kill you, too, just the way Dakuro's wife was killed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:03}リシュブール：{br}…………殺してやる…………{press}",
   "command": 6225154,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I'll kill you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:03}リシュブール：{br}わたくしの息子を倒したる者……{press}",
   "command": 6225590,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You who struck down my son...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:03}ロラン：{br}僕は、４大精霊の迷宮にいた{br}下等な魔精霊たちとは違う。{press}{clear}『錬金術師ドラゴーネ』様に{br}力を与えられた栄誉ある『楽園』の精霊。{br}偏った目でしか『楽園』を見られぬ者に{br}死を！{press}",
   "command": 6225685,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'm not like the lesser Demon Spirits in the four Great Spirits' labyrinths.{page}I am an honored spirit of Eden, granted power by Alchemist Dragone-sama. Death to all who can only look on Eden with a prejudiced eye!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:03}ロラン：{br}うぬ…………父よ！　母よ！{br}僕の仇を…………{br}この愚か者を転生させ…………{press}",
   "command": 6225883,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ngh... Father! Mother! Avenge me... See that this fool is reborn...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:03}ロラン：{br}ほう、ここまで来るとはな。{press}",
   "command": 6226386,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Oh? I never thought you would get this far.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 6226704,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:03}ロラン：{br}今度はお前が負ける番だ…………{press}",
   "command": 6226752,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now it's your turn to lose...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:03}ロラン：{br}お前こそ、『ローブの男』……{br}『ロレンス・ドラゴーネ』の予言した{br}『連なる者』に違いあるまい。{press}",
   "command": 6226816,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You can only be the Linked One foretold by the man in the robe... by Laurence Dragone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『連なる者』……{br}{hero}殿は、{br}誰に……何に……連なるというのか？{press}",
   "command": 6226961,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Linked One...{page}{hero}-dono, who are you linked to...? Or what...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、花の王族を３体とも倒す{br}ことだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 6227052,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to defeat all three of the flower royals. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:03}ロラン：{br}こっちへ来いよ……{press}",
   "command": 6227434,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "C'mon over here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}何者かの力により封じられている。{press}",
   "command": 6228059,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed. Somebody's power at work.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『守護騎士界』へ行くかい？{press}",
   "command": 6228110,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Guardian Knight Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

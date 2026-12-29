@@ -12,8 +12,8 @@
     816
    ]
   ],
-  "en": "",
-  "status": "todo",
+  "en": "You do not have a sword that can be charged with IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -29,8 +29,8 @@
     1040
    ]
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Charge the Overlord Sword with IP?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,8 +46,8 @@
     1608
    ]
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Set IP: directional buttons.\\nConfirm: ○ button.\\nIP {number:0105000000} Set {number:0004000000}",
+  "status": "done",
   "notes": ""
  },
  {
@@ -63,8 +63,8 @@
     1224
    ]
   ],
-  "en": "",
-  "status": "todo",
+  "en": "IP charged into the Overlord Sword.\\nTotal charge {number:0005000000}{page}Choose the number of uses.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -77,8 +77,8 @@
   "ptr": [
    328
   ],
-  "en": "",
-  "status": "todo",
+  "en": "1 use",
+  "status": "done",
   "notes": ""
  },
  {
@@ -91,8 +91,8 @@
   "ptr": [
    332
   ],
-  "en": "",
-  "status": "todo",
+  "en": "10 uses",
+  "status": "done",
   "notes": ""
  },
  {
@@ -153,8 +153,8 @@
     1404
    ]
   ],
-  "en": "",
-  "status": "todo",
+  "en": "IP charge complete\\nTotal charge {number:0005000000}\\nOne use releases all of it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -170,8 +170,8 @@
     1408
    ]
   ],
-  "en": "",
-  "status": "todo",
+  "en": "IP charge complete\\nTotal charge {number:0005000000}\\n{number:0105000000} per use, 10 uses.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -187,8 +187,8 @@
     1476
    ]
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The Hideout system has shut down.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
     916
    ]
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Not enough IP.",
+  "status": "done",
   "notes": ""
  }
 ]

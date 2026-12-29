@@ -12,8 +12,8 @@
     12068
    ]
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Spend {number:0000000000} IP to move to the Jump Point?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -24,8 +24,8 @@
   "box": "dialogue",
   "jp": "{reset}ジャンプするためには{br}{number:0000000000}ＩＰが必要です。{press}{clear}",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "You need {number:0000000000} IP to jump.",
+  "status": "done",
   "notes": ""
  }
 ]

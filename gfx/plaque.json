@@ -1,0 +1,17 @@
+{
+ "about": "English dungeon plaque. words: where each word goes on the 256x16 glyph sheet (u, row 0 or 1; w is measured). The digits (u 160-199, both rows) and the animated dots (u 64-95, row 1) stay as they are. cels: sprites in drawing order, [word or digit, x, y] with x and y of the top left corner; x null centres the word on 0. Same cel addresses and sprite counts as the original, so no code changes. Sprites after the visible ones use the blank texel. In the labyrinth and tower cels the game rewrites sprite 0 from `spirits` (labyrinth only) and sprite 4 from `floors`, and draws sprite 5 (the tens digit) from floor 10.",
+ "words": {
+  "IZIMU'S": [0, 0], "CIRICO'S": [34, 0], "DAKURO'S": [73, 0], "KASOA'S": [113, 0], "B": [148, 0], "F": [154, 0],
+  "LABYRINTH": [200, 0], "OF": [245, 0],
+  "MIRRORS": [0, 1], "TOWER": [35, 1], "DREAMS": [96, 1], "HALL": [127, 1], "GATE": [200, 1]
+ },
+ "cels": {
+  "801BB6B0": {"name": "labyrinth", "sprites": [["IZIMU'S", null, -18], ["LABYRINTH", null, -7], ["B", -11, 6], ["blank", 0, 0], ["1", -5, 6], ["1", -5, 6]]},
+  "801BB6FA": {"name": "tower", "sprites": [["TOWER", null, -18], ["OF", -21, -7], ["DREAMS", -8, -7], ["F", 5, 6], ["1", -3, 6], ["1", -11, 6]]},
+  "801BB744": {"name": "labyrinth gate", "sprites": [["LABYRINTH", null, -12], ["GATE", null, 0]]},
+  "801BB75E": {"name": "hall of mirrors", "sprites": [["HALL", null, -18], ["OF", null, -7], ["MIRRORS", null, 4]]},
+  "801BB784": {"name": "labyrinth dream", "sprites": [["LABYRINTH", null, -12], ["DREAM", null, 0], ["blank", 0, 0]]}
+ },
+ "spirits": {"address": "801BB39C", "words": ["IZIMU'S", "CIRICO'S", "DAKURO'S", "KASOA'S"]},
+ "floors": {"address": "801BB3B4", "count": 19, "labyrinth": {"units": -5, "teens": 3}, "tower": {"units": -3, "teens": -3}}
+}

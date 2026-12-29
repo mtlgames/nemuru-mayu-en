@@ -9,8 +9,8 @@
   "ptr": [
    56
   ],
-  "en": "",
-  "status": "todo",
+  "en": "...This... fog! It is like poison gas, like smoke that brings on sleep...{page}In this fog, it seems equipment cannot be used. We can still drink potions, at least.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23,8 +23,8 @@
   "ptr": [
    60
   ],
-  "en": "",
-  "status": "todo",
+  "en": "...This... fog! It is like poison gas, like smoke that brings on sleep...{page}In this fog, it seems magic cannot be cast.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "ptr": [
    64
   ],
-  "en": "",
-  "status": "todo",
+  "en": "...It looks like we can't use any equipment in this white darkness! Potions are the only thing that'll work, I think!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "ptr": [
    68
   ],
-  "en": "",
-  "status": "todo",
+  "en": "...It looks like we can't cast any magic in this white darkness!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "ptr": [
    72
   ],
-  "en": "",
-  "status": "todo",
+  "en": "This fog... it's no ordinary fog. It seeps into anyone who steps inside, like a voice singing you into eternal sleep...{page}Some kind of barrier, is it? Our equipment's stopped working... Potions... seem to be all right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "ptr": [
    76
   ],
-  "en": "",
-  "status": "todo",
+  "en": "This fog... it clings to you, like a sealing barrier. Looks like magic's no use at all in here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "ptr": [
    80
   ],
-  "en": "",
-  "status": "todo",
+  "en": "...Ugh... It stinks in here... A smell that clings to you... What is this? Our equipment won't work...{page}Potions... Those you can still drink, it seems...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "ptr": [
    84
   ],
-  "en": "",
-  "status": "todo",
+  "en": "...It stinks so badly my head is spinning... Forget about magic in this fog...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
   "box": "dialogue",
   "jp": "{reset}獲得アイテムから{reg:00}が消えました。",
   "ptr": [],
-  "en": "",
-  "status": "todo",
+  "en": "Lost item: {reg:00}",
+  "status": "done",
   "notes": ""
  }
 ]

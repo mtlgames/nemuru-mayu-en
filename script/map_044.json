@@ -8,8 +8,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}俺の『魂のかけら』は、{br}この階のどこかに飛ばされてしまった。{br}探し出すしかないか……{press}",
   "command": 3238164,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My Soul Fragment's been flung somewhere on this floor. Nothing for it but to go looking...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:03}楽園守護者：{br}楽園守護騎士・四天王からの伝言がある。{br}『ダクロと再び会うため、僕は転生した』{br}……だそうだ。{press}{clear}{hero}よ、{br}貴様も楽園守護騎士様と同様に、{br}この楽園に転生しろ！{press}",
   "command": 3238535,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I bring a message from an Eden Knight, one of the Four Heavenly Kings. 'I was reborn so I could see Dakuro again.' ...Or so I am told.{page}{hero}! You, too, must be reborn in Eden, just as the Eden Knight-sama was!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 3242449,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 3242654,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3244802,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}楽園守護者が言っていた伝言……{br}あれは、誰からのものだ？{press}{clear}俺のことを知っている者が、{br}この『魔界』に転生しているというのか？{press}{clear}この魂に封じられた記憶を取り戻せば{br}そいつのことが思い出せるのだろうか。{br}{hero}殿、{br}一度、『結界』へ戻ってくれないか。{press}",
   "command": 3245045,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That message the Eden Warden gave us... Who was it from?{page}Somebody who knows me has been reborn in this Makai? Is that it?{page}If I get back the memory sealed in this soul, will I remember who it is? {hero}-dono, would you head back to the Sanctuary for now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『獣王界』へ行くかい？{press}",
   "command": 3245588,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Beast King Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:03}ロレンスの影：{br}解けぬ謎に行き詰まった時は、{br}再び、謎の場所へ{br}行ってみることも大切じゃ。{press}",
   "command": 3248278,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "When a riddle has you stumped, mind you, it pays to go back to where you found it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:03}ロレンスの影：{br}『歩みを阻む罠の壁。{br}　永遠に消えぬ楽園の守護。{br}　呪文知る者のみを選ぶ。』{press}",
   "command": 3249994,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'A wall of traps bars the\\nway, Eden's ward unfading.{page}It chooses only those who\\nknow the spell.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{br}君には才能があるぜ。解読の、な。{press}{clear}クエストは、この階層の回復ポイントを{br}全て使用することだったらしい。{br}クエストのクリアというある種の儀式が{br}ＩＰを解放する結果につながったぜ。{press}",
   "command": 3250360,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it. You've got talent. For deciphering, that is.{page}Seems the quest was to use every recovery point on this floor. Clearing a quest is a ritual of sorts, and this one ended up releasing the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{br}君には才能があるぜ。解読の、な。{press}{clear}クエストは、この階層の回復ポイントを{br}全て使用することだったらしい。{br}クエストのクリアというある種の儀式が{br}ＩＰを解放する結果につながったぜ。{press}",
   "command": 3250960,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it. You've got talent. For deciphering, that is.{page}Seems the quest was to use every recovery point on this floor. Clearing a quest is a ritual of sorts, and this one ended up releasing the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{br}君には才能があるぜ。解読の、な。{press}{clear}クエストは、この階層の回復ポイントを{br}全て使用することだったらしい。{br}クエストのクリアというある種の儀式が{br}ＩＰを解放する結果につながったぜ。{press}",
   "command": 3252256,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it. You've got talent. For deciphering, that is.{page}Seems the quest was to use every recovery point on this floor. Clearing a quest is a ritual of sorts, and this one ended up releasing the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:03}ロレンスの影：{br}ふむ。{br}謎を解くには、歩くのが一番じゃ。{br}分かっておるようじゃの。{press}",
   "command": 3253810,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hmm. To solve a riddle, walking is best. Seems you know that already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:03}ロレンスの影：{br}幻のような魂を、夢や幻で終わらせぬため{br}肉が死んだ後までも{br}魂が生き延びるための世界が必要なんじゃ{press}",
   "command": 3254724,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So that the soul, that phantom of a thing, does not end as a mere dream or a phantom, there must be a world where it can live on even after the flesh has died, you see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3255466,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}楽園守護者が言っていた伝言……{br}あれは、誰からのものだ？{press}{clear}俺のことを知っている者が、{br}この『魔界』に転生しているというのか？{press}{clear}この魂に封じられた記憶を取り戻せば{br}そいつのことが思い出せるのだろうか。{br}{hero}殿、{br}一度、『結界』へ戻ってくれないか。{press}",
   "command": 3255709,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That message the Eden Warden gave us... Who was it from?{page}Somebody who knows me has been reborn in this Makai? Is that it?{page}If I get back the memory sealed in this soul, will I remember who it is? {hero}-dono, would you head back to the Sanctuary for now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:03}ロレンスの影：{br}人の魂とは何か、知っておるか？{br}それは、肉の中で生まれ、{br}肉と共に消え失せる幻のようなものじゃ。{press}",
   "command": 3259624,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do you know what the human soul is? It is a thing like a phantom, born within the flesh, and gone along with the flesh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}前方に、{br}消せぬ罠が張り巡らされているぜ。{press}",
   "command": 3260779,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The way ahead's full of traps we can't get rid of.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:03}ロレンスの影：{br}うむ…………消えぬ罠、じゃな。{br}さて、お主は、どうするかな？{press}",
   "command": 3260912,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Yes... A trap that does not vanish, eh? Now then, what will you do?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:03}ロレンスの影：{br}ワシは影。{br}定められし時をくり返す影。{br}ワシに任せるんじゃ。{press}",
   "command": 3261028,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I am a shadow. A shadow that repeats its appointed time. Leave it to me, now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}……ふむ。通常の罠とは異なり{br}攻撃魔法などで{br}解除することは無理なようだ。{press}",
   "command": 3262143,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Hm. It's not like the usual traps. Seems attack magic and the like won't undo it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}……ふむ。通常の罠とは異なり{br}攻撃魔法などで{br}解除することは無理なようだ。{press}",
   "command": 3262347,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Hm. It's not like the usual traps. Seems attack magic and the like won't undo it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}……ふむ。通常の罠とは異なり{br}攻撃魔法などで{br}解除することは無理なようだ。{press}",
   "command": 3262551,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Hm. It's not like the usual traps. Seems attack magic and the like won't undo it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}……ふむ。通常の罠とは異なり{br}攻撃魔法などで{br}解除することは無理なようだ。{press}",
   "command": 3262755,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Hm. It's not like the usual traps. Seems attack magic and the like won't undo it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}……ふむ。通常の罠とは異なり{br}攻撃魔法などで{br}解除することは無理なようだ。{press}",
   "command": 3262959,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Hm. It's not like the usual traps. Seems attack magic and the like won't undo it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3265370,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}楽園守護者が言っていた伝言……{br}あれは、誰からのものだ？{press}{clear}俺のことを知っている者が、{br}この『魔界』に転生しているというのか？{press}{clear}この魂に封じられた記憶を取り戻せば{br}そいつのことが思い出せるのだろうか。{br}{hero}殿、{br}一度、『結界』へ戻ってくれないか。{press}",
   "command": 3265613,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That message the Eden Warden gave us... Who was it from?{page}Somebody who knows me has been reborn in this Makai? Is that it?{page}If I get back the memory sealed in this soul, will I remember who it is? {hero}-dono, would you head back to the Sanctuary for now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3267002,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}楽園守護者が言っていた伝言……{br}あれは、誰からのものだ？{press}{clear}俺のことを知っている者が、{br}この『魔界』に転生しているというのか？{press}{clear}この魂に封じられた記憶を取り戻せば{br}そいつのことが思い出せるのだろうか。{br}{hero}殿、{br}一度、『結界』へ戻ってくれないか。{press}",
   "command": 3267245,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That message the Eden Warden gave us... Who was it from?{page}Somebody who knows me has been reborn in this Makai? Is that it?{page}If I get back the memory sealed in this soul, will I remember who it is? {hero}-dono, would you head back to the Sanctuary for now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3271490,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}楽園守護者が言っていた伝言……{br}あれは、誰からのものだ？{press}{clear}俺のことを知っている者が、{br}この『魔界』に転生しているというのか？{press}{clear}この魂に封じられた記憶を取り戻せば{br}そいつのことが思い出せるのだろうか。{br}{hero}殿、{br}一度、『結界』へ戻ってくれないか。{press}",
   "command": 3271733,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That message the Eden Warden gave us... Who was it from?{page}Somebody who knows me has been reborn in this Makai? Is that it?{page}If I get back the memory sealed in this soul, will I remember who it is? {hero}-dono, would you head back to the Sanctuary for now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}何者かの力で封じられているぜ。{press}",
   "command": 3272921,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed. Somebody's power at work.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『宝鎖界』へ行くかい？{press}",
   "command": 3272972,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Jeweled Chain Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

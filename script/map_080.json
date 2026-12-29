@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『花園界』へ行くか？{press}",
   "command": 5697697,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Flower Garden Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『花園界』へ行きますカ？{press}",
   "command": 5697744,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Flower Garden Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『花園界』へ行くかい？{press}",
   "command": 5697793,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Flower Garden Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『花園界』へ行きたい？{press}",
   "command": 5697840,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Flower Garden Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:00}楽園守護騎士・四天王：{br}こっちへ来るんだ！{press}",
   "command": 5700548,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Come over here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}カソアではないのか…………{br}この復讐のための永遠の『楽園』を{br}破壊させるわけにはいかない！{press}",
   "command": 5700622,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So you're not Kasoa...{page}This Eden is eternal, and it's here for my revenge. I can't let you wreck it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}永かった……{br}この復讐の時をどれほど待ったか！{press}{clear}デジデリオ様は教えてくれた。{br}カソアを転生させれば、{br}『魂の世界』で復讐を果たせると！{press}{clear}そして、ついに、転生したカソアに{br}復讐できる時がきた！{press}",
   "command": 5700743,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So long... You've no idea how long I've waited for this revenge!{page}Desiderio-sama told me. Get Kasoa reborn, he said, and I could take my revenge in the World of Souls!{page}And now, at long last, Kasoa's been reborn, and my time has come!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}父を殺し、母とあたしを………{br}そして、母を殺し、{br}あたしだけを残して去った。{press}",
   "command": 5701061,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Killed my father. Then... what happened to my mother and me...{page}Then killed my mother too. Walked away and left me all alone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}あの夜、カソアを襲い、{br}傷を負わせながらも{br}返り討ちにあったアタシは、死にかけた。{press}",
   "command": 5701201,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That night I went for Kasoa. I drew blood, but I got cut down for it. I was as good as dead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}死にかけたアタシのところに来たのが{br}ロレンスだった。{br}ロレンスは魔書を持っていた。{press}",
   "command": 5701347,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "And while I lay there dying, who should come to me but Laurence? He had a grimoire with him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}ロレンスは、{br}カソアを魔界に引きずり込むと言っていた{press}",
   "command": 5701493,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence said he was going to drag Kasoa down into the Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}魔界へ転生すれば、復讐できる。{br}だから、アタシは{br}魔界でカソアに復讐するために、転生した{press}",
   "command": 5701610,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Be reborn in the Makai, and I could have my revenge. So that's what I did. I was reborn in the Makai to get my revenge on Kasoa.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}父を殺し、母とあたしを………{br}そして、母を殺し、{br}あたしだけを残して去った。{press}",
   "command": 5701746,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Killed my father. Then... what happened to my mother and me...{page}Then killed my mother too. Walked away and left me all alone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}あの夜、カソアを襲い、{br}傷を負わせながらも{br}返り討ちにあったアタシは、死にかけた。{press}",
   "command": 5701855,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That night I went for Kasoa. I drew blood, but I got cut down for it. I was as good as dead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}死にかけたアタシのところに来たのが{br}ロレンスだった。{br}ロレンスは魔書を持っていた。{press}",
   "command": 5701970,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "And while I lay there dying, who should come to me but Laurence? He had a grimoire with him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}ロレンスは、{br}カソアを魔界に引きずり込むと言っていた{press}",
   "command": 5702085,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Laurence said he was going to drag Kasoa down into the Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}魔界へ転生すれば、復讐できる。{br}だから、アタシは{br}魔界でカソアに復讐するために、転生した{press}",
   "command": 5702171,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Be reborn in the Makai, and I could have my revenge. So that's what I did. I was reborn in the Makai to get my revenge on Kasoa.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}カソアに復讐を果たすまで……{br}アタシは消えない……{press}",
   "command": 5702295,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Until I've had my revenge on Kasoa... I won't fade away...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}…………聞かせて……{br}……なぜ……あたしの家族を…………？{press}",
   "command": 5702441,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Tell me...{page}...Why...? Why my family...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:04}カソア：{color:14}{br}………………わたしじゃない。{br}憎まれるのは慣れている。けれど……{br}わたしじゃない…………{press}",
   "command": 5702528,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...It wasn't me.{page}I'm used to being hated. But... it wasn't me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}嘘よ…………{br}ローブを着た『デジデリオ』様が{br}教えてくれた…………カソアが…………{press}",
   "command": 5702632,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Liar...{page}Desiderio-sama told me. He came in a robe, and he told me... that Kasoa...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:04}カソア：{color:14}{br}ローブを着た『デジデリオ』様？{br}誰！？　…………誰なの？{press}",
   "command": 5702753,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Desiderio-sama, in a robe?{page}Who!? ...Who was that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:00}楽園守護騎士・四天王の声：{br}…………待っていた…………奥へ来い！{press}",
   "command": 5703073,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I have been waiting... Come deeper inside!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:00}ロレンスの声：{br}ほう……とうとう来たのか。{press}",
   "command": 5703619,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Oho... So you've come at last.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:00}ロレンスの声：{br}……匂う……{br}{hero}の魂の匂いじゃ……{press}",
   "command": 5703670,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I smell it... The scent of {hero}'s soul...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:00}ロレンス：{br}ワシの影は役に立ったか？{press}{clear}役立ったから、{br}お主はここまで来れたんじゃろう？{br}もっと感謝せんか！{press}",
   "command": 5703787,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Was my shadow any use to you?{page}He was, or you'd never have got this far, eh? Show a little more gratitude!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:00}ロレンス：{br}どれ、お主の魂は熟しておるかのお？{press}",
   "command": 5703903,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now then, let's have a look. Is that soul of yours ripe yet, I wonder?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:00}ロレンス：{br}……むう……お主の魂は、{br}まだ青い果実のようじゃ。{press}{clear}ただ転生させるだけならよいんじゃが……{br}お主の場合はのお……{br}もっと熟す必要があるんじゃ。{press}{clear}迷宮で魂にもっと磨きをかけてくるがいい{br}ワシの影がお主を導いたのは、{br}お主の魂を熟すため。{br}この『楽園』のためにの。{press}",
   "command": 5703976,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...Hmm... Your soul is still a green fruit, by the look of it.{page}If you only had to be reborn, it would do well enough. But in your case, you see... it needs to ripen more.{page}Go and give your soul a better polish in the labyrinth. My shadow guided you so that your soul would ripen. For the sake of this Eden, you see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:00}ロレンス：{br}……むう……お主の魂は{br}熟してきておるようじゃ。{br}そろそろ頃合いかのお。{press}{clear}この塔の頂上を目指すがよい。{br}いずれ、お主の生まれてきた意味が{br}分かるじゃろう。{press}",
   "command": 5704252,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Hmm... Your soul is ripening nicely, by the look of it. It must be nearly time, I'd say.{page}Make for the top of this tower. Sooner or later you'll understand what you were born for.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:00}ロレンス：{br}……むう……お主『御剣』を……{br}『霸王の剣』を…………{press}{clear}じゃが、お主の魂は、まだ青い果実。{br}それでは『御剣』を使いこなすことなど{br}できはしまい……{br}お主の魂は、もっと熟す必要があるんじゃ{press}{clear}迷宮で魂にもっと磨きをかけてくるがいい{br}ワシの影がお主を導いたのは、{br}お主の魂を熟すため。{br}この『楽園』のためにの。{press}",
   "command": 5704431,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...Hmm... You have the Holy Sword... The Overlord Sword...{page}But your soul is still a green fruit. You could never master the Holy Sword as you are... Your soul needs to ripen more.{page}Go and give your soul a better polish in the labyrinth. My shadow guided you so that your soul would ripen. For the sake of this Eden, you see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:00}ロレンス：{br}……むう……お主の魂は{br}熟してきておるようじゃ。{press}{clear}……ぬぬ……お主『御剣』を{br}……『霸王の剣』を……{press}{clear}なんとしたことか……お主…………{br}マシウルを殺すつもりではあるまいな……{press}{clear}分かっておるのか？{br}その『御剣』の意味を…………{br}……いや、知るまいよ。{press}{clear}この塔の頂上を目指すがよい。{br}そこで、全てを見せてやろう。{br}この世界の理の全てを。{press}",
   "command": 5704750,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...Hmm... Your soul is ripening nicely, by the look of it.{page}...What's this... You have the Holy Sword... The Overlord Sword...{page}How can this be... You... You don't mean to kill Mashiuru, do you...?{page}Do you understand? What that Holy Sword means... No, you couldn't possibly know.{page}Make for the top of this tower. There I will show you everything. Every last law that governs this world.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『御剣界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}定められた扉を全て開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5705260,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Holy Sword Realm.{page}The quest was to open all the appointed doors. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『御剣界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、定められた扉を{br}全部開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5705423,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Holy Sword Realm!{page}It looks like the quest was to open all the appointed doors. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、定められた扉を{br}全て開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5705642,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the appointed doors. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、定められた全ての扉を{br}開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5705842,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the appointed doors. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『御剣界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}定められた扉を全て開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5706184,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Holy Sword Realm.{page}The quest was to open all the appointed doors. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『御剣界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、定められた扉を{br}全部開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5706347,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Holy Sword Realm!{page}It looks like the quest was to open all the appointed doors. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、定められた扉を{br}全て開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5706566,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the appointed doors. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、定められた全ての扉を{br}開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5706766,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the appointed doors. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『御剣界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}定められた扉を全て開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5707272,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Holy Sword Realm.{page}The quest was to open all the appointed doors. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『御剣界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、定められた扉を{br}全部開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5707435,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Holy Sword Realm!{page}It looks like the quest was to open all the appointed doors. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、定められた扉を{br}全て開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5707654,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the appointed doors. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、定められた全ての扉を{br}開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5707854,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the appointed doors. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『御剣界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}定められた扉を全て開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5710700,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Holy Sword Realm.{page}The quest was to open all the appointed doors. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『御剣界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、定められた扉を{br}全部開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5710863,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Holy Sword Realm!{page}It looks like the quest was to open all the appointed doors. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、定められた扉を{br}全て開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5711082,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the appointed doors. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、定められた全ての扉を{br}開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5711282,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the appointed doors. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『御剣界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}定められた扉を全て開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5711808,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Holy Sword Realm.{page}The quest was to open all the appointed doors. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『御剣界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、定められた扉を{br}全部開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5711971,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Holy Sword Realm!{page}It looks like the quest was to open all the appointed doors. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、定められた扉を{br}全て開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5712190,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the appointed doors. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、定められた全ての扉を{br}開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5712390,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the appointed doors. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:00}マシウルの声：{br}『御剣』は、{br}あの祭壇に封じられているみたいね。{press}",
   "command": 5713158,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Holy Sword seems to be sealed in that altar.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:00}マシウル：{br}じゃあ、取ってくる。待っててね。{press}",
   "command": 5713328,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'll go and get it, then. Wait for me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:00}マンマ　ミーア！（なんてこと！）{press}{clear}これじゃ……覇王の剣が……{br}……この世界を滅ぼす剣が………{br}…………………お兄さま……………{press}",
   "command": 5713396,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Mamma mia!{page}But this... The Overlord Sword... The sword that will destroy this world...{page}...Brother...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:00}謎の声：{br}指輪を持て。{br}迷宮の虹を砕け。{br}４つの虹を越え、再来せよ。{press}",
   "command": 5713942,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Bear the ring. Shatter the rainbows of the labyrinth. Pass beyond four rainbows, and come again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:00}祭壇：{br}『霸王の剣』は、すでに解放されました。{press}",
   "command": 5714083,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Overlord Sword has already been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:00}マシウル：{br}…………ここ……は？{press}{clear}……そう、あなたが助け出してくれたのね{press}{clear}…………わたし、{br}あの虹王のお腹の中にいたの…………{br}きもち悪かった。{press}{clear}「わたしを守るため」という{br}虹王の気持ちが、ねばねばしながら、{br}あたしの口とか鼻とか耳とか{br}穴という穴から入り込んできたの。{press}{clear}吐きそうなのに、吐けない。{br}死にそうなのに、死ねない。{br}でも、あなたのおかげで助かったわ。{press}{clear}ほら、見て、{br}今度こそ『御剣』を取りだすわ！{press}",
   "command": 5714260,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...Where... am I?{page}...I see. You saved me.{page}...I was inside that Rainbow King's belly... It was disgusting.{page}The Rainbow King felt it had 'to protect me', and the feeling was all sticky. It came oozing into my mouth and my nose and my ears, in through every hole I have.{page}I wanted to throw up, but I couldn't. I thought I'd die, but I couldn't die. But you came, and now I'm safe.{page}Look, watch me. This time I really will take out the Holy Sword!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:00}マシウル：{br}……やった…………やったわ……{br}ついに『御剣』を解放できた…………{br}長かった……本当に…………{press}{clear}御剣は、結界に飛んでいったわ。{br}結界に戻って確かめてみて。{press}{clear}……{hero}さんは、{br}本当に似ている。{br}わたしの愛したあの人に、お兄さまに……{press}{clear}ロミオ様やジュリア様よりも{br}ずっと、似ている。{press}{clear}お兄さまは、この塔の最上階にいるはずよ{br}この塔にある{br}閉ざされた扉を開けられるのはあなただけ{br}わたしは、あなたについていくわ。{press}{clear}どうか、お兄さまを止めて…………{press}",
   "command": 5714947,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...I did it... I did it...{page}The Holy Sword is free at last... It's been so long... so very long...{page}The Holy Sword flew off to the Sanctuary. Go back to the Sanctuary and see for yourself.{page}...{hero}-san, you really do look like him. Like the man I loved... Like my brother...{page}More than Romeo-sama, more than Giulia-sama. Much, much more.{page}My brother should be on the top floor of this tower. Only you can open the closed doors here. I'll go with you.{page}Please, stop my brother...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:00}時満ちるまで『夢の塔』に留まれ。{press}",
   "command": 5715473,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Remain in the Tower of Dreams until the time comes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:00}祭壇：{br}復活の儀には、虹の塊が４つ必要です。{press}",
   "command": 5715522,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The rite of revival requires four rainbow shards.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:00}祭壇：{br}復活の儀には、虹の塊が４つ必要です。{press}",
   "command": 5715582,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The rite of revival requires four rainbow shards.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:00}祭壇：{br}復活の儀には、虹の塊が４つ必要です。{press}",
   "command": 5715642,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The rite of revival requires four rainbow shards.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:00}祭壇：{br}復活の儀には、虹の塊が４つ必要です。{press}",
   "command": 5715702,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The rite of revival requires four rainbow shards.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "jp": "{color:00}今から、７分７秒の後{br}封じられたマシウルが蘇る。{br}時満ちるまで『夢の塔』に留まれ。{press}",
   "command": 5716231,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Seven minutes and seven seconds from now, Mashiuru shall awaken from her seal.{page}Remain in the Tower of Dreams until the time comes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　正面の扉を開けて。{br}この『夢の塔』の扉は、{br}あなたにしか開けられないのよ。{press}",
   "command": 5716837,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Open the door in front of you. No one but you can open the doors of this Tower of Dreams.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　正面の扉を開けて。{br}この『夢の塔』の扉は、{br}あなたにしか開けられないのよ。{press}",
   "command": 5716958,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Open the door in front of you. No one but you can open the doors of this Tower of Dreams.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『御剣界』の隠しクエストをクリアした。{press}{clear}クエストは、{br}定められた扉を全て開けることだった。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 5717228,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Holy Sword Realm.{page}The quest was to open all the appointed doors. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『御剣界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、定められた扉を{br}全部開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 5717391,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Holy Sword Realm!{page}It looks like the quest was to open all the appointed doors. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、定められた扉を{br}全て開けることだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
   "command": 5717610,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to open all the appointed doors. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,8 +957,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、定められた全ての扉を{br}開けることだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
   "command": 5717810,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to open all the appointed doors. Now that you've cleared it, we've got the IP back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　正面の扉を開けて。{br}この『夢の塔』の扉は、{br}あなたにしか開けられないのよ。{press}",
   "command": 5718305,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Open the door in front of you. No one but you can open the doors of this Tower of Dreams.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -983,8 +983,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5718431,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -996,8 +996,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5718556,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1009,8 +1009,8 @@
   "jp": "{color:00}マシウル：{br}この奥に、『御剣』が封じられています。{press}{clear}この『魂の世界』を滅ぼせる、{br}唯ひとつの剣。{br}お兄さまが封じ込めた『御剣』。{press}{clear}あなたが扉を開けてくれれば、{br}わたしが『御剣』を盗み出します。{press}{clear}さあ、開けて！{press}",
   "command": 5718770,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Holy Sword is sealed away in here.{page}It's the only sword that can destroy this World of Souls. The Holy Sword my brother locked away.{page}If you'll open the door for me, I'll steal the Holy Sword.{page}Now, open it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1022,8 +1022,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5719573,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1035,8 +1035,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5719703,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1048,8 +1048,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5719828,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,8 +1061,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5720289,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,8 +1074,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5720419,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5720544,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1100,8 +1100,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5721241,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1113,8 +1113,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5721371,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1126,8 +1126,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5721496,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1139,8 +1139,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5722001,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1152,8 +1152,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5722131,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1165,8 +1165,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5722256,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,8 +1178,8 @@
   "jp": "{color:00}マシウル：{br}このまま、奥へ行きましょう。{press}",
   "command": 5722480,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Let's keep going, all the way in.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1191,8 +1191,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5722997,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1204,8 +1204,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　正面の扉を開けて。{br}この『夢の塔』の扉は、{br}あなたにしか開けられないのよ。{press}",
   "command": 5723132,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Open the door in front of you. No one but you can open the doors of this Tower of Dreams.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1217,8 +1217,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5723239,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1230,8 +1230,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　正面の扉を開けて。{br}この『夢の塔』の扉は、{br}あなたにしか開けられないのよ。{press}",
   "command": 5723369,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Open the door in front of you. No one but you can open the doors of this Tower of Dreams.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1243,8 +1243,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5723476,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1256,8 +1256,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　正面の扉を開けて。{br}この『夢の塔』の扉は、{br}あなたにしか開けられないのよ。{press}",
   "command": 5723753,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Open the door in front of you. No one but you can open the doors of this Tower of Dreams.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1269,8 +1269,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　そのまま奥まで一緒に来て。{br}あなたの『呪い』を解くためにも、{br}必要なことなの。{press}",
   "command": 5723860,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Keep going, and come with me all the way in. It has to be done, for your curse to be broken too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1282,8 +1282,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　正面の扉を開けて。{br}この『夢の塔』の扉は、{br}あなたにしか開けられないのよ。{press}",
   "command": 5723990,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Open the door in front of you. No one but you can open the doors of this Tower of Dreams.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1295,8 +1295,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　正面の扉を開けて。{br}この『夢の塔』の扉は、{br}あなたにしか開けられないのよ。{press}",
   "command": 5724111,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Open the door in front of you. No one but you can open the doors of this Tower of Dreams.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1308,8 +1308,8 @@
   "jp": "{color:00}マシウルの声：{br}やはり、ここまで来れたのね……{press}",
   "command": 5724248,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So you did make it this far...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1321,8 +1321,8 @@
   "jp": "{color:00}マシウル：{br}やはり、{hero}さんは、{br}ここまで来たわ。{press}{clear}転生せずに、夢の塔に入って来れるのは、{br}同じ『らせん』を持つ者のみ。{press}{clear}未来永劫、{br}手にした人々の魂を飲み込み続ける{br}『魔書』を消し去ることができるのは、{br}あなただけなの。{press}{clear}お願い、正面の扉を開けて。{br}わたしには開けられないの。{press}",
   "command": 5724373,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "I knew you'd come this far, {hero}-san.{page}Only someone with the same spiral can enter the Tower of Dreams without being reborn.{page}For ever and ever, the grimoire will go on swallowing the souls of everyone who picks it up. You're the only one who can wipe it from the world.{page}Please, open the door in front of you. I can't open it myself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1334,8 +1334,8 @@
   "jp": "{color:00}マシウルの声：{br}お願い！　正面の扉を開けて。{br}この『夢の塔』の扉は、{br}あなたにしか開けられないのよ。{press}",
   "command": 5724870,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please! Open the door in front of you. No one but you can open the doors of this Tower of Dreams.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1347,8 +1347,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}迷宮の最下層『守護界』へ行くか？{press}",
   "command": 5725861,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Guardian Realm, the lowest floor of the labyrinth?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1360,8 +1360,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}迷宮の最下層『守護界』へ行きますカ？{press}",
   "command": 5725920,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Guardian Realm, the lowest floor of the labyrinth?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1373,8 +1373,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}迷宮の最下層『守護界』へ行くかい？{press}",
   "command": 5725981,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Guardian Realm, the lowest floor of the labyrinth?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,8 +1386,8 @@
   "jp": "{color:04}カソア：{color:14}{br}迷宮の最下層『守護界』へ行きたい？{press}",
   "command": 5726040,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Guardian Realm, the lowest floor of the labyrinth?",
+  "status": "done",
   "notes": ""
  }
 ]

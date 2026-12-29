@@ -9,8 +9,8 @@
   "ptr": [
    4
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Walk slowly, now! One step, then the next! Do that, and you'll see the traps blinking, eh?{page}Traps show up as lines of light: red, white, yellow, green.{page}Now, as for the yellow and green traps and others like them...{page}You will only see those if you equip certain accessories (items) of the Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23,8 +23,8 @@
   "ptr": [
    8
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Just attack the trap! A weapon, a punch, magic, any of them will do!{page}Attack a trap and disarm it, and you'll get DC (Dream Credits), WP (weapon uses) and the like!{page}Cast magic as you walk, or swing your weapon as you go, and you should be safe enough.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "ptr": [
    12
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Now then, there are three kinds of traps.{page}1: Damage traps.\\n2: Duel traps.\\n3: Special effect traps.{page}Damage traps deal Fire, Light, Ice or Dark damage.\\n<",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "ptr": [
    16
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Level 1> is one example of what you'll see.{page}Duel traps start a duel the moment you are hit. You might see <Enemy Level 1>, for instance.{page}Special effect traps do all manner of other things. What will happen, not even I can tell you.{page}Mind you, the more lines a trap is made of, the more powerful it is.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "ptr": [
    20
   ],
-  "en": "",
-  "status": "todo",
+  "en": "In the labyrinth, or after a duel, you'll come across a treasure chest or two.{page}Open it with the ○ button, and you may get a drink item.{page}Of course, it seems a trap may go off when you open the chest, too, eh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "ptr": [
    24
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Drink items come in four main kinds, you see.{page}1: Heal Life Points.\\n2: Cure status ailments.\\n3: Raise abilities a while.\\n4: Attack.{page}Items that heal Life Points are liquefied souls in a flask. Drink one, and your Life Points come back.{page}Items that cure status ailments are liquid medicine in an ampoule. Drink one, and the ailment is gone. There are two medicines, and they work differently.{page}Items that raise abilities for a while are tablets (pills) or capsules. Swallow one, and the skill rank that goes with it will rise for a while.{page}There are all sorts, but you can only have two in you at the same time. Some have side effects, too. Take care how you take your medicine, mark my words.{page}Items to attack with are lava, mercury, ice water, sludge and so on. You hold the stuff in your mouth and spit it at your opponent to do damage, you see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "ptr": [
    28
   ],
-  "en": "",
-  "status": "todo",
+  "en": "1: Press the L1 button to open the drink menu.{page}2: Pick the drink item you want. Press the ○ button to confirm, and down it goes. ...And that's all. Simple, eh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "ptr": [
    32
   ],
-  "en": "",
-  "status": "todo",
+  "en": "When two foes lock eyes in the labyrinth, a duel begins.{page}If you don't care to duel, be a coward, then! Keep your eyes off them and sneak away.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "ptr": [
    36
   ],
-  "en": "",
-  "status": "todo",
+  "en": "A duel is a fight to whittle down each other's LP!{page}Dodge your opponent's magic, and hit with your own! Dodge their punches, their charges and the rest, and hit with your own punches and weapons!{page}The moment your opponent starts an attack is your chance to land one! Once you hit, back off at once. Strike and withdraw!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "ptr": [
    40
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Bring your opponent's LP down to 0, and you win.{page}To run from a duel, turn your back on your opponent and keep walking into the wall of the Duel Space. It's a sorry sight, but you'll get away.{page}Of course, there are duels you are not allowed to run from. Try to run from one of those, and you'll see the words \"death match\".",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "ptr": [
    44
   ],
-  "en": "",
-  "status": "todo",
+  "en": "A special ability is a special ability that you can equip on your doll. Just what it says, eh?{page}Better luck, for example, or a set chance to cancel damage, or more attack power under certain conditions. They're all sorts of handy abilities, you see!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "ptr": [
    48
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Somewhere in the labyrinth is a place called the Injection Room. Just follow the messages there.{page}Mind you, it takes IP to equip a special ability. Fight your duels and so on, and be sure to save up your IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "ptr": [
    52
   ],
-  "en": "",
-  "status": "todo",
+  "en": "IP is short for Image Points.{page}Image Points are something like the 'energy of existence' of those reborn in this World of Souls.{page}If Life Points are something like the life you whittle away in a duel,{page}then Image Points are the power that makes your shape and form, in place of flesh and blood... or something like it.{page}Take your IP back to the Sanctuary, and the Great Spirit you are connected with soaks it up.{page}That IP becomes the Great Spirit's power.{page}Well, just think of it as... something that comes in handy, once you have it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "ptr": [
    56
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Win a duel, and you get your opponent's IP.{page}You can get it inside the Sanctuary, too, with Image Training and the like.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "ptr": [
    60
   ],
-  "en": "",
-  "status": "todo",
+  "en": "To those reborn in the labyrinth, IP is a very precious thing. And so there are times you can bargain with it.{page}You need it to get special abilities as well. You'll be asked for it as the need comes up, so always keep plenty saved.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "ptr": [
    64
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Magic accessories (items) come from chests and such in the labyrinth. But they're unidentified, you see.{page}Unidentified means, well, that nobody can tell quite what they are. A ring, a bracelet, that's about all you can make out.{page}When you go back to the Sanctuary, the Great Spirit's power will identify the accessory. Then you'll know what it is called and what power dwells in it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "ptr": [
    68
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The items you get from chests and such come in these kinds, you see.{page}1: Medicine and other drink items.\\n2: Rings.\\n3: Bracelets.\\n4: Other accessories.{page}All but the drink items must go back to the Sanctuary and be identified before you can equip them.{page}Medicine and other drink items can be used right away. But then, you can't take them back to the Sanctuary. Any drink items left over{page}disappear when you return to the Sanctuary, you see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "ptr": [
    72
   ],
-  "en": "",
-  "status": "todo",
+  "en": "There's a limit to how many items you can pick up and carry in the labyrinth.{page}Medicine and other drink items: 8 at most.{page}Everything else, the unidentified rings and bracelets and so on: 20 at most. What you have equipped doesn't count.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "ptr": [
    76
   ],
-  "en": "",
-  "status": "todo",
+  "en": "A 'spirit' is a former human, reborn in this World of Souls.{page}The Great Spirit lending you power, and those you find in the labyrinth, were all human once. In short, one who has become a soul and been reborn is what we call a 'spirit', you see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "ptr": [
    80
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Among the spirits are some who want to be set free from this World of Souls.{page}As for how to free that sort, go and ask them yourself. I don't know!{page}And if I knew, I would never tell you!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "ptr": [
    84
   ],
-  "en": "",
-  "status": "todo",
+  "en": "It's a secret, so I can't say...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "ptr": [
    88
   ],
-  "en": "",
-  "status": "todo",
+  "en": "You've worked it out by now, eh? You've met my real self, haven't you?{page}Stop! If you go on like this, you'll destroy Eden! You'll kill Mashiuru! Stop it now! Stop!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "ptr": [
    92
   ],
-  "en": "",
-  "status": "todo",
+  "en": "If there's something you want to know, just come back again. I am always watching you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "ptr": [
    104
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Face me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -345,8 +345,8 @@
   "ptr": [
    108
   ],
-  "en": "",
-  "status": "todo",
+  "en": "...Hm. I am a preacher of the tactic known as Return. I ask you this.{page}Which do you choose?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "ptr": [
    112
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Then begone...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,8 +373,8 @@
   "ptr": [
    116
   ],
-  "en": "",
-  "status": "todo",
+  "en": "...Hm. I am a preacher of the tactic known as Clash. I ask you this.{page}Which do you choose?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,8 +387,8 @@
   "ptr": [
    120
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Defeat a piece of my armor in a duel.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,8 +401,8 @@
   "ptr": [
    124
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Hm. You have the basics of dueling, it seems.{page}I will give you a ring. If you wish to duel a part of my armor, come again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "ptr": [
    128
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Hm. You have grown used to dueling, it seems.{page}I will give you a ring. If you wish to duel a part of my armor, come again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -429,8 +429,8 @@
   "ptr": [
    132
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Hm. You are rather good.{page}I will give you a ring. Next time, I will give you a slightly better ring. Come again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -443,8 +443,8 @@
   "ptr": [
    136
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Hm. I even sense that you have strength to spare.{page}Then, as proof that you have surpassed my power, I will give you a ring.{page}From now on, I will be your opponent only for training in Magic Return. Come again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   "ptr": [
    140
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Hm. I even sense that you have strength to spare.{page}Then, as proof that you have surpassed my power, I will give you a ring.{page}From now on, I will be your opponent only for training in Magic Clash. Come again.",
+  "status": "done",
   "notes": ""
  }
 ]

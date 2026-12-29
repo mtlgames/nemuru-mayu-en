@@ -8,8 +8,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 1911955,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 1912160,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『聖珠界』へ行きますカ？{press}",
   "command": 1913526,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Sacred Orb Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 1915132,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}……取り戻しました！{br}きっと、この魂のかけらの中に、{br}『白き騎士』についての記憶があるんデス{press}{clear}『結界』に戻りましょう！{press}",
   "command": 1915196,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...We got it back! I'm sure there's a memory about the White Knight inside this Soul Fragment!{page}Let's go back to the Sanctuary!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルが違いマスね。{press}",
   "command": 1916101,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the wrong keyspell, I think!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルが違いマスね。{press}",
   "command": 1916191,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the wrong keyspell, I think!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルが違いマスね。{press}",
   "command": 1916281,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the wrong keyspell, I think!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:02}アタヤル：{br}シリコの魂を解放しつつ、{br}自らの呪いを乗り越えようとする者よ。{br}教えよう。『白き騎士』の秘密を。{press}",
   "command": 1916478,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You who free the soul of Cirico, and strive to overcome your own curse. We shall tell you the secret of the White Knight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:02}アタヤル：{br}ただし、条件がある。{br}黒き巨兵を２体倒してきてもらいたい。{br}巨兵は、キースペル扉の奥にいる。{press}",
   "command": 1916643,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There is, however, a condition. We would have you go and defeat 2 Black Colossi. The Colossi are beyond the keyspell door.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1917407,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1917653,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1918303,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1918549,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1919199,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1919445,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1920095,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1920341,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:02}タヤルン：{br}知りたいだろう？{br}『白き騎士』の秘密を……ククク。{press}",
   "command": 1921918,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to know, don't you? The White Knight's secret... Heh heh heh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:02}タヤルン：{br}『白き騎士』の秘密…………{br}『黒き巨兵』がいる間は、言えない。{press}",
   "command": 1921995,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The White Knight's secret... I can't tell you while the Black Colossi are around.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:02}タヤルン：{br}…………スペル……いるか？　いるよな。{press}",
   "command": 1922084,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...A spell... Need one? 'Course you do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:02}タヤルン：{br}なんだ、{br}もう２ライン目のスペル持ってるな……{br}それが違ってたら、また声かけな……{press}",
   "command": 1922174,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "What, you've already got line 2 of the spell... If it turns out to be wrong, come and talk to me again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:02}タヤルー：{br}『黒き巨兵』が消え、{br}司祭に力が戻った！{press}",
   "command": 1922358,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Black Colossi are gone, and the priest has his power back!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:02}タヤルー：{br}『黒き巨兵』を２体、倒すのだ……{press}",
   "command": 1922425,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Defeat two Black Colossi...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:02}タヤルー：{br}『白き騎士』の秘密が知りたければ……{br}『黒き巨兵』を２体、倒すのだ。{press}",
   "command": 1922485,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you want to know the White Knight's secret... defeat two Black Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:02}タヤルー：{br}すでに、{br}４ライン目のスペルを持っているな。{press}",
   "command": 1922604,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You already have line 4 of the spell, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1923267,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1923513,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1924163,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1924409,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1925059,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1925305,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1925955,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1926201,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:02}魔光人シェリー：{br}このままでは、済まさぬ……{press}",
   "command": 1926398,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This does not end here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:02}アタヤル：{br}『白き騎士』の秘密は、{br}シリコの記憶の中にある。{br}知りたければ、自分で探しだすことだな！{press}{clear}…………そして後悔するがいい…………。{press}",
   "command": 1926547,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The White Knight's secret lies in Cirico's memory. If you want to know it, then find it yourself!{page}...And may you regret it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:02}アタヤル：{br}うむ！　我らは、{br}ドラゴーネ錬金術工房で{br}楽園の研究をしていた者。{press}{clear}その我らの力を抑制する{br}『黒き巨兵』を滅ぼしてくれたこと、{br}礼を言う。{press}{clear}しかし、『白き騎士』の秘密を教えるには{br}もうひとつ条件がある。{press}{clear}それは、{hero}が、{br}この楽園に転生することだ！{press}",
   "command": 1926719,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Yes, indeed! We are the ones who studied Eden at the Dragone Alchemy Workshop.{page}The Black Colossi were holding our power in check. For destroying them, we give you our thanks.{page}However, before we tell you the White Knight's secret, there is one more condition.{page}And that is for {hero} to be reborn in this Eden!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:02}アタヤル：{br}２体の『黒き巨兵』を倒すのだ。{press}",
   "command": 1927026,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You must defeat the 2 Black Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:02}アタヤル：{br}キースペルを完成させ、{br}『黒き巨兵』を倒すのだ。{press}",
   "command": 1927084,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Complete the keyspell and defeat the Black Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルが違いマスね。{press}",
   "command": 1927357,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the wrong keyspell, I think!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルが違いマスね。{press}",
   "command": 1927447,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the wrong keyspell, I think!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}キースペルが違いマスね。{press}",
   "command": 1927537,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the wrong keyspell, I think!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:02}タヤルリー：{br}『黒き巨兵』さえいなければ、{br}もう、こっちのものです。{press}",
   "command": 1928098,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "With the Black Colossi out of the way, victory is ours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:02}タヤルリー：{br}『白き騎士』の秘密は、{br}{hero}にとっても{br}重要な意味を持つものです。{press}",
   "command": 1928181,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The White Knight's secret is one that holds great meaning for {hero} as well.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:02}タヤルリー：{br}秘密を知りたいと思うのは、当然のこと。{br}そのためにも、２体の{br}『黒き巨兵』を倒さねばなりませんな。{press}",
   "command": 1928272,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is only natural to want to know a secret. And for that, you will have to defeat the 2 Black Colossi, won't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:02}タヤルリー：{br}すでに、{br}２ライン目のスペルをお持ちですね。{press}",
   "command": 1928422,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You already have line 2 of the spell, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:02}タヤルォー：{br}『白き騎士』の秘密が知りたいなら、{br}司祭に聞くのだ。{press}",
   "command": 1928570,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you want to know the White Knight's secret, ask the priest.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:02}ラビクォー：{br}とにかく！{br}２体の『黒き巨兵』を倒すのだよ。{press}",
   "command": 1928651,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Anyway! You must defeat the 2 Black Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:02}タヤルォー：{br}うむ。{br}秘密を知りたそうな顔をしておる。{press}",
   "command": 1928724,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Mm-hm. You have the look of someone who wants to know a secret.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:02}タヤルォー：{br}すでに、{br}４ライン目のスペルを持っているな。{press}",
   "command": 1928817,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You already have line 4 of the spell, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1929483,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1929729,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1930379,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1930625,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1931275,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1931521,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1932171,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1932417,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:02}黒き巨兵：{br}魔界ヲ滅ボス！　オレカキサマガ！{press}",
   "command": 1932557,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "DESTROY MAKAI! ME OR YOU!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1933583,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1933829,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1934479,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1934725,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1935375,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1935621,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1936271,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1936517,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1938335,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1938581,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1939231,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1939477,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『光寺院界』の隠しクエストを{br}クリアしまシタよ。{press}{clear}クエストは、全部のお墓をチェックする{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1940127,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the hidden quest of the Light Temple Realm!{page}It looks like the quest was to check all the graves. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このお墓は、もう調べてありマスよ。{press}",
   "command": 1940373,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We've already checked this grave!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,8 +957,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 1941480,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}……取り戻しました！{br}きっと、この魂のかけらの中に、{br}『白き騎士』についての記憶があるんデス{press}{clear}『結界』に戻りましょう！{press}",
   "command": 1941544,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...We got it back! I'm sure there's a memory about the White Knight inside this Soul Fragment!{page}Let's go back to the Sanctuary!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -983,8 +983,8 @@
   "jp": "{color:02}黒き巨兵：{br}楽園ヲ滅ボス！　キサマカオレガ！{press}",
   "command": 1942225,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "DESTROY EDEN! YOU OR ME!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -996,8 +996,8 @@
   "jp": "{color:02}フィル：{br}『魔書事件』のカギとなる『魔書』は、{br}ドラゴーネ錬金術工房で作られたのです。{press}{clear}……シリコ殿。記憶を取り戻されても、{br}お気を落とされぬように…………。{press}",
   "command": 1942526,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The grimoire that is the key to the Grimoire Incident was made at the Dragone Alchemy Workshop.{page}...Cirico-dono. Even when your memories return, please do not lose heart...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1009,8 +1009,8 @@
   "jp": "{color:02}フィル：{br}『回復の広間』の中央に立てば、{br}迷宮に満ちたライフエナジーを吸収でき、{br}ライフポイントが回復するでしょう。{press}",
   "command": 1942691,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you stand in the center of the Hall of Recovery, you can absorb the life energy that fills the labyrinth, and your Life Points will be restored.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1022,8 +1022,8 @@
   "jp": "{color:02}フィール：{br}『白き騎士』とは、{br}天恩騎士団団長に与えられる称号です。{press}{clear}あの『魔書事件』の当時は、{br}天恩騎士シリコ殿のお父上が、{br}そう呼ばれておりました。{press}{clear}そう、シリコ殿のお父上、{br}天恩騎士団団長ヴァイス様こそ、{br}『白き騎士』なのであります。{press}{clear}さあ、この部屋から通ずる{br}『回復の広間』をお使いください。{br}そして、この『魔界』を{br}滅ぼしてください。{press}",
   "command": 1942896,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "'White Knight' is the title given to the commander of the Knights of Grace.{page}At the time of the Grimoire Incident, Cirico-dono was a Knight of Grace. It was his father who bore that title.{page}Yes. Cirico-dono's father, Weiss-sama, commander of the Knights of Grace... He is the White Knight.{page}Now, please use the Hall of Recovery, which you can enter from this room. And please, destroy this Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1035,8 +1035,8 @@
   "jp": "{color:02}フィール：{br}『回復の広間』をお使いください。{press}",
   "command": 1943260,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please use the Hall of Recovery.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1048,8 +1048,8 @@
   "jp": "{color:02}フィール：{br}『回復の広間』は、{br}この後、しばらく使えません。{br}広間に魔力がたまったころ、またどうぞ。{press}",
   "command": 1943342,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Hall of Recovery cannot be used for a while after this. Please come again when magic power has gathered in the hall.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,8 +1061,8 @@
   "jp": "{color:02}フィール：{br}……お話は、{br}邪魔者を決闘で始末してくださった後に。{press}",
   "command": 1943465,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...We shall talk after you have dealt with the intruder in a duel.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,8 +1074,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 1944684,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}……取り戻しました！{br}きっと、この魂のかけらの中に、{br}『白き騎士』についての記憶があるんデス{press}{clear}『結界』に戻りましょう！{press}",
   "command": 1944748,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...We got it back! I'm sure there's a memory about the White Knight inside this Soul Fragment!{page}Let's go back to the Sanctuary!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1100,8 +1100,8 @@
   "jp": "{color:02}タヤルイブ：{br}１階まで逃げ延びられたかな？{br}俺と一緒に脱走したあいつ。{br}結局、俺はつかまってしまったけれど……{press}{clear}『黒い巨兵』は、この世界を滅ぼすために{br}誰かに送り込まれたモノだって、{br}司祭たちが言ってた。{br}誰が送り込んだのかは、知らないけれど。{press}",
   "command": 1945062,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I wonder if he got away to B1. The one who escaped with me. They caught me again in the end, though...{page}The Black Colossi were sent here by somebody, to destroy this world. That's what the priests were saying. Who sent them, I don't know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1113,8 +1113,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}何者かの力で封じられていマス。{press}",
   "command": 1947603,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Somebody's power is keeping it sealed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1126,8 +1126,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『虹王界』へ行きますカ？{press}",
   "command": 1947654,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Rainbow King Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

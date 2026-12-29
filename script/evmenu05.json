@@ -9,8 +9,8 @@
   "ptr": [
    6824
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Display of the duel opponent's data.\\nON: Shown\\nOFF: Hidden",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23,8 +23,8 @@
   "ptr": [
    6828
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Position of the screen.\\nCUSTOM: Change the position\\nDEFAULT: Back to default position",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "ptr": [
    6832
   ],
-  "en": "",
-  "status": "todo",
+  "en": "How magic is cast.\\nAUTO: Cast by automatic coding\\nMANUAL: Cast by manual coding",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "ptr": [
    6836
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Animation when windows open and close and the MCM flips over.\\nON: Animated\\nOFF: Not animated",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "ptr": [
    6840
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Cursor position when a menu opens.\\nMEMORY: Last command chosen\\nDEFAULT: Always the first position",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "ptr": [
    6844
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Controller vibration.\\nON: Vibrates\\nOFF: Does not vibrate",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "ptr": [
    6848
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Volume of the music.\\n1    2    3    4    5\\nLow ←             → High\\n0: OFF",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "ptr": [
    6852
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Volume of the sound effects.\\n1    2    3    4    5\\nLow ←             → High\\n0: OFF",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "ptr": [
    6856
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Volume of the spirit voices.\\n1    2    3    4    5\\nLow ←             → High\\n0: OFF",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "ptr": [
    6860
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Help shown when choosing from menus.\\nON: Shown\\nOFF: Hidden\\n*This window is a help message too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "ptr": [
    6864
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Keeps all changes to the settings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "ptr": [
    6868
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Cancels all changes to the settings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "ptr": [
    6872
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Resets all settings to default.",
+  "status": "done",
   "notes": ""
  }
 ]

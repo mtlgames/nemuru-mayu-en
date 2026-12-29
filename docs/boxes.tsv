@@ -19,6 +19,7 @@ choice9R	self	15	work/qa/marker/columns/final.png	1 row, x154 to x274
 enemy	px	120	work/qa/marker/tour/center_bestiary_entry.png	1 row, name x22 to x142, tighter than list
 battle	px	120	work/qa/marker/tour/battle_normal.png	1 row, x100 to x220. Share the smaller limit with master
 rank	px	72	work/qa/marker/tour/center_bestiary_list.png	1 row, x232 to x304
+title	px	108	work/qa/marker/center_parameter/final.png	1 row, player title. Width of the longest Japanese title (9 cells), its own screen is still to be shot
 item	px	120	work/qa/marker/tour/center_item_equip.png	1 row, ring cells x10 to x130, right column x190 to x310
 category	px	24	work/qa/marker/tour/center_magic.png	1 row, also used by bestiary grid at 28 px pitch
 magic_caption	px	40	work/qa/marker/tour/center_bestiary_entry.png	1 row, x152 to x192

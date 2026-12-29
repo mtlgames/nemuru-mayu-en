@@ -10,3 +10,10 @@ One line each: the reference file it belongs in, then the fact.
 
 - `references/setup.md`: the PCSX-Redux GUI keyboard check needs real window focus, so an unattended run can't do it (same finding in sibling repos); `emu.py --selfcheck` proves headless input only.
 - `references/emulator-qa.md`: in PCSX-Redux QA fork `--debugger` `L.on_exec` hooks, writing `PCSX.getRegisters().pc` does not redirect execution (the dynarec continues the compiled block); modify GPRs (`regs.GPR.n.a0`/`v0`) right before an existing branch or switch instruction instead.
+- `references/translation.md` (batches): games with parallel routes repeat scenes with only names changed. Translate one line per group and swap the glossary terms by script (1,640 lines here), but only into lines whose own Japanese holds the term: a line where the translator had corrected a misprint ("the curse" -> "Cirico's soul") carried that name into the other routes.
+- `references/translation.md` (batches): a source misprint needs its own table (`source_slips.tsv`: id, wrong term, reason), or the glossary check forces the misprint into the English.
+- `references/translation.md` (Review): ask the reviewer for a fenced `id<TAB>replacement` block. A script can then apply it, and a gate can list each suggestion that was neither taken nor ruled on.
+- `references/graphics.md` (Survey): Phase 1 missed two code-assembled groups (a scrolling crawl, a plaque built from single-glyph sprites). The marker build found both. Transcriptions in a survey made from small stills were wrong in four rows; read them again at zoom before translating.
+- `references/graphics.md`: look on the disc for a textless copy of a movie before painting out burned-in text.
+- `references/platform-ps1.md`: an 8bpp image can carry its 512-byte palette between the size header and the packed stream; decode from header + 8 + 512 when header + 8 gives noise.
+- `references/translation.md` (Story pass): `qa_gate.py` dates a verdict file by its content, so writing the same verdict again after a later edit does not count. Put the hash of the text in the note.

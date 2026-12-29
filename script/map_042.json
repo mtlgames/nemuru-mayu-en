@@ -8,8 +8,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、この辺りにいる魔物を{br}リターンのみで倒すことだったらしい。{br}クエストクリアによって{br}ＩＰが解放されたぜ。{press}",
   "command": 3058202,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to defeat the monsters around here with nothing but Return. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この広間から出る扉のカギが外れたぜ。{br}それから……どこか別の扉のカギも{br}同時に外れたみたいだな。{press}",
   "command": 3063741,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The doors out of this hall have unlocked. And... seems another door somewhere unlocked at the same time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:03}扉に秘められた呪文：{br}「魔術の奥義秘めし、冷たき海の小島。{br}　流れゆく道に誘われ、{br}　手にし者に災い降りかからん」{press}",
   "command": 3064843,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "\"Isle in the freezing sea,\\nhiding magic's deepest arts.{page}Drawn along flowing paths,\\nthe taker meets calamity.\"",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 3064987,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 3065192,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『人花界』へ行くかい？{press}",
   "command": 3070714,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Human Flower Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:03}ロレンスの影：{br}うーむ。{br}このインジェクションルームを使うと{br}氷の海の周りに魔物が出るようじゃ。{press}{clear}さっそく、リターンを使ってみるがいい。{press}{clear}相手の魔法を受けた瞬間に、{br}同じ魔法のコーディングを{br}開始するんじゃ。{press}{clear}うまくいけば、相手の魔法の威力に{br}自分の魔法の威力を重ねて{br}はね返すことができるんじゃ！{press}{clear}よいか？{br}同じ魔法のコーディングを{br}開始するんじゃぞ！{press}",
   "command": 3076513,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Hmm. Use this Injection Room, and monsters come out around the sea of ice, it seems.{page}Go on, try out Return right away.{page}At the very instant your opponent's magic hits you, start the coding for the same magic.{page}If it goes well, you can add the force of your own magic to the force of your opponent's magic, and send it flying back!{page}Is that clear? You must start the coding for the same magic, mind you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:03}ロレンスの影：{br}うーむ。{br}氷の海の周りに封印兵が出たようじゃ。{br}リターンの試し撃ちでもするがいい。{press}",
   "command": 3076872,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hmm. It seems Seal Soldiers have come out around the sea of ice. Why not try out Return on them?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:03}ロレンスの影：{br}通路の扉にはカギがかかる。{br}カギは自動的に解除される。{br}タイミングよく開けるんじゃ。{press}",
   "command": 3077456,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The doors in the passage lock. The locks release by themselves. Time it well and open them.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:03}インジェクションルーム：{br}特殊能力を装備するためには{br}５０ＩＰが必要です。{press}",
   "command": 3077650,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Equipping a special ability requires 50 IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:03}インジェクションルーム：{br}５０ＩＰを消費して{br}特殊能力を装備しますか？{press}",
   "command": 3077730,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Spend 50 IP to equip a special ability?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:03}ロレンスの影：{br}通路の扉にはカギがかかる。{br}カギは自動的に解除される。{br}タイミングよく開けるんじゃ。{press}",
   "command": 3078052,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The doors in the passage lock. The locks release by themselves. Time it well and open them.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}何者かの力により封じられている。{press}",
   "command": 3078238,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed. Somebody's power at work.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:03}ロレンスの影：{br}この奥の扉に、氷の魔法を当ててみよ。{press}",
   "command": 3078580,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Try hitting the door past here with ice magic.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:03}ロレンスの影：{br}うーむ。{br}このインジェクションルームを使うと{br}氷の海の周りに魔物が出るようじゃ。{press}{clear}さっそく、リターンを使ってみるがいい。{press}{clear}相手の魔法を受けた瞬間に、{br}同じ魔法のコーディングを{br}開始するんじゃ。{press}{clear}うまくいけば、相手の魔法の威力に{br}自分の魔法の威力を重ねて{br}はね返すことができるんじゃ！{press}{clear}よいか？{br}同じ魔法のコーディングを{br}開始するんじゃぞ！{press}",
   "command": 3078945,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Hmm. Use this Injection Room, and monsters come out around the sea of ice, it seems.{page}Go on, try out Return right away.{page}At the very instant your opponent's magic hits you, start the coding for the same magic.{page}If it goes well, you can add the force of your own magic to the force of your opponent's magic, and send it flying back!{page}Is that clear? You must start the coding for the same magic, mind you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:03}ロレンスの影：{br}うーむ。{br}氷の海の周りに封印兵が出たようじゃ。{br}リターンの試し撃ちでもするがいい。{press}",
   "command": 3079304,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hmm. It seems Seal Soldiers have come out around the sea of ice. Why not try out Return on them?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:00}幻の女：{br}……デジデリオ…………{br}わたしの愛する人…………{press}",
   "command": 3082839,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Desiderio... The man I love...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}彼女は、{hero}殿を{br}デジデリオ様……つまり、{br}ブレイブハート様と間違えているようだ。{press}{clear}一体、彼女とブレイブハート様は、{br}どのような関係だったのか。{br}俺の記憶を取り戻していけば、{br}思い出せることなのだろうか。{press}",
   "command": 3082924,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Seems she's mistaking you, {hero}-dono, for Desiderio-sama... for Braveheart-sama, that is.{page}Just what was she to Braveheart-sama? Wonder if I'll remember as more of my memories come back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『獣王界』へ行くかい？{press}",
   "command": 3084718,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Beast King Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

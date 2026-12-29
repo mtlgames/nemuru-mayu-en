@@ -17,3 +17,24 @@ D1 to D8 come from the owner's standing answers in the harness prompt, given bef
 | D7 | 2026-12-29 | Existing saves or savestates | provide, none | None provided; build the debug tool as usual. |
 | D8 | 2026-12-29 | Review agent | claude, codex, opencode, antigravity | codex, run through the skill's `review_agent.py`. |
 | D9 | 2026-12-29 | Publishing | release and visibility | Never run `gh release create` or change the repo's visibility. The run ends at a built and verified release zip. |
+
+Taken by the agent under D6 (pre-approved) during phase 6; the owner can overrule any of them.
+
+| # | Date | Question | Options | Decision and reason |
+|---|---|---|---|---|
+| D10 | 2026-12-29 | 魔界 / 魂の世界 / 楽園 | one word for all, three words | Three words: the Makai, World of Souls, Eden. Dakuro points out that Laurence never says "the Makai", so the difference is a clue. "Eden" is short enough for floor names and carries the garden of flower people. |
+| D11 | 2026-12-29 | 封印王 | Seal King, Sealing King, King of Seals | The Sealing King. "Seal King" reads as the animal. |
+| D12 | 2026-12-29 | Text too long for one-row fields | abbreviate, narrow font, move windows | Narrow font: two 6 px letters share one 12 px glyph cell of an unused kanji, so 120 px holds 20 letters. Stat and category cells (24 px) get two tiny rows of 6 letters the same way. No abbreviations, no code change. Built in phase 7. |
+| D13 | 2026-12-29 | Mock-Italian monster names (ウメボ, カーレッキ) | romanise, translate plainly, remake the pun | Remake the pun in English (Prunello, Deadwoodo). A romanised "Umebo" says nothing to the reader. |
+| D14 | 2026-12-29 | 妖猫シット | Shitto, Envie, Envy | Demon Cat Envy. The name is 嫉妬 "envy" and stands beside the Envy Door. |
+| D15 | 2026-12-29 | Numbered monks (イゾレー, デゼルイト) | romanise, stem plus number | Stem plus English number (Isoltwo, Desereight): clues in the text point at the number. |
+| D16 | 2026-12-29 | LP, IP, DC, WP | spell out, keep | Keep: the Japanese prints the same letters. Spelled out where the Japanese spells them out. |
+| D17 | 2026-12-29 | Romeo's Italian with a bracketed Japanese gloss | keep both, drop the gloss | Italian only. "Grazie!" needs no gloss in English. |
+| D18 | 2026-12-29 | Slips in the original (wrong floor or speaker name) | copy, correct | Correct them where the intent is certain; listed in `docs/notes/`. |
+| D19 | 2026-12-29 | 魔人 / 魔物 / 魔精霊 | demon for all, three words | Fiend, monster, Demon Spirit: the four fiends are a separate rank and the summit bargains hang on it. |
+| D20 | 2026-12-29 | 細菌 (ailment, rings) | Bacteria, Virus | Virus: "Bacteria" does not fit the six-letter cell, and every place uses one word. |
+| D21 | 2026-12-29 | Prologue captions with no code reference | leave, redraw | Redrawn all the same, so no Japanese is left in the file if they do show. |
+| D22 | 2026-12-29 | Text burned into the opening movie | subtitles under the Japanese, replace | Replace: the disc holds the same movie without text, so the English is drawn in the colour the Japanese had, frame by frame. The movie has no speech, so no subtitles. |
+| D23 | 2026-12-29 | Contest-winner credits: names without readings | leave in Japanese, likeliest reading | Likeliest reading; doubtful ones listed in `docs/notes/credits.md`. |
+| D24 | 2026-12-29 | Reviewers' suggestions not taken | silent, ledger | `docs/notes/review-rulings.tsv` gives the reason for each; `tools/review.py open` fails on any without one. |
+| D25 | 2026-12-30 | è in Romeo's, Azul's and Laurence's Italian (the font has no accents) | reword, add a glyph, apostrophe | "Non e' niente", "Non c'e' male": the usual Italian way to type it without accents. A real è can replace it if phase 7 adds the glyph. |

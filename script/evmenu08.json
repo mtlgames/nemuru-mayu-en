@@ -51,8 +51,8 @@
   "ptr": [
    773
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Level",
+  "status": "done",
   "notes": ""
  },
  {
@@ -68,8 +68,8 @@
    2660,
    2680
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Assigns available magic to casting buttons. Hear how it works?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,8 +85,8 @@
    2664,
    2684
   ],
-  "en": "",
-  "status": "todo",
+  "en": "1: Choose a casting button with left and right, then press ○ to confirm. A list of magic appears.{page}2: Choose the magic you want to equip with left and right, and the level to cast it at with up and down.{page}3: Press ○ to confirm, and the magic is equipped.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -102,8 +102,8 @@
    2668,
    2688
   ],
-  "en": "",
-  "status": "todo",
+  "en": "With the special ability Glamorous Category, you can only equip the connected Great Spirit's magic. Learn that magic in Code Training.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -119,8 +119,8 @@
    2672,
    2692
   ],
-  "en": "",
-  "status": "todo",
+  "en": "{element:80} magic, level {number:0200001000}, was equipped on the {reg:01} button.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -136,8 +136,8 @@
    2676,
    2696
   ],
-  "en": "",
-  "status": "todo",
+  "en": "{element:80} magic was equipped on the {reg:01} button.",
+  "status": "done",
   "notes": ""
  }
 ]

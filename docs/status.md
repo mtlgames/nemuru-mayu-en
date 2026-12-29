@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation and graphics, ready to start. Phase 5 completed on 2026-12-29. The normal build is still Japanese.
+- **Phase:** 7. Insert, fit, check, ready to start. Phase 6 completed on 2026-12-30. The normal build is still Japanese.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `rom.sha1`, `tools/check.py`), PCSX-Redux qa-3, Japanese BIOS, mkpsxiso, armips,
     xdelta3 in `tools/`. `tools/doctor_check.py` and `emu.py --selfcheck` pass.
@@ -38,11 +38,23 @@ Updated at the end of every session. Keep it to what the next session needs; his
     all 26 window descriptors, all printable ASCII and six full pages verified. `boxes.py` reported zero
     problems for 42 groups. All 18 tests passed. See `docs/re/markers.md` for the image, token lookup,
     real scene vs viewer measurements, fixed-slot and branch handling, and limits of the check.
-- **Next:** Phase 6. Use `tools/windows.py` and `docs/boxes.tsv` for translation batches. Retain the
-  native 8 px advance with `tools/latin.py`. Review and translate the script and graphics, including
-  the new prologue crawl and dungeon plaque targets in `docs/re/graphics.md`. Set up the translation,
-  review and story gates. Follow the harness review-agent setting. Keep the keyboard work in scope.
-  Recheck translated strings in their native callers, especially fields measured with the viewer.
+  - Phase 6 (translate): `python -X utf8 tools/phase6_check.py` passes. All 10,868 rows are in English or need none: 43 batches,
+    each reviewed by codex, then 28 chapters read through twice (story pass). 1,640 lines were filled from another route by `tools/route_twins.py`.
+    `docs/notes/review-rulings.tsv` holds the reason for each suggestion not taken, `docs/polish.md` the minor ones.
+    Seven graphics groups drawn (`tools/gfx.py`, sources in `gfx/`, outputs in `gfx/out/`), the title logo kept (D5).
+- **Next:** Phase 7. `layout.compose(row)` gives the exact string to encode for a row. Nothing of the English has been on screen yet.
+  1. Fonts: 6 px letters, two to a 12 px glyph of an unused kanji, for rows where `layout.is_narrow()` is true (D12); tiny two-row
+     letters for the 24 px cells (`layout.MICRO`). Lowercase and full punctuation in the name entry keyboards.
+  2. Insertion: map messages over 255 bytes need opcode 0x42 with a u16 length (`docs/re/extraction.md`); relocate what outgrows its
+     slot; speaker labels come from `tbl/speakers.tsv` and `tbl/speaker_fixes.tsv`.
+  3. Graphics: offsets, headers and palettes for all seven groups are in `docs/re/graphics.md`. The build composes the 211 movie frames with
+     `tools/fmv_text.py` from the player's disc and re-encodes only those.
+  4. Test on screen first, because the original never does it: `{wait:78}{clear}` in 26 item descriptions (page change without a button);
+     the blank second row of `center_04E8C4` and `center_04E8D5`; leading ASCII spaces in picture frames and warnings
+     (`layout.is_centred`); the title screen's own text box (`docs/boxes.tsv` row `title`, measured in the viewer only).
+  5. Tick `docs/polish.md`.
+  6. A text edit makes its story chapter stale: `batches.py chapters`, `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`,
+     `tools/review.py chapter NAME --force`, then `qa_gate.py verdict` on the report.
 - **Not checked:** keyboard input in the emulator's own window (needs a person at the screen; headless input works).
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

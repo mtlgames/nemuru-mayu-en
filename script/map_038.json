@@ -8,8 +8,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、秘密の順番通りに{br}全部の宝箱を開けることだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 2739920,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Guardian Realm!{page}It looks like the quest was to open all the treasure chests in the secret order. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:02}ストーカー・ドール：{br}モット　ツヨイ　マリョク　ヒツヨウ{press}",
   "command": 2742838,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "STRONGER MAGIC NEEDED.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:02}ストーカー・ドール：{br}キエル　イナクナル{br}デモ　ソレハ　ペテン{br}ジカン　タツ　アラワレル{press}",
   "command": 2742903,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "VANISH. GONE. ONLY A TRICK. TIME PASSES. REAPPEAR.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:02}楽園守護者：{br}楽園守護騎士・四天王からの伝言がある。{press}{clear}『{hero}殿…………{br}　夢の塔へ来るのだ……シリコと共に』{br}……だそうだ。{press}{clear}だが、ただで通すわけには行かぬ！{br}ワレは楽園を守護すべしと{br}『封印王』様より{br}厳命を受けておるのだから！{press}",
   "command": 2743024,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I bring a message from an Eden Knight, one of the Four Heavenly Kings.{page}'{hero}-dono... Come to the Tower of Dreams... together with Cirico.' ...Or so I am told.{page}But I cannot simply let you pass! I am under strict orders from the Sealing King-sama to guard Eden!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:02}楽園守護者：{br}行くがいい！{br}そして、{br}『楽園』の真の姿を見るがいい！{press}",
   "command": 2743275,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go! And see the true form of Eden!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}楽園守護者：{br}行くがいい！{br}そして、塔の頂上に君臨する{br}『封印王』様の手で転生させられるがいい{press}",
   "command": 2743350,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go! And be reborn at the hands of the Sealing King-sama, who reigns at the top of the Tower!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 2744882,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 2745087,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}何かの力で、封じられていマス。{press}",
   "command": 2750464,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Some kind of power is keeping it sealed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『夢の塔』へ行きますカ？{press}",
   "command": 2750515,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Tower of Dreams?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:02}研究者ブロードベンド：{br}封印界で、{br}僕らの仲間に会ったみたいだね。{br}言わなくてもわかる。{press}{clear}{hero}の魂が{br}伝わってくるんだ。{press}",
   "command": 2750790,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Looks like you met our friend in the Realm of Seals. No need to tell me.{page}I can sense your soul, {hero}.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:02}研究者ブロードベンド：{br}ふむ。{br}尊敬すべき者との闘いに応ずるのだな。{br}その果てに何かを見出すことができるか。{press}{clear}夢の塔の頂上でも、{br}その考えを変えずにいられるかな？{press}",
   "command": 2750919,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. So you'd accept a battle with the one you respect. Can you find something at the end of it, I wonder?{page}Will you be able to hold to that at the top of the Tower of Dreams, too?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:02}研究者ブロードベンド：{br}ふむ。{br}尊敬すべき者の願いよりも、{br}尊敬する自分の気持ちを重んずるのだな。{press}{clear}夢の塔の頂上でも、{br}その考えを変える気はないかな？{press}",
   "command": 2751087,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm. So you'd set your own feeling of respect above the wish of the one you respect.{page}Wouldn't you reconsider, even at the top of the Tower of Dreams?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:00}インジェクションルーム：{br}特殊能力を装備するためには{br}１４００ＩＰが必要です。{press}",
   "command": 2751598,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "1400 IP is required to equip a special ability.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:00}インジェクションルーム：{br}１４００ＩＰを消費して{br}特殊能力を装備しますか？{press}",
   "command": 2751682,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Spend 1400 IP to equip a special ability?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:02}研究者イル：{br}知っているか？{br}１４世紀の『魔書事件』。{press}",
   "command": 2763923,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ever heard of the Grimoire Incident of the 14th century?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:02}研究者イル：{br}魔書を作り上げたのは、{br}『錬金術師ドラゴーネ』だ。{press}",
   "command": 2763991,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The one who made the grimoire is the Alchemist Dragone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:02}研究者イル：{br}彼は、黒死病に犯された妹を助けるために{br}肉体の死を乗り越え、{br}永遠を手に入れるために魔書を作った。{press}",
   "command": 2764069,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "His younger sister was stricken with the Black Death. To save her, he made the grimoire to overcome the death of the flesh and gain eternity.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:02}研究者イル：{br}『魔書事件』は、錬金術師ドラゴーネが{br}永遠を手に入れるために起こした事件だ。{press}",
   "command": 2764189,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Alchemist Dragone caused the Grimoire Incident to gain eternity.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:02}研究者イル：{br}キースペルを探し出せたか。{br}君ならば、我ら以上に、{br}この『魔界』の秘密に近づけるやもしれん{press}{clear}君とよく似た『ブレイブハート』もまた、{br}この世界のどこかに……{press}",
   "command": 2764292,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So you tracked down the keyspell. You might just get closer to the secrets of this Makai than we have.{page}Braveheart, who looks so much like you, is somewhere in this world too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:02}研究者イル：{br}君とよく似た『ブレイブハート』もまた、{br}この世界のどこかに……{press}",
   "command": 2764467,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Braveheart, who looks so much like you, is somewhere in this world too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:02}助手フィリーニ：{br}ここに来たということは、{br}決闘界に封じてあったソウルストーカーが{br}解き放たれたということ。{press}{clear}夢の樹を使うと、{br}呪縛が解ける仕掛けなんです。{press}",
   "command": 2765334,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you're here, that means the Soul Stalker sealed in the Duel Realm has been set loose.{page}It's rigged so that using the dream tree breaks the spell that binds it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:02}助手フィリーニ：{br}今後、この光の魔界を歩く時には、{br}気をつけた方がいいですよ。{press}{clear}ソウルストーカーは、{br}狙った獲物を追い回し、相手が弱った時に{br}襲いかかってくる卑怯な魔物ですから。{press}",
   "command": 2765502,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "From now on, you'd better be careful when you walk this Makai of light.{page}The Soul Stalker is a cowardly monster. It chases its prey around, then attacks when the prey is weak.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:02}助手フィリーニ：{br}今後、この光の魔界を歩く時には、{br}気をつけた方がいいですよ。{press}",
   "command": 2765689,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "From now on, you'd better be careful when you walk this Makai of light.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:02}助手フィリーニ：{br}ソウルストーカーは、{br}狙った獲物を追い回し、相手が弱った時に{br}襲いかかってくる卑怯な魔物です。{press}{clear}残りＬＰが２５％を切るとヤバイです……{press}",
   "command": 2765793,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Soul Stalker is a cowardly monster. It chases its prey around, then attacks when the prey is weak.{page}Once you're below 25% LP, that's when it gets nasty...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:02}助手フィリーニ：{br}合言葉を見つけたようですね。{br}では、秘密をひとつ教えましょう。{press}{clear}ストーカー退治には、{br}幽霊が決め手になります。{press}{clear}あとは、自分で考えてください。{press}",
   "command": 2765970,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Looks like you found the password. Then I'll tell you a secret.{page}A ghost is the key to defeating a Stalker.{page}The rest is for you to work out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:02}研究者ティトラーレ：{br}知らないだろ？{br}錬金術師ドラゴーネの妹の名を。{press}",
   "command": 2767887,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Bet you don't know the name of the Alchemist Dragone's younger sister!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:02}研究者ティトラーレ：{br}錬金術師ドラゴーネの妹の名は……{press}{clear}…………マシウル……{br}『マシウル・ドラゴーネ』だ。{press}",
   "command": 2767969,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The name of the Alchemist Dragone's younger sister is...{page}...Mashiuru... Mashiuru Dragone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:02}研究者ティトラーレ：{br}マシウルには、もう会っているだろ？{press}{clear}マシウルが君に何を求めているか知らぬが{br}『魔界』が生まれた{br}そのきっかけである彼女の言葉を{br}……信用してよいものか…………{press}",
   "command": 2768089,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You've already met Mashiuru, haven't you?{page}I don't know what Mashiuru wants from you. But the Makai came into being because of her. Can her words...{page}...really be trusted...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:02}研究者ティトラーレ：{br}錬金術師ドラゴーネの妹である{br}マシウルを……信用してよいものか……{press}",
   "command": 2768276,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Mashiuru is the Alchemist Dragone's younger sister... Can she really be trusted...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:02}研究者ティトラーレ：{br}最初に生まれた魔書と{br}同じ肉体を持った者だけが……{press}{clear}『魔界』を受け継ぎ、{br}次なる魔書になる資格を持っているんだ。{br}君は、{br}『ブレイブハート』に似ているな……{press}",
   "command": 2768377,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Only someone with the same flesh as the very first grimoire...{page}has the right to inherit the Makai and become the next grimoire. You look like Braveheart, you know...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:02}研究者ティトラーレ：{br}君は、{br}『ブレイブハート』に似ているな……{press}",
   "command": 2768561,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You look like Braveheart, you know...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:02}ストーカー・ドール：{br}マリョク　アテル　キエル{br}ジカン　タツ　アラワレル{br}ストーカー　フッカツノカラクリ{press}",
   "command": 2768832,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "HIT WITH MAGIC. VANISH. TIME PASSES. REAPPEAR. TRICK OF STALKER REVIVAL.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『誘導界』へ行きますカ？{press}",
   "command": 2774970,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Guiding Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

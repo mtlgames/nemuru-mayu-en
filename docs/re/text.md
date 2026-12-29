@@ -114,3 +114,13 @@ checked boundaries, non-text exclusions and relocation constraints. Offsets in t
 
 > **Verified clean (no player-facing Japanese text):** `opening.bin`, `ending.bin`, `evmenu00/01/04/12/13.bin`,
 > `mapdebug.bin`, `map.rtr`, `object.bin`, `tenbo.lim`, `tenbo.bin`, all 83 VAB soundbanks.
+
+## Word table that cues on dialogue (`game.bin` `004B00`–`004D18`)
+
+70 words, never shown. The code at `0x801523DC` scans every message for these bytes, takes the longest match at each position and
+stores up to 20 group numbers per box (**verified** in the disassembly). The printer uses them modulo a count; that they pick
+the spirits' voice clips is a **guess**. Groups are listed in `docs/notes/hub.md`.
+
+Matching is by exact bytes, so the English entries are the parts of words that occur in dialogue in both cases or all
+inflections (`hite` for White/white, `enem` for enemy/enemies, `etern` for eternal/eternity). `tests/test_batches.py` checks that each one occurs in the finished
+script and that none leaks into a visible line. Phase 7: keep the group numbers beside the words, and watch the slot sizes.

@@ -8,8 +8,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、牢屋を５つ開けるまでに{br}魂の宝箱を見つけることだったらしい。{br}クエストのクリアによって{br}ＩＰが解放されたぜ。{press}",
   "command": 3550428,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to find the soul's treasure chest by the time you'd opened 5 cells. With it cleared, the IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3551814,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3551942,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3552070,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3552146,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3552403,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3552660,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3552917,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3553174,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3553431,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3553688,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3553945,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3554202,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3554459,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3554716,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3554973,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3555230,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3555487,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3555744,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3556001,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3556258,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3556515,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3556772,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 3557509,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 3557714,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『虹王界』へ行くかい？{press}",
   "command": 3562210,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Rainbow King Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3565882,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3566056,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3566264,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3567318,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3567492,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3567700,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:03}霧王ローレライ：{br}……わたしは、{br}『ローブの男』に言われた通り、{br}黄昏騎士団の騎士アスールの剣に細工した{press}{clear}そう、そうよ。{br}ダクロ！　あなたが殺した、あなたの親友{br}アスールの剣に細工をしたのは、{br}わたしなのよ！{press}{clear}だから、二人の決闘の時、{br}アスールの剣が真っ二つに折れたのよ……{br}それが、わたしが転生するための{br}『ローブの男』との取り引きだった。{press}{clear}苦労したわ、{br}決闘中に折れるように細工するのは。{br}……苦労して転生したこの命！{br}失いたくないのよ！{press}",
   "command": 3568294,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...I did as the man in the robe told me and tampered with the sword of Azul, one of the Dusk Knights.{page}Yes, that's right. Dakuro! Azul, your best friend, the one you killed... I'm the one who tampered with his sword!{page}That's why Azul's sword snapped clean in two when you fought your duel... That was my bargain with the man in the robe, so that I could be reborn.{page}It was hard work, you know, tampering with it so it would break in the middle of the duel. ...I worked so hard to be reborn into this life! I don't want to lose it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}仕掛けられたキースペルの罠によって、{br}魂は、この幻霧界のどこかへ{br}ジャンプしてしまった。{press}{clear}……どこへ？　隠すつもりなら、{br}取りにくい場所か……{br}誰かに守らせるか……{press}",
   "command": 3569098,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "A keyspell trap was set, and it made the soul jump away to somewhere in this Phantom Mist Realm.{page}...But where? If they mean to hide it, then somewhere hard to get at... Or else they'll have somebody guard it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}このフロアのどこかへ{br}ジャンプした宝箱を開けると{br}魂の代わりに、ＩＰが手に入るぜ。{press}",
   "command": 3569279,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Open the treasure chest that jumped somewhere on this floor, and you'll get IP in place of a soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3570074,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3570248,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3570456,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3571346,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3571520,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3571728,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3572790,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3572964,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3573172,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3574254,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3574428,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3574636,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3576390,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3576564,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3576772,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3577598,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3577772,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3577980,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3579038,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3579212,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3579420,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3580578,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3580752,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3580960,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3581946,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3582120,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3582328,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3583666,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3583840,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3584048,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3584770,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3584944,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3585152,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "jp": "{color:03}ロレンスの影：{br}厳重な扉…………牢屋…………{br}中と外　　　　檻。{br}出さぬ　　、入れ　　　　封じ　　る。{press}",
   "command": 3586133,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Heavily barred doors... Cells...{page}'A cage         in and out.\\nLet none      . Let none   .\\nIt seals,              .'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{color:03}ロレンスの影：{br}厳重な扉…………牢屋…………{br}中と外　　　　檻。{br}出さぬ　　、入れ　　　　封じ　　る。{press}",
   "command": 3586347,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Heavily barred doors... Cells...{page}'A cage         in and out.\\nLet none      . Let none   .\\nIt seals,              .'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "jp": "{color:03}ロレンスの影：{br}厳重な扉…………牢屋…………{br}中と外を隔てる檻。{br}出さぬこと、入れぬこと。封じ、守る。{press}",
   "command": 3586456,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Heavily barred doors... Cells...{page}'A cage between in and out.\\nLet none leave. Let none in.\\nIt seals, and it guards.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3586834,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3587008,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,8 +957,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3587216,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   "jp": "{color:03}ローレライの影：{br}あら。よく来れたものね。……いいえ{br}{hero}さんのことじゃない{br}ダクロのことよ。{press}{clear}親友を殺しておいて、{br}いまさら人助けのつもりなのかしら？{press}{clear}クスクス……そうね、{br}{hero}さんを{br}転生させてしまえば、{br}ダクロも再び大人しく眠りにつくでしょう{press}{clear}…………さあ、{br}{hero}さん、{br}もうお休み…………{press}",
   "command": 3587893,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Oh my. You've got some nerve showing up here. ...No, I don't mean {hero}-san. I mean Dakuro.{page}You killed your best friend, and now you want to play the hero?{page}Tee hee... Yes, that's it. I'll see to it that {hero}-san is reborn. Then Dakuro will go quietly back to sleep, too.{page}...Now, {hero}-san, it's time you got some rest...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -983,8 +983,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3588754,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -996,8 +996,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3588928,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1009,8 +1009,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3589136,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1022,8 +1022,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3590190,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1035,8 +1035,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3590364,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1048,8 +1048,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3590572,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,8 +1061,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3591718,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,8 +1074,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3591892,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3592100,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1100,8 +1100,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3593422,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1113,8 +1113,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3593596,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1126,8 +1126,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3593804,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1139,8 +1139,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}眠っている。{br}この霧で、眠らされているのさ。{press}",
   "command": 3594778,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Asleep. It's this mist that does it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1152,8 +1152,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}親友アスールとの決闘…………{br}その原因…………{br}全ては、この魂で分かるだろうか？{press}{clear}『結界』へ戻ってくれないか。{br}俺は、俺の過去を取り戻したい。{br}俺たちの未来のために。{br}これからの探索のために。{press}",
   "command": 3594952,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The duel with Azul, my best friend... What brought it about... Will this soul tell me everything?{page}Would you head back to the Sanctuary? I want my past back. For the sake of our future. For the sake of the search ahead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1165,8 +1165,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}これで、魂を手に入れるまでの{br}思い出はおしまいさ。{br}『魂』の代わりに、ＩＰが入手できるぜ。{press}",
   "command": 3595160,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That's the end of the memories, up to where you won the soul. In place of a soul, you can get IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1178,8 +1178,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}何者かの力により封じられている。{press}",
   "command": 3598283,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed. Somebody's power at work.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1191,8 +1191,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『守護界』へ行くかい？{press}",
   "command": 3598334,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Guardian Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

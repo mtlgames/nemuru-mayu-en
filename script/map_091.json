@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}このフロアに隠された{br}クエストをクリアした。{press}{clear}クエストは、定められた順番で{br}全ての回復場を使うことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 6106847,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the quest hidden on this floor.{page}It seems the quest was to use all the recovery spots in the appointed order. Clearing it has released the IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このフロアに隠されてた{br}クエストをクリアしたよ！{press}{clear}クエストは、決められた順番で{br}全部の回復場を使うことだったみたいだよ{br}ＩＰが解放されたよ。{press}",
   "command": 6107028,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You cleared the quest that was hidden on this floor!{page}It looks like the quest was to use all the recovery spots in the right order. The IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}クエストは、定められた順序で{br}全ての回復場を使うことだったらしい。{press}{clear}ＩＰが解放されたぜ。{press}",
   "command": 6107188,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Well, now... A quest hidden like this, and you dug it up and cleared it.{page}Seems the quest was to use all the recovery spots in the appointed order. The IP's been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、決められた順番で{br}全ての回復場を使うことだったみたいね。{br}ＩＰが手に入ったわ。{press}",
   "command": 6107331,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My, my. You found the hidden quest. You're not bad, you know.{page}It seems the quest was to use all the recovery spots in the right order. And there's your IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『修羅界』へ行くか？",
   "command": 6111719,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Asura Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『修羅界』へ行きますカ？",
   "command": 6111762,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, to the Asura Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『修羅界』へ行くかい？",
   "command": 6111807,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "On to the Asura Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『修羅界』へ行きたい？{press}",
   "command": 6111850,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to the Asura Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:00}ブレイブハートの声：{br}この『魔界』を囲う壁を破壊しなければ、{br}『封印王』のいる『楽園』へ{br}たどり着けない……{press}",
   "command": 6113689,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Sealing King is in Eden. Until the wall around this Makai is broken down, there is no reaching him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:00}『導きの道』を抜けるか？{press}",
   "command": 6113928,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Leave the Path of Guidance?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:00}ここは『導きの道』。{br}過去から未来へと連なる者のみを導く。{press}",
   "command": 6114069,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This is the Path of Guidance. It guides only the Linked One, who links the past to the future.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:00}『導きの道』に入るか？{press}",
   "command": 6114184,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Enter the Path of Guidance?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:00}では、導こう。{press}",
   "command": 6114268,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Then you shall be guided.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:00}ブレイブハート：{br}……{hero}よ…………{br}私の、私たちの血肉に連なる者よ…………{press}{clear}君は気づいていないかもしれないが、{br}君の身体を作り上げる『らせん』の文様は{br}わたしたちのそれと極めて似ている。{press}{clear}私は、六百年前、{br}老錬金術師ロレンスの申し出を受け入れた{press}{clear}まず、ロレンスが『魔界』転生した。{br}残された魔書を、私は読んだ。{br}隅から隅まで。{press}{clear}そう、君のように、『夢の塔』の頂上まで{br}『魔界』を歩いたのだ。{br}しかし、私は、転生しなかった。{press}{clear}なぜなら、私は、{br}自分が『第２の魔書』となる道を{br}選んだからだ。{press}{clear}愛するマシウル・ドラゴーネに、{br}永遠の命を与えるために、{br}私は悪夢のような取り引きに応じたのだ。{press}{clear}多くの魂を受け入れた私は、{br}あれから六百年もの永き時を、{br}孤独に耐えながら、{br}人目を忍んで生き続けた。{press}{clear}そして、二十世紀も終わろうという現代、{br}ついに私の肉体が{br}『魔書』となる日が訪れた。{press}{clear}君が手に入れた、この『眠ル繭』は、{br}私の血と肉によって作られた{br}『第２の魔書』なのだ。{press}{clear}…………私は間違っていた。{br}君は『第３の魔書』になってはならない。{press}{clear}マシウルは、それを望んでいなかった。{br}君は、私と同じ過ちを{br}くり返さないでくれたまえ…………{press}",
   "command": 6114759,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...{hero}...{page}Linked One, you who are linked to my flesh and blood, to our flesh and blood...{page}You may not have noticed it, but the pattern of the spiral that forms your body is very like our own.{page}Six hundred years ago, I accepted the offer of the old alchemist Laurence.{page}First, Laurence was reborn in the Makai. He left the grimoire behind, and I read it. From cover to cover.{page}Yes, I did as you have done. I walked the Makai to the very top of the Tower of Dreams. But I was not reborn.{page}For I had chosen another road. I would become the Second Grimoire myself.{page}I loved Mashiuru Dragone. To give her eternal life, I agreed to a nightmarish bargain.{page}I took many souls into myself. For six hundred long years from that day, I bore the loneliness and lived on, hidden from the eyes of men.{page}Then came the present age, with the twentieth century drawing to its close. And the day arrived, at last, when my body became a grimoire.{page}This Nemuru Mayu that came into your hands is the Second Grimoire. It is made of my blood and my flesh.{page}...I was wrong. You must not become the Third Grimoire.{page}It was never what Mashiuru wished for. Do not repeat my mistake, I beg you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:00}ブレイブハート：{br}マシウルが虹王どもに囚われていることは{br}分かっている。{br}彼女を助けてほしい。{press}{clear}『魔界』を破壊する方法は、{br}彼女だけが知っている。{press}{clear}ペル　ファヴォーレ（お願いだ）{br}虹王の手から{br}マシウルを助け出してくれたまえ……{press}",
   "command": 6115781,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I know that Mashiuru is being held captive by the Rainbow Kings. I want you to rescue her.{page}She alone knows the way to destroy the Makai.{page}Per favore, I beg you. Save Mashiuru from the hands of the Rainbow Kings...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:00}ブレイブハート：{br}マシウルだけが、{br}『魔界』を破壊する方法を知っている。{press}{clear}私の身体は『第２の魔書』となり、{br}私の魂はこの『魔界』の、{br}もう一人の王となった。{press}{clear}しかし、『封印王』によって、{br}私は、{br}この『魔鏡』に封じ込められてしまった。{press}{clear}君をここまで導くべく、{br}様々な装身具やクスリを作るため、{br}迷宮の仕掛けを動かすために、{br}私は自分の魂を切り刻んで利用した。{press}{clear}もう、ほとんどの力が残っていない。{br}君だけが、頼りなのだ。{press}{clear}ペル　ファヴォーレ（お願いだ）{br}マシウルに力を貸し、{br}この『魔界』を破壊してくれたまえ。{br}君しか、いないのだ。{press}",
   "command": 6116013,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Mashiuru alone knows the way to destroy the Makai.{page}My body became the Second Grimoire, and my soul became a second king of this Makai.{page}But the Sealing King shut me away inside this demon mirror.{page}To guide you here, to make all manner of accessories and potions, to set the workings of the labyrinth in motion, I cut my own soul to pieces and used the fragments.{page}I have hardly any strength left. You are the only one I can turn to.{page}Per favore, I beg you. Lend Mashiuru your strength, and destroy this Makai. There is no one but you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}魔鏡の裏側だ。{press}",
   "command": 6116544,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This is the back of the demon mirror.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}魔鏡の裏側デス。{press}",
   "command": 6116583,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's the back of the demon mirror!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}魔鏡の裏側だぜ。{press}",
   "command": 6116622,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Looks like the back of the demon mirror.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:04}カソア：{color:14}{br}魔鏡の裏側よ。{press}",
   "command": 6116661,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We're behind the demon mirror.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:00}『導きの道』を抜けるか？{press}",
   "command": 6117732,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Leave the Path of Guidance?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:00}『導きの道』に入るか？{press}",
   "command": 6117852,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Enter the Path of Guidance?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:00}では、導こう。{press}",
   "command": 6117936,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Then you shall be guided.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:00}『導きの道』を抜けるか？{press}",
   "command": 6118680,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Leave the Path of Guidance?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:00}『導きの道』に入るか？{press}",
   "command": 6118800,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Enter the Path of Guidance?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:00}では、導こう。{press}",
   "command": 6118884,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Then you shall be guided.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:00}ブレイブハートの声：{br}この『魔界』を囲う壁を破壊しなければ、{br}『封印王』のいる『楽園』へ{br}たどり着けない……{press}",
   "command": 6119537,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Sealing King is in Eden. Until the wall around this Makai is broken down, there is no reaching him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:00}ブレイブハートの声：{br}この『魔界』を囲う壁を破壊しなければ、{br}『封印王』のいる『楽園』へ{br}たどり着けない……{press}",
   "command": 6119701,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Sealing King is in Eden. Until the wall around this Makai is broken down, there is no reaching him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:00}『導きの道』を抜けるか？{press}",
   "command": 6120504,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Leave the Path of Guidance?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:00}『導きの道』に入るか？{press}",
   "command": 6120624,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Enter the Path of Guidance?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:00}では、導こう。{press}",
   "command": 6120708,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Then you shall be guided.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:00}ブレイブハートの声：{br}この『魔界』を囲う壁を破壊しなければ、{br}『封印王』のいる『楽園』へ{br}たどり着けない……{press}",
   "command": 6120877,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Sealing King is in Eden. Until the wall around this Makai is broken down, there is no reaching him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:00}謎の声：{br}この『魔界』の中心にある{br}『魔鏡』まで来てくれたまえ…………{press}",
   "command": 6121611,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please, come to the demon mirror that stands at the center of this Makai...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『楽園』へ行くか？",
   "command": 6121713,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to Eden?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『楽園』へ行きますカ？",
   "command": 6121754,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to Eden?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『楽園』へ行くかい？",
   "command": 6121797,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for Eden?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:04}カソア：{color:14}{br}『楽園』へ行きたい？{press}",
   "command": 6121838,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to go to Eden?",
+  "status": "done",
   "notes": ""
  }
 ]

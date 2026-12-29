@@ -8,8 +8,8 @@
   "jp": "{color:03}楽園守護者・テルツォ：{br}楽園守護騎士・四天王からの伝言がある。{press}{clear}『ダクロ……君は誤解している』{br}……だそうだ。{br}{hero}よ、{br}貴様も誤解している。{press}{clear}この『楽園』は素晴らしき場所。{br}転生による喜びを知らぬ愚かものめ！{press}",
   "command": 3649476,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I bring a message from an Eden Knight, one of the Four Heavenly Kings.{page}'Dakuro... You've misunderstood.' ...Or so I am told. {hero}! You, too, have misunderstood.{page}This Eden is a glorious place. Fool, who knows nothing of the joy of being reborn!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 3653372,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 3653577,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}死体…………{br}魂の「死体」というのも{br}おかしな話だがな…………{press}",
   "command": 3657452,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "A corpse... Though it's an odd thing to say, the 'corpse' of a soul...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}何者かの力で封じられているぜ。{press}",
   "command": 3657649,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's sealed. Somebody's power at work.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『青花屋敷界』へ行くかい？{press}",
   "command": 3657700,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Blue Flower Manor Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:03}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 3658975,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:03}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 3660971,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この魔物の死体にさわると、{br}かすかな記憶の残り香が感じられる。{press}{clear}永遠を望み、『魔界』に転生した者。{br}だが、こいつは、{br}『魔界』の糧になっちまった……。{br}その悲しみだけが、かすかに残っている。{press}",
   "command": 3661316,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Touch this monster's corpse, and you can feel it. A faint trace of memory, still lingering.{page}Somebody who wished for eternity and was reborn in the Makai. Only this one ended up as food for the Makai... All that's left is a faint trace of that sorrow.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:00}マシウル：{br}全ては、あの時から始まったの。{press}{clear}１３４５年。{br}お父様とお兄さまが、{br}始めてしまったことなの。{br}わたしのために…………ゆるして……{press}",
   "command": 3661965,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It all began back then.{page}1345. Father and my brother... They're the ones who started it all. They did it for me... Forgive me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}１３４５年……{br}『魔書』が初めて世に知られた年、{br}妻を失った年だ。{press}",
   "command": 3662133,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "1345... The year the grimoire first became known to the world. The year I lost my wife.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}転生した者の末路か……{br}『魔界』に全てを吸い取られ{br}死に絶えることが…………{press}",
   "command": 3663224,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So this is how the reborn end up... The Makai sucks everything out of them, and they die out...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:03}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 3664379,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:03}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 3664971,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}魔物の死体だ……{br}『魔界』に転生した魂も……{br}死ぬということか……{press}",
   "command": 3665680,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "A monster's corpse... So even a soul reborn in the Makai... dies, huh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:03}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 3666467,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}俺も魂を抜き取られ続けていたなら、{br}こいつと同じように、魂の抜け殻となり{br}死んでいたのかもしれないな……{press}",
   "command": 3666684,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If they'd gone on drawing the soul out of me, maybe I'd have died too. An empty husk with no soul, same as this one...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:03}ロレンスの影：{br}今、牢屋のカギを全て外した。{br}お主の末路を見せてやろうと思ってのお。{press}",
   "command": 3667355,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I have just unlocked every cell. I thought I would show you the fate that awaits you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}アスール…………{press}{clear}どこにいる……{br}無事、なのか…………{press}",
   "command": 3667700,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Azul...{page}Where are you... Are you... all right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}魔物の繭……空の繭……{br}魂を『魔界』に飲み込まれた繭……{br}転生しても永遠には生きられないのか……{press}",
   "command": 3667884,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Monster cocoons... Empty cocoons... Cocoons whose souls were swallowed by the Makai... So even the reborn can't live forever...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3669706,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}アスール……『誤解』とは、何のことだ？{br}楽園守護者からの伝言にあった{br}彼の言葉の真意はどこに……？{press}{clear}{hero}殿、{br}すまないが、『結界』へ戻ってくれないか{br}この魂の記憶を確認したいんだ。{press}",
   "command": 3669782,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Azul... What do you mean, 'misunderstood'? Those words of his, in the Eden Warden's message... What was he really trying to say...?{page}{hero}-dono, sorry to ask, but would you head back to the Sanctuary? I want to check the memory in this soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3673274,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}アスール……『誤解』とは、何のことだ？{br}楽園守護者からの伝言にあった{br}彼の言葉の真意はどこに……？{press}{clear}{hero}殿、{br}すまないが、『結界』へ戻ってくれないか{br}この魂の記憶を確認したいんだ。{press}",
   "command": 3673350,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Azul... What do you mean, 'misunderstood'? Those words of his, in the Eden Warden's message... What was he really trying to say...?{page}{hero}-dono, sorry to ask, but would you head back to the Sanctuary? I want to check the memory in this soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:00}凍りついた魂を手に入れました。{press}",
   "command": 3676510,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a frozen soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}アスール……『誤解』とは、何のことだ？{br}楽園守護者からの伝言にあった{br}彼の言葉の真意はどこに……？{press}{clear}{hero}殿、{br}すまないが、『結界』へ戻ってくれないか{br}この魂の記憶を確認したいんだ。{press}",
   "command": 3676586,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Azul... What do you mean, 'misunderstood'? Those words of his, in the Eden Warden's message... What was he really trying to say...?{page}{hero}-dono, sorry to ask, but would you head back to the Sanctuary? I want to check the memory in this soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:03}クロスォー：{br}この幸運に感謝したい。{br}まさか、本当に、{br}ここで君に出会えるとは……{press}{clear}『深き氷寺院界』にある、{br}ボク達の祭壇の存在を教えるために、{br}ボクはここまでやってきた。{press}{clear}さあ、ライフポイントを{br}受け取って……少しで悪いのだけれど。{press}",
   "command": 3679451,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I'm so lucky! To think I'd really get to meet you here...{page}I came all this way to tell you about our altar in the Deep Ice Temple Realm.{page}Here, take some Life Points... Sorry I can't give you more.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:03}クロスォー：{br}『深き氷寺院界』には、{br}ボクの仲間がいるよ。{press}",
   "command": 3679707,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My friends are in the Deep Ice Temple Realm.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:03}クロスォー：{br}仲間に呼ばれたら、歩いて戻るんだよ。{br}魔物と戦いながら。{br}ボクには、ジャンプ能力がないからね。{press}",
   "command": 3679789,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "When my friends call me, I'll walk back. Fighting monsters on the way. I don't have the power to jump, you see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:03}クロスォー：{br}ボクが『深き氷寺院界』まで{br}無事に戻れるかは運任せだけれど、{br}たぶん何とかなると思う。{press}",
   "command": 3679920,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It's up to luck whether I make it back to the Deep Ice Temple Realm in one piece, but I think I'll probably manage somehow.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:03}クロスォー：{br}さあ、もう行って。{press}",
   "command": 3680043,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Go on, off you go.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:03}ダクロ：{color:13}{br}『幻霧界』へ行くかい？{press}",
   "command": 3685156,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Care to head for the Phantom Mist Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

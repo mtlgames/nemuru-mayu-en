@@ -9,8 +9,8 @@
   "ptr": [
    429832
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Display of the duel opponent's data.\\nON: Shown\\nOFF: Hidden",
+  "status": "done",
   "notes": ""
  },
  {
@@ -23,8 +23,8 @@
   "ptr": [
    429836
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Position of the screen.\\nCUSTOM: Change the position\\nDEFAULT: Back to default position",
+  "status": "done",
   "notes": ""
  },
  {
@@ -37,8 +37,8 @@
   "ptr": [
    429840
   ],
-  "en": "",
-  "status": "todo",
+  "en": "How magic is cast.\\nAUTO: Cast by automatic coding\\nMANUAL: Cast by manual coding",
+  "status": "done",
   "notes": ""
  },
  {
@@ -51,8 +51,8 @@
   "ptr": [
    429844
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Animation when windows open and close and the MCM flips over.\\nON: Animated\\nOFF: Not animated",
+  "status": "done",
   "notes": ""
  },
  {
@@ -65,8 +65,8 @@
   "ptr": [
    429848
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Cursor position when a menu opens.\\nMEMORY: Last command chosen\\nDEFAULT: Always the first position",
+  "status": "done",
   "notes": ""
  },
  {
@@ -79,8 +79,8 @@
   "ptr": [
    429852
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Controller vibration.\\nON: Vibrates\\nOFF: Does not vibrate",
+  "status": "done",
   "notes": ""
  },
  {
@@ -93,8 +93,8 @@
   "ptr": [
    429856
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Volume of the music.\\n1    2    3    4    5\\nLow ←             → High\\n0: OFF",
+  "status": "done",
   "notes": ""
  },
  {
@@ -107,8 +107,8 @@
   "ptr": [
    429860
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Volume of the sound effects.\\n1    2    3    4    5\\nLow ←             → High\\n0: OFF",
+  "status": "done",
   "notes": ""
  },
  {
@@ -121,8 +121,8 @@
   "ptr": [
    429864
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Volume of the spirit voices.\\n1    2    3    4    5\\nLow ←             → High\\n0: OFF",
+  "status": "done",
   "notes": ""
  },
  {
@@ -135,8 +135,8 @@
   "ptr": [
    429868
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Help shown when choosing from menus.\\nON: Shown\\nOFF: Hidden\\n*This window is a help message too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "ptr": [
    429872
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Keeps all changes to the settings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,8 +163,8 @@
   "ptr": [
    429876
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Cancels all changes to the settings.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "ptr": [
    429880
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Resets all settings to default.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -191,8 +191,8 @@
   "ptr": [
    456216
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Nemuru Mayu 4",
+  "status": "done",
   "notes": ""
  },
  {
@@ -205,8 +205,8 @@
   "ptr": [
    456212
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Nemuru Mayu 3",
+  "status": "done",
   "notes": ""
  },
  {
@@ -219,8 +219,8 @@
   "ptr": [
    456208
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Nemuru Mayu 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "ptr": [
    456204
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Nemuru Mayu 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -247,8 +247,8 @@
   "ptr": [
    431820
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Checking the memory card",
+  "status": "done",
   "notes": ""
  },
  {
@@ -261,8 +261,8 @@
   "ptr": [
    431824
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The memory card is not formatted",
+  "status": "done",
   "notes": ""
  },
  {
@@ -275,8 +275,8 @@
   "ptr": [
    431828
   ],
-  "en": "",
-  "status": "todo",
+  "en": "There is no memory card in memory card slot 1. Prepare a card, then choose again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -289,8 +289,8 @@
   "ptr": [
    431832
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The memory card is damaged. Insert a different card, then choose again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "ptr": [
    431836
   ],
-  "en": "",
-  "status": "todo",
+  "en": "There is no game data on the memory card.{page}Insert a memory card with saved game data into memory card slot 1, then start again from the beginning",
+  "status": "done",
   "notes": ""
  },
  {
@@ -317,8 +317,8 @@
   "ptr": [
    431840
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Data loaded",
+  "status": "done",
   "notes": ""
  },
  {
@@ -331,8 +331,8 @@
   "ptr": [
    431844
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The memory card was removed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -345,8 +345,8 @@
   "ptr": [
    431848
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Loading failed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "ptr": [
    431852
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Formatting the memory card",
+  "status": "done",
   "notes": ""
  },
  {
@@ -373,8 +373,8 @@
   "ptr": [
    431856
   ],
-  "en": "",
-  "status": "todo",
+  "en": "There is not enough free space on the memory card. Prepare a card, then choose again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,8 +387,8 @@
   "ptr": [
    431860
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The memory card was removed during saving",
+  "status": "done",
   "notes": ""
  },
  {
@@ -401,8 +401,8 @@
   "ptr": [
    431864
   ],
-  "en": "",
-  "status": "todo",
+  "en": "There is not enough free space on the memory card. Prepare a card, then choose again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -415,8 +415,8 @@
   "ptr": [
    431868
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Writing failed",
+  "status": "done",
   "notes": ""
  },
  {
@@ -429,8 +429,8 @@
   "ptr": [
    431872
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Data saved",
+  "status": "done",
   "notes": ""
  },
  {
@@ -443,8 +443,8 @@
   "ptr": [
    431876
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The memory card is not formatted. Do you want to format the memory card?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   "ptr": [
    431880
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The memory card was removed during formatting. Insert it again, then start again from the beginning.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -471,8 +471,8 @@
   "ptr": [
    431884
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The memory card was removed during formatting. Insert it again, then start again from the beginning.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -485,8 +485,8 @@
   "ptr": [
    431888
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Formatting the memory card failed. Start again from the beginning.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -499,8 +499,8 @@
   "ptr": [
    431892
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The memory card was removed during formatting. Insert it again, then start again from the beginning.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -513,8 +513,8 @@
   "ptr": [
    431896
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Saving. Do not remove the memory card",
+  "status": "done",
   "notes": ""
  },
  {
@@ -527,8 +527,8 @@
   "ptr": [
    431900
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Loading. Do not remove the memory card",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "ptr": [
    431908
   ],
-  "en": "",
-  "status": "todo",
+  "en": "There is save data here. Overwrite it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -555,8 +555,8 @@
   "ptr": [
    431912
   ],
-  "en": "",
-  "status": "todo",
+  "en": "A gift has changed the item's effect",
+  "status": "done",
   "notes": ""
  },
  {
@@ -569,8 +569,8 @@
   "ptr": [
    431916
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Cancel saving?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -583,8 +583,8 @@
   "ptr": [
    431920
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Cancel loading?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -597,8 +597,8 @@
   "ptr": [
    431924
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Cancel exporting items?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,8 +611,8 @@
   "ptr": [
    431928
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Cancel importing items?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -625,8 +625,8 @@
   "ptr": [
    431932
   ],
-  "en": "",
-  "status": "todo",
+  "en": "There is no item data on the memory card.{page}Insert a memory card with saved item data into memory card slot 1, then start again from the beginning",
+  "status": "done",
   "notes": ""
  },
  {
@@ -639,8 +639,8 @@
   "ptr": [
    432112
   ],
-  "en": "",
-  "status": "todo",
+  "en": "No data",
+  "status": "done",
   "notes": ""
  },
  {
@@ -656,8 +656,8 @@
     450760
    ]
   ],
-  "en": "",
-  "status": "todo",
+  "en": "The Sanctuary",
+  "status": "done",
   "notes": ""
  }
 ]

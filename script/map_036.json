@@ -8,8 +8,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『決闘界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、全部の写真の敵を倒す{br}ことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 2631092,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Duel Realm!{page}It looks like the quest was to defeat all the enemies in the photographs. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 2632379,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 2632584,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:02}ロレンスの影：{br}シリコのドッペルゲンガー{br}『ネガティブ・シリコ』を倒したか……{press}{clear}ならば、夢の樹木に入り、{br}さらなる深みへと下りるがよい……{press}",
   "command": 2633802,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So you have defeated Cirico's doppelganger, Negative Cirico...{page}Then enter the dream tree, and go down to still greater depths...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『宝物界』へ行きますカ？{press}",
   "command": 2634424,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Treasure Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}ロレンスの影：{br}シリコのドッペルゲンガー{br}『ネガティブ・シリコ』を倒したか……{press}{clear}ならば、夢の樹木に入り、{br}ひとたび『結界』へ戻るがよい……{press}",
   "command": 2635302,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So you have defeated Cirico's doppelganger, Negative Cirico...{page}Then enter the dream tree, and return for now to the Sanctuary...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}この邪力に満ちた鏡は……何デス？{press}",
   "command": 2636799,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This mirror, so full of evil power... What is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:02}楽園守護騎士ヴァイスの声：{br}……これは、我が息子シリコの{br}魂を利用して作り上げた封印人形、{br}『ネガティブ・シリコ』……{press}{clear}この人形を乗り越えるのだ……{br}選ばれし{hero}ならば、{br}できるはずだ…………{press}",
   "command": 2636891,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...This is Negative Cirico, a Sealing Doll made using the soul of my son, Cirico...{page}Overcome this doll... You were chosen, {hero}... I am sure you can do it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}どうして……{br}父上！　どうして、こんなことに……{press}",
   "command": 2637082,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Why...? Father! Why did it come to this...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:02}ヴァイス：{br}このようなことになろうとは…………{br}父の過ちを正すことができるのは、{br}我が息子しかおらぬ……{press}{clear}……夢の塔へ……ワシの元へくるのだ。{press}",
   "command": 2637159,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That it should come to this... Only my son can set right what I have done...{page}...To the Tower of Dreams... Come to me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}父上…………{press}",
   "command": 2637338,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...Father...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}何かの力で、封じられていマス。{press}",
   "command": 2638105,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Some kind of power is keeping it sealed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『誘導界』へ行きますカ？{press}",
   "command": 2638154,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Guiding Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『結界』へ行きますカ？{press}",
   "command": 2638492,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Sanctuary?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『宝石の剣王』{press}",
   "command": 2638745,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Gems'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『宝石の剣王』{press}",
   "command": 2638829,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Gems'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『花園界』{br}　　　　　『白き花の王』{press}",
   "command": 2639070,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Flower Garden Realm\\n'King of White Flowers'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『花園界』{br}　　　　　『白き花の王』{press}",
   "command": 2639154,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Flower Garden Realm\\n'King of White Flowers'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 2639404,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:02}魔鏡：{br}キースペルを与える。{press}",
   "command": 2639451,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I grant you a keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}このキースペルで{br}写真の敵と戦えマス。{press}",
   "command": 2639503,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "With this keyspell, you can fight the enemies in the photographs!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『虹王界』{br}　　　　　　『虹の王』{press}",
   "command": 2640157,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Rainbow King Realm\\n'Rainbow King'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『虹王界』{br}　　　　　　『虹の王』{press}",
   "command": 2640239,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Rainbow King Realm\\n'Rainbow King'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『鋼鉄の剣王』{press}",
   "command": 2640635,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword Queen of Steel'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『鋼鉄の剣王』{press}",
   "command": 2640719,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword Queen of Steel'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:02}ソウル・ストーカー：{br}………………キサマニ　恐怖ヲ与エテヤル{br}夢ノ樹木ヲ使イ　オレヲ　解放シロ……{press}",
   "command": 2641242,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I WILL GIVE YOU TERROR. USE THE DREAM TREE. SET ME FREE...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:02}ソウル・ストーカー：{br}………………キサマニ　恐怖ヲ与エテヤル{press}",
   "command": 2641351,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I WILL GIVE YOU TERROR.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ここにいた魔物は{br}迷宮のどっかをうろついてると思いマス。{br}ボクらを探して……{press}",
   "command": 2641420,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I think the monster that was here is wandering around somewhere in the labyrinth! It's looking for us...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:02}ソウル・ストーカー：{br}………………オレヲ　解放シロ{br}夢ノ樹木ヲ使イ　オレヲ　解放シロ……{press}",
   "command": 2641726,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...SET ME FREE. USE THE DREAM TREE. SET ME FREE...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:02}ソウル・ストーカー：{br}夢ノ樹木ヲ使イ　オレヲ　解放シロ……{press}",
   "command": 2641825,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "USE THE DREAM TREE. SET ME FREE...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ここにいた魔物は{br}迷宮のどっかをうろついてると思いマス。{br}ボクらを探して……{press}",
   "command": 2641892,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I think the monster that was here is wandering around somewhere in the labyrinth! It's looking for us...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『岩石の剣王』{press}",
   "command": 2642169,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Stone'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『岩石の剣王』{press}",
   "command": 2642253,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Stone'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『樹木の剣王』{press}",
   "command": 2642494,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Trees'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『剣王界』{br}　　　　　『樹木の剣王』{press}",
   "command": 2642578,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sword King Realm\\n'Sword King of Trees'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:02}楽園守護騎士ヴァイスの声：{br}親の愛は、{br}時に人の道すら惑わせるものだ…………{br}すまぬ、息子よ…………{press}",
   "command": 2643498,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Sometimes we love our children so much we lose sight of what is right... Forgive me, my son...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2644197,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2644281,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2644523,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2644607,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2645585,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2645669,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2645911,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2645995,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2647137,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2647221,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2647463,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2647547,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2648217,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2648301,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2648543,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『守護界』{br}　　　　　『楽園守護者』{press}",
   "command": 2648627,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Guardian Realm\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『封印界』{br}　　　　　『楽園守護者』{press}",
   "command": 2649601,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Realm of Seals\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『封印界』{br}　　　　　『楽園守護者』{press}",
   "command": 2649685,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Realm of Seals\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『封印界』{br}　　　　　『楽園守護者』{press}",
   "command": 2649927,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Realm of Seals\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:02}額ぶち：{br}　　　　　　『封印界』{br}　　　　　『楽園守護者』{press}",
   "command": 2650011,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Realm of Seals\\n'Eden Warden'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:02}楽園守護騎士ヴァイスの声：{br}シリコよ……愛する息子よ……{press}",
   "command": 2650794,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Cirico... My beloved son...",
+  "status": "done",
   "notes": ""
  }
 ]

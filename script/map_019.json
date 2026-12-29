@@ -8,8 +8,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『守護界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての宝箱を開ける{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 1375148,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The hidden quest of the Guardian Realm is cleared.{page}It seems the quest was to open every chest. With the quest cleared, its IP has been released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:01}楽園守護者・クアルト：{br}{hero}よ……{br}貴様の行動には、問題がある……{br}『楽園』を破壊するべきではない！{press}",
   "command": 1375453,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "{hero}... There is a fault in your conduct... Eden must not be destroyed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:01}楽園守護者・クアルト：{br}このままでは、終わらぬ……{press}",
   "command": 1375572,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It shall not end like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:01}楽園守護者・クアルト：{br}楽園守護騎士四天王ルブルム様の命により{br}{hero}の命、{br}もらいうける！{press}",
   "command": 1376349,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "By order of Rubrum-sama, Eden Knight of the Four Heavenly Kings, I claim the life of {hero}!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}楽園守護者：{br}このままでは、終わらぬ……{press}",
   "command": 1376458,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It shall not end like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 1377673,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:01}楽園守護者・クアルト：{br}楽園守護騎士・四天王からの伝言がある。{press}{clear}『イズィムよ……{br}　僕の愛は本当さ。{press}{clear}　君は、繭の中で{br}　大人しく永遠に生きていればいい。{br}　この楽園は、僕たちの愛の世界。{press}{clear}　そして、錬金術師ドラゴーネ様が、{br}　愛する者と永遠に生きるための世界』{br}……これが伝言である。{press}{clear}よいか！　{hero}よ！{br}貴様は、永遠の愛の世界を{br}滅ぼそうとしている。{press}{clear}大人しく、ここで転生し、{br}楽園を支える糧となるがいい！{press}",
   "command": 1377848,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "I bring a message from an Eden Knight, one of the Four Heavenly Kings.{page}'Izimu... My love is real, you know.{page}All you need to do is stay quietly in your cocoon and live forever. This Eden is the world of our love.{page}And it is a world where the Alchemist Dragone-sama can live forever with the one he loves.' ...Such is the message.{page}Hear me, {hero}! You mean to destroy a world of eternal love.{page}Be reborn here without a struggle, and become the food that sustains Eden!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}……あの人…………いいえ……{br}楽園守護騎士ルブルムの言葉を{br}思い出して。{press}{clear}『楽園は、錬金術師ドラゴーネが{br}　愛する者と永遠に生きるための世界』と{br}言っていたでしょう。{press}{clear}でも、私は、繭の中で記憶を奪われ{br}ただの人形のように{br}じっとしていることしかできなかった。{press}{clear}ルブルムの愛って、{br}私を人形のように、{br}そばに置いておくことなの？{press}{clear}そんなことのために{br}私は、この魔界に転生させられたの？{press}",
   "command": 1378289,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "...He... No... Remember the words of the Eden Knight Rubrum.{page}'Eden is a world where the Alchemist Dragone can live forever with the one he loves.' That is what he said.{page}But in my cocoon, my memories were taken from me. All I could do was keep still, like a mere doll.{page}Is that Rubrum's love? Keeping me at his side, like a doll?{page}Did he force me to be reborn in this Makai just for that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}これで、魂を解放した時の夢が終わる。{br}『魂』の代わりに、ＩＰが手に入る。{press}",
   "command": 1378686,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That ends the dream of when you freed the soul. You gain IP in place of the soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 1379913,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 1380118,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『剣王界』へ行くか？{press}",
   "command": 1382894,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Sword King Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:01}ロレンスの影：{br}このフロアには、２つの広間がある。{br}ひとつは、この扉の奥。{br}もうひとつは、東にある扉の奥じゃ。{press}{clear}扉を開けるには、ＩＰが必要じゃ{br}ＩＰをムダにせぬようにな……{press}",
   "command": 1385714,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There are two halls on this floor. One is beyond this door. The other is beyond the door to the east.{page}You need IP to open the door. See that you do not waste your IP...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:01}扉：{br}ＩＰヲ　４００ポイント　要求シマス{press}",
   "command": 1385906,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "PAYMENT OF 400 IP REQUIRED.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:01}扉：{br}ＩＰ確認　入場ヲ許可{press}",
   "command": 1385993,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "IP CONFIRMED. ENTRY PERMITTED.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:01}楽園守護者の声：{br}『封印王』様より賜りし死者蘇生の力！{br}今こそ、見せてくれよう！{press}{clear}貴様に滅ぼされた、我が魂の兄弟達よ！{br}今ここに蘇り、復讐を果たせ！{press}",
   "command": 1386289,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Sealing King-sama granted me the power to raise the dead! Now you shall behold it!{page}Brothers of my soul, whom this wretch destroyed! Rise here and now, and take your revenge!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:01}ロレンスの影：{br}このフロアには、２つの広間がある。{br}ひとつは、この扉の奥。{br}もうひとつは、西にある扉の奥じゃ。{press}{clear}扉を開けるには、ＩＰが必要じゃ{br}ＩＰをムダにせぬようにな……{press}",
   "command": 1386710,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There are two halls on this floor. One is beyond this door. The other is beyond the door to the west.{page}You need IP to open the door. See that you do not waste your IP...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:01}扉：{br}ＩＰヲ　４００ポイント　要求シマス{press}",
   "command": 1386902,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "PAYMENT OF 400 IP REQUIRED.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:01}扉：{br}ＩＰ確認　入場ヲ許可{press}",
   "command": 1386989,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "IP CONFIRMED. ENTRY PERMITTED.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:01}楽園守護者の声：{br}ふむ……。なかなか、やるな。{br}ならば、これではどうか？{press}{clear}貴様に滅ぼされた、我が魂の兄弟達よ！{br}今ここに蘇り、復讐を果たせ！{press}",
   "command": 1388186,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hm... You do well enough. Then what of this?{page}Brothers of my soul, whom this wretch destroyed! Rise here and now, and take your revenge!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:01}楽園守護者の声：{br}滅ぼされた魂のかけらでは勝てぬのか……{br}復讐を望む魂よ！{br}いま一度、蘇るがいい！{press}",
   "command": 1389782,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So mere fragments of destroyed souls cannot win... Souls that thirst for revenge! Rise once more!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:01}楽園守護者の声：{br}貴様の力、認めざるを得ぬ！{br}だが！　今度はどうかな！{br}蘇るがいい！　滅ぼされし魂の兄弟よ！{press}",
   "command": 1391078,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I must acknowledge your power! But can you withstand this!? Rise, fallen brothers of my soul!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:01}楽園守護者・クアルト：{br}よくぞここまで来れたものよ！{br}だが、蘇りし我に勝てるか！{press}",
   "command": 1392558,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have done well to come this far! But can you defeat me, now that I have risen again!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}何者かの力で封じられている。{press}",
   "command": 1397723,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is sealed by someone's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『宝物界』へ行くか？{press}",
   "command": 1397772,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Treasure Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

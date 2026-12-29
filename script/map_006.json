@@ -8,8 +8,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 505079,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 505284,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 506816,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}……取り戻したわ。{br}私の、奪われた記憶のかけらを。{br}さあ、『結界』へ戻ろう。{press}{clear}『魔書事件』のことが、{br}何か分かるかもしれない…………{press}",
   "command": 506884,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I have it back. The fragment of my memory that was stolen. Now, let us return to the Sanctuary.{page}We may learn something about the Grimoire Incident...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『豪剣界』へ行くか？{press}",
   "command": 507314,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Mighty Sword Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:01}青き巨兵：{br}楽園ヲ滅ボス！　キサマカオレガ！{press}",
   "command": 509349,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "DESTROY EDEN! YOU OR ME!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 510032,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}……取り戻したわ。{br}私の、奪われた記憶のかけらを。{br}さあ、『結界』へ戻ろう。{press}{clear}『魔書事件』のことが、{br}何か分かるかもしれない…………{press}",
   "command": 510100,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I have it back. The fragment of my memory that was stolen. Now, let us return to the Sanctuary.{page}We may learn something about the Grimoire Incident...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:01}青き巨兵：{br}魔界ヲ滅ボス！　オレカキサマガ！{press}",
   "command": 510517,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "DESTROY MAKAI! ME OR YOU!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 511427,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 511625,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 512271,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 512469,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 513115,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 513313,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 513959,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 514157,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 514879,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 515077,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 515723,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 515921,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 516567,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 516765,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 517411,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 517609,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}キースペルが違うわ。{press}",
   "command": 517876,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That is the wrong keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 518543,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 518741,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 519387,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 519585,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 520231,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 520429,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 521075,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -437,8 +437,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 521273,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -450,8 +450,8 @@
   "jp": "{color:01}アラビク：{br}イズィムの魂を解放しつつ、{br}自らの呪いを乗り越えようとする者よ。{br}教えよう。我らが知る、イズィムの秘密を{press}",
   "command": 521406,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You who free the soul of Izimu, and strive to overcome your own curse. We shall tell you the secret of Izimu, as we know it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -463,8 +463,8 @@
   "jp": "{color:01}アラビク：{br}ただし、条件がある。{br}青き巨兵を２体倒してきてもらいたい。{br}巨兵は、キースペル扉の奥にいる。{press}",
   "command": 521579,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There is, however, a condition. We would have you go and defeat 2 Blue Colossi. The Colossi are beyond the keyspell door.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -476,8 +476,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 523315,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -489,8 +489,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 523513,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -502,8 +502,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 524159,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -515,8 +515,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 524357,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -528,8 +528,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 525003,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -541,8 +541,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 525201,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -554,8 +554,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 525847,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 526045,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -580,8 +580,8 @@
   "jp": "{color:01}ラビクン：{br}さあ、イズィムの秘密を教えましょう。{br}ククク……{press}",
   "command": 526174,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Now, let us tell you Izimu's secret. Heh heh heh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -593,8 +593,8 @@
   "jp": "{color:01}ラビクン：{br}『青き巨兵』を２体、倒せ……{press}",
   "command": 526249,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Defeat 2 Blue Colossi...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -606,8 +606,8 @@
   "jp": "{color:01}ラビクン：{br}『青き巨兵』を２体、倒せ……{press}",
   "command": 526305,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Defeat 2 Blue Colossi...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -619,8 +619,8 @@
   "jp": "{color:01}ラビクン：{br}すでに、{br}２ライン目のスペルを持っているな。{press}",
   "command": 526385,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You already have line 2 of the spell, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -632,8 +632,8 @@
   "jp": "{color:01}ラビクー：{br}いよいよ…………ククク…………{press}",
   "command": 526530,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "At long last... Heh heh heh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -645,8 +645,8 @@
   "jp": "{color:01}ラビクー：{br}イズィムの秘密を知りたくば、{br}『青き巨兵』を２体、倒すのだ…………{press}",
   "command": 526588,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you want to know Izimu's secret, you must defeat 2 Blue Colossi...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -658,8 +658,8 @@
   "jp": "{color:01}ラビクー：{br}イズィムの秘密を知りたくば、{br}『青き巨兵』を２体、倒すのだ…………{press}",
   "command": 526681,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you want to know Izimu's secret, you must defeat 2 Blue Colossi...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -671,8 +671,8 @@
   "jp": "{color:01}ラビクー：{br}すでに、{br}４ライン目のスペルを持っているな。{press}",
   "command": 526798,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You already have line 4 of the spell, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -684,8 +684,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}キースペルが違うわ。{press}",
   "command": 527856,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "That is the wrong keyspell.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -697,8 +697,8 @@
   "jp": "{color:01}魔炎人マール：{br}このままでは、済まさぬ……{press}",
   "command": 527994,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "This does not end here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "jp": "{color:01}アラビク：{br}それほどまでに……{br}それほどまでに過去を取り戻したいのなら{br}行くがいい……{press}{clear}『幻霧界』へ行き、{br}イグニスに会うがいい……{br}そして、真の過去を知るがいい……{press}",
   "command": 528141,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you want... If you want your past back that badly, then go...{page}Go to the Phantom Mist Realm and see Ignis... And then learn the true past...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -723,8 +723,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}イグニス！{press}{clear}イグニスが、この先にいるというのか！？{br}『幻霧界』という場所に、{br}囚われているのかもしれない。{br}助けなければ。{press}{clear}そのためにも、{br}どこかに飛ばされた私の魂を{br}見つけ出さなければ……{press}",
   "command": 528321,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Ignis!{page}Ignis is up ahead, you say!? She may be held captive in that place, the Phantom Mist Realm. We must save her.{page}And to do that, we must find my soul, which was flung away somewhere...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -736,8 +736,8 @@
   "jp": "{color:01}アラビク：{br}うむ！　我らは、{br}ドラゴーネ錬金術工房で{br}『楽園』の研究をしていた者。{press}{clear}その我らの力を抑制する{br}『青き巨兵』を滅ぼしてくれたこと、{br}礼を言う。{press}{clear}しかし、イズィムの秘密を教えるには、{br}もうひとつ条件がある。{press}{clear}それは、{hero}が、{br}この楽園に転生することだ！{press}",
   "command": 528542,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Yes, indeed! We are the ones who studied Eden at the Dragone Alchemy Workshop.{page}The Blue Colossi were holding our power in check. For destroying them, we give you our thanks.{page}However, before we tell you Izimu's secret, there is one more condition.{page}And that is for {hero} to be reborn in this Eden!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -749,8 +749,8 @@
   "jp": "{color:01}アラビク：{br}２体の『青き巨兵』を倒すのだ。{press}",
   "command": 528851,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You must defeat the 2 Blue Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -762,8 +762,8 @@
   "jp": "{color:01}アラビク：{br}キースペルを完成させ、{br}青き巨兵を倒すのだ。{press}",
   "command": 528909,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Complete the keyspell and defeat the Blue Colossi.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -775,8 +775,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 529639,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -788,8 +788,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 529837,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -801,8 +801,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 530483,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -814,8 +814,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 530681,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -827,8 +827,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『炎寺院界』の隠しクエストをクリアした{press}{clear}クエストは、全ての墓をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
   "command": 531327,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have cleared the hidden quest of the Fire Temple Realm.{page}The quest was to check every grave, it seems. Clearing the quest has released IP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -840,8 +840,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}この墓石は、すでに調べた。{press}",
   "command": 531525,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We have already examined this gravestone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "jp": "{color:01}ラビクリー：{br}知りたいのだろう？{br}イズィムの秘密を？　ククク……{press}",
   "command": 532782,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You want to know, don't you? Izimu's secret? Heh heh heh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -866,8 +866,8 @@
   "jp": "{color:01}ラビクリー：{br}２体の『青き巨兵』を倒し、{br}司祭の力を解放せよ。{press}",
   "command": 532861,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Defeat the 2 Blue Colossi and release the priest's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -879,8 +879,8 @@
   "jp": "{color:01}ラビクー：{br}２体の『青き巨兵』を倒し、{br}司祭の力を解放せよ。{press}",
   "command": 532938,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Defeat the 2 Blue Colossi and release the priest's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -892,8 +892,8 @@
   "jp": "{color:01}ラビクリー：{br}すでに、{br}２ライン目のスペルを持っているな。{press}",
   "command": 533037,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You already have line 2 of the spell, I see.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -905,8 +905,8 @@
   "jp": "{color:01}ラビクォー：{br}イズィムの秘密は、司祭が持っている。{br}ククク……持っているんだ…………{press}",
   "command": 533186,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The priest has Izimu's secret. Heh heh heh... Oh yes, he has it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -918,8 +918,8 @@
   "jp": "{color:01}ラビクォー：{br}イズィムの秘密を手に入れたいだろう？{br}『青き巨兵』さえいなければなあ……{press}",
   "command": 533285,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You'd like to get your hands on Izimu's secret, wouldn't you? If only it weren't for the Blue Colossi...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -931,8 +931,8 @@
   "jp": "{color:01}ラビクー：{br}イズィムの秘密を手に入れたいだろう？{br}『青き巨兵』さえいなければなあ……{press}",
   "command": 533386,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You'd like to get your hands on Izimu's secret, wouldn't you? If only it weren't for the Blue Colossi...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -944,8 +944,8 @@
   "jp": "{color:01}ラビクォー：{br}すでに、{br}４ライン目のスペルを持っているなあ。{press}",
   "command": 533509,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "So you already have line 4 of the spell, do you now...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -957,8 +957,8 @@
   "jp": "{color:00}燃えるような魂を手に入れました。{press}",
   "command": 535188,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have gained a soul that seems to burn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -970,8 +970,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}……取り戻したわ。{br}私の、奪われた記憶のかけらを。{br}さあ、『結界』へ戻ろう。{press}{clear}『魔書事件』のことが、{br}何か分かるかもしれない…………{press}",
   "command": 535256,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...I have it back. The fragment of my memory that was stolen. Now, let us return to the Sanctuary.{page}We may learn something about the Grimoire Incident...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -983,8 +983,8 @@
   "jp": "{color:01}マドゥラ：{br}イズィム殿よ……{br}ルブルムという名を覚えておいでか？{press}{clear}{hero}殿よ……{br}ルブルムという名を覚えておくがよい。{press}{clear}先ほど闘われた寺院の者たちは、{br}生前、ドラゴーネ錬金術工房に{br}属していた者たち。{press}{clear}イズィム殿の過去と{br}{hero}殿の未来に{br}関わる者たちなのです。{press}{clear}さあ、この部屋から通ずる{br}『回復の広間』をお使いください。{br}そして、この『魔界』を{br}滅ぼしてください。{press}",
   "command": 535860,
   "length_width": 2,
-  "en": "",
-  "status": "todo",
+  "en": "Izimu-dono... Do you remember the name Rubrum?{page}{hero}-dono... You would do well to remember the name Rubrum.{page}The people of the temple whom you fought just now belonged, in life, to the Dragone Alchemy Workshop.{page}They are bound up with the past of Izimu-dono, and with the future of {hero}-dono.{page}Now, please use the Hall of Recovery, which you can enter from this room. And please, destroy this Makai.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -996,8 +996,8 @@
   "jp": "{color:01}マドゥラ：{br}『回復の広間』をお使いください。{press}",
   "command": 536235,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Please use the Hall of Recovery.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1009,8 +1009,8 @@
   "jp": "{color:01}マドゥラ：{br}『回復の広間』は、{br}この後、しばらく使えません。{br}広間に魔力がたまったころ、またどうぞ。{press}",
   "command": 536317,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The Hall of Recovery cannot be used for a while after this. Please come again when magic power has gathered in the hall.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1022,8 +1022,8 @@
   "jp": "{color:01}マドゥラ：{br}……お話は、{br}邪魔者を決闘で始末してくださった後に。{press}",
   "command": 536440,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "...We shall talk after you have dealt with the intruder in a duel.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1035,8 +1035,8 @@
   "jp": "{color:01}ラビクイブ：{br}１階まで逃げのびられたかな？{br}俺と一緒に脱走したあいつ。{br}結局、俺はつかまってしまったけれど……{press}{clear}こんな狭い世界に六百年もの間、{br}こんな姿で生きてると、{br}何もかも嫌になるよ…………。{br}永遠なんて、そんなにいいもんじゃない。{press}",
   "command": 537586,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I wonder if he got away to B1. The one who escaped with me. They caught me again in the end, though...{page}Live in a cramped world like this for six hundred years, looking like this, and you get sick of everything... Eternity isn't all that great.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1048,8 +1048,8 @@
   "jp": "{color:01}マドゥ：{br}転生の呪いは、愛する者のため。{press}{clear}ドラゴーネ錬金術工房の連中は、{br}かつて、そう言っていました。{press}",
   "command": 537918,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The curse of rebirth is for the sake of a loved one.{page}That is what the people of the Dragone Alchemy Workshop used to say.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1061,8 +1061,8 @@
   "jp": "{color:01}マドゥ：{br}『回復の広間』の中央に立てば、{br}迷宮に満ちたライフエナジーを吸収でき、{br}ライフポイントが回復するでしょう。{press}",
   "command": 538028,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "If you stand in the center of the Hall of Recovery, you can absorb the life energy that fills the labyrinth, and your Life Points will be restored.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1074,8 +1074,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}何者かの力で封じられている。{press}",
   "command": 539563,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "It is sealed by someone's power.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1087,8 +1087,8 @@
   "jp": "{color:01}イズィム：{color:11}{br}『虹王界』へ行くか？{press}",
   "command": 539614,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do we go to the Rainbow King Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -8,8 +8,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}ボクの『魂のかけら』は、{br}この階のどこかに飛ばされました！{br}一緒に探しましょう！{press}",
   "command": 1762886,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "My Soul Fragment got flung away somewhere on this floor! Let's look for it together!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -21,8 +21,8 @@
   "jp": "{color:02}楽園守護者：{br}楽園守護騎士・四天王からの伝言がある。{br}『シリコよ……秘密を覚えているか？』{br}……だそうだ。{press}{clear}{hero}など、{br}『楽園』では、ただのイケニエに過ぎぬ！{br}秘密を知る資格もないわ！{press}",
   "command": 1763099,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I bring a message from an Eden Knight, one of the Four Heavenly Kings. 'Cirico... Do you remember the secret?' ...Or so I am told.{page}In Eden, {hero} is fit only for sacrifice! You have no right even to know the secret!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -34,8 +34,8 @@
   "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
   "command": 1766629,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The presence of the\\nSoul Stalker has faded.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -47,8 +47,8 @@
   "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
   "command": 1766834,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Warning!\\nA Soul Stalker approaches!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -60,8 +60,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 1768776,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -73,8 +73,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}楽園守護者が言っていた、伝言……{br}『秘密』って何でしょう？{press}{clear}それに、{br}ボクの名前を知ってる楽園守護騎士って{br}何者なの？{press}{clear}この魂に封じられた記憶を取り戻せば、{br}分かるのかな？{br}{hero}さん、{br}『結界』へ戻りましょう！{press}",
   "command": 1769017,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The message the Eden Warden was talking about... What do you think the 'secret' is?{page}And who is this Eden Knight who knows my name?{page}If we get back the memory sealed in this soul, will we find out? {hero}-san, let's go back to the Sanctuary!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -86,8 +86,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『獣王界』へ行きますカ？{press}",
   "command": 1769522,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Beast King Realm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -99,8 +99,8 @@
   "jp": "{color:02}ロレンスの影：{br}解けぬ謎に行き詰まった時は、{br}再び、謎の場所へ{br}行ってみることも大切じゃ。{press}",
   "command": 1772136,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "When a riddle has you stumped, mind you, it pays to go back to where you found it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -112,8 +112,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてたクエストを{br}クリアしまシタよ。{press}{clear}クエストは、このフロアの回復ポイントを{br}全部使うことだったみたい。{br}クエストをクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1773578,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Guardian Realm!{page}It looks like the quest was to use all the recovery points on this floor. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -125,8 +125,8 @@
   "jp": "{color:02}ロレンスの影：{br}『歩みを阻む罠の壁。{br}　永遠に消えぬ楽園の守護。{br}　呪文知る者のみを選ぶ。』{press}",
   "command": 1774560,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "'A wall of traps bars the\\nway, Eden's ward unfading.{page}It chooses only those who\\nknow the spell.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてたクエストを{br}クリアしまシタよ。{press}{clear}クエストは、このフロアの回復ポイントを{br}全部使うことだったみたい。{br}クエストをクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1775462,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Guardian Realm!{page}It looks like the quest was to use all the recovery points on this floor. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -151,8 +151,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『守護界』に隠されてたクエストを{br}クリアしまシタよ。{press}{clear}クエストは、このフロアの回復ポイントを{br}全部使うことだったみたい。{br}クエストをクリアしたから{br}ＩＰが解放されまシタよ。{press}",
   "command": 1775818,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Amazing! I can't believe you found it! You cleared the quest that was hidden in the Guardian Realm!{page}It looks like the quest was to use all the recovery points on this floor. And now that you've cleared it, the IP's been released!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -164,8 +164,8 @@
   "jp": "{color:02}ロレンスの影：{br}ふむ。{br}謎を解くには、歩くのが一番じゃ。{br}分かっておるようじゃの。{press}",
   "command": 1777428,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hmm. To solve a riddle, walking is best. Seems you know that already.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -177,8 +177,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 1778076,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -190,8 +190,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}楽園守護者が言っていた、伝言……{br}『秘密』って何でしょう？{press}{clear}それに、{br}ボクの名前を知ってる楽園守護騎士って{br}何者なの？{press}{clear}この魂に封じられた記憶を取り戻せば、{br}分かるのかな？{br}{hero}さん、{br}『結界』へ戻りましょう！{press}",
   "command": 1778317,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The message the Eden Warden was talking about... What do you think the 'secret' is?{page}And who is this Eden Knight who knows my name?{page}If we get back the memory sealed in this soul, will we find out? {hero}-san, let's go back to the Sanctuary!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -203,8 +203,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}通せんぼの罠が、この先にありマス。{press}",
   "command": 1778909,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "There's a trap up ahead that blocks the way!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -216,8 +216,8 @@
   "jp": "{color:02}ロレンスの影：{br}うむ…………消えぬ罠、じゃな。{br}さて、お主は、どうするかな？{press}",
   "command": 1779035,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Yes... A trap that does not vanish, eh? Now then, what will you do?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -229,8 +229,8 @@
   "jp": "{color:02}ロレンスの影：{br}ワシは影。{br}定められし時をくり返す影。{br}ワシに任せるんじゃ。{press}",
   "command": 1779151,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "I am a shadow. A shadow that repeats its appointed time. Leave it to me, now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -242,8 +242,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}うーん、攻撃魔法とかじゃ{br}消せナイみたいデスよ。{press}",
   "command": 1780717,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, I don't think attack magic or anything like that can get rid of it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -255,8 +255,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}うーん、攻撃魔法とかじゃ{br}消せナイみたいデスよ。{press}",
   "command": 1780897,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, I don't think attack magic or anything like that can get rid of it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -268,8 +268,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}うーん、攻撃魔法とかじゃ{br}消せナイみたいデスよ。{press}",
   "command": 1781077,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, I don't think attack magic or anything like that can get rid of it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}うーん、攻撃魔法とかじゃ{br}消せナイみたいデスよ。{press}",
   "command": 1781257,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, I don't think attack magic or anything like that can get rid of it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -294,8 +294,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}うーん、攻撃魔法とかじゃ{br}消せナイみたいデスよ。{press}",
   "command": 1781437,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Hmm, I don't think attack magic or anything like that can get rid of it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -307,8 +307,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 1782904,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -320,8 +320,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}楽園守護者が言っていた、伝言……{br}『秘密』って何でしょう？{press}{clear}それに、{br}ボクの名前を知ってる楽園守護騎士って{br}何者なの？{press}{clear}この魂に封じられた記憶を取り戻せば、{br}分かるのかな？{br}{hero}さん、{br}『結界』へ戻りましょう！{press}",
   "command": 1783145,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The message the Eden Warden was talking about... What do you think the 'secret' is?{page}And who is this Eden Knight who knows my name?{page}If we get back the memory sealed in this soul, will we find out? {hero}-san, let's go back to the Sanctuary!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -333,8 +333,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 1790020,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -346,8 +346,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}楽園守護者が言っていた、伝言……{br}『秘密』って何でしょう？{press}{clear}それに、{br}ボクの名前を知ってる楽園守護騎士って{br}何者なの？{press}{clear}この魂に封じられた記憶を取り戻せば、{br}分かるのかな？{br}{hero}さん、{br}『結界』へ戻りましょう！{press}",
   "command": 1790261,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The message the Eden Warden was talking about... What do you think the 'secret' is?{page}And who is this Eden Knight who knows my name?{page}If we get back the memory sealed in this soul, will we find out? {hero}-san, let's go back to the Sanctuary!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -359,8 +359,8 @@
   "jp": "{color:02}ロレンスの影：{br}何故？{br}我が身よりも幼き者を{br}かわいいと思うか、知っておるか？{press}{clear}自分よりも長生きする者、{br}自分の死後も、自分のことを{br}覚えていてくれる者だからじゃ。{press}{clear}自分の記憶の器として{br}愛おしく思うだけなんじゃよ。{br}……哀れなものじゃのお。{press}",
   "command": 1793262,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Do you know why people find those younger than themselves so dear?{page}It is because the young will live longer than they do, and will remember them even after they die.{page}They love them only as vessels for their own memory, you see. ...A pitiful thing, eh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -372,8 +372,8 @@
   "jp": "{color:02}ロレンスの影：{br}我が子を大切に思う心は、{br}自分というものを{br}いつまでも覚えておいて欲しいからじゃ。{press}{clear}子供は、祖先の記憶の器なんじゃ。{br}じゃから、自分よりも大切なんじゃ。{press}",
   "command": 1794606,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "We cherish our children because we want them to remember us forever.{page}Children are vessels for the memory of their forebears, you see. That is why we hold them dearer than ourselves.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -385,8 +385,8 @@
   "jp": "{color:00}まばゆい魂を手に入れました。{press}",
   "command": 1795844,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "You have obtained a dazzling soul.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}楽園守護者が言っていた、伝言……{br}『秘密』って何でしょう？{press}{clear}それに、{br}ボクの名前を知ってる楽園守護騎士って{br}何者なの？{press}{clear}この魂に封じられた記憶を取り戻せば、{br}分かるのかな？{br}{hero}さん、{br}『結界』へ戻りましょう！{press}",
   "command": 1796085,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "The message the Eden Warden was talking about... What do you think the 'secret' is?{page}And who is this Eden Knight who knows my name?{page}If we get back the memory sealed in this soul, will we find out? {hero}-san, let's go back to the Sanctuary!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -411,8 +411,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}何者かの力で封じられていマス。{press}",
   "command": 1797591,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Somebody's power is keeping it sealed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "jp": "{color:02}シリコ：{color:12}{br}『聖珠界』へ行きますカ？{press}",
   "command": 1797642,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Um, shall we go to the Sacred Orb Realm?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -8,8 +8,8 @@
   "jp": "{color:00}カットアップダンジョンを終了しますか？{press}",
   "command": 6499984,
   "length_width": 1,
-  "en": "",
-  "status": "todo",
+  "en": "Leave the Cut-Up Dungeon?",
+  "status": "done",
   "notes": ""
  }
 ]
