@@ -25,8 +25,9 @@ The 131 JSON files in `script/` are arrays in source order (index order for enem
 Each ID has a bank and a hexadecimal file offset. Repeated lines retain separate IDs.
 `offset`, `size` and `max` are decimal bytes. Size counts the terminator. Max excludes it
 and gives the original payload budget or the usable capacity of a fixed name field.
-It does not predict how much will fit on screen. `box` is a preliminary group for marker QA.
-The target field starts blank. Keep the 12 `data` rows (control-only and blank fields) intact.
+It does not predict how much will fit on screen. `box` is preliminary. Use `tools/windows.py`
+for the display groups. The target field starts blank. Keep the 13 `data` rows intact, including
+12 control-only and blank fields and the 128-entry ASCII conversion table at EXE+6C288.
 
 `tools/tbl.py` is the skill's vendored table codec. `tbl/jp.tbl` supplies the game controls.
 The extractor adds CP932 glyphs, preserving spaces and full-width punctuation. Control arguments

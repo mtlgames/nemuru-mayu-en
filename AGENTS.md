@@ -7,6 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check: doctor, guard, smoke of the original disc)
 - Build:    `python -X utf8 tools/build.py` -> `build/nemuru_en.bin` + `.cue` (checks the dump first). Add `--identity` to verify a clean rebuild without replacing outputs.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Markers:  `python -X utf8 tools/marker.py --check` (diagnostic disc, cold tour, glyph and width tests under `work/qa/marker/`, see `docs/re/markers.md`)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/nemuru_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the main menu; original disc: `"rom/Nemuru Mayu (Japan).cue"`)
 - Warp:     `python -X utf8 tools/skill.py emu.py "rom/Nemuru Mayu (Japan).cue" --out work/qa/warp --debugger --script tools/debug/warp.lua --var "SCENE='NAME'" --frames 1800 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom "rom/Nemuru Mayu (Japan).cue" --warp tools/debug/warp.lua --out work/states --jobs 3 --debugger` (save editor: `tools/debug/save.py`, `tools/debug/make_saves.py`; string viewer: `tools/debug/viewer.lua`)

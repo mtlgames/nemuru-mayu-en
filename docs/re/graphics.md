@@ -6,7 +6,7 @@ Completed in Phase 1 by static LZ16 unpacking of all 20 graphics archives and em
 ## Summary of findings (**verified**)
 
 Almost all in-game UI graphics, ring menus, battle callouts, minigame text, and main staff credits are **already in
-English** in the Japanese release! Only **4** graphical Japanese assets exist across the entire disc:
+English** in the Japanese release. The marker tour extended the static inventory.
 
 | # | Screen / Asset | Source file & offset | Format & size | Japanese text seen | Phase 6–7 plan |
 |---|---|---|---|---|---|
@@ -15,6 +15,17 @@ English** in the Japanese release! Only **4** graphical Japanese assets exist ac
 | 3 | Contest-winner credits (22 pages) | `SUB000/DAT004.BIN` (`title.bin`) @ `0x3B91C`–`0x67463` | 4bpp LZ16, 21×`256×256` + 1×`256×144` (CLUT @ `0x2F2D6`) | `いただき公募企画「覇王の剣」応募総数 872通` + 458 contest winner names & prefectures (`最優秀賞受賞者 樋口幸子（福島県）`, 10 Excellence Award, 447 Honorable Mention) | **Redraw in English** (D3, D5) — update pointer table in `title.bin` if compressed sizes grow |
 | 4 | Intro FMV text overlays | `SUB008/DAT264.STR` (`openning.str`, 16.1 MB) | MDEC `320×240` @ 15 fps + XA audio | 4 baked-in Japanese text bursts: (1) `魔書・眠ル繭の世界が、今扉から解き放たれる`, (2) `...か？`, (3) `魔界か？`, (4) `歴史の闇に葬られた書物 眠ル繭の謎とは？` | **Translate** (D5). **Huge bonus:** `SUB008/DAT265.STR` (`prorog.str`) is the **exact same video without any Japanese text**, giving a clean textless background! To stay under `patchaudit.py`'s 16 MB carry limit, either re-encode only the touched macroblocks/frames or render runtime subtitles (revisit in Phase 6) |
 | 5 | Title logo (`眠ル繭`) | `SUB000/DAT004.BIN` (`title.bin`) @ `0x21B92` (`256×142` glow) & `0x2CC14` (`256×114` logo) | 8bpp LZ16 | `眠ル繭` overlaid on stylized `M2` emblem | **Kept Japanese per D5** (no official English logo exists for this Japan-only title) |
+
+## Additional visible Japanese from the phase 5 marker disc
+
+These survived replacing the script and do not appear in the standard 12 px draw log for the
+shots below. Confirm the source and redraw or patch the relevant renderer in phase 6. Track each
+as a separate QA target. The exact storage format and archive offsets are still unknown.
+
+| Target | Proof under `work/qa/marker/tour/` | Scope |
+|---|---|---|
+| Prologue crawl | `prologue_intro.png` | Scrolling green text beginning 西暦1345年. Capture all lines, distinct from the two prologue cards and opening STR. |
+| Dungeon location plaque | `dng_red_1f.png`, `dng_white_1f.png`, `dng_blue_1f.png`, `dng_black_1f.png`, `dng_tower_1f.png`, `dng_mirror.png`, `dng_paradise.png` | Upper right, including spirit names, の迷宮, floor, realm and tower labels. Also appears in battle and camp. Check each floor variant. |
 
 ## Assets verified already in English or pure artwork (0 Japanese text)
 

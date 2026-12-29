@@ -13,6 +13,7 @@
 -- Optional vars:
 --   VIEW_WARP=212   (dungeon warp_id for backdrop, default 212 = Dream Tower 1F)
 --   VIEW_INSTANT=1  (prepend 0x14 instant-speed code, default 1)
+--   VIEW_BOX=0x4F98 (use an existing game.bin window descriptor by file offset)
 
 local mem = PCSX.getMemPtr()
 local function peek(a) return mem[a % 0x200000] end
@@ -27,6 +28,33 @@ local VM_BUF   = 0x801B4188   -- 0x1E00 bytes; we put VM op chain at +0, current
 local STR_BUF  = 0x801B5788   -- safe top 2 KB inside dungeon.bin's VM script buffer
 local WARP_ID  = VIEW_WARP or 212
 local INSTANT  = (VIEW_INSTANT == nil) and 1 or VIEW_INSTANT
+
+if VIEW_BOX then
+  L.on_exec(0x8015256C, function()
+    local g = PCSX.getRegisters().GPR.n
+    if g.ra == 0x8015681C then
+      g.a1 = 0x80147390 + VIEW_BOX
+      -- Keep right-side panels clear of the dungeon HUD on this test backdrop.
+      if VIEW_CENTER then
+        poke(g.a1+4, 0)
+        poke(g.a1+5, 0)
+      end
+      -- Use the front ordering-table layer on the dungeon backdrop. The
+      -- bare 56E4 texture normally has a separate UI consumer. Give it
+      -- 528C's frame (same size and VRAM origin) for the probe only.
+      if VIEW_LAYER then
+        poke(g.a1+8, 28)
+        poke(g.a1+28, 20)
+        if VIEW_BOX == 0x56E4 then
+          for _, off in ipairs({0, 20, 36}) do
+            for j = 0, 3 do poke(g.a1+off+j, peek(0x80147390+0x528C+off+j)) end
+          end
+        end
+      end
+      L.log(string.format("VIEW_BOX %04X", VIEW_BOX))
+    end
+  end)
+end
 
 -- Parse batch of { id = "...", bytes = { ... } } or { id = "...", ram_addr = 0x80... }
 local items = {}
@@ -178,10 +206,22 @@ L.on_exec(0x8015682C, function()
   end
   raw[#raw + 1] = 0x00
 
+  if #raw > 0x800 then error("viewer.lua: string too large " .. it.id) end
   for i = 1, #raw do poke(STR_BUF + i - 1, raw[i]) end
   PCSX.getRegisters().GPR.n.a0 = STR_BUF
   L.log("TEXT " .. it.id)
 end)
+
+-- Width probes for fields without a wait arrow use 01 1E before the page end.
+local ink_at, ink_idx = nil, 0
+if VIEW_BOX then
+  L.on_exec(0x80153A68, function()
+    if vm_patched and cur_idx > ink_idx then
+      ink_idx = cur_idx
+      ink_at = L.frame + 20
+    end
+  end)
+end
 
 -- 6. Hook 0x80153C14 (ctrl 0x03 wait-for-button): fires when a page finishes drawing.
 --    Wait 10 frames for VRAM upload + box fade-in, shoot, then release latch and press Circle to advance.
@@ -203,6 +243,10 @@ L.on_exec(0x801568BC, function()
 end)
 
 L.on_frame(function(n)
+  if ink_at and n >= ink_at then
+    L.shot(items[ink_idx].id:gsub("[^%w_%-]", "_") .. "_ink.png")
+    ink_at = nil
+  end
   if ring_press_at and n >= ring_press_at and not title_dispatched then
     L.press("circle", 6)
     ring_press_at = n + 30

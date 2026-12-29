@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started. Phase 4 completed on 2026-12-29. The build still contains the original Japanese.
+- **Phase:** 6. Translation and graphics, ready to start. Phase 5 completed on 2026-12-29. The normal build is still Japanese.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `rom.sha1`, `tools/check.py`), PCSX-Redux qa-3, Japanese BIOS, mkpsxiso, armips,
     xdelta3 in `tools/`. `tools/doctor_check.py` and `emu.py --selfcheck` pass.
@@ -33,10 +33,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     and EXE glyph maps. All 13 tests passed, including the slow disc checks. See `docs/re/extraction.md`
     for coverage, reference formats and exclusions. The map table has 110 records and 6,022 text fields.
     The 505 battle names include two records absent from the index.
-- **Next:** Phase 5. Read the skill's marker and PS1 notes, decide the font and width strategy, build
-  ID markers and cold-boot them. Measure each box group with proof shots and run `boxes.py`. Check the
-  30 rows without local pointer matches, preserve fixed slots and VM lengths, and recalculate the five
-  relative jumps in `center_02A356` if changing its text. The source gate does not test rendering or graphics.
+  - Phase 5 (marker build): `python -X utf8 tools/marker.py --check` passed. 10,855 unique markers in
+    23 files and 13 data rows including the newly identified conversion table. Cold smoke, 33/33 warps,
+    all 26 window descriptors, all printable ASCII and six full pages verified. `boxes.py` reported zero
+    problems for 42 groups. All 18 tests passed. See `docs/re/markers.md` for the image, token lookup,
+    real scene vs viewer measurements, fixed-slot and branch handling, and limits of the check.
+- **Next:** Phase 6. Use `tools/windows.py` and `docs/boxes.tsv` for translation batches. Retain the
+  native 8 px advance with `tools/latin.py`. Review and translate the script and graphics, including
+  the new prologue crawl and dungeon plaque targets in `docs/re/graphics.md`. Set up the translation,
+  review and story gates. Follow the harness review-agent setting. Keep the keyboard work in scope.
+  Recheck translated strings in their native callers, especially fields measured with the viewer.
 - **Not checked:** keyboard input in the emulator's own window (needs a person at the screen; headless input works).
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

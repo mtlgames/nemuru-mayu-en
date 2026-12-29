@@ -126,6 +126,8 @@ def overlay(table, number, data):
     refs = pointers(data, base, starts)
     for r in rows:
         r["ptr"] = refs[r["offset"]]
+        if r["id"] == "exe_06C288":
+            r["data"] = "ASCII to full-width conversion table"
         if not re.sub(r"\{[^}]+\}", "", r["jp"]):
             r["data"] = "control-only template"
         if not r["jp"].strip("　"):

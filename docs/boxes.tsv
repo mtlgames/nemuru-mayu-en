@@ -1,0 +1,43 @@
+# group	wrap	line_max	shot	note (first number = rows per page or field)
+dialogue	self	28	work/qa/marker/viewer/v0003_edges_p3.png	4 rows, x46 to x270. Wait icon starts x273. Pre-wrap at words.
+ending	self	28	work/qa/marker/layout/4ED0/ending_ink.png	5 rows, fifth line in center_041D59
+save	self	28	work/qa/marker/tour/title_load.png	4 rows, slot confirmation and error messages
+help	self	28	work/qa/marker/tour/center_dream.png	4 rows, Sanctuary help
+config	self	28	work/qa/marker/tour/title_config.png	4 rows, settings panel
+keyboard_help	self	28	work/qa/marker/layout/4E34/keyboard_help_ink.png	4 rows, name prompt and input tutorial
+training	self	28	work/qa/marker/layout/4E34/training_ink.png	4 rows, training prompts
+description	self	24	work/qa/marker/layout/51F0/description_ink.png	3 rows, item detail x72 to x264
+side	self	12	work/qa/marker/layout/4F98/side_ink.png	4 rows, ability and item type panels x28 to x124 before centering
+bestiary	self	25	work/qa/marker/tour/center_bestiary_lore.png	3 rows, x66 to x266, 17 full cells
+choice	self	28	work/qa/marker/choice/final.png	1 row per option. Use VM y, no extra lines.
+choice4L	self	6	work/qa/marker/columns/final.png	1 row, x46 to x94
+choice4R	self	22	work/qa/marker/columns/final.png	1 row, x94 to x270
+choice7L	self	10	work/qa/marker/columns/final.png	1 row, x46 to x130
+choice7R	self	18	work/qa/marker/columns/final.png	1 row, x130 to x274
+choice9L	self	13	work/qa/marker/columns/final.png	1 row, x46 to x154
+choice9R	self	15	work/qa/marker/columns/final.png	1 row, x154 to x274
+enemy	px	120	work/qa/marker/tour/center_bestiary_entry.png	1 row, name x22 to x142, tighter than list
+battle	px	120	work/qa/marker/tour/battle_normal.png	1 row, x100 to x220. Share the smaller limit with master
+rank	px	72	work/qa/marker/tour/center_bestiary_list.png	1 row, x232 to x304
+item	px	120	work/qa/marker/tour/center_item_equip.png	1 row, ring cells x10 to x130, right column x190 to x310
+category	px	24	work/qa/marker/tour/center_magic.png	1 row, also used by bestiary grid at 28 px pitch
+magic_caption	px	40	work/qa/marker/tour/center_bestiary_entry.png	1 row, x152 to x192
+packed	px	24	work/qa/marker/tour/center_bestiary_entry.png	1 row per field. Concatenate 3 ASCII bytes per caption
+stat	px	24	work/qa/marker/center_parameter/final.png	1 row, stat grid, 31 px pitch less gutters
+effect	px	168	work/qa/marker/layout/5128/effect_ink.png	1 row, 14-cell caption
+label	px	72	work/qa/marker/layout/53C4/label_ink.png	1 row, short label
+pause	px	112	work/qa/marker/tour/dng_camp_menu.png	1 row, left origin x104
+hud	px	120	work/qa/marker/layout/5460/hud_ink.png	1 row, 10-cell notice
+spell	px	120	work/qa/marker/layout/55AC/spell_ink.png	1 row, spell name
+ability	px	120	work/qa/marker/layout/5460/ability_ink.png	1 row, skill or status
+weapon	px	24	work/qa/marker/layout/5328/weapon_ink.png	1 row, short type
+name	px	120	work/qa/marker/layout/55AC/name_ink.png	1 row, standalone term
+spirit	px	120	work/qa/marker/layout/528C/spirit_ink.png	1 row, account for expansion in dialogue too
+hero	px	80	work/qa/marker/center_data/final.png	1 row, default hero in save slot
+prefix	px	24	work/qa/marker/center_data/final.png	1 row, two titles share a 16-cell line with delimiters and name
+suffix	px	48	work/qa/marker/center_data/final.png	1 row, last name part in the slot
+punctuation	px	8	work/qa/marker/center_data/final.png	1 row, reserve one ASCII cell for each separator
+slot	px	128	work/qa/marker/layout/51C4/slot_ink.png	1 row, save detail interior x96 to x224
+area	px	128	work/qa/marker/layout/51C4/area_ink.png	1 row, floor on slot line 3
+location	px	128	work/qa/marker/center_data/final.png	1 row, hub on slot line 3
+card	px	96	work/qa/marker/layout/508C/card_ink.png	1 row, file caption, retain original fixed byte limit
