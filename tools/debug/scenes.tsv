@@ -1,0 +1,48 @@
+# Nemuru Mayu (SLPS_025.97) debug-tool scene list for scene_states.py regen
+# Format: scene<TAB>addr=val[<TAB>frames]
+# Verified RAM flags:
+#   80163058 = Slot 2 overlay ID (07=title.bin, 08=prolog.bin, 09=center.bin, 0A=dungeon.bin)
+#   801F3728 = Slot 3 overlay ID (0B=battle.bin, 0C=mapdebug.bin, 0D..1D=evmenu00..16.bin)
+#   801B60EC = Current dungeon map ID (0..109)
+#   8007BDCA = warp.lua stage confirmation byte (written only when the target screen hook fires)
+
+# Title & Prologue
+title_press	8007BDCA=01	1250
+title_ring	80163058=07	1050
+title_config	8007BDCA=03	1300
+title_load	8007BDCA=04	1350
+title_credits	8007BDCA=05	1550
+prologue_intro	80163058=08	1500
+
+# Sanctuary Hub & all 8 facilities + opened list entries
+center_hub	80163058=09	1450
+center_dream	8007BDCA=11	1650
+center_data	8007BDCA=12	1650
+center_parameter	8007BDCA=13	1650
+center_config	8007BDCA=14	1650
+center_item	8007BDCA=15	1650
+center_item_equip	8007BDCA=16	2150
+center_connect	8007BDCA=17	1650
+center_magic	8007BDCA=18	1650
+center_filing	8007BDCA=19	1650
+center_bestiary_list	8007BDCA=1A	2250
+center_bestiary_entry	8007BDCA=1B	2450
+center_bestiary_lore	8007BDCA=1C	2650
+
+# Dungeons (all 4 realms + Tower of Dreams + Paradise + Hall of Mirrors)
+dng_red_1f	801B60EC=00	1600
+dng_white_1f	801B60EC=14	1600
+dng_blue_1f	801B60EC=28	1600
+dng_black_1f	801B60EC=3C	1600
+dng_tower_1f	801B60EC=50	1600
+dng_paradise	801B60EC=5C	1600
+dng_mirror	801B60EC=62	1450
+
+# In-dungeon camp menu, evmenu overlays, battles, and mapdebug
+dng_camp_menu	8007BDCA=30	1750
+evmenu_observatory	801F3728=0F	1650
+evmenu_hideout	801F3728=18	1650
+evmenu_mist	801F3728=1C	1650
+battle_normal	801F3728=0B	1750
+battle_boss	801F3728=0B	1750
+mapdebug_menu	8007BDCA=36	1750
