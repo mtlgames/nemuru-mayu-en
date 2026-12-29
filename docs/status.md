@@ -2,9 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check, in progress. The normal build now has all the English text (see
-  `docs/re/insertion.md`); the 33 debug scenes pass on it. Left: graphics re-import, name entry keyboards,
-  `docs/polish.md`, then story pass for edited chapters and the phase check.
+- **Phase:** 8. QA in the emulator, not started. Phase 7 passed (`python -X utf8 tools/phase7_check.py`): the build has
+  all the English text, graphics and movie frames (`docs/re/insertion.md`, `docs/re/graphics.md`).
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `rom.sha1`, `tools/check.py`), PCSX-Redux qa-3, Japanese BIOS, mkpsxiso, armips,
     xdelta3 in `tools/`. `tools/doctor_check.py` and `emu.py --selfcheck` pass.
@@ -46,21 +45,23 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Speaker labels are held to the glossary by `tests/test_layout.py`, since `batches.py check` reads message bodies only.
     `docs/notes/review-rulings.tsv` holds the reason for each suggestion not taken, `docs/polish.md` the minor ones.
     Seven graphics groups drawn (`tools/gfx.py`, sources in `gfx/`, outputs in `gfx/out/`), the title logo kept (D5).
-- **Next:** Phase 7. `layout.compose(row)` gives the exact string to encode for a row. Nothing of the English has been on screen yet.
-  1. Fonts: 6 px letters, two to a 12 px glyph of an unused kanji, for rows where `layout.is_narrow()` is true (D12); tiny two-row
-     letters for the 24 px cells (`layout.MICRO`). Lowercase and full punctuation in the name entry keyboards.
-  2. Insertion: map messages over 255 bytes need opcode 0x42 with a u16 length (`docs/re/extraction.md`); relocate what outgrows its
-     slot; speaker labels come from `tbl/speakers.tsv` and `tbl/speaker_fixes.tsv`.
-  3. Graphics: offsets, headers and palettes for all seven groups are in `docs/re/graphics.md`. The build composes the 211 movie frames with
-     `tools/fmv_text.py` from the player's disc and re-encodes only those.
-  4. Test on screen first, because the original never does it: `{wait:78}{clear}` in 26 item descriptions (page change without a button);
-     the blank second row of `center_04E8C4` and `center_04E8D5`; leading ASCII spaces in picture frames and warnings
-     (`layout.is_centred`); the title screen's own text box (`docs/boxes.tsv` row `title`, measured in the viewer only).
-  5. Tick `docs/polish.md`. Its open lines are the phase 6 review's Minor findings (in-game pilot first, voice cue words, one-bit
-     lettering) and the wording notes of story pass 3; apply the wording in one go, since each edit makes a chapter stale.
-  6. A text edit makes its story chapter stale: `batches.py chapters`, `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`,
-     `tools/review.py chapter NAME ...` (skips chapters whose current text was read), fix or rule on the findings, repeat until
-     `tools/review.py verdicts` exits 0. Never write a verdict by hand.
+  - Phase 7 (insert, fit, check): `tools/build.py` puts in all text (`tools/insert.py`, `asm/hook.asm`), the name entry
+    (`tools/keyboard.py`), the graphics (`tools/gfx_insert.py`) and the 211 movie frames (`tools/fmv_insert.py`), and stops on
+    any write outside the declared ranges. 33/33 debug scenes pass on the built disc; long, dictionary and out-of-line
+    messages checked in the string viewer; movie, plaque, credits list and name entry seen in game.
+- **Next:** Phase 8 (QA in the emulator).
+  Things phase 8 must look at, none seen on screen yet:
+  1. A floor-select menu (script opcode 3A) in a real map: its options now use the engine codes (`docs/re/insertion.md`).
+     The menu code draws through the same handlers as the dialogue box, but the string viewer can't show it (it stalls on a
+     bare 3A on the original disc too).
+  2. A bestiary description that continues out of line, and the voice clips on lines with "Linked One" or "Sealing King".
+  3. `{wait:78}{clear}` in 26 item descriptions (page change without a button); the blank second row of `center_04E8C4` and
+     `center_04E8D5`; leading ASCII spaces in picture frames and warnings (`layout.is_centred`); the title screen's own text
+     box (`docs/boxes.tsv` row `title`, measured in the viewer only).
+  4. The contest credits pages and the two prologue captions (read back from the build, not yet shot in game).
+  - A text edit makes its story chapter stale: `batches.py chapters`, `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`,
+    `tools/review.py chapter NAME ...` (skips chapters whose current text was read), fix or rule on the findings, repeat until
+    `tools/review.py verdicts` exits 0. Never write a verdict by hand.
 - **Not checked:** keyboard input in the emulator's own window (needs a person at the screen; headless input works).
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

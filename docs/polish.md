@@ -144,3 +144,9 @@ Minor findings of story pass 3 (the chapters whose text passed as it stands). A 
 - [x] map_5DBF4C - Romeo knew the hero would arrive and save those forced into rebirth - "You're just what I took you for" sounds faintly accusatory and interrupts his enthusiasm - Ciao!{page}I knew you'd make it here! I was right about you. You're the savior of everyone forced to be reborn in the Makai.{page}Come on, let's go! Let's wipe out the Makai and put an end to the Grimoire Incident! - APPLIED
 - [x] map_56FC89 - Melan repeats her longing for revenge three times - “At long last” and “my time has come” sound more ceremonial than her surrounding speech and lose the final repetition - So long... You have no idea how long I've waited for my revenge!{page}Desiderio-sama told me that if I had Kasoa reborn, I could get my revenge in the World of Souls!{page}And now she's been reborn! Now I can finally get my revenge on Kasoa! - APPLIED
 - [x] map_5B43EE - Aurtwo asks about his missing companion before his strength gives out - "A companion of mine" echoes the more formal Aurone and Aurthree, briefly flattening Aurtwo's rougher voice - One of the others found part of the keyspell north of here, then went missing. Run into them yet?{page}...Ah, it's no good... I'm... I'm done for... - APPLIED
+
+Minor findings of the phase 7 re-read (story pass after the edits above):
+
+- [x] center_027A13 (longest expedition), center_029694 (export/import, as the card prompts say), map_5D4BDE ("I shall guide you") - APPLIED
+- [x] map_01109E, map_166482, map_2CA5EE, map_44E2BC ("priest of the Deep ... Temple") - NOT TAKEN: "Fire/Light/Ice/Dark Priest" are the glossary names
+- [x] The other notes (tone of voice, pauses and passives; the doll-connection prompts, where the Japanese does not say who is connected) - NOT TAKEN: wording preferences with no meaning error; each round of edits restarts the read-through

@@ -21,3 +21,4 @@ them in any release; the licence text sits beside each file.
 | `fonts/IMFellEnglish-Regular.ttf` | github.com/google/fonts `ofl/imfellenglish` | OFL 1.1 | Yes | Opening movie sentences | none (struck twice for weight) |
 | `fonts/Cinzel-Variable.ttf` | github.com/google/fonts `ofl/cinzel` | OFL 1.1 | Yes | Opening movie questions | weight axis 800 |
 | `gfx/plaque_font.txt` | Original pixel capitals for this project | Repository licence | Yes | Dungeon plaque | |
+| `tools/narrow.py` | Original pixel letters for this project | Repository licence | Yes | In-game narrow text (two letters to a 12 px cell) and the tiny two-row letters | |

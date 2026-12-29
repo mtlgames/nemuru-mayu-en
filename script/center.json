@@ -992,7 +992,7 @@
   "ptr": [
    151580
   ],
-  "en": "Want to see which monsters you've met? Or how long you've lasted in the labyrinth? Your records are right here.",
+  "en": "Want to see which monsters you've met? Or the longest you've lasted in the labyrinth? Your records are right here.",
   "status": "done",
   "notes": ""
  },
@@ -2239,7 +2239,7 @@
   "ptr": [
    152596
   ],
-  "en": "Data (record of deeds)\\nSave and load the game.\\nWrite out Gift Items or\\nread them in.",
+  "en": "Data (record of deeds)\\nSave and load the game.\\nExport or import Gift Items.",
   "status": "done",
   "notes": ""
  },
@@ -7326,7 +7326,7 @@
   "ptr": [
    262100
   ],
-  "en": "...You fool... ...You absolute fool... The Grimoire Incident won't end...{page}We'll be sealed away again, inside the cocoon of your memories...{page}The grimoire itself will take root in your memories, like a parasite...{page}And in time, you'll become the Third Grimoire...{page}The Grimoire Incident won't end... It'll never be put to rest... ...You fool...{page}The Makai, so full of sorrow... ...It won't disappear. It'll go on... ...forever...{page}All that hate and rage in the Makai... ...I wanted to wipe it all away...",
+  "en": "...You fool... ...You absolute fool... The Grimoire Incident won't end...{page}We'll be sealed away again, inside the cocoon of your memories...{page}The grimoire itself will take root in your memories, like a parasite...{page}And in time, you'll become the Third Grimoire...{page}The Grimoire Incident won't end... It'll never be put to rest... ...You fool...{page}The Makai, so full of sorrow... ...It won't disappear. It'll go on... ...forever...{page}The Makai, so full of hate and rage... ...I wanted to wipe it out...",
   "status": "done",
   "notes": ""
  },

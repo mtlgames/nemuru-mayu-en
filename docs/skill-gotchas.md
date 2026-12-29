@@ -22,3 +22,7 @@ One line each: the reference file it belongs in, then the fact.
 - `references/translation.md` (Review): check a reviewer's rewrite against the scene, not only the line. Codex turned an accusation about an absent third person into "You killed my father".
 - `references/translation.md` (batches): scenes repeated per route expose misprinted speakers. Where three routes give two lines to one ruler and the fourth names two, the fourth is the slip.
 - `references/translation.md` (batches): a speaker table is text too. `batches.py check` reads message bodies only, so "Sunlight Demon Solis" stood over a line about a fiend. Hold every label to the glossary in a test, and drop from a glossary row any alternate that no line uses: the spare "demon" would have passed it.
+- `references/platform-ps1.md`: armips labels are case-insensitive and share the namespace with `-equ` symbols: a label `scan:` and `-equ SCAN` give a bare "Parse error".
+- `references/platform-ps1.md` (STR): a movie and its textless twin share their first sectors, so finding a file in the image by its first sector lands in the wrong one. Match on a later frame.
+- `references/graphics.md` (movie text): burned-in Japanese can tint a soft rectangle around itself. Redraw every macroblock that differs from the clean movie, not only those under the letters.
+- `references/emulator-qa.md`: PCSX-Redux run with `--debugger` pauses on a CPU fault; emu.py then reports a timeout with almost no CPU used. Run the same step on the original disc before blaming the patch.

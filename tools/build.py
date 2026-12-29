@@ -1,6 +1,7 @@
 """Rebuild the single-track Nemuru Mayu disc from a fresh extraction."""
 import argparse
 import filecmp
+import hashlib
 import subprocess
 import tempfile
 from pathlib import Path
@@ -44,6 +45,7 @@ def english(tree: Path) -> None:
     import insert
     import keyboard
 
+    before = digests(tree)
     disc = insert.texts(tree)
     keyboard.patch(disc)
     gfx_insert.patch(disc)
@@ -51,6 +53,20 @@ def english(tree: Path) -> None:
     stray = insert.outside(disc)
     if stray:
         raise ValueError(f"{len(stray)} bytes changed outside the declared ranges, first {stray[:5]}")
+    # and no file was written behind the range check's back
+    after = digests(tree)
+    unknown = {p for p in before.keys() | after.keys() if before.get(p) != after.get(p)} - {disc.path(n) for n in disc.data}
+    if unknown:
+        raise ValueError(f"files changed without declaring ranges: {sorted(p.name for p in unknown)}")
+
+
+def digests(tree: Path) -> dict:
+    out = {}
+    for path in tree.rglob("*"):
+        if path.is_file():
+            with path.open("rb") as f:
+                out[path] = hashlib.file_digest(f, "sha1").digest()
+    return out
 
 
 def build(*, identity: bool = False) -> None:

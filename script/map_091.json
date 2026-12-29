@@ -268,7 +268,7 @@
   "jp": "{color:00}では、導こう。{press}",
   "command": 6114268,
   "length_width": 1,
-  "en": "Then you shall be guided.",
+  "en": "Then I shall guide you.",
   "status": "done",
   "notes": ""
  },
@@ -476,7 +476,7 @@
   "jp": "{color:00}では、導こう。{press}",
   "command": 6117936,
   "length_width": 1,
-  "en": "Then you shall be guided.",
+  "en": "Then I shall guide you.",
   "status": "done",
   "notes": ""
  },
@@ -593,7 +593,7 @@
   "jp": "{color:00}では、導こう。{press}",
   "command": 6118884,
   "length_width": 1,
-  "en": "Then you shall be guided.",
+  "en": "Then I shall guide you.",
   "status": "done",
   "notes": ""
  },
@@ -736,7 +736,7 @@
   "jp": "{color:00}では、導こう。{press}",
   "command": 6120708,
   "length_width": 1,
-  "en": "Then you shall be guided.",
+  "en": "Then I shall guide you.",
   "status": "done",
   "notes": ""
  },
