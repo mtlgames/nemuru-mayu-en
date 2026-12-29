@@ -21,7 +21,7 @@
   "jp": "{color:04}カソア：{color:14}{br}今、倒した奴がカギをかけていたようね。{br}広間から出る扉のカギが外れたわ。{br}どこか別の扉のカギも同時に外れたようね{press}",
   "command": 4625498,
   "length_width": 1,
-  "en": "The one you just beat was keeping the doors locked, it seems. The door out of the hall is unlocked now.{page}And some other door seems to have come unlocked at the same time.",
+  "en": "Looks like the one you just beat was keeping the doors locked. The door out of the hall's unlocked now.{page}And it looks like another door unlocked at the same time.",
   "status": "done",
   "notes": ""
  },

@@ -125,7 +125,7 @@
   "jp": "{color:01}イリーカー：{br}あれ？{br}{hero}さん、っていうの？{br}ブレイブハート様に似てるね？　なんで？{press}",
   "command": 150067,
   "length_width": 1,
-  "en": "Huh? Your name's {hero}-san? You look like Braveheart-sama, don't you? How come?",
+  "en": "Huh? You're {hero}-san? You look like Braveheart-sama! How come?",
   "status": "done",
   "notes": ""
  },

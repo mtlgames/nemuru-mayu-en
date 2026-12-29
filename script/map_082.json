@@ -320,7 +320,7 @@
   "jp": "{color:00}楽園守護騎士・アスール：{br}僕は、君と生きて再会するために、{br}ローブを着た『ロレンス・ドラゴーネ』と{br}取り引きをしたんだ。{press}",
   "command": 5783355,
   "length_width": 1,
-  "en": "I wanted to live, and to see you again. So I made a bargain with him. With Laurence Dragone, in his robe.",
+  "en": "I wanted to live to see you again. So I made a bargain with the man in the robe. With Laurence Dragone.",
   "status": "done",
   "notes": ""
  },
@@ -398,7 +398,7 @@
   "jp": "{color:00}楽園守護騎士・アスール：{br}僕は、君と生きて再会するために、{br}ローブを着た『ロレンス・ドラゴーネ』と{br}取り引きをしたんだ。{press}",
   "command": 5784134,
   "length_width": 1,
-  "en": "I wanted to live, and to see you again. So I made a bargain with him. With Laurence Dragone, in his robe.",
+  "en": "I wanted to live to see you again. So I made a bargain with the man in the robe. With Laurence Dragone.",
   "status": "done",
   "notes": ""
  },
@@ -424,7 +424,7 @@
   "jp": "{color:00}楽園守護騎士・アスール：{br}『楽園』にはびこる青い花の魔物は、{br}皆、その軍隊にいた連中だ。{press}{clear}ロレンスは、{br}この世界を楽園にするために{br}生贄となる強き魂を求めていた。{press}{clear}そして、君の魂に目をつけた。{br}君を絶望に追い込み、{br}『楽園』へ誘うために。{br}君の奥方を殺し、僕たちを罠にはめたんだ{press}{clear}僕は、これを君に伝えるため、{br}『封印王』と取り引きした。{br}この『魂の世界』で、{br}他人の魂を喰らう魔物になったんだ。{press}{clear}封印王が言う『楽園』を{br}消し去る方法を探るために、{br}それを君に伝えるために、{br}奴に魂を売ったんだ。{press}{clear}{hero}さん……{br}君なら、この世界を破壊できる。{br}僕らのような者を、二度と作らぬために、{br}この世界を破壊してください。{press}",
   "command": 5784389,
   "length_width": 2,
-  "en": "The blue flower monsters overrunning Eden all served in that army.{page}To turn this world into an Eden, Laurence wanted strong souls as sacrifices.{page}And his eye fell on yours. He meant to drive you to despair and lure you into Eden. So he had your wife killed, and he set a trap for the two of us.{page}To tell you this, I made a bargain with the Sealing King. I became a monster that feeds on the souls of others, here in this World of Souls.{page}I had to find a way to wipe out what the Sealing King calls Eden. I had to tell you what it was. For that, I sold him my soul.{page}{hero}-san... You can destroy this world. So that no one is ever again made into what we are, please, destroy it.",
+  "en": "The blue flower monsters overrunning Eden all served in that army.{page}To turn this world into an Eden, Laurence wanted strong souls as sacrifices.{page}And his eye fell on yours. He meant to drive you to despair and lure you into Eden. So he had your wife killed, and he set a trap for the two of us.{page}To tell you this, I made a bargain with the Sealing King. I became a monster that feeds on the souls of others, here in this World of Souls.{page}I had to find a way to wipe out what the Sealing King calls Eden. I had to tell you how. For that, I sold him my soul.{page}{hero}-san... You can destroy this world. So that no one is ever again made into what we are, please, destroy it.",
   "status": "done",
   "notes": ""
  },

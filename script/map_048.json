@@ -437,7 +437,7 @@
   "jp": "{color:03}ダクロ：{color:13}{br}仕掛けられたキースペルの罠によって、{br}魂は、この幻霧界のどこかへ{br}ジャンプしてしまった。{press}{clear}……どこへ？　隠すつもりなら、{br}取りにくい場所か……{br}誰かに守らせるか……{press}",
   "command": 3569098,
   "length_width": 1,
-  "en": "A keyspell trap was set, and it made the soul jump away to somewhere in this Phantom Mist Realm.{page}...But where? If they mean to hide it, then somewhere hard to get at... Or else they'll have somebody guard it...",
+  "en": "A keyspell trap sent the soul jumping somewhere else in the Phantom Mist Realm.{page}...But where? If they're trying to hide it, somewhere hard to get at... Or maybe they've got somebody guarding it...",
   "status": "done",
   "notes": ""
  },

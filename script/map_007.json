@@ -346,7 +346,7 @@
   "jp": "{color:00}ジュリア：{br}…………わかったわ。{br}ロミオ、あなたの言う通りかもしれない。{press}{clear}……{hero}さん。{br}わたしもロミオと同じように、{br}この鞭とひとつになり、{br}あなたに力を貸すわ…………{press}",
   "command": 572943,
   "length_width": 1,
-  "en": "...All right. Romeo, you may be right.{page}...{hero}-san. Just like Romeo, I'll become one with this whip and lend you my strength...",
+  "en": "...All right. Romeo, you may be right.{page}...{hero}-san. I'll lend you my strength, just as Romeo did. I'll become one with this whip...",
   "status": "done",
   "notes": ""
  },
@@ -554,7 +554,7 @@
   "jp": "{color:01}イズィム：{color:11}{br}私の魔力に反応しそうなカラクリだ。{br}かなりのプレッシャーを感じるわ。{press}{clear}大きな力を持った存在がいる。{br}このカラクリを通して感じられるわ。{press}",
   "command": 575668,
   "length_width": 1,
-  "en": "This is a mechanism that seems likely to react to my magic power. I feel a great pressure.{page}There is a being here with immense power. I can feel it through this mechanism.",
+  "en": "This mechanism may respond to my magic power. I feel tremendous pressure.{page}Something immensely powerful is here. I can sense it through the mechanism.",
   "status": "done",
   "notes": ""
  },

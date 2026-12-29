@@ -133,10 +133,16 @@ def width(text, row):
     return cells + len(plain) + 0.5 * sum(c in WIDE for c in plain)
 
 
+# Two-word entries of game.bin's voice-cue table: the engine only finds them on one line (docs/re/text.md).
+CUES = ("Demon Sword", "Linked One", "Sealing King")
+
+
 def wrap(text, limit, row):
     out = []
     for hard in text.split("\\n"):
         line = ""
+        for cue in CUES if row.get("box") == "dialogue" else ():
+            hard = hard.replace(cue, cue.replace(" ", "\xa0"))
         for word in hard.split(" "):
             trial = f"{line} {word}" if line else word
             if line and width(trial, row) > limit:
@@ -145,7 +151,7 @@ def wrap(text, limit, row):
             else:
                 line = trial
         out.append(line)
-    return out
+    return [line.replace("\xa0", " ") for line in out]
 
 
 def balanced(text, limit, row):

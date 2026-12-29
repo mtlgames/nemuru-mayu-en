@@ -138,7 +138,7 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この中に、俺の過去が封じられているのか{br}……『結界』へ戻ろう。{br}過去を取り戻すために。{press}",
   "command": 3397758,
   "length_width": 1,
-  "en": "Is my past sealed up in here? ...Let's go back to the Sanctuary. To get my past back.",
+  "en": "Is my past sealed up in here? ...Let's head back to the Sanctuary. To reclaim my past.",
   "status": "done",
   "notes": ""
  },
@@ -983,7 +983,7 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この中に、俺の過去が封じられているのか{br}……『結界』へ戻ろう。{br}過去を取り戻すために。{press}",
   "command": 3434202,
   "length_width": 1,
-  "en": "Is my past sealed up in here? ...Let's go back to the Sanctuary. To get my past back.",
+  "en": "Is my past sealed up in here? ...Let's head back to the Sanctuary. To reclaim my past.",
   "status": "done",
   "notes": ""
  },
@@ -1009,7 +1009,7 @@
   "jp": "{color:03}ダクロ：{color:13}{br}この中に、俺の過去が封じられているのか{br}……『結界』へ戻ろう。{br}過去を取り戻すために。{press}",
   "command": 3435958,
   "length_width": 1,
-  "en": "Is my past sealed up in here? ...Let's go back to the Sanctuary. To get my past back.",
+  "en": "Is my past sealed up in here? ...Let's head back to the Sanctuary. To reclaim my past.",
   "status": "done",
   "notes": ""
  },

@@ -398,7 +398,7 @@
   "jp": "{color:00}ロミオ：{br}チャーオ！{press}{clear}やはり、君はここまでたどり着けた。{br}僕が思った通り、君は{br}魔界に転生させられた者の救世主だ。{press}{clear}さあ、行こう！{br}魔界を消し去り{br}『魔書事件』終わらせるために！{press}",
   "command": 6143818,
   "length_width": 1,
-  "en": "Ciao!{page}I knew you'd make it here. You're just what I took you for: the savior of all who were made to be reborn in the Makai.{page}Come on, let's go! Let's wipe out the Makai, and put an end to the Grimoire Incident!",
+  "en": "Ciao!{page}I knew you'd make it here! I was right about you. You're the savior of everyone forced to be reborn in the Makai.{page}Come on, let's go! Let's wipe out the Makai, and put an end to the Grimoire Incident!",
   "status": "done",
   "notes": ""
  },

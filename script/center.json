@@ -964,7 +964,7 @@
   "ptr": [
    151572
   ],
-  "en": "You can throw away the doll you have now and make a new one. If you want a doll of another color, come here.",
+  "en": "Want a different color? Then throw out your old doll. Come here and make a new one.",
   "status": "done",
   "notes": ""
  },
@@ -1263,7 +1263,7 @@
   "ptr": [
    151808
   ],
-  "en": "This is a lesson in casting magic! You can raise your magic levels or learn new magic!",
+  "en": "This is where we practice casting magic! You can raise your magic levels, or even learn new magic!",
   "status": "done",
   "notes": ""
  },
@@ -1305,7 +1305,7 @@
   "ptr": [
    151980
   ],
-  "en": "This is a mock labyrinth for duel lessons. The idea is to gather Power Stones. You'll get IP according to the stones you gather.",
+  "en": "This mock labyrinth's for practicing duels. The idea's to gather Power Stones. The bigger your haul, the more IP you get.",
   "status": "done",
   "notes": ""
  },
@@ -6612,7 +6612,7 @@
   "ptr": [
    232856
   ],
-  "en": "I want to remember what was in Father's diary... I mean, this is the last soul...",
+  "en": "I want to remember the rest of Father's diary... I mean, this is the last soul...",
   "status": "done",
   "notes": ""
  },
@@ -6808,7 +6808,7 @@
   "ptr": [
    232936
   ],
-  "en": "From what the Eden Warden said, I can tell that the Eden Knight, one of the Four Heavenly Kings, is Azul.{page}He said that I've misunderstood... ...What is it I've misunderstood?{page}Does he want to tell me it wasn't him who killed my wife?{page}My wife can't have wanted to die like that.{page}All she wanted was to be let go from the sickness that tormented us both. In peace...{page}She can't have wanted to die with her head split in two... Not that. Never!{page}...No, wait. The end of that duel with Azul... ...What is this? I remember fighting a band in blue robes...{page}What happened to my duel with Azul? ...No good... I can't remember...",
+  "en": "From what the Eden Warden said, I can tell that the Eden Knight, one of the Four Heavenly Kings, is Azul.{page}He said that I've misunderstood... ...What is it I've misunderstood?{page}Does he want to tell me it wasn't him who killed my wife?{page}My wife can't have wanted to die like that.{page}All she wanted was to be free of the sickness that tormented us both. To go in peace...{page}She can't have wanted to die with her head split in two... Not that. Never!{page}...No, wait. The end of that duel with Azul... ...What is this? I remember fighting a band in blue robes...{page}What happened to my duel with Azul? ...No good... I can't remember...",
   "status": "done",
   "notes": ""
  },
@@ -7004,7 +7004,7 @@
   "ptr": [
    233016
   ],
-  "en": "There's something I want to ask you.{page}I can't leave this Sanctuary, but it looks like I can help you now and then while you're exploring the labyrinth. Well? Answer me.{page}Choose whichever you like. It makes no difference to me.",
+  "en": "Tell me something.{page}I can't leave this Sanctuary, but it looks like I can help you now and then while you're exploring the labyrinth. Well? Answer me.{page}Choose whichever you like. It makes no difference to me.",
   "status": "done",
   "notes": ""
  },
@@ -7186,7 +7186,7 @@
   "ptr": [
    233076
   ],
-  "en": "The First Grimoire had been all but destroyed by the four knights. The old alchemist Laurence, who held it in his hands,{page}thought of making a new grimoire... the Second Grimoire.{page}He thought of using one who had the same blood and flesh as the person from whom the First Grimoire was made, and so restoring the grimoire to life.{page}It was a sad and dreadful affair, buried in the darkness of history.{page}Now, my sorcery has been released. Please equip it with the Magic command. It should lend you strength.",
+  "en": "The First Grimoire had been all but destroyed by the four knights. The old alchemist Laurence, who held it in his hands,{page}thought of making a new grimoire... the Second Grimoire.{page}He thought of restoring the grimoire to life by using someone of the same flesh and blood as the person from whom the First Grimoire was made.{page}It was a sad and dreadful affair, buried in the darkness of history.{page}Now, my sorcery has been released. Please equip it with the Magic command. It should lend you strength.",
   "status": "done",
   "notes": ""
  },
@@ -14002,7 +14002,7 @@
   "ptr": [
    331576
   ],
-  "en": "○: Show the parameters\\n△: Show the next cocoon\\n□: Show the previous cocoon\\n×: Back to the connect menu",
+  "en": "○: Check the parameters\\n△: Go on to the next cocoon\\n□: Go back one cocoon\\n×: Back to the connect menu",
   "status": "done",
   "notes": ""
  },

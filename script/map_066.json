@@ -1035,7 +1035,7 @@
   "jp": "{color:04}リニカ：{br}憎しみを抱く者は、{br}憎む相手と自分自身を{br}過去に縛りつける力を持っています。{press}{clear}たとえば、カソア殿は、{br}誰かに憎まれてはいませんか？{br}そして、{hero}殿は？{press}",
   "command": 4915302,
   "length_width": 1,
-  "en": "Those who carry hatred have the power to bind the one they hate, and themselves, to the past.{page}Kasoa-dono, for example. Is there no one who hates her? And what of you, {hero}-dono?",
+  "en": "Those who carry hatred have the power to bind the one they hate, and themselves, to the past.{page}Take Kasoa-dono, for example. Doesn't someone hate her? And what of you, {hero}-dono?",
   "status": "done",
   "notes": ""
  },
@@ -1048,7 +1048,7 @@
   "jp": "{color:04}リニカ：{br}憎しみを抱く者は、{br}憎む相手と自分自身を{br}過去に縛りつける力を持っています。{press}{clear}たとえば、カソア殿は、{br}誰かに憎まれてはいませんか？{br}そして、{hero}殿は？{press}",
   "command": 4915464,
   "length_width": 1,
-  "en": "Those who carry hatred have the power to bind the one they hate, and themselves, to the past.{page}Kasoa-dono, for example. Is there no one who hates her? And what of you, {hero}-dono?",
+  "en": "Those who carry hatred have the power to bind the one they hate, and themselves, to the past.{page}Take Kasoa-dono, for example. Doesn't someone hate her? And what of you, {hero}-dono?",
   "status": "done",
   "notes": ""
  },

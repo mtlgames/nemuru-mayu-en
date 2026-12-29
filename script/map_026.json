@@ -476,7 +476,7 @@
   "jp": "{color:02}アタヤル：{br}うむ！　我らは、{br}ドラゴーネ錬金術工房で{br}楽園の研究をしていた者。{press}{clear}その我らの力を抑制する{br}『黒き巨兵』を滅ぼしてくれたこと、{br}礼を言う。{press}{clear}しかし、『白き騎士』の秘密を教えるには{br}もうひとつ条件がある。{press}{clear}それは、{hero}が、{br}この楽園に転生することだ！{press}",
   "command": 1926719,
   "length_width": 1,
-  "en": "Yes, indeed! We are the ones who studied Eden at the Dragone Alchemy Workshop.{page}The Black Colossi were holding our power in check. For destroying them, we give you our thanks.{page}However, before we tell you the White Knight's secret, there is one more condition.{page}And that is for {hero} to be reborn in this Eden!",
+  "en": "Yes, indeed! We are the ones who studied Eden at the Dragone Alchemy Workshop.{page}The Black Colossi were holding our power in check. For destroying them, we give you our thanks.{page}However, before we tell you the White Knight's secret, there is one more condition.{page}{hero} must be reborn here in Eden!",
   "status": "done",
   "notes": ""
  },

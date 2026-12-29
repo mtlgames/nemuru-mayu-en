@@ -1932,7 +1932,7 @@
   "jp": "{color:01}妖術士のしもべ：{br}我らの主…………{br}忘れられた繭…………{press}{clear}思い出してもらわないと……{br}深く深くふかーく潜って{br}思い出してもらわないと…………{press}",
   "command": 1491747,
   "length_width": 1,
-  "en": "Our master... The forgotten cocoon...{page}Must be made to remember... Must dive down deep, deep, deeeep, and be made to remember...",
+  "en": "Our master... The forgotten cocoon...{page}We must bring those memories back... Dive down deep, deep, deeeep... We must bring those memories back...",
   "status": "done",
   "notes": ""
  },
@@ -3193,7 +3193,7 @@
   "jp": "{color:02}シリコ：{color:12}{br}？{br}…………今の、だれ？{press}{clear}ボクか{hero}さんに{br}何か用があったのでしょうか？　ヘンなの{press}",
   "command": 1506956,
   "length_width": 1,
-  "en": "Huh? ...Who was that just now?{page}Did they want something with me, or with you, {hero}-san? How strange!",
+  "en": "Huh? ...Who was that just now?{page}Did they want something from me? Or from you, {hero}-san? That's weird!",
   "status": "done",
   "notes": ""
  },

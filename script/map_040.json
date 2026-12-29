@@ -60,7 +60,7 @@
   "jp": "{color:03}氷寺院からの脱走者：{br}……そうか。{press}{clear}だが、ダクロの過去と『魔書事件』は、{br}無関係ではないのだ。{press}",
   "command": 2892654,
   "length_width": 1,
-  "en": "...I see.{page}But Dakuro's past and the Grimoire Incident aren't unconnected, you know.",
+  "en": "...I see.{page}But Dakuro's past has something to do with the Grimoire Incident, you know.",
   "status": "done",
   "notes": ""
  },
@@ -1555,7 +1555,7 @@
   "jp": "{color:03}ダクロ：{color:13}{br}{hero}殿……{br}『青き騎士ふたり』とは、{br}我が友アスールと俺のことだと思う。{press}{clear}俺は友に借りがある。{br}とうてい返せぬ程の借りが……。{br}頼む、深き氷寺院へ急いでくれ。頼む。{press}",
   "command": 2928108,
   "length_width": 1,
-  "en": "{hero}-dono... I think the two blue knights are my friend Azul and me.{page}I owe my friend a debt. A debt so big I could never repay it... Please, hurry to the Deep Ice Temple. Please.",
+  "en": "{hero}-dono... I think the two blue knights are my friend Azul and me.{page}I owe my friend a debt. A debt I could never hope to repay... Please, hurry to the Deep Ice Temple. Please.",
   "status": "done",
   "notes": ""
  },
@@ -1828,7 +1828,7 @@
   "jp": "{color:02}妖術士のしもべ：{br}我らの主…………{br}忘れられた繭…………{press}{clear}思い出してもらわないと……{br}深く深くふかーく潜って{br}思い出してもらわないと…………{press}",
   "command": 2935819,
   "length_width": 1,
-  "en": "Our master... The forgotten cocoon...{page}Must be made to remember... Must dive down deep, deep, deeeep, and be made to remember...",
+  "en": "Our master... The forgotten cocoon...{page}We must bring those memories back... Dive down deep, deep, deeeep... We must bring those memories back...",
   "status": "done",
   "notes": ""
  },

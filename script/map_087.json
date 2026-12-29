@@ -151,7 +151,7 @@
   "jp": "{color:00}ソーリス・ルクス：{br}……なんと…………{br}貴様…………本当に…………{br}連なる血と肉を…………{press}",
   "command": 5971114,
   "length_width": 1,
-  "en": "...What is this...{page}You... You truly are... You have the linked blood and flesh...",
+  "en": "...What is this...{page}You... You really do bear... the linked blood and flesh...",
   "status": "done",
   "notes": ""
  },
@@ -294,7 +294,7 @@
   "jp": "{color:00}ソーリス・ルクス：{br}……なんと…………{br}貴様…………本当に…………{br}連なる血と肉を…………{press}",
   "command": 5973042,
   "length_width": 1,
-  "en": "...What is this...{page}You... You truly are... You have the linked blood and flesh...",
+  "en": "...What is this...{page}You... You really do bear... the linked blood and flesh...",
   "status": "done",
   "notes": ""
  },
@@ -411,7 +411,7 @@
   "jp": "{color:00}ソーリス・ルクス：{br}……なんと…………{br}貴様…………本当に…………{br}連なる血と肉を…………{press}",
   "command": 5974506,
   "length_width": 1,
-  "en": "...What is this...{page}You... You truly are... You have the linked blood and flesh...",
+  "en": "...What is this...{page}You... You really do bear... the linked blood and flesh...",
   "status": "done",
   "notes": ""
  },
@@ -515,7 +515,7 @@
   "jp": "{color:00}ソーリス・ルクス：{br}……なんと…………{br}貴様…………本当に…………{br}連なる血と肉を…………{press}",
   "command": 5976138,
   "length_width": 1,
-  "en": "...What is this...{page}You... You truly are... You have the linked blood and flesh...",
+  "en": "...What is this...{page}You... You really do bear... the linked blood and flesh...",
   "status": "done",
   "notes": ""
  },
@@ -762,7 +762,7 @@
   "jp": "{color:00}アウー：{br}オレの仲間が、ここから北の方角で、{br}キースペルの一部を見つけた後{br}行方不明になったんだが、もう会ったか？{press}{clear}…………ああ、ダメだ……{br}もう…………オレは限界だ…………{press}",
   "command": 5981164,
   "length_width": 1,
-  "en": "A companion of mine went missing after finding part of the keyspell to the north of here. Have you met them yet?{page}...Ah, it's no good... I'm... I'm done for...",
+  "en": "One of the others found part of the keyspell north of here, then went missing. Run into them yet?{page}...Ah, it's no good... I'm... I'm done for...",
   "status": "done",
   "notes": ""
  },

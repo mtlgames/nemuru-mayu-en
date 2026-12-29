@@ -6379,7 +6379,7 @@
   "box": "bestiary",
   "jp": "ギロッチョ・ナマクが魔書事件の犠{br}牲者の魂を数多く飲み込んだ後、魔{br}物として成長した姿。",
   "enemy": 265,
-  "en": "Guillotino Severo, grown into a monster after swallowing many souls from the Grimoire Incident.",
+  "en": "Guillotino Severo, matured after swallowing many Grimoire Incident souls.",
   "status": "done",
   "notes": ""
  },
@@ -12115,7 +12115,7 @@
   "box": "bestiary",
   "jp": "魔書の世界に多くの魂を飲み込むべ{br}く、転生の呪いをかける封印の王。{br}永遠の象徴たる蛇と融合している。",
   "enemy": 504,
-  "en": "The Sealing King's curse of rebirth feeds the grimoire souls. Fused with a snake: eternity.",
+  "en": "The Sealing King, fused with eternity's snake, curses souls to rebirth in the grimoire.",
   "status": "done",
   "notes": ""
  },

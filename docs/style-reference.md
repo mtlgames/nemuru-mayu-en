@@ -31,6 +31,10 @@ You will write most lines four times, once per spirit. A line any of the four co
   move or add one where the English pauses. Use `\n` only for verse, lists and centred text.
 - Lines are spoken to a player who just stepped on a square. Short is good, but nothing the Japanese says may be lost.
 
+- Seen in game (cold boot, prologue): each spirit speaks in the first person about their own action. Izimu,
+  `では、完成した『闘神人形』とコネクトしよう。` -> "Then I will connect with the finished War God Doll.", not
+  "let us connect", which sounds like a joint action.
+
 ## Laughter and noises
 くくく / ククク "Heh heh heh"; フフフ (smug) "Hm hm hm"; うふふ "Hee hee"; アハハ "Ahaha"; クヒャハハ "Kyahaha"; カカカ "Kakaka";
 ひいい "Eeek!"; うわあ "Waaah!"; ム！ "Mm!"; ・・・ alone "..." .

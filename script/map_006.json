@@ -710,7 +710,7 @@
   "jp": "{color:01}アラビク：{br}それほどまでに……{br}それほどまでに過去を取り戻したいのなら{br}行くがいい……{press}{clear}『幻霧界』へ行き、{br}イグニスに会うがいい……{br}そして、真の過去を知るがいい……{press}",
   "command": 528141,
   "length_width": 1,
-  "en": "If you want... If you want your past back that badly, then go...{page}Go to the Phantom Mist Realm and see Ignis... And then learn the true past...",
+  "en": "If you want... If you want your past back that badly, then go...{page}Go to the Phantom Mist Realm and see Ignis... And learn what truly happened...",
   "status": "done",
   "notes": ""
  },

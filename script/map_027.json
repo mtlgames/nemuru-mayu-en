@@ -203,7 +203,7 @@
   "jp": "{color:00}ジュリア：{br}…………わかったわ。{br}ロミオ、あなたの言う通りかもしれない。{press}{clear}……{hero}さん。{br}わたしもロミオと同じように、{br}この鞭とひとつになり、{br}あなたに力を貸すわ…………{press}",
   "command": 1983177,
   "length_width": 1,
-  "en": "...All right. Romeo, you may be right.{page}...{hero}-san. Just like Romeo, I'll become one with this whip and lend you my strength...",
+  "en": "...All right. Romeo, you may be right.{page}...{hero}-san. I'll lend you my strength, just as Romeo did. I'll become one with this whip...",
   "status": "done",
   "notes": ""
  },

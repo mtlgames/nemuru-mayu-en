@@ -86,7 +86,7 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}永かった……{br}この復讐の時をどれほど待ったか！{press}{clear}デジデリオ様は教えてくれた。{br}カソアを転生させれば、{br}『魂の世界』で復讐を果たせると！{press}{clear}そして、ついに、転生したカソアに{br}復讐できる時がきた！{press}",
   "command": 5700743,
   "length_width": 1,
-  "en": "So long... You've no idea how long I've waited for this revenge!{page}Desiderio-sama told me. Get Kasoa reborn, he said, and I could take my revenge in the World of Souls!{page}And now, at long last, Kasoa's been reborn, and my time has come!",
+  "en": "So long... You have no idea how long I've waited for my revenge!{page}Desiderio-sama told me. Get Kasoa reborn, he said, and I could take my revenge in the World of Souls!{page}And now she's been reborn! Now I can finally get my revenge on Kasoa!",
   "status": "done",
   "notes": ""
  },
@@ -736,7 +736,7 @@
   "jp": "{color:00}マシウル：{br}…………ここ……は？{press}{clear}……そう、あなたが助け出してくれたのね{press}{clear}…………わたし、{br}あの虹王のお腹の中にいたの…………{br}きもち悪かった。{press}{clear}「わたしを守るため」という{br}虹王の気持ちが、ねばねばしながら、{br}あたしの口とか鼻とか耳とか{br}穴という穴から入り込んできたの。{press}{clear}吐きそうなのに、吐けない。{br}死にそうなのに、死ねない。{br}でも、あなたのおかげで助かったわ。{press}{clear}ほら、見て、{br}今度こそ『御剣』を取りだすわ！{press}",
   "command": 5714260,
   "length_width": 2,
-  "en": "...Where... am I?{page}...I see. You saved me.{page}...I was inside that Rainbow King's belly... It was disgusting.{page}The Rainbow King felt it had 'to protect me', and the feeling was all sticky. It came oozing into my mouth and my nose and my ears, in through every hole I have.{page}I wanted to throw up, but I couldn't. I thought I'd die, but I couldn't die. But you came, and now I'm safe.{page}Look, watch me. This time I really will take out the Holy Sword!",
+  "en": "...Where... am I?{page}...I see. You saved me.{page}...I was inside that Rainbow King's belly... It was disgusting.{page}The Rainbow King wanted to protect me. That feeling was all sticky. It came oozing into my mouth and my nose and my ears, in through every hole I have.{page}I wanted to throw up, but I couldn't. I thought I'd die, but I couldn't die. But you came, and now I'm safe.{page}Look, watch me. This time I really will take out the Holy Sword!",
   "status": "done",
   "notes": ""
  },
