@@ -35,17 +35,21 @@ Known issues: <none known / see [Issues](../../issues)>.
 | `AGENTS.md` | Instructions for coding agents (`CLAUDE.md` points to it). |
 | `.codex/agents/`, `.opencode/agents/` | Subagent types (translator, reviewer, visual QA, playtester, graphics) for Codex and opencode; Claude Code gets them from the plugin. |
 
-## Build your own patched disc
+## Rebuild the Japanese disc
 
-Needs Python 3.12+ and your own dump of the Japanese game.
+The current build reproduces the Japanese disc unchanged. It needs Python 3.12+, Windows x64,
+and your own dump of the Japanese game. Extract the [mkpsxiso v2.30 Windows tools](https://github.com/Lameguy64/mkpsxiso/releases/download/v2.30/mkpsxiso-2.30-win64.zip)
+into `tools/mkpsxiso/` so both executables are under `tools/mkpsxiso/mkpsxiso-2.30-win64/`.
 
 ```sh
 git clone https://github.com/mtlgames/nemuru-mayu-en
 cd nemuru-mayu-en
+# install the disc tools as described above
 # copy your dump to: rom/Nemuru Mayu (Japan).bin and rom/Nemuru Mayu (Japan).cue
 #   (.bin: 744523248 bytes, SHA-1 b6f8973e3e8cb5e9ce616044ea5f2bd7238ebef6; the build refuses any other dump)
+python -X utf8 tools/build.py --identity               # compare a temporary rebuild with the original
 python -X utf8 tools/build.py                          # -> build/nemuru_en.bin + .cue
-python -X utf8 tools/check.py                          # tests + text lint
+python -X utf8 tools/check.py                          # fast tests (requires pytest)
 ```
 
 ## Support

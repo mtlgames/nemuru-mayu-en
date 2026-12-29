@@ -5,7 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 `python -X utf8 tools/skill.py NAME.py ...` runs any skill script from any shell. Lines marked (planned) name the file a later phase writes.
 - Setup:    `python -X utf8 tools/doctor_check.py` (phase-0 check: doctor, guard, smoke of the original disc)
-- Build:    `python -X utf8 tools/build.py` -> `build/nemuru_en.bin` + `.cue` (planned, phase 3; calls `tools/check_rom.py` first)
+- Build:    `python -X utf8 tools/build.py` -> `build/nemuru_en.bin` + `.cue` (checks the dump first). Add `--identity` to verify a clean rebuild without replacing outputs.
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/nemuru_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the main menu; original disc: `"rom/Nemuru Mayu (Japan).cue"`)
 - Warp:     `python -X utf8 tools/skill.py emu.py "rom/Nemuru Mayu (Japan).cue" --out work/qa/warp --debugger --script tools/debug/warp.lua --var "SCENE='NAME'" --frames 1800 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
