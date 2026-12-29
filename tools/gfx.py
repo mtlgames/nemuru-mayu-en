@@ -59,6 +59,13 @@ def put(draw, x, y, text, face, align="left", limit=None, tracking=0):
         x += face.getlength(c) + tracking
 
 
+def pen(page):
+    """A drawing context for small lettering: one-bit, as the game's own, with no grey smoothing."""
+    draw = ImageDraw.Draw(page)
+    draw.fontmode = "1"
+    return draw
+
+
 def quantise(image, top):
     """Grey levels rounded to the palette's indices, still viewable as grey."""
     return image.point([round(round(v * top / 255) * 255 / top) for v in range(256)])
@@ -69,9 +76,10 @@ def crawl():
     pages = {}
     for r in table("crawl.tsv"):
         page = pages.setdefault(r["page"], Image.new("L", (320, 256)))
-        put(ImageDraw.Draw(page), 160, int(r["row"]) * 14 + 13, r["en"], face, "center", 304)
+        put(pen(page), 160, int(r["row"]) * 14 + 13, r["en"], face, "center", 304)
     for n, page in pages.items():
-        glow = page.filter(ImageFilter.GaussianBlur(1.2)).point([min(90, v) for v in range(256)])
+        # three steps of glow: a smooth one does not compress into the room of the original
+        glow = page.filter(ImageFilter.GaussianBlur(1.2)).point([min(90, v // 30 * 30) for v in range(256)])
         yield f"crawl_{n}.png", Image.composite(page, glow, page.point([255 if v > 90 else 0 for v in range(256)]))
 
 
@@ -80,7 +88,7 @@ def captions():
     pages = {}
     for r in table("captions.tsv"):
         page = pages.setdefault(r["caption"], Image.new("L", (256, 32)))
-        put(ImageDraw.Draw(page), 0, int(r["row"]) * 16 + 12, r["en"], face, "left", 256)
+        put(pen(page), 0, int(r["row"]) * 16 + 12, r["en"], face, "left", 256)
     for n, page in pages.items():
         yield f"caption_{n}.png", quantise(page, 15)
 
@@ -88,7 +96,7 @@ def captions():
 def credits():
     """495 lines on the rows of the original strip (gfx/credits_rows.tsv): place right-aligned, name to its right."""
     page = Image.new("L", (256, 5520))
-    draw = ImageDraw.Draw(page)
+    draw = pen(page)
     small, large = font("LiberationSans-Bold.ttf", 9), font("LiberationSans-Bold.ttf", 11)
     rows = {r["n"]: (int(r["y0"]), int(r["y1"])) for r in table("credits_rows.tsv")}
     lines = table("credits_a.tsv") + table("credits_b.tsv")

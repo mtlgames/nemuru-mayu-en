@@ -2,7 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check, ready to start. Phase 6 completed on 2026-12-30. The normal build is still Japanese.
+- **Phase:** 7. Insert, fit, check, in progress. The normal build now has all the English text (see
+  `docs/re/insertion.md`); the 33 debug scenes pass on it. Left: graphics re-import, name entry keyboards,
+  `docs/polish.md`, then story pass for edited chapters and the phase check.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `rom.sha1`, `tools/check.py`), PCSX-Redux qa-3, Japanese BIOS, mkpsxiso, armips,
     xdelta3 in `tools/`. `tools/doctor_check.py` and `emu.py --selfcheck` pass.

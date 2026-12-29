@@ -72,6 +72,8 @@ Glyph sheet: `256×16` image, VRAM halfword x 384 y 256, rows v 120 and v 128, C
   sprites on floors 1–9 and 6 (the tens digit) from floor 10.
 - `gfx/out/plaque_cels.json` holds the English values for all of these: same addresses and counts, no code change. The digits (u 160–199)
   and the animated dots (u 64–95, second row) are copied from the disc.
+- The frame is 48 px wide in its top and bottom bands but only about 30 px at its waist (y −10 to 8), so long words go
+  in the bands: "LABYRINTH / OF / IZIMU / B1".
 
 Proof of the Japanese under `work/qa/marker/tour/`: `prologue_intro.png`, `dng_red_1f.png`, `dng_white_1f.png`, `dng_blue_1f.png`,
 `dng_black_1f.png`, `dng_tower_1f.png`, `dng_mirror.png`, `dng_paradise.png`. The plaque also shows in battle and camp.

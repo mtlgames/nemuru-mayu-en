@@ -39,9 +39,11 @@ def verify_identity(folder: Path) -> None:
 
 def english(tree: Path) -> None:
     """Translate the unpacked disc in place and refuse any change outside the declared ranges."""
-    import insert  # insert imports this module through extract
+    import gfx_insert  # these import this module through extract
+    import insert
 
     disc = insert.texts(tree)
+    gfx_insert.patch(disc)
     stray = insert.outside(disc)
     if stray:
         raise ValueError(f"{len(stray)} bytes changed outside the declared ranges, first {stray[:5]}")
