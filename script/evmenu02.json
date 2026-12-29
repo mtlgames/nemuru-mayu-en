@@ -1,0 +1,688 @@
+[
+ {
+  "id": "evmenu02_00060C",
+  "offset": 1548,
+  "size": 99,
+  "max": 98,
+  "box": "dialogue",
+  "jp": "{color:01}イズィム：{br}{color:11}……ここは、魔界の展望台…………{br}魔界の奥に屹立するという{br}伝説の塔が見える…………{press}",
+  "ptr": [
+   1352
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_00066F",
+  "offset": 1647,
+  "size": 78,
+  "max": 77,
+  "box": "dialogue",
+  "jp": "{color:01}イズィム：{br}{color:11}………………この塔からは、{br}とても強い封印の力を感ずる…………{press}",
+  "ptr": [
+   1356
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_0006BD",
+  "offset": 1725,
+  "size": 99,
+  "max": 98,
+  "box": "dialogue",
+  "jp": "{color:01}イズィム：{br}{color:11}迷宮と同じように、{br}この塔にも『守護界』があり、{br}楽園守護者がいるのだろうか…………{press}",
+  "ptr": [
+   1360
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000720",
+  "offset": 1824,
+  "size": 85,
+  "max": 84,
+  "box": "dialogue",
+  "jp": "{color:01}イズィム：{br}{color:11}この塔への入口は、{br}迷宮の深きところにある…………{br}そう感じる…………{press}",
+  "ptr": [
+   1364
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000775",
+  "offset": 1909,
+  "size": 80,
+  "max": 79,
+  "box": "dialogue",
+  "jp": "{color:01}イズィム：{br}{color:11}『楽園守護騎士』は、この塔にいる……{br}…………間違いない…………{press}",
+  "ptr": [
+   1368
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_0007C5",
+  "offset": 1989,
+  "size": 90,
+  "max": 89,
+  "box": "dialogue",
+  "jp": "{color:01}イズィム：{br}{color:11}地下１９階…………迷宮の最下層…………{br}そこから、この塔に入っていける……{press}",
+  "ptr": [
+   1372
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_00081F",
+  "offset": 2079,
+  "size": 113,
+  "max": 112,
+  "box": "dialogue",
+  "jp": "{color:01}イズィム：{br}{color:11}遠くから眺めるだけではわからない……{br}この迷宮とは違う…………{br}『封印王』の力を強く感ずる場所……{press}",
+  "ptr": [
+   1376
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000890",
+  "offset": 2192,
+  "size": 105,
+  "max": 104,
+  "box": "dialogue",
+  "jp": "{color:01}イズィム：{br}{color:11}『楽園守護騎士』との闘いを越え{br}夢の塔の最上階を目指す。{br}その果てに、何があるのか…………{press}",
+  "ptr": [
+   1380
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_0008F9",
+  "offset": 2297,
+  "size": 51,
+  "max": 50,
+  "box": "dialogue",
+  "jp": "{color:01}イズィム：{br}{color:11}この塔は、一体、何階まであるのか？{press}",
+  "ptr": [
+   1384
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_00092C",
+  "offset": 2348,
+  "size": 68,
+  "max": 67,
+  "box": "dialogue",
+  "jp": "{color:01}イズィム：{br}{color:11}妖術士の魂は、{br}一体、あといくつ封じられているのか。{press}",
+  "ptr": [
+   1388
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000970",
+  "offset": 2416,
+  "size": 74,
+  "max": 73,
+  "box": "dialogue",
+  "jp": "{color:01}イズィム：{br}{color:11}この塔は、魔界の中枢。{br}全ての秘密が、ここにあるのだろう。{press}",
+  "ptr": [
+   1392
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_0009BA",
+  "offset": 2490,
+  "size": 82,
+  "max": 81,
+  "box": "dialogue",
+  "jp": "{color:01}イズィム：{br}{color:11}最上階こそ、魔界を統べる者の世界。{br}打ち砕くべき、魔界そのものだ。{press}",
+  "ptr": [
+   1396
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000A0C",
+  "offset": 2572,
+  "size": 103,
+  "max": 102,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{br}{color:12}……ここは、魔界の展望台デス…………{br}魔界の奥に建ってるという{br}伝説の塔が見えマス…………{press}",
+  "ptr": [
+   1400
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000A73",
+  "offset": 2675,
+  "size": 76,
+  "max": 75,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{br}{color:12}………………この塔から、{br}とても強い封印の力を感じマス…………{press}",
+  "ptr": [
+   1404
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000ABF",
+  "offset": 2751,
+  "size": 101,
+  "max": 100,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{br}{color:12}迷宮と同じように、{br}この塔にも『守護界』があって、{br}楽園守護者がいるんでしょうか…………{press}",
+  "ptr": [
+   1408
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000B24",
+  "offset": 2852,
+  "size": 91,
+  "max": 90,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{br}{color:12}この塔への入口は、{br}迷宮の深きところにありマスね…………{br}そう感じマス…………{press}",
+  "ptr": [
+   1412
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000B7F",
+  "offset": 2943,
+  "size": 84,
+  "max": 83,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{br}{color:12}『楽園守護騎士』は、この塔にいマス……{br}…………間違いないデス…………{press}",
+  "ptr": [
+   1416
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000BD3",
+  "offset": 3027,
+  "size": 90,
+  "max": 89,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{br}{color:12}地下１９階…………迷宮の最下層…………{br}そこから、この塔に入っていけマス……{press}",
+  "ptr": [
+   1420
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000C2D",
+  "offset": 3117,
+  "size": 113,
+  "max": 112,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{br}{color:12}遠くから眺めるだけではわかりませんね…{br}この迷宮とは違う…………{br}『封印王』の力を強く感ずる場所……{press}",
+  "ptr": [
+   1424
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000C9E",
+  "offset": 3230,
+  "size": 113,
+  "max": 112,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{br}{color:12}『楽園守護騎士』との闘いを越えて{br}夢の塔の最上階を目指していくと{br}その果てに、何があるんでしょう……{press}",
+  "ptr": [
+   1428
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000D0F",
+  "offset": 3343,
+  "size": 58,
+  "max": 57,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{br}{color:12}この塔は、{br}一体、何階まであるんでしょうね？{press}",
+  "ptr": [
+   1432
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000D49",
+  "offset": 3401,
+  "size": 64,
+  "max": 63,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{br}{color:12}妖術士の魂は、{br}あといくつ封じられてるんでしょう。{press}",
+  "ptr": [
+   1436
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000D89",
+  "offset": 3465,
+  "size": 76,
+  "max": 75,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{br}{color:12}この塔が、魔界の中枢デス。{br}秘密は全部、ここにあるんでしょう。{press}",
+  "ptr": [
+   1440
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000DD5",
+  "offset": 3541,
+  "size": 88,
+  "max": 87,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{br}{color:12}最上階こそ、魔界を統べる者の世界デス。{br}滅ぼすべき、魔界そのものなんデス！{press}",
+  "ptr": [
+   1444
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000E2D",
+  "offset": 3629,
+  "size": 103,
+  "max": 102,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{br}{color:13}……ここは、魔界の展望台…………{br}魔界の奥に屹立するという{br}伝説の塔が見えるだろう…………{press}",
+  "ptr": [
+   1448
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000E94",
+  "offset": 3732,
+  "size": 76,
+  "max": 75,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{br}{color:13}………………この塔からは、{br}とても強い封印の力を感ずる…………{press}",
+  "ptr": [
+   1452
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000EE0",
+  "offset": 3808,
+  "size": 97,
+  "max": 96,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{br}{color:13}迷宮と同じように、{br}この塔にも『守護界』があり、{br}楽園守護者がいるのだろうか…………{press}",
+  "ptr": [
+   1456
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000F41",
+  "offset": 3905,
+  "size": 85,
+  "max": 84,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{br}{color:13}この塔への入口は、{br}迷宮の深きところにある…………{br}そう感じるぜ…………{press}",
+  "ptr": [
+   1460
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000F96",
+  "offset": 3990,
+  "size": 78,
+  "max": 77,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{br}{color:13}『楽園守護騎士』は、この塔にいる……{br}…………間違いない…………{press}",
+  "ptr": [
+   1464
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_000FE4",
+  "offset": 4068,
+  "size": 90,
+  "max": 89,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{br}{color:13}地下１９階…………迷宮の最下層…………{br}そこから、この塔に入っていけるぜ……{press}",
+  "ptr": [
+   1468
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_00103E",
+  "offset": 4158,
+  "size": 111,
+  "max": 110,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{br}{color:13}遠くから眺めるだけではわからない……{br}この迷宮とは違う…………{br}『封印王』の力を強く感ずる場所……{press}",
+  "ptr": [
+   1472
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_0010AD",
+  "offset": 4269,
+  "size": 105,
+  "max": 104,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{br}{color:13}『楽園守護騎士』との闘いを越え{br}夢の塔の最上階を目指す。{br}その果てに、何があるというのか……{press}",
+  "ptr": [
+   1476
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_001116",
+  "offset": 4374,
+  "size": 56,
+  "max": 55,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{br}{color:13}この塔は、{br}一体、何階まであるのだろうか。{press}",
+  "ptr": [
+   1480
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_00114E",
+  "offset": 4430,
+  "size": 62,
+  "max": 61,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{br}{color:13}妖術士の魂は、{br}あといくつ封じられてるのだろう。{press}",
+  "ptr": [
+   1484
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_00118C",
+  "offset": 4492,
+  "size": 74,
+  "max": 73,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{br}{color:13}この塔こそ、魔界の中枢。{br}全ての秘密は、ここにあるのだろう。{press}",
+  "ptr": [
+   1488
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_0011D6",
+  "offset": 4566,
+  "size": 74,
+  "max": 73,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{br}{color:13}最上階こそ、魔界を統べる者の世界。{br}まさに、魔界そのものだ。{press}",
+  "ptr": [
+   1492
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_001220",
+  "offset": 4640,
+  "size": 105,
+  "max": 104,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{br}{color:14}……ここは、魔界の展望台…………{br}魔界の奥に屹立するという{br}伝説の塔が見えるでしょう…………{press}",
+  "ptr": [
+   1496
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_001289",
+  "offset": 4745,
+  "size": 76,
+  "max": 75,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{br}{color:14}………………この塔から、{br}とても強い封印の力を感じるわ…………{press}",
+  "ptr": [
+   1500
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_0012D5",
+  "offset": 4821,
+  "size": 95,
+  "max": 94,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{br}{color:14}迷宮と同じように、{br}この塔にも『守護界』があり、{br}楽園守護者がいるのかしら…………{press}",
+  "ptr": [
+   1504
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_001334",
+  "offset": 4916,
+  "size": 85,
+  "max": 84,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{br}{color:14}この塔への入口は、{br}迷宮の深きところにある…………{br}そう感じるわ…………{press}",
+  "ptr": [
+   1508
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_001389",
+  "offset": 5001,
+  "size": 80,
+  "max": 79,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{br}{color:14}『楽園守護騎士』は、この塔にいる……{br}…………間違いないわ…………{press}",
+  "ptr": [
+   1512
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_0013D9",
+  "offset": 5081,
+  "size": 90,
+  "max": 89,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{br}{color:14}地下１９階…………迷宮の最下層…………{br}そこから、この塔に入っていけるわ……{press}",
+  "ptr": [
+   1516
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_001433",
+  "offset": 5171,
+  "size": 111,
+  "max": 110,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{br}{color:14}遠くから眺めるだけではわからない……{br}この迷宮とは違う…………{br}『封印王』の力を強く感ずる場所……{press}",
+  "ptr": [
+   1520
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_0014A2",
+  "offset": 5282,
+  "size": 115,
+  "max": 114,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{br}{color:14}『楽園守護騎士』との闘いを越え{br}夢の塔の最上階を目指していく。{br}その果てに、何が待つというのかしら……{press}",
+  "ptr": [
+   1524
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_001515",
+  "offset": 5397,
+  "size": 54,
+  "max": 53,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{br}{color:14}この塔は、{br}一体、何階まであるのかしら。{press}",
+  "ptr": [
+   1528
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_00154B",
+  "offset": 5451,
+  "size": 62,
+  "max": 61,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{br}{color:14}妖術士の魂は、{br}あといくつ封じられてるのかしら。{press}",
+  "ptr": [
+   1532
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_001589",
+  "offset": 5513,
+  "size": 74,
+  "max": 73,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{br}{color:14}この塔こそ、魔界の中枢。{br}全ての秘密は、ここにあるはずだわ。{press}",
+  "ptr": [
+   1536
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_0015D3",
+  "offset": 5587,
+  "size": 76,
+  "max": 75,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{br}{color:14}最上階こそ、魔界を統べる者の世界。{br}憎むべき、魔界そのものよ。{press}",
+  "ptr": [
+   1540
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu02_00161F",
+  "offset": 5663,
+  "size": 41,
+  "max": 40,
+  "box": "dialogue",
+  "jp": "{clear}{color:00}×ボタンで、展望台から退室できます。{press}",
+  "ptr": [
+   1544
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,10264 @@
+[
+ {
+  "id": "exe_001440",
+  "offset": 5184,
+  "size": 11,
+  "max": 10,
+  "box": "area",
+  "jp": "塔への通路",
+  "ptr": [
+   336156
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00144C",
+  "offset": 5196,
+  "size": 13,
+  "max": 12,
+  "box": "area",
+  "jp": "カットアップ",
+  "ptr": [
+   336116,
+   336120,
+   336124,
+   336128,
+   336132,
+   336136,
+   336140,
+   336144,
+   336148,
+   336152
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00145C",
+  "offset": 5212,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "迷宮入口",
+  "ptr": [
+   336108
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001468",
+  "offset": 5224,
+  "size": 13,
+  "max": 12,
+  "box": "area",
+  "jp": "夢の塔１３階",
+  "ptr": [
+   336088
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001478",
+  "offset": 5240,
+  "size": 13,
+  "max": 12,
+  "box": "area",
+  "jp": "夢の塔１２階",
+  "ptr": [
+   336084
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001488",
+  "offset": 5256,
+  "size": 13,
+  "max": 12,
+  "box": "area",
+  "jp": "夢の塔１１階",
+  "ptr": [
+   336080,
+   336092
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001498",
+  "offset": 5272,
+  "size": 13,
+  "max": 12,
+  "box": "area",
+  "jp": "夢の塔１０階",
+  "ptr": [
+   336076
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0014A8",
+  "offset": 5288,
+  "size": 13,
+  "max": 12,
+  "box": "area",
+  "jp": "夢の塔　９階",
+  "ptr": [
+   336072
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0014B8",
+  "offset": 5304,
+  "size": 13,
+  "max": 12,
+  "box": "area",
+  "jp": "夢の塔　８階",
+  "ptr": [
+   336068
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0014C8",
+  "offset": 5320,
+  "size": 13,
+  "max": 12,
+  "box": "area",
+  "jp": "夢の塔　７階",
+  "ptr": [
+   336064
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0014D8",
+  "offset": 5336,
+  "size": 13,
+  "max": 12,
+  "box": "area",
+  "jp": "夢の塔　６階",
+  "ptr": [
+   336060
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0014E8",
+  "offset": 5352,
+  "size": 13,
+  "max": 12,
+  "box": "area",
+  "jp": "夢の塔　５階",
+  "ptr": [
+   336056
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0014F8",
+  "offset": 5368,
+  "size": 13,
+  "max": 12,
+  "box": "area",
+  "jp": "夢の塔　４階",
+  "ptr": [
+   336052
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001508",
+  "offset": 5384,
+  "size": 13,
+  "max": 12,
+  "box": "area",
+  "jp": "夢の塔　３階",
+  "ptr": [
+   336048
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001518",
+  "offset": 5400,
+  "size": 13,
+  "max": 12,
+  "box": "area",
+  "jp": "夢の塔　２階",
+  "ptr": [
+   336044,
+   336096,
+   336100,
+   336104
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001528",
+  "offset": 5416,
+  "size": 13,
+  "max": 12,
+  "box": "area",
+  "jp": "夢の塔　１階",
+  "ptr": [
+   336040
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001538",
+  "offset": 5432,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒１９階",
+  "ptr": [
+   336032
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001544",
+  "offset": 5444,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒１８階",
+  "ptr": [
+   336028
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001550",
+  "offset": 5456,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒１７階",
+  "ptr": [
+   336024
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00155C",
+  "offset": 5468,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒１６階",
+  "ptr": [
+   336020
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001568",
+  "offset": 5480,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒１５階",
+  "ptr": [
+   336016,
+   336036
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001574",
+  "offset": 5492,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒１４階",
+  "ptr": [
+   336012
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001580",
+  "offset": 5504,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒１３階",
+  "ptr": [
+   336008
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00158C",
+  "offset": 5516,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒１２階",
+  "ptr": [
+   336004
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001598",
+  "offset": 5528,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒１１階",
+  "ptr": [
+   336000
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0015A4",
+  "offset": 5540,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒１０階",
+  "ptr": [
+   335996
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0015B0",
+  "offset": 5552,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒　９階",
+  "ptr": [
+   335992
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0015BC",
+  "offset": 5564,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒　８階",
+  "ptr": [
+   335988
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0015C8",
+  "offset": 5576,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒　７階",
+  "ptr": [
+   335984
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0015D4",
+  "offset": 5588,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒　６階",
+  "ptr": [
+   335980
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0015E0",
+  "offset": 5600,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒　５階",
+  "ptr": [
+   335976
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0015EC",
+  "offset": 5612,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒　４階",
+  "ptr": [
+   335972
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0015F8",
+  "offset": 5624,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒　３階",
+  "ptr": [
+   335968
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001604",
+  "offset": 5636,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒　２階",
+  "ptr": [
+   335964
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001610",
+  "offset": 5648,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "黒　１階",
+  "ptr": [
+   335960
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00161C",
+  "offset": 5660,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青１９階",
+  "ptr": [
+   335952
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001628",
+  "offset": 5672,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青１８階",
+  "ptr": [
+   335948
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001634",
+  "offset": 5684,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青１７階",
+  "ptr": [
+   335944
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001640",
+  "offset": 5696,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青１６階",
+  "ptr": [
+   335940
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00164C",
+  "offset": 5708,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青１５階",
+  "ptr": [
+   335936,
+   335956
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001658",
+  "offset": 5720,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青１４階",
+  "ptr": [
+   335932
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001664",
+  "offset": 5732,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青１３階",
+  "ptr": [
+   335928
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001670",
+  "offset": 5744,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青１２階",
+  "ptr": [
+   335924
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00167C",
+  "offset": 5756,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青１１階",
+  "ptr": [
+   335920
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001688",
+  "offset": 5768,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青１０階",
+  "ptr": [
+   335916
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001694",
+  "offset": 5780,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青　９階",
+  "ptr": [
+   335912
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0016A0",
+  "offset": 5792,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青　８階",
+  "ptr": [
+   335908
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0016AC",
+  "offset": 5804,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青　７階",
+  "ptr": [
+   335904
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0016B8",
+  "offset": 5816,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青　６階",
+  "ptr": [
+   335900
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0016C4",
+  "offset": 5828,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青　５階",
+  "ptr": [
+   335896
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0016D0",
+  "offset": 5840,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青　４階",
+  "ptr": [
+   335892
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0016DC",
+  "offset": 5852,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青　３階",
+  "ptr": [
+   335888
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0016E8",
+  "offset": 5864,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青　２階",
+  "ptr": [
+   335884
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0016F4",
+  "offset": 5876,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "青　１階",
+  "ptr": [
+   335880
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001700",
+  "offset": 5888,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白１９階",
+  "ptr": [
+   335872
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00170C",
+  "offset": 5900,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白１８階",
+  "ptr": [
+   335868
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001718",
+  "offset": 5912,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白１７階",
+  "ptr": [
+   335864
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001724",
+  "offset": 5924,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白１６階",
+  "ptr": [
+   335860
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001730",
+  "offset": 5936,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白１５階",
+  "ptr": [
+   335856,
+   335876
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00173C",
+  "offset": 5948,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白１４階",
+  "ptr": [
+   335852
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001748",
+  "offset": 5960,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白１３階",
+  "ptr": [
+   335848
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001754",
+  "offset": 5972,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白１２階",
+  "ptr": [
+   335844
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001760",
+  "offset": 5984,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白１１階",
+  "ptr": [
+   335840
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00176C",
+  "offset": 5996,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白１０階",
+  "ptr": [
+   335836
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001778",
+  "offset": 6008,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白　９階",
+  "ptr": [
+   335832
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001784",
+  "offset": 6020,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白　８階",
+  "ptr": [
+   335828
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001790",
+  "offset": 6032,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白　７階",
+  "ptr": [
+   335824
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00179C",
+  "offset": 6044,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白　６階",
+  "ptr": [
+   335820
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0017A8",
+  "offset": 6056,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白　５階",
+  "ptr": [
+   335816
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0017B4",
+  "offset": 6068,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白　４階",
+  "ptr": [
+   335812
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0017C0",
+  "offset": 6080,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白　３階",
+  "ptr": [
+   335808
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0017CC",
+  "offset": 6092,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白　２階",
+  "ptr": [
+   335804
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0017D8",
+  "offset": 6104,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "白　１階",
+  "ptr": [
+   335800
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0017E4",
+  "offset": 6116,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤１９階",
+  "ptr": [
+   335792
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0017F0",
+  "offset": 6128,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤１８階",
+  "ptr": [
+   335788
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0017FC",
+  "offset": 6140,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤１７階",
+  "ptr": [
+   335784
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001808",
+  "offset": 6152,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤１６階",
+  "ptr": [
+   335780
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001814",
+  "offset": 6164,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤１５階",
+  "ptr": [
+   335776,
+   335796
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001820",
+  "offset": 6176,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤１４階",
+  "ptr": [
+   335772
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00182C",
+  "offset": 6188,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤１３階",
+  "ptr": [
+   335768
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001838",
+  "offset": 6200,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤１２階",
+  "ptr": [
+   335764
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001844",
+  "offset": 6212,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤１１階",
+  "ptr": [
+   335760
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001850",
+  "offset": 6224,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤１０階",
+  "ptr": [
+   335756
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00185C",
+  "offset": 6236,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤　９階",
+  "ptr": [
+   335752
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001868",
+  "offset": 6248,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤　８階",
+  "ptr": [
+   335748
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001874",
+  "offset": 6260,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤　７階",
+  "ptr": [
+   335744
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001880",
+  "offset": 6272,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤　６階",
+  "ptr": [
+   335740
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00188C",
+  "offset": 6284,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤　５階",
+  "ptr": [
+   335736
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001898",
+  "offset": 6296,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤　４階",
+  "ptr": [
+   335732
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0018A4",
+  "offset": 6308,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤　３階",
+  "ptr": [
+   335728
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0018B0",
+  "offset": 6320,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤　２階",
+  "ptr": [
+   335724
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0018BC",
+  "offset": 6332,
+  "size": 9,
+  "max": 8,
+  "box": "area",
+  "jp": "赤　１階",
+  "ptr": [
+   335720
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0018E4",
+  "offset": 6372,
+  "size": 11,
+  "max": 10,
+  "box": "spirit",
+  "jp": "精霊・ヨウ",
+  "ptr": [
+   402760
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0018F0",
+  "offset": 6384,
+  "size": 11,
+  "max": 10,
+  "box": "spirit",
+  "jp": "精霊・イン",
+  "ptr": [
+   402756
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0018FC",
+  "offset": 6396,
+  "size": 13,
+  "max": 12,
+  "box": "spirit",
+  "jp": "夜想・カソア",
+  "ptr": [
+   402752
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00190C",
+  "offset": 6412,
+  "size": 13,
+  "max": 12,
+  "box": "spirit",
+  "jp": "黄昏・ダクロ",
+  "ptr": [
+   402748
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00191C",
+  "offset": 6428,
+  "size": 13,
+  "max": 12,
+  "box": "spirit",
+  "jp": "天恩・シリコ",
+  "ptr": [
+   402744
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00192C",
+  "offset": 6444,
+  "size": 15,
+  "max": 14,
+  "box": "spirit",
+  "jp": "暁天・イズィム",
+  "ptr": [
+   402740
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00193C",
+  "offset": 6460,
+  "size": 9,
+  "max": 8,
+  "box": "spirit",
+  "jp": "イズィム",
+  "ptr": [
+   402788
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001948",
+  "offset": 6472,
+  "size": 9,
+  "max": 8,
+  "box": "spirit",
+  "jp": "MIDNIGHT",
+  "ptr": [
+   402844,
+   402868
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001954",
+  "offset": 6484,
+  "size": 9,
+  "max": 8,
+  "box": "spirit",
+  "jp": "ALMIGHTY",
+  "ptr": [
+   402872
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001960",
+  "offset": 6496,
+  "size": 11,
+  "max": 10,
+  "box": "spirit",
+  "jp": "デスマッチ",
+  "ptr": [
+   403116
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00196C",
+  "offset": 6508,
+  "size": 19,
+  "max": 18,
+  "box": "spirit",
+  "jp": "ギャンブルマジック",
+  "ptr": [
+   403112
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001980",
+  "offset": 6528,
+  "size": 15,
+  "max": 14,
+  "box": "spirit",
+  "jp": "ハイ・マジック",
+  "ptr": [
+   403108
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001990",
+  "offset": 6544,
+  "size": 17,
+  "max": 16,
+  "box": "spirit",
+  "jp": "ミドル・マジック",
+  "ptr": [
+   403104
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0019A4",
+  "offset": 6564,
+  "size": 15,
+  "max": 14,
+  "box": "spirit",
+  "jp": "ロウ・マジック",
+  "ptr": [
+   403100
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0019B4",
+  "offset": 6580,
+  "size": 11,
+  "max": 10,
+  "box": "spirit",
+  "jp": "プアセンス",
+  "ptr": [
+   403096
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0019C0",
+  "offset": 6592,
+  "size": 19,
+  "max": 18,
+  "box": "spirit",
+  "jp": "シャープネスセンス",
+  "ptr": [
+   403092
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0019D4",
+  "offset": 6612,
+  "size": 13,
+  "max": 12,
+  "box": "spirit",
+  "jp": "ポップスター",
+  "ptr": [
+   403088
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0019E4",
+  "offset": 6628,
+  "size": 13,
+  "max": 12,
+  "box": "spirit",
+  "jp": "バッドラック",
+  "ptr": [
+   403084
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0019F4",
+  "offset": 6644,
+  "size": 15,
+  "max": 14,
+  "box": "spirit",
+  "jp": "スマートラック",
+  "ptr": [
+   403080
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001A04",
+  "offset": 6660,
+  "size": 19,
+  "max": 18,
+  "box": "spirit",
+  "jp": "グッドテンパランス",
+  "ptr": [
+   403076
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001A18",
+  "offset": 6680,
+  "size": 15,
+  "max": 14,
+  "box": "spirit",
+  "jp": "プロパビリティ",
+  "ptr": [
+   403072
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001A28",
+  "offset": 6696,
+  "size": 17,
+  "max": 16,
+  "box": "spirit",
+  "jp": "エンドオブライフ",
+  "ptr": [
+   403068
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001A3C",
+  "offset": 6716,
+  "size": 15,
+  "max": 14,
+  "box": "spirit",
+  "jp": "ラストステージ",
+  "ptr": [
+   403064
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001A4C",
+  "offset": 6732,
+  "size": 17,
+  "max": 16,
+  "box": "spirit",
+  "jp": "サディスティック",
+  "ptr": [
+   403060
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001A60",
+  "offset": 6752,
+  "size": 17,
+  "max": 16,
+  "box": "spirit",
+  "jp": "マゾヒスティック",
+  "ptr": [
+   403056
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001A74",
+  "offset": 6772,
+  "size": 15,
+  "max": 14,
+  "box": "spirit",
+  "jp": "リターンアップ",
+  "ptr": [
+   403052
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001A84",
+  "offset": 6788,
+  "size": 19,
+  "max": 18,
+  "box": "spirit",
+  "jp": "グラマラスカテゴリ",
+  "ptr": [
+   403048
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001A98",
+  "offset": 6808,
+  "size": 15,
+  "max": 14,
+  "box": "spirit",
+  "jp": "ノーエフェクト",
+  "ptr": [
+   403044
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001AA8",
+  "offset": 6824,
+  "size": 15,
+  "max": 14,
+  "box": "spirit",
+  "jp": "イニシアティブ",
+  "ptr": [
+   403040
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001AB8",
+  "offset": 6840,
+  "size": 13,
+  "max": 12,
+  "box": "spirit",
+  "jp": "ビッグブラフ",
+  "ptr": [
+   403036
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001AC8",
+  "offset": 6856,
+  "size": 9,
+  "max": 8,
+  "box": "spirit",
+  "jp": "リターン",
+  "ptr": [
+   403032
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001AD4",
+  "offset": 6868,
+  "size": 13,
+  "max": 12,
+  "box": "spirit",
+  "jp": "スキルシール",
+  "ptr": [
+   403148
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001AE4",
+  "offset": 6884,
+  "size": 13,
+  "max": 12,
+  "box": "spirit",
+  "jp": "ムーブシール",
+  "ptr": [
+   403144
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001AF4",
+  "offset": 6900,
+  "size": 17,
+  "max": 16,
+  "box": "spirit",
+  "jp": "プロテクトシール",
+  "ptr": [
+   403140
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001B08",
+  "offset": 6920,
+  "size": 15,
+  "max": 14,
+  "box": "spirit",
+  "jp": "ドラッグシール",
+  "ptr": [
+   403136
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001B18",
+  "offset": 6936,
+  "size": 19,
+  "max": 18,
+  "box": "spirit",
+  "jp": "アクセサリーシール",
+  "ptr": [
+   403132
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001B2C",
+  "offset": 6956,
+  "size": 15,
+  "max": 14,
+  "box": "spirit",
+  "jp": "ウェポンシール",
+  "ptr": [
+   403128
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001B3C",
+  "offset": 6972,
+  "size": 13,
+  "max": 12,
+  "box": "spirit",
+  "jp": "コードシール",
+  "ptr": [
+   403124
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001B4C",
+  "offset": 6988,
+  "size": 9,
+  "max": 8,
+  "box": "spirit",
+  "jp": "イーリス",
+  "ptr": [
+   403396
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_001B58",
+  "offset": 7000,
+  "size": 15,
+  "max": 14,
+  "box": "spirit",
+  "jp": "イーリス・ニケ",
+  "ptr": [
+   403392
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002C2C",
+  "offset": 11308,
+  "size": 21,
+  "max": 20,
+  "box": "item",
+  "jp": "＜　アイテム名　　＞",
+  "ptr": [
+   9568,
+   9652,
+   9736,
+   9820,
+   9868,
+   9880,
+   9892,
+   9904,
+   9916,
+   9928,
+   9940,
+   10252,
+   10264,
+   10276,
+   10288,
+   10300,
+   10312,
+   10324,
+   10336,
+   10348,
+   10360,
+   10528,
+   10600,
+   10672,
+   10744,
+   11092,
+   11104,
+   11236,
+   11248,
+   11260,
+   11272
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002C41",
+  "offset": 11329,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "火水晶の指輪",
+  "ptr": [
+   7048
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002C4E",
+  "offset": 11342,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "炎水晶の指輪",
+  "ptr": [
+   7060
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002C5B",
+  "offset": 11355,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "光水晶の指輪",
+  "ptr": [
+   7072
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002C68",
+  "offset": 11368,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "輝き水晶の指輪",
+  "ptr": [
+   7084
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002C77",
+  "offset": 11383,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "冷気水晶の指輪",
+  "ptr": [
+   7096
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002C86",
+  "offset": 11398,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "凍気水晶の指輪",
+  "ptr": [
+   7108
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002C95",
+  "offset": 11413,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "暗い水晶の指輪",
+  "ptr": [
+   7120
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002CA4",
+  "offset": 11428,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "闇水晶の指輪",
+  "ptr": [
+   7132
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002CB1",
+  "offset": 11441,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "陽光水晶の指輪",
+  "ptr": [
+   7144
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002CC0",
+  "offset": 11456,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "月光水晶の指輪",
+  "ptr": [
+   7156
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002CCF",
+  "offset": 11471,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "炎真珠の指輪",
+  "ptr": [
+   7168
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002CDC",
+  "offset": 11484,
+  "size": 21,
+  "max": 20,
+  "box": "item",
+  "jp": "イズィムの赤石の指輪",
+  "ptr": [
+   7180
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002CF1",
+  "offset": 11505,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "光真珠の指輪",
+  "ptr": [
+   7192
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002CFE",
+  "offset": 11518,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "シリコの白石の指輪",
+  "ptr": [
+   7204
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002D11",
+  "offset": 11537,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "氷真珠の指輪",
+  "ptr": [
+   7216
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002D1E",
+  "offset": 11550,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "ダクロの青石の指輪",
+  "ptr": [
+   7228
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002D31",
+  "offset": 11569,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "闇真珠の指輪",
+  "ptr": [
+   7240
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002D3E",
+  "offset": 11582,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "カソアの黒石の指輪",
+  "ptr": [
+   7252
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002D51",
+  "offset": 11601,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "雑念の指輪",
+  "ptr": [
+   7264
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002D5C",
+  "offset": 11612,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "禁飾の指輪",
+  "ptr": [
+   7276
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002D67",
+  "offset": 11623,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "禁武の指輪",
+  "ptr": [
+   7288
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002D72",
+  "offset": 11634,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "停止の指輪",
+  "ptr": [
+   7300
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002D7D",
+  "offset": 11645,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "細菌の指輪",
+  "ptr": [
+   7312
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002D88",
+  "offset": 11656,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "敏感の指輪",
+  "ptr": [
+   7324
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002D93",
+  "offset": 11667,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "押戻の指輪",
+  "ptr": [
+   7336
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002D9E",
+  "offset": 11678,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "ネオンリング",
+  "ptr": [
+   7348
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002DAB",
+  "offset": 11691,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "ダブルネオン",
+  "ptr": [
+   7360
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002DB8",
+  "offset": 11704,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "フォトンリング",
+  "ptr": [
+   7372
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002DC7",
+  "offset": 11719,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "ダブルフォトン",
+  "ptr": [
+   7384
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002DD6",
+  "offset": 11734,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "アークリング",
+  "ptr": [
+   7396
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002DE3",
+  "offset": 11747,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "ハイアーク",
+  "ptr": [
+   7408
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002DEE",
+  "offset": 11758,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "トリックリング",
+  "ptr": [
+   7420
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002DFD",
+  "offset": 11773,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "ハイトリック",
+  "ptr": [
+   7432
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002E0A",
+  "offset": 11786,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "炎地の幻翼",
+  "ptr": [
+   7444
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002E15",
+  "offset": 11797,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "炎空の幻翼",
+  "ptr": [
+   7456
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002E20",
+  "offset": 11808,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "光地の幻翼",
+  "ptr": [
+   7468
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002E2B",
+  "offset": 11819,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "光空の幻翼",
+  "ptr": [
+   7480
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002E36",
+  "offset": 11830,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "氷地の幻翼",
+  "ptr": [
+   7492
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002E41",
+  "offset": 11841,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "氷空の幻翼",
+  "ptr": [
+   7504
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002E4C",
+  "offset": 11852,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "闇地の幻翼",
+  "ptr": [
+   7516
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002E57",
+  "offset": 11863,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "闇空の幻翼",
+  "ptr": [
+   7528
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002E62",
+  "offset": 11874,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "陽光の幻翼",
+  "ptr": [
+   7540
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002E6D",
+  "offset": 11885,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "月光の幻翼",
+  "ptr": [
+   7552
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002E78",
+  "offset": 11896,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "スカルコール",
+  "ptr": [
+   7564
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002E85",
+  "offset": 11909,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "スカルメモリー",
+  "ptr": [
+   7576
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002E94",
+  "offset": 11924,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "スカルウィル",
+  "ptr": [
+   7588
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002EA1",
+  "offset": 11937,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "スカルクラウン",
+  "ptr": [
+   7600
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002EB0",
+  "offset": 11952,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "火の盾の指輪",
+  "ptr": [
+   7612
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002EBD",
+  "offset": 11965,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "光の盾の指輪",
+  "ptr": [
+   7624
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002ECA",
+  "offset": 11978,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "冷気の盾の指輪",
+  "ptr": [
+   7636
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002ED9",
+  "offset": 11993,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "暗い盾の指輪",
+  "ptr": [
+   7648
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002EE6",
+  "offset": 12006,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "キリコ",
+  "ptr": [
+   7660
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002EED",
+  "offset": 12013,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "デルヴォー",
+  "ptr": [
+   7672
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002EF8",
+  "offset": 12024,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "エミール",
+  "ptr": [
+   7684
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002F01",
+  "offset": 12033,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "ツグジ",
+  "ptr": [
+   7696
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002F08",
+  "offset": 12040,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "エゴン",
+  "ptr": [
+   7708
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002F0F",
+  "offset": 12047,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "ギュスタヴ",
+  "ptr": [
+   7720
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002F1A",
+  "offset": 12058,
+  "size": 5,
+  "max": 4,
+  "box": "item",
+  "jp": "バロ",
+  "ptr": [
+   7732
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002F1F",
+  "offset": 12063,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "雑念の盾の指輪",
+  "ptr": [
+   7744
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002F2E",
+  "offset": 12078,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "禁飾の盾の指輪",
+  "ptr": [
+   7756
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002F3D",
+  "offset": 12093,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "禁武の盾の指輪",
+  "ptr": [
+   7768
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002F4C",
+  "offset": 12108,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "停止の盾の指輪",
+  "ptr": [
+   7780
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002F5B",
+  "offset": 12123,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "細菌の盾の指輪",
+  "ptr": [
+   7792
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002F6A",
+  "offset": 12138,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "敏感の盾の指輪",
+  "ptr": [
+   7804
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002F79",
+  "offset": 12153,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "押戻の盾の指輪",
+  "ptr": [
+   7816
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002F88",
+  "offset": 12168,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "オピウムリング",
+  "ptr": [
+   7828
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002F97",
+  "offset": 12183,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "オピウムリングＧ",
+  "ptr": [
+   7840
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002FA8",
+  "offset": 12200,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "ソーンリング",
+  "ptr": [
+   7852
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002FB5",
+  "offset": 12213,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "ソーンリングＧ",
+  "ptr": [
+   7864
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002FC4",
+  "offset": 12228,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "ブラッドリング",
+  "ptr": [
+   7876
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002FD3",
+  "offset": 12243,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ブラッドリングＧ",
+  "ptr": [
+   7888
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002FE4",
+  "offset": 12260,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "ピュアリング",
+  "ptr": [
+   7900
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_002FF1",
+  "offset": 12273,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "ピュアリングＧ",
+  "ptr": [
+   7912
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003000",
+  "offset": 12288,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "フライングリング",
+  "ptr": [
+   7924
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003011",
+  "offset": 12305,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "ライヤーリング",
+  "ptr": [
+   7936
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003020",
+  "offset": 12320,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ハーメルンリング",
+  "ptr": [
+   7948
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003031",
+  "offset": 12337,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "オルフェウスリング",
+  "ptr": [
+   7960
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003044",
+  "offset": 12356,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "アルカディアリング",
+  "ptr": [
+   7972
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003057",
+  "offset": 12375,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "青の音叉の指輪",
+  "ptr": [
+   7984
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003066",
+  "offset": 12390,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "黒の音叉の指輪",
+  "ptr": [
+   7996
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003075",
+  "offset": 12405,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "赤の音叉の指輪",
+  "ptr": [
+   8008
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003084",
+  "offset": 12420,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "白の音叉の指輪",
+  "ptr": [
+   8020
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003093",
+  "offset": 12435,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "セラミックオピウム",
+  "ptr": [
+   8032
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0030A6",
+  "offset": 12454,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "セラミックピュア",
+  "ptr": [
+   8044
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0030B7",
+  "offset": 12471,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "セラミックソーン",
+  "ptr": [
+   8056
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0030C8",
+  "offset": 12488,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "セラミックブラッド",
+  "ptr": [
+   8068
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0030DB",
+  "offset": 12507,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "幸運と忍耐の指輪",
+  "ptr": [
+   8080
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0030EC",
+  "offset": 12524,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "タイムハーフ",
+  "ptr": [
+   8092
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0030F9",
+  "offset": 12537,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "タイムゼロ",
+  "ptr": [
+   8104
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003104",
+  "offset": 12548,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "スターステップ",
+  "ptr": [
+   8116
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003113",
+  "offset": 12563,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "ロマンティック",
+  "ptr": [
+   8128
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003122",
+  "offset": 12578,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "エキセントリック",
+  "ptr": [
+   8140
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003133",
+  "offset": 12595,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ブラインドタッチ",
+  "ptr": [
+   8152
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003144",
+  "offset": 12612,
+  "size": 21,
+  "max": 20,
+  "box": "item",
+  "jp": "パーフェクトワールド",
+  "ptr": [
+   8164
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003159",
+  "offset": 12633,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "エターナルワールド",
+  "ptr": [
+   8176
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00316C",
+  "offset": 12652,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "炎回復の指輪",
+  "ptr": [
+   8188
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003179",
+  "offset": 12665,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "炎楽園の指輪",
+  "ptr": [
+   8200
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003186",
+  "offset": 12678,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "光回復の指輪",
+  "ptr": [
+   8212
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003193",
+  "offset": 12691,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "光楽園の指輪",
+  "ptr": [
+   8224
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0031A0",
+  "offset": 12704,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "氷回復の指輪",
+  "ptr": [
+   8236
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0031AD",
+  "offset": 12717,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "氷楽園の指輪",
+  "ptr": [
+   8248
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0031BA",
+  "offset": 12730,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "闇回復の指輪",
+  "ptr": [
+   8260
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0031C7",
+  "offset": 12743,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "闇楽園の指輪",
+  "ptr": [
+   8272
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0031D4",
+  "offset": 12756,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "マシウルの指輪",
+  "ptr": [
+   8284
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0031E3",
+  "offset": 12771,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "デジデリオの指輪",
+  "ptr": [
+   8296
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0031F4",
+  "offset": 12788,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "ゴーストリング",
+  "ptr": [
+   8308
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003203",
+  "offset": 12803,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ディープゴースト",
+  "ptr": [
+   8320
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003214",
+  "offset": 12820,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "イーリス",
+  "ptr": [
+   8332
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00321D",
+  "offset": 12829,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "Ｒの指輪",
+  "ptr": [
+   8344
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003226",
+  "offset": 12838,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "Ａの指輪",
+  "ptr": [
+   8356
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00322F",
+  "offset": 12847,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "Ｉの指輪",
+  "ptr": [
+   8368
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003238",
+  "offset": 12856,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "Ｎの指輪",
+  "ptr": [
+   8380
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003241",
+  "offset": 12865,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "Ｂの指輪",
+  "ptr": [
+   8392
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00324A",
+  "offset": 12874,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "Ｏの指輪",
+  "ptr": [
+   8404
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003253",
+  "offset": 12883,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "Ｗの指輪",
+  "ptr": [
+   8416
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00325C",
+  "offset": 12892,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "奇跡の涙",
+  "ptr": [
+   8428
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003265",
+  "offset": 12901,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "子年の根付",
+  "ptr": [
+   8440
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003270",
+  "offset": 12912,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "丑年の根付",
+  "ptr": [
+   8452
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00327B",
+  "offset": 12923,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "寅年の根付",
+  "ptr": [
+   8464
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003286",
+  "offset": 12934,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "卯年の根付",
+  "ptr": [
+   8476
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003291",
+  "offset": 12945,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "辰年の根付",
+  "ptr": [
+   8488
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00329C",
+  "offset": 12956,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "巳年の根付",
+  "ptr": [
+   8500
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0032A7",
+  "offset": 12967,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "午年の根付",
+  "ptr": [
+   8512
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0032B2",
+  "offset": 12978,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "未年の根付",
+  "ptr": [
+   8524
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0032BD",
+  "offset": 12989,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "申年の根付",
+  "ptr": [
+   8536
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0032C8",
+  "offset": 13000,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "酉年の根付",
+  "ptr": [
+   8548
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0032D3",
+  "offset": 13011,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "戌年の根付",
+  "ptr": [
+   8560
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0032DE",
+  "offset": 13022,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "亥年の根付",
+  "ptr": [
+   8572
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0032E9",
+  "offset": 13033,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "虹王の封印石",
+  "ptr": [
+   8584
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0032F6",
+  "offset": 13046,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "虹王の封印石",
+  "ptr": [
+   8596
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003303",
+  "offset": 13059,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "虹王の封印石",
+  "ptr": [
+   8608
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003310",
+  "offset": 13072,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "虹王の封印石",
+  "ptr": [
+   8620
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00331D",
+  "offset": 13085,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "ハエの呪い",
+  "ptr": [
+   8632
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003328",
+  "offset": 13096,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "油虫の呪い",
+  "ptr": [
+   8644
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003333",
+  "offset": 13107,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "さびた指輪",
+  "ptr": [
+   8656
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00333E",
+  "offset": 13118,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "さびた指輪",
+  "ptr": [
+   8668
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003349",
+  "offset": 13129,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "灼熱の申子",
+  "ptr": [
+   8680
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003354",
+  "offset": 13140,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "魔道王の盾",
+  "ptr": [
+   8692
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00335F",
+  "offset": 13151,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "アモール",
+  "ptr": [
+   8704
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003368",
+  "offset": 13160,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "クワトロ",
+  "ptr": [
+   8716
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003371",
+  "offset": 13169,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "超人の指",
+  "ptr": [
+   8728
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00337A",
+  "offset": 13178,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "霸王の指",
+  "ptr": [
+   8740
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003383",
+  "offset": 13187,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "炎の盾の指輪",
+  "ptr": [
+   8752
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003390",
+  "offset": 13200,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "輝きの盾の指輪",
+  "ptr": [
+   8764
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00339F",
+  "offset": 13215,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "凍気の盾の指輪",
+  "ptr": [
+   8776
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0033AE",
+  "offset": 13230,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "闇の盾の指輪",
+  "ptr": [
+   8788
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0033BB",
+  "offset": 13243,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "リラックスリング",
+  "ptr": [
+   8800
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0033CC",
+  "offset": 13260,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "ホリデーリング",
+  "ptr": [
+   8812
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0033DB",
+  "offset": 13275,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "バカンスリング",
+  "ptr": [
+   8824
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0033EA",
+  "offset": 13290,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "ネオンプレート",
+  "ptr": [
+   8836
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0033F9",
+  "offset": 13305,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "ネオンウイング",
+  "ptr": [
+   8848
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003408",
+  "offset": 13320,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "フォトンチューブ",
+  "ptr": [
+   8860
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003419",
+  "offset": 13337,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "フォトンウイング",
+  "ptr": [
+   8872
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00342A",
+  "offset": 13354,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "アークプール",
+  "ptr": [
+   8884
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003437",
+  "offset": 13367,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "アークファースネス",
+  "ptr": [
+   8896
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00344A",
+  "offset": 13386,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ディープストーン",
+  "ptr": [
+   8908
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00345B",
+  "offset": 13403,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "アビスストーン",
+  "ptr": [
+   8920
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00346A",
+  "offset": 13418,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "炎力の腕輪",
+  "ptr": [
+   8932
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003475",
+  "offset": 13429,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "火食鳥",
+  "ptr": [
+   8944
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00347C",
+  "offset": 13436,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "光力の腕輪",
+  "ptr": [
+   8956
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003487",
+  "offset": 13447,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "聖白蛇",
+  "ptr": [
+   8968
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00348E",
+  "offset": 13454,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "氷力の腕輪",
+  "ptr": [
+   8980
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003499",
+  "offset": 13465,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "氷眼狼",
+  "ptr": [
+   8992
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0034A0",
+  "offset": 13472,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "闇力の腕輪",
+  "ptr": [
+   9004
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0034AB",
+  "offset": 13483,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "闇蝙蝠",
+  "ptr": [
+   9016
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0034B2",
+  "offset": 13490,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "フレイムエンブレム",
+  "ptr": [
+   9028
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0034C5",
+  "offset": 13509,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "ホーリーエンブレム",
+  "ptr": [
+   9040
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0034D8",
+  "offset": 13528,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "アイスエンブレム",
+  "ptr": [
+   9052
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0034E9",
+  "offset": 13545,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "イビルエンブレム",
+  "ptr": [
+   9064
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0034FA",
+  "offset": 13562,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "安楽の夢見",
+  "ptr": [
+   9076
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003505",
+  "offset": 13573,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "至福の護り手",
+  "ptr": [
+   9088
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003512",
+  "offset": 13586,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "幸福なる生贄",
+  "ptr": [
+   9100
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00351F",
+  "offset": 13599,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "栄光の手",
+  "ptr": [
+   9112
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003528",
+  "offset": 13608,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "怒りの手",
+  "ptr": [
+   9124
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003531",
+  "offset": 13617,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "崇拝の手",
+  "ptr": [
+   9136
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00353A",
+  "offset": 13626,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "知恵の手",
+  "ptr": [
+   9148
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003543",
+  "offset": 13635,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "憎しみの手",
+  "ptr": [
+   9160
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00354E",
+  "offset": 13646,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "栄光の果て",
+  "ptr": [
+   9172
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003559",
+  "offset": 13657,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "怒りの果て",
+  "ptr": [
+   9184
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003564",
+  "offset": 13668,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "崇拝の果て",
+  "ptr": [
+   9196
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00356F",
+  "offset": 13679,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "知恵の果て",
+  "ptr": [
+   9208
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00357A",
+  "offset": 13690,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "憎しみの果て",
+  "ptr": [
+   9220
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003587",
+  "offset": 13703,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "咆哮する魔唇",
+  "ptr": [
+   9232
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003594",
+  "offset": 13716,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "賛える魔唇",
+  "ptr": [
+   9244
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00359F",
+  "offset": 13727,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "呟く魔唇",
+  "ptr": [
+   9256
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0035A8",
+  "offset": 13736,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "悶える魔唇",
+  "ptr": [
+   9268
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0035B3",
+  "offset": 13747,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "封じられし魔唇",
+  "ptr": [
+   9280
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0035C2",
+  "offset": 13762,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "怒りの魔眼",
+  "ptr": [
+   9292
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0035CD",
+  "offset": 13773,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "崇拝の魔眼",
+  "ptr": [
+   9304
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0035D8",
+  "offset": 13784,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "妄想の魔眼",
+  "ptr": [
+   9316
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0035E3",
+  "offset": 13795,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "呪いの魔眼",
+  "ptr": [
+   9328
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0035EE",
+  "offset": 13806,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "精霊の魔眼",
+  "ptr": [
+   9340
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0035F9",
+  "offset": 13817,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "アンダーレッド",
+  "ptr": [
+   9352
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003608",
+  "offset": 13832,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "アンダーホワイト",
+  "ptr": [
+   9364
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003619",
+  "offset": 13849,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "アンダーブルー",
+  "ptr": [
+   9376
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003628",
+  "offset": 13864,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "アンダーブラック",
+  "ptr": [
+   9388
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003639",
+  "offset": 13881,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "シャドウイーター",
+  "ptr": [
+   9400
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00364A",
+  "offset": 13898,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "ソウルイーター",
+  "ptr": [
+   9412
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003659",
+  "offset": 13913,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "ヴィントの腕輪",
+  "ptr": [
+   9424
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003668",
+  "offset": 13928,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "虚ろなる魂",
+  "ptr": [
+   9436
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003673",
+  "offset": 13939,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "干支の腕輪",
+  "ptr": [
+   9448
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00367E",
+  "offset": 13950,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "蜘蛛の呪い",
+  "ptr": [
+   9460
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003689",
+  "offset": 13961,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "蠍の呪い",
+  "ptr": [
+   9472
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003692",
+  "offset": 13970,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "錆びついた腕輪",
+  "ptr": [
+   9484
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0036A1",
+  "offset": 13985,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "錆びついた数珠",
+  "ptr": [
+   9496
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0036B0",
+  "offset": 14000,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "爆炎の支配者",
+  "ptr": [
+   9508
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0036BD",
+  "offset": 14013,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "スエーニョ",
+  "ptr": [
+   9520
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0036C8",
+  "offset": 14024,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬２００",
+  "ptr": [
+   9532
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0036D9",
+  "offset": 14041,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬４００",
+  "ptr": [
+   9544
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0036EA",
+  "offset": 14058,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "ＬＰ回復薬１０００",
+  "ptr": [
+   9556
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0036FD",
+  "offset": 14077,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬２５％",
+  "ptr": [
+   9580
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00370E",
+  "offset": 14094,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬５０％",
+  "ptr": [
+   9592
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00371F",
+  "offset": 14111,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "ＬＰ回復薬１００％",
+  "ptr": [
+   9604
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003732",
+  "offset": 14130,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬２００",
+  "ptr": [
+   9616
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003743",
+  "offset": 14147,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬４００",
+  "ptr": [
+   9628
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003754",
+  "offset": 14164,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "ＬＰ回復薬１０００",
+  "ptr": [
+   9640
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003767",
+  "offset": 14183,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬２５％",
+  "ptr": [
+   9664
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003778",
+  "offset": 14200,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬５０％",
+  "ptr": [
+   9676
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003789",
+  "offset": 14217,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "ＬＰ回復薬１００％",
+  "ptr": [
+   9688
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00379C",
+  "offset": 14236,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬２００",
+  "ptr": [
+   9700
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0037AD",
+  "offset": 14253,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬４００",
+  "ptr": [
+   9712
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0037BE",
+  "offset": 14270,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "ＬＰ回復薬１０００",
+  "ptr": [
+   9724
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0037D1",
+  "offset": 14289,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬２５％",
+  "ptr": [
+   9748
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0037E2",
+  "offset": 14306,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬５０％",
+  "ptr": [
+   9760
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0037F3",
+  "offset": 14323,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "ＬＰ回復薬１００％",
+  "ptr": [
+   9772
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003806",
+  "offset": 14342,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬２００",
+  "ptr": [
+   9784
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003817",
+  "offset": 14359,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬４００",
+  "ptr": [
+   9796
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003828",
+  "offset": 14376,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "ＬＰ回復薬１０００",
+  "ptr": [
+   9808
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00383B",
+  "offset": 14395,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬２５％",
+  "ptr": [
+   9832
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00384C",
+  "offset": 14412,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ＬＰ回復薬５０％",
+  "ptr": [
+   9844
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00385D",
+  "offset": 14429,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "ＬＰ回復薬１００％",
+  "ptr": [
+   9856
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003870",
+  "offset": 14448,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "異常解消薬",
+  "ptr": [
+   9952
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00387B",
+  "offset": 14459,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "ワクチン",
+  "ptr": [
+   9964
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003884",
+  "offset": 14468,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "加力剤・３ｍｉｎ",
+  "ptr": [
+   9976
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003895",
+  "offset": 14485,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "加力剤・９ｍｉｎ",
+  "ptr": [
+   9988
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0038A6",
+  "offset": 14502,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "加命剤・６ｍｉｎ",
+  "ptr": [
+   10000
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0038B7",
+  "offset": 14519,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "加命剤・１８ｍｉｎ",
+  "ptr": [
+   10012
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0038CA",
+  "offset": 14538,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "加術剤・３ｍｉｎ",
+  "ptr": [
+   10024
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0038DB",
+  "offset": 14555,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "加術剤・９ｍｉｎ",
+  "ptr": [
+   10036
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0038EC",
+  "offset": 14572,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "加速剤・３ｍｉｎ",
+  "ptr": [
+   10048
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0038FD",
+  "offset": 14589,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "加速剤・９ｍｉｎ",
+  "ptr": [
+   10060
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00390E",
+  "offset": 14606,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "加全剤・３ｍｉｎ",
+  "ptr": [
+   10072
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00391F",
+  "offset": 14623,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "加全剤・９ｍｉｎ",
+  "ptr": [
+   10084
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003930",
+  "offset": 14640,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "超加全剤・３ｍｉｎ",
+  "ptr": [
+   10096
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003943",
+  "offset": 14659,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "超加全剤・９ｍｉｎ",
+  "ptr": [
+   10108
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003956",
+  "offset": 14678,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "超加力剤・３ｍｉｎ",
+  "ptr": [
+   10120
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003969",
+  "offset": 14697,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "超加力剤・９ｍｉｎ",
+  "ptr": [
+   10132
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00397C",
+  "offset": 14716,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "超加命剤・６ｍｉｎ",
+  "ptr": [
+   10144
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00398F",
+  "offset": 14735,
+  "size": 21,
+  "max": 20,
+  "box": "item",
+  "jp": "超加命剤・１８ｍｉｎ",
+  "ptr": [
+   10156
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0039A4",
+  "offset": 14756,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "超加術剤・３ｍｉｎ",
+  "ptr": [
+   10168
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0039B7",
+  "offset": 14775,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "超加術剤・９ｍｉｎ",
+  "ptr": [
+   10180
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0039CA",
+  "offset": 14794,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "超加速剤・３ｍｉｎ",
+  "ptr": [
+   10192
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0039DD",
+  "offset": 14813,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "超加速剤・９ｍｉｎ",
+  "ptr": [
+   10204
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0039F0",
+  "offset": 14832,
+  "size": 5,
+  "max": 4,
+  "box": "item",
+  "jp": "ソル",
+  "ptr": [
+   10216
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0039F5",
+  "offset": 14837,
+  "size": 5,
+  "max": 4,
+  "box": "item",
+  "jp": "ルナ",
+  "ptr": [
+   10228
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0039FA",
+  "offset": 14842,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "武装回復薬",
+  "ptr": [
+   10240
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A05",
+  "offset": 14853,
+  "size": 5,
+  "max": 4,
+  "box": "item",
+  "jp": "水石",
+  "ptr": [
+   10372
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A0A",
+  "offset": 14858,
+  "size": 5,
+  "max": 4,
+  "box": "item",
+  "jp": "金石",
+  "ptr": [
+   10384
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A0F",
+  "offset": 14863,
+  "size": 5,
+  "max": 4,
+  "box": "item",
+  "jp": "火石",
+  "ptr": [
+   10396
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A14",
+  "offset": 14868,
+  "size": 5,
+  "max": 4,
+  "box": "item",
+  "jp": "木石",
+  "ptr": [
+   10408
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A19",
+  "offset": 14873,
+  "size": 5,
+  "max": 4,
+  "box": "item",
+  "jp": "土石",
+  "ptr": [
+   10420
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A1E",
+  "offset": 14878,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "天王石",
+  "ptr": [
+   10432
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A25",
+  "offset": 14885,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "海王石",
+  "ptr": [
+   10444
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A2C",
+  "offset": 14892,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "冥王石",
+  "ptr": [
+   10456
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A33",
+  "offset": 14899,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "レッドマテリアル",
+  "ptr": [
+   10468
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A44",
+  "offset": 14916,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "爆炎の刃",
+  "ptr": [
+   10480
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A4D",
+  "offset": 14925,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "バーニンググラブ",
+  "ptr": [
+   10492
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A5E",
+  "offset": 14942,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "不滅の杖",
+  "ptr": [
+   10504
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A67",
+  "offset": 14951,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "紅蓮剣",
+  "ptr": [
+   10516
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A6E",
+  "offset": 14958,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "ホワイトマテリアル",
+  "ptr": [
+   10540
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A81",
+  "offset": 14977,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "煌めきの突剣",
+  "ptr": [
+   10552
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A8E",
+  "offset": 14990,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "戒めの手袋",
+  "ptr": [
+   10564
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003A99",
+  "offset": 15001,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "道徳の杖",
+  "ptr": [
+   10576
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003AA2",
+  "offset": 15010,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "聖なる宝珠",
+  "ptr": [
+   10588
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003AAD",
+  "offset": 15021,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ブルーマテリアル",
+  "ptr": [
+   10612
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003ABE",
+  "offset": 15038,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "凍土の小剣",
+  "ptr": [
+   10624
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003AC9",
+  "offset": 15049,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "隠者の手袋",
+  "ptr": [
+   10636
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003AD4",
+  "offset": 15060,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "知識の杖",
+  "ptr": [
+   10648
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003ADD",
+  "offset": 15069,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "メビウス",
+  "ptr": [
+   10660
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003AE6",
+  "offset": 15078,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "ブラックマテリアル",
+  "ptr": [
+   10684
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003AF9",
+  "offset": 15097,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "暗黒の小刀",
+  "ptr": [
+   10696
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003B04",
+  "offset": 15108,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "禁断の手袋",
+  "ptr": [
+   10708
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003B0F",
+  "offset": 15119,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "背徳の杖",
+  "ptr": [
+   10720
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003B18",
+  "offset": 15128,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "ナイトネイル",
+  "ptr": [
+   10732
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003B25",
+  "offset": 15141,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "日輪剣",
+  "ptr": [
+   10756
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003B2C",
+  "offset": 15148,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "月光剣",
+  "ptr": [
+   10768
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003B33",
+  "offset": 15155,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "ロミオの稲妻剣",
+  "ptr": [
+   10780
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003B42",
+  "offset": 15170,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ジュリアの雷公鞭",
+  "ptr": [
+   10792
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003B53",
+  "offset": 15187,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ファイアドレイク",
+  "ptr": [
+   10804
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003B64",
+  "offset": 15204,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "ジャスティス",
+  "ptr": [
+   10816
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003B71",
+  "offset": 15217,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "イリュージョン",
+  "ptr": [
+   10828
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003B80",
+  "offset": 15232,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "ソウルスティーラー",
+  "ptr": [
+   10840
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003B93",
+  "offset": 15251,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "ファイアーアロー",
+  "ptr": [
+   10852
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003BA4",
+  "offset": 15268,
+  "size": 21,
+  "max": 20,
+  "box": "item",
+  "jp": "シャイニングショット",
+  "ptr": [
+   10864
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003BB9",
+  "offset": 15289,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "アイスアロー",
+  "ptr": [
+   10876
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003BC6",
+  "offset": 15302,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "ダークネスショット",
+  "ptr": [
+   10888
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003BD9",
+  "offset": 15321,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "亡者の牙",
+  "ptr": [
+   10900
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003BE2",
+  "offset": 15330,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "霸王の剣",
+  "ptr": [
+   10912
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003BEB",
+  "offset": 15339,
+  "size": 21,
+  "max": 20,
+  "box": "item",
+  "jp": "レインボーチェイサー",
+  "ptr": [
+   10924
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003C00",
+  "offset": 15360,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "マンティスソード",
+  "ptr": [
+   10936
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003C11",
+  "offset": 15377,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "ラスティソード",
+  "ptr": [
+   10948
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003C20",
+  "offset": 15392,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "深紅のマント",
+  "ptr": [
+   10960
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003C2D",
+  "offset": 15405,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "純白のマント",
+  "ptr": [
+   10972
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003C3A",
+  "offset": 15418,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "瑠璃色のマント",
+  "ptr": [
+   10984
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003C49",
+  "offset": 15433,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "漆黒のマント",
+  "ptr": [
+   10996
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003C56",
+  "offset": 15446,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "金色のマント",
+  "ptr": [
+   11008
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003C63",
+  "offset": 15459,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "銀色のマント",
+  "ptr": [
+   11020
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003C70",
+  "offset": 15472,
+  "size": 15,
+  "max": 14,
+  "box": "item",
+  "jp": "ラスターソード",
+  "ptr": [
+   11032
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003C7F",
+  "offset": 15487,
+  "size": 19,
+  "max": 18,
+  "box": "item",
+  "jp": "ダイヤモンドリング",
+  "ptr": [
+   11044
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003C92",
+  "offset": 15506,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "プライドジュエル",
+  "ptr": [
+   11056
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003CA3",
+  "offset": 15523,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "魔術の腕輪",
+  "ptr": [
+   11068
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003CAE",
+  "offset": 15534,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "魔術の数珠",
+  "ptr": [
+   11080
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003CB9",
+  "offset": 15545,
+  "size": 5,
+  "max": 4,
+  "box": "item",
+  "jp": "溶岩",
+  "ptr": [
+   11116
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003CBE",
+  "offset": 15550,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "大溶岩",
+  "ptr": [
+   11128
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003CC5",
+  "offset": 15557,
+  "size": 5,
+  "max": 4,
+  "box": "item",
+  "jp": "水銀",
+  "ptr": [
+   11140
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003CCA",
+  "offset": 15562,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "大水銀",
+  "ptr": [
+   11152
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003CD1",
+  "offset": 15569,
+  "size": 5,
+  "max": 4,
+  "box": "item",
+  "jp": "氷水",
+  "ptr": [
+   11164
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003CD6",
+  "offset": 15574,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "大氷水",
+  "ptr": [
+   11176
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003CDD",
+  "offset": 15581,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "ヘドロ",
+  "ptr": [
+   11188
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003CE4",
+  "offset": 15588,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "大ヘドロ",
+  "ptr": [
+   11200
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003CED",
+  "offset": 15597,
+  "size": 7,
+  "max": 6,
+  "box": "item",
+  "jp": "黄金水",
+  "ptr": [
+   11212
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003CF4",
+  "offset": 15604,
+  "size": 9,
+  "max": 8,
+  "box": "item",
+  "jp": "大黄金水",
+  "ptr": [
+   11224
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003CFD",
+  "offset": 15613,
+  "size": 13,
+  "max": 12,
+  "box": "item",
+  "jp": "蜘蛛の呪いＧ",
+  "ptr": [
+   11284
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003D0A",
+  "offset": 15626,
+  "size": 11,
+  "max": 10,
+  "box": "item",
+  "jp": "蠍の呪いＧ",
+  "ptr": [
+   11296
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_003D15",
+  "offset": 15637,
+  "size": 17,
+  "max": 16,
+  "box": "item",
+  "jp": "＜使用時説明文＞",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006006",
+  "offset": 24582,
+  "size": 5,
+  "max": 4,
+  "box": "weapon",
+  "jp": "大剣",
+  "ptr": [
+   24578
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00601C",
+  "offset": 24604,
+  "size": 3,
+  "max": 2,
+  "box": "weapon",
+  "jp": "珠",
+  "ptr": [
+   24600
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006030",
+  "offset": 24624,
+  "size": 3,
+  "max": 2,
+  "box": "weapon",
+  "jp": "鎖",
+  "ptr": [
+   24620
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006044",
+  "offset": 24644,
+  "size": 3,
+  "max": 2,
+  "box": "weapon",
+  "jp": "爪",
+  "ptr": [
+   24640
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006754",
+  "offset": 26452,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "チープフレイム１",
+  "ptr": [
+   24716
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006765",
+  "offset": 26469,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "チープフレイム２",
+  "ptr": [
+   24724
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006776",
+  "offset": 26486,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "チープフレイム３",
+  "ptr": [
+   24732
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006787",
+  "offset": 26503,
+  "size": 11,
+  "max": 10,
+  "box": "spell",
+  "jp": "フレイム４",
+  "ptr": [
+   24740
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006792",
+  "offset": 26514,
+  "size": 11,
+  "max": 10,
+  "box": "spell",
+  "jp": "フレイム５",
+  "ptr": [
+   24748
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00679D",
+  "offset": 26525,
+  "size": 11,
+  "max": 10,
+  "box": "spell",
+  "jp": "フレイム６",
+  "ptr": [
+   24756
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0067A8",
+  "offset": 26536,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "フレイムウォール７",
+  "ptr": [
+   24764
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0067BB",
+  "offset": 26555,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "フレイムウォール８",
+  "ptr": [
+   24772
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0067CE",
+  "offset": 26574,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "フレイムウォール９",
+  "ptr": [
+   24780
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0067E1",
+  "offset": 26593,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "スパイラルバーン１０",
+  "ptr": [
+   24788
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0067F6",
+  "offset": 26614,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "スパイラルバーン１１",
+  "ptr": [
+   24796
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00680B",
+  "offset": 26635,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "スパイラルバーン１２",
+  "ptr": [
+   24804
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006820",
+  "offset": 26656,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "ボルケーノ１３",
+  "ptr": [
+   24812
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00682F",
+  "offset": 26671,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "ボルケーノ１４",
+  "ptr": [
+   24820
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00683E",
+  "offset": 26686,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "ボルケーノ１５",
+  "ptr": [
+   24828
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00684D",
+  "offset": 26701,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "エクスプロージョン",
+  "ptr": [
+   24836
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006860",
+  "offset": 26720,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "ベビファイア１",
+  "ptr": [
+   24844
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00686F",
+  "offset": 26735,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "ベビファイア２",
+  "ptr": [
+   24852
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00687E",
+  "offset": 26750,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "ベビファイア３",
+  "ptr": [
+   24860
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00688D",
+  "offset": 26765,
+  "size": 11,
+  "max": 10,
+  "box": "spell",
+  "jp": "ファイア４",
+  "ptr": [
+   24868
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006898",
+  "offset": 26776,
+  "size": 11,
+  "max": 10,
+  "box": "spell",
+  "jp": "ファイア５",
+  "ptr": [
+   24876
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0068A3",
+  "offset": 26787,
+  "size": 11,
+  "max": 10,
+  "box": "spell",
+  "jp": "ファイア６",
+  "ptr": [
+   24884
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0068AE",
+  "offset": 26798,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "ファイアール７",
+  "ptr": [
+   24892
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0068BD",
+  "offset": 26813,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "ファイアール８",
+  "ptr": [
+   24900
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0068CC",
+  "offset": 26828,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "ファイアール９",
+  "ptr": [
+   24908
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0068DB",
+  "offset": 26843,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ドラゴンファイア１０",
+  "ptr": [
+   24916
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0068F0",
+  "offset": 26864,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ドラゴンファイア１１",
+  "ptr": [
+   24924
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006905",
+  "offset": 26885,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ドラゴンファイア１２",
+  "ptr": [
+   24932
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00691A",
+  "offset": 26906,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ギガントファイア１３",
+  "ptr": [
+   24940
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00692F",
+  "offset": 26927,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ギガントファイア１４",
+  "ptr": [
+   24948
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006944",
+  "offset": 26948,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ギガントファイア１５",
+  "ptr": [
+   24956
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006959",
+  "offset": 26969,
+  "size": 11,
+  "max": 10,
+  "box": "spell",
+  "jp": "ジェネシス",
+  "ptr": [
+   24964
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006964",
+  "offset": 26980,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "チープシャイン１",
+  "ptr": [
+   24972
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006975",
+  "offset": 26997,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "チープシャイン２",
+  "ptr": [
+   24980
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006986",
+  "offset": 27014,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "チープシャイン３",
+  "ptr": [
+   24988
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006997",
+  "offset": 27031,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "シャイニング４",
+  "ptr": [
+   24996
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0069A6",
+  "offset": 27046,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "シャイニング５",
+  "ptr": [
+   25004
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0069B5",
+  "offset": 27061,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "シャイニング６",
+  "ptr": [
+   25012
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0069C4",
+  "offset": 27076,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "グレイトスパーク７",
+  "ptr": [
+   25020
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0069D7",
+  "offset": 27095,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "グレイトスパーク８",
+  "ptr": [
+   25028
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0069EA",
+  "offset": 27114,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "グレイトスパーク９",
+  "ptr": [
+   25036
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0069FD",
+  "offset": 27133,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ホーリースパーク１０",
+  "ptr": [
+   25044
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006A12",
+  "offset": 27154,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ホーリースパーク１１",
+  "ptr": [
+   25052
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006A27",
+  "offset": 27175,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ホーリースパーク１２",
+  "ptr": [
+   25060
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006A3C",
+  "offset": 27196,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "ヘブンズドーム１３",
+  "ptr": [
+   25068
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006A4F",
+  "offset": 27215,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "ヘブンズドーム１４",
+  "ptr": [
+   25076
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006A62",
+  "offset": 27234,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "ヘブンズドーム１５",
+  "ptr": [
+   25084
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006A75",
+  "offset": 27253,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "ゴッドブレス",
+  "ptr": [
+   25092
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006A82",
+  "offset": 27266,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "ベビライト１",
+  "ptr": [
+   25100
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006A8F",
+  "offset": 27279,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "ベビライト２",
+  "ptr": [
+   25108
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006A9C",
+  "offset": 27292,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "ベビライト３",
+  "ptr": [
+   25116
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006AA9",
+  "offset": 27305,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "ライトニング４",
+  "ptr": [
+   25124
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006AB8",
+  "offset": 27320,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "ライトニング５",
+  "ptr": [
+   25132
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006AC7",
+  "offset": 27335,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "ライトニング６",
+  "ptr": [
+   25140
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006AD6",
+  "offset": 27350,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ライトニングボルト７",
+  "ptr": [
+   25148
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006AEB",
+  "offset": 27371,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ライトニングボルト８",
+  "ptr": [
+   25156
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006B00",
+  "offset": 27392,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ライトニングボルト９",
+  "ptr": [
+   25164
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006B15",
+  "offset": 27413,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "ソウルバニッシュ10",
+  "ptr": [
+   25172
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006B28",
+  "offset": 27432,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "ソウルバニッシュ11",
+  "ptr": [
+   25180
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006B3B",
+  "offset": 27451,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "ソウルバニッシュ12",
+  "ptr": [
+   25188
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006B4E",
+  "offset": 27470,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "エデンズゲイト13",
+  "ptr": [
+   25196
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006B5F",
+  "offset": 27487,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "エデンズゲイト14",
+  "ptr": [
+   25204
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006B70",
+  "offset": 27504,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "エデンズゲイト15",
+  "ptr": [
+   25212
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006B81",
+  "offset": 27521,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "ジャスティス",
+  "ptr": [
+   25220
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006B8E",
+  "offset": 27534,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "チープフリーズ１",
+  "ptr": [
+   25228
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006B9F",
+  "offset": 27551,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "チープフリーズ２",
+  "ptr": [
+   25236
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006BB0",
+  "offset": 27568,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "チープフリーズ３",
+  "ptr": [
+   25244
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006BC1",
+  "offset": 27585,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "フリーザー４",
+  "ptr": [
+   25252
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006BCE",
+  "offset": 27598,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "フリーザー５",
+  "ptr": [
+   25260
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006BDB",
+  "offset": 27611,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "フリーザー６",
+  "ptr": [
+   25268
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006BE8",
+  "offset": 27624,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "フリーズウォール７",
+  "ptr": [
+   25276
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006BFB",
+  "offset": 27643,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "フリーズウォール８",
+  "ptr": [
+   25284
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006C0E",
+  "offset": 27662,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "フリーズウォール９",
+  "ptr": [
+   25292
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006C21",
+  "offset": 27681,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "コールドカプセル１０",
+  "ptr": [
+   25300
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006C36",
+  "offset": 27702,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "コールドカプセル１１",
+  "ptr": [
+   25308
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006C4B",
+  "offset": 27723,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "コールドカプセル１２",
+  "ptr": [
+   25316
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006C60",
+  "offset": 27744,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "コールドプリズン１３",
+  "ptr": [
+   25324
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006C75",
+  "offset": 27765,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "コールドプリズン１４",
+  "ptr": [
+   25332
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006C8A",
+  "offset": 27786,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "コールドプリズン１５",
+  "ptr": [
+   25340
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006C9F",
+  "offset": 27807,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "アブソリュートゼロ",
+  "ptr": [
+   25348
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006CB2",
+  "offset": 27826,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "ベビフロスト１",
+  "ptr": [
+   25356
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006CC1",
+  "offset": 27841,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "ベビフロスト２",
+  "ptr": [
+   25364
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006CD0",
+  "offset": 27856,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "ベビフロスト３",
+  "ptr": [
+   25372
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006CDF",
+  "offset": 27871,
+  "size": 11,
+  "max": 10,
+  "box": "spell",
+  "jp": "フロスト４",
+  "ptr": [
+   25380
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006CEA",
+  "offset": 27882,
+  "size": 11,
+  "max": 10,
+  "box": "spell",
+  "jp": "フロスト５",
+  "ptr": [
+   25388
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006CF5",
+  "offset": 27893,
+  "size": 11,
+  "max": 10,
+  "box": "spell",
+  "jp": "フロスト６",
+  "ptr": [
+   25396
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006D00",
+  "offset": 27904,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "アイスバーグ７",
+  "ptr": [
+   25404
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006D0F",
+  "offset": 27919,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "アイスバーグ８",
+  "ptr": [
+   25412
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006D1E",
+  "offset": 27934,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "アイスバーグ９",
+  "ptr": [
+   25420
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006D2D",
+  "offset": 27949,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "アバランチハート１０",
+  "ptr": [
+   25428
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006D42",
+  "offset": 27970,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "アバランチハート１１",
+  "ptr": [
+   25436
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006D57",
+  "offset": 27991,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "アバランチハート１２",
+  "ptr": [
+   25444
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006D6C",
+  "offset": 28012,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "アイスレクイエム１３",
+  "ptr": [
+   25452
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006D81",
+  "offset": 28033,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "アイスレクイエム１４",
+  "ptr": [
+   25460
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006D96",
+  "offset": 28054,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "アイスレクイエム１５",
+  "ptr": [
+   25468
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006DAB",
+  "offset": 28075,
+  "size": 11,
+  "max": 10,
+  "box": "spell",
+  "jp": "ラグナロク",
+  "ptr": [
+   25476
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006DB6",
+  "offset": 28086,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "チープダーク１",
+  "ptr": [
+   25484
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006DC5",
+  "offset": 28101,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "チープダーク２",
+  "ptr": [
+   25492
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006DD4",
+  "offset": 28116,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "チープダーク３",
+  "ptr": [
+   25500
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006DE3",
+  "offset": 28131,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "ダークネス４",
+  "ptr": [
+   25508
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006DF0",
+  "offset": 28144,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "ダークネス５",
+  "ptr": [
+   25516
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006DFD",
+  "offset": 28157,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "ダークネス６",
+  "ptr": [
+   25524
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006E0A",
+  "offset": 28170,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "ヘルズクラウド７",
+  "ptr": [
+   25532
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006E1B",
+  "offset": 28187,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "ヘルズクラウド８",
+  "ptr": [
+   25540
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006E2C",
+  "offset": 28204,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "ヘルズクラウド９",
+  "ptr": [
+   25548
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006E3D",
+  "offset": 28221,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "デビルズニードル１０",
+  "ptr": [
+   25556
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006E52",
+  "offset": 28242,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "デビルズニードル１１",
+  "ptr": [
+   25564
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006E67",
+  "offset": 28263,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "デビルズニードル１２",
+  "ptr": [
+   25572
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006E7C",
+  "offset": 28284,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "デスインパクト１３",
+  "ptr": [
+   25580
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006E8F",
+  "offset": 28303,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "デスインパクト１４",
+  "ptr": [
+   25588
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006EA2",
+  "offset": 28322,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "デスインパクト１５",
+  "ptr": [
+   25596
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006EB5",
+  "offset": 28341,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "メメントモリ",
+  "ptr": [
+   25604
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006EC2",
+  "offset": 28354,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "ベビタブー１",
+  "ptr": [
+   25612
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006ECF",
+  "offset": 28367,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "ベビタブー２",
+  "ptr": [
+   25620
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006EDC",
+  "offset": 28380,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "ベビタブー３",
+  "ptr": [
+   25628
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006EE9",
+  "offset": 28393,
+  "size": 9,
+  "max": 8,
+  "box": "spell",
+  "jp": "タブー４",
+  "ptr": [
+   25636
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006EF2",
+  "offset": 28402,
+  "size": 9,
+  "max": 8,
+  "box": "spell",
+  "jp": "タブー５",
+  "ptr": [
+   25644
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006EFB",
+  "offset": 28411,
+  "size": 9,
+  "max": 8,
+  "box": "spell",
+  "jp": "タブー６",
+  "ptr": [
+   25652
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006F04",
+  "offset": 28420,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "ナイトショット７",
+  "ptr": [
+   25660
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006F15",
+  "offset": 28437,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "ナイトショット８",
+  "ptr": [
+   25668
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006F26",
+  "offset": 28454,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "ナイトショット９",
+  "ptr": [
+   25676
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006F37",
+  "offset": 28471,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ストーミーナイト１０",
+  "ptr": [
+   25684
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006F4C",
+  "offset": 28492,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ストーミーナイト１１",
+  "ptr": [
+   25692
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006F61",
+  "offset": 28513,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ストーミーナイト１２",
+  "ptr": [
+   25700
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006F76",
+  "offset": 28534,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ナイトメアペイン１３",
+  "ptr": [
+   25708
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006F8B",
+  "offset": 28555,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ナイトメアペイン１４",
+  "ptr": [
+   25716
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006FA0",
+  "offset": 28576,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ナイトメアペイン１５",
+  "ptr": [
+   25724
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006FB5",
+  "offset": 28597,
+  "size": 13,
+  "max": 12,
+  "box": "spell",
+  "jp": "ニルヴァーナ",
+  "ptr": [
+   25732
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006FC2",
+  "offset": 28610,
+  "size": 9,
+  "max": 8,
+  "box": "spell",
+  "jp": "ノイズ１",
+  "ptr": [
+   25740
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006FCB",
+  "offset": 28619,
+  "size": 9,
+  "max": 8,
+  "box": "spell",
+  "jp": "ノイズ２",
+  "ptr": [
+   25748
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006FD4",
+  "offset": 28628,
+  "size": 9,
+  "max": 8,
+  "box": "spell",
+  "jp": "ノイズ３",
+  "ptr": [
+   25756
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006FDD",
+  "offset": 28637,
+  "size": 9,
+  "max": 8,
+  "box": "spell",
+  "jp": "ノイズ４",
+  "ptr": [
+   25764
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006FE6",
+  "offset": 28646,
+  "size": 9,
+  "max": 8,
+  "box": "spell",
+  "jp": "ノイズ５",
+  "ptr": [
+   25772
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_006FEF",
+  "offset": 28655,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ロストアクセサリー１",
+  "ptr": [
+   25780
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007004",
+  "offset": 28676,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ロストアクセサリー２",
+  "ptr": [
+   25788
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007019",
+  "offset": 28697,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ロストアクセサリー３",
+  "ptr": [
+   25796
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00702E",
+  "offset": 28718,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ロストアクセサリー４",
+  "ptr": [
+   25804
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007043",
+  "offset": 28739,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ロストアクセサリー５",
+  "ptr": [
+   25812
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007058",
+  "offset": 28760,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "ロストウェポン１",
+  "ptr": [
+   25820
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007069",
+  "offset": 28777,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "ロストウェポン２",
+  "ptr": [
+   25828
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00707A",
+  "offset": 28794,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "ロストウェポン３",
+  "ptr": [
+   25836
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00708B",
+  "offset": 28811,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "ロストウェポン４",
+  "ptr": [
+   25844
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00709C",
+  "offset": 28828,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "ロストウェポン５",
+  "ptr": [
+   25852
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0070AD",
+  "offset": 28845,
+  "size": 10,
+  "max": 9,
+  "box": "spell",
+  "jp": "ストップ1",
+  "ptr": [
+   25860
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0070B7",
+  "offset": 28855,
+  "size": 10,
+  "max": 9,
+  "box": "spell",
+  "jp": "ストップ2",
+  "ptr": [
+   25868
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0070C1",
+  "offset": 28865,
+  "size": 10,
+  "max": 9,
+  "box": "spell",
+  "jp": "ストップ3",
+  "ptr": [
+   25876
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0070CB",
+  "offset": 28875,
+  "size": 10,
+  "max": 9,
+  "box": "spell",
+  "jp": "ストップ4",
+  "ptr": [
+   25884
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0070D5",
+  "offset": 28885,
+  "size": 10,
+  "max": 9,
+  "box": "spell",
+  "jp": "ストップ5",
+  "ptr": [
+   25892
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0070DF",
+  "offset": 28895,
+  "size": 10,
+  "max": 9,
+  "box": "spell",
+  "jp": "ウィルス1",
+  "ptr": [
+   25900
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0070E9",
+  "offset": 28905,
+  "size": 10,
+  "max": 9,
+  "box": "spell",
+  "jp": "ウィルス2",
+  "ptr": [
+   25908
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0070F3",
+  "offset": 28915,
+  "size": 10,
+  "max": 9,
+  "box": "spell",
+  "jp": "ウィルス3",
+  "ptr": [
+   25916
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0070FD",
+  "offset": 28925,
+  "size": 10,
+  "max": 9,
+  "box": "spell",
+  "jp": "ウィルス4",
+  "ptr": [
+   25924
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007107",
+  "offset": 28935,
+  "size": 10,
+  "max": 9,
+  "box": "spell",
+  "jp": "ウィルス5",
+  "ptr": [
+   25932
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007111",
+  "offset": 28945,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "センシティブ１",
+  "ptr": [
+   25940
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007120",
+  "offset": 28960,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "センシティブ２",
+  "ptr": [
+   25948
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00712F",
+  "offset": 28975,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "センシティブ３",
+  "ptr": [
+   25956
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00713E",
+  "offset": 28990,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "センシティブ４",
+  "ptr": [
+   25964
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00714D",
+  "offset": 29005,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "センシティブ５",
+  "ptr": [
+   25972
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00715C",
+  "offset": 29020,
+  "size": 16,
+  "max": 15,
+  "box": "spell",
+  "jp": "プッシュバック1",
+  "ptr": [
+   25980
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00716C",
+  "offset": 29036,
+  "size": 16,
+  "max": 15,
+  "box": "spell",
+  "jp": "プッシュバック2",
+  "ptr": [
+   25988
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00717C",
+  "offset": 29052,
+  "size": 16,
+  "max": 15,
+  "box": "spell",
+  "jp": "プッシュバック3",
+  "ptr": [
+   25996
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00718C",
+  "offset": 29068,
+  "size": 16,
+  "max": 15,
+  "box": "spell",
+  "jp": "プッシュバック4",
+  "ptr": [
+   26004
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00719C",
+  "offset": 29084,
+  "size": 16,
+  "max": 15,
+  "box": "spell",
+  "jp": "プッシュバック5",
+  "ptr": [
+   26012
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0071AC",
+  "offset": 29100,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "ステータスクリア１",
+  "ptr": [
+   26020
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0071BF",
+  "offset": 29119,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "ステータスクリア２",
+  "ptr": [
+   26028
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0071D2",
+  "offset": 29138,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "ステータスクリア３",
+  "ptr": [
+   26036
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0071E5",
+  "offset": 29157,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "ステータスクリア４",
+  "ptr": [
+   26044
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0071F8",
+  "offset": 29176,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "ステータスクリア５",
+  "ptr": [
+   26052
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00720B",
+  "offset": 29195,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "マジックアロー１",
+  "ptr": [
+   26060
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00721C",
+  "offset": 29212,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "マジックアロー２",
+  "ptr": [
+   26068
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00722D",
+  "offset": 29229,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "マジックアロー３",
+  "ptr": [
+   26076
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00723E",
+  "offset": 29246,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "マジックミサイル４",
+  "ptr": [
+   26084
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007251",
+  "offset": 29265,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "マジックミサイル５",
+  "ptr": [
+   26092
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007264",
+  "offset": 29284,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "マジックミサイル６",
+  "ptr": [
+   26100
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007277",
+  "offset": 29303,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "サンダーミサイル７",
+  "ptr": [
+   26108
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00728A",
+  "offset": 29322,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "サンダーミサイル８",
+  "ptr": [
+   26116
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00729D",
+  "offset": 29341,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "サンダーミサイル９",
+  "ptr": [
+   26124
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0072B0",
+  "offset": 29360,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "シューティングスター",
+  "ptr": [
+   26132
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0072C5",
+  "offset": 29381,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "マジックエアー１",
+  "ptr": [
+   26140
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0072D6",
+  "offset": 29398,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "マジックエアー２",
+  "ptr": [
+   26148
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0072E7",
+  "offset": 29415,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "マジックエアー３",
+  "ptr": [
+   26156
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0072F8",
+  "offset": 29432,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "マジックウェイブ４",
+  "ptr": [
+   26164
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00730B",
+  "offset": 29451,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "マジックウェイブ５",
+  "ptr": [
+   26172
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00731E",
+  "offset": 29470,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "マジックウェイブ６",
+  "ptr": [
+   26180
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007331",
+  "offset": 29489,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "サンダーウェイブ７",
+  "ptr": [
+   26188
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007344",
+  "offset": 29508,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "サンダーウェイブ８",
+  "ptr": [
+   26196
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007357",
+  "offset": 29527,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "サンダーウェイブ９",
+  "ptr": [
+   26204
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00736A",
+  "offset": 29546,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "ローリングサンダー",
+  "ptr": [
+   26212
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00737D",
+  "offset": 29565,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "マジックウェア１",
+  "ptr": [
+   26220
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00738E",
+  "offset": 29582,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "マジックウェア２",
+  "ptr": [
+   26228
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00739F",
+  "offset": 29599,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "マジックウェア３",
+  "ptr": [
+   26236
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0073B0",
+  "offset": 29616,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "マジックシールド４",
+  "ptr": [
+   26244
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0073C3",
+  "offset": 29635,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "マジックシールド５",
+  "ptr": [
+   26252
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0073D6",
+  "offset": 29654,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "マジックシールド６",
+  "ptr": [
+   26260
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0073E9",
+  "offset": 29673,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ストロングシールド７",
+  "ptr": [
+   26268
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0073FE",
+  "offset": 29694,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ストロングシールド８",
+  "ptr": [
+   26276
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007413",
+  "offset": 29715,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ストロングシールド９",
+  "ptr": [
+   26284
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007428",
+  "offset": 29736,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "グレイトプロテクター",
+  "ptr": [
+   26292
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00743D",
+  "offset": 29757,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "デリートスリット１",
+  "ptr": [
+   26300
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007450",
+  "offset": 29776,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "デリートスリット２",
+  "ptr": [
+   26308
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007463",
+  "offset": 29795,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "デリートスリット３",
+  "ptr": [
+   26316
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007476",
+  "offset": 29814,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "デリートボール４",
+  "ptr": [
+   26324
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007487",
+  "offset": 29831,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "デリートボール５",
+  "ptr": [
+   26332
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007498",
+  "offset": 29848,
+  "size": 17,
+  "max": 16,
+  "box": "spell",
+  "jp": "デリートボール６",
+  "ptr": [
+   26340
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0074A9",
+  "offset": 29865,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "ストレンジホール７",
+  "ptr": [
+   26348
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0074BC",
+  "offset": 29884,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "ストレンジホール８",
+  "ptr": [
+   26356
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0074CF",
+  "offset": 29903,
+  "size": 19,
+  "max": 18,
+  "box": "spell",
+  "jp": "ストレンジホール９",
+  "ptr": [
+   26364
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0074E2",
+  "offset": 29922,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "アンチマジックホール",
+  "ptr": [
+   26372
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0074F7",
+  "offset": 29943,
+  "size": 11,
+  "max": 10,
+  "box": "spell",
+  "jp": "デスタッチ",
+  "ptr": [
+   26380
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007502",
+  "offset": 29954,
+  "size": 11,
+  "max": 10,
+  "box": "spell",
+  "jp": "デスキッス",
+  "ptr": [
+   26388
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_00750D",
+  "offset": 29965,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ソル・ソウル・バイヴ",
+  "ptr": [
+   26396
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007522",
+  "offset": 29986,
+  "size": 21,
+  "max": 20,
+  "box": "spell",
+  "jp": "ルナ・ライフ・パスト",
+  "ptr": [
+   26404
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007537",
+  "offset": 30007,
+  "size": 15,
+  "max": 14,
+  "box": "spell",
+  "jp": "イーリス・ニケ",
+  "ptr": [
+   26412
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_007546",
+  "offset": 30022,
+  "size": 9,
+  "max": 8,
+  "box": "spell",
+  "jp": "イーリス",
+  "ptr": [
+   26420
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_0624BC",
+  "offset": 402620,
+  "size": 11,
+  "max": 10,
+  "box": "system",
+  "jp": "呪われし者",
+  "ptr": [
+   [
+    67656,
+    67668
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C288",
+  "offset": 443016,
+  "size": 257,
+  "max": 256,
+  "box": "system",
+  "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　！”＃＄％＆’（）＊＋，－．／０１２３４５６７８９：；＜＝＞？＠ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ［￥］＾＿　ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ｛｜｝～　",
+  "ptr": [
+   [
+    312756,
+    312760
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C3E8",
+  "offset": 443368,
+  "size": 7,
+  "max": 6,
+  "box": "system",
+  "jp": "鏡の間",
+  "ptr": [
+   336112
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C3F4",
+  "offset": 443380,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "精霊",
+  "ptr": [
+   402780,
+   402784
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C3FC",
+  "offset": 443388,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "夜想",
+  "ptr": [
+   402776
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C404",
+  "offset": 443396,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "黄昏",
+  "ptr": [
+   402772
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C40C",
+  "offset": 443404,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "天恩",
+  "ptr": [
+   402768
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C414",
+  "offset": 443412,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "暁天",
+  "ptr": [
+   402764
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C41C",
+  "offset": 443420,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "ヨウ",
+  "ptr": [
+   402808
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C424",
+  "offset": 443428,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "イン",
+  "ptr": [
+   402804
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C42C",
+  "offset": 443436,
+  "size": 7,
+  "max": 6,
+  "box": "name",
+  "jp": "カソア",
+  "ptr": [
+   402800
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C434",
+  "offset": 443444,
+  "size": 7,
+  "max": 6,
+  "box": "name",
+  "jp": "ダクロ",
+  "ptr": [
+   402796
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C43C",
+  "offset": 443452,
+  "size": 7,
+  "max": 6,
+  "box": "name",
+  "jp": "シリコ",
+  "ptr": [
+   402792
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C444",
+  "offset": 443460,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "水晶",
+  "ptr": [
+   402828
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C44C",
+  "offset": 443468,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "魔王",
+  "ptr": [
+   402824
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C454",
+  "offset": 443476,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "賢者",
+  "ptr": [
+   402820
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C45C",
+  "offset": 443484,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "法皇",
+  "ptr": [
+   402816
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C464",
+  "offset": 443492,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "闘神",
+  "ptr": [
+   402812
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C46C",
+  "offset": 443500,
+  "size": 4,
+  "max": 3,
+  "box": "name",
+  "jp": "SUN",
+  "ptr": [
+   402852
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C470",
+  "offset": 443504,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "MOON",
+  "ptr": [
+   402848
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C478",
+  "offset": 443512,
+  "size": 8,
+  "max": 7,
+  "box": "name",
+  "jp": "EVENING",
+  "ptr": [
+   402840,
+   402864
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C480",
+  "offset": 443520,
+  "size": 7,
+  "max": 6,
+  "box": "name",
+  "jp": "MIDDAY",
+  "ptr": [
+   402836,
+   402860
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C488",
+  "offset": 443528,
+  "size": 8,
+  "max": 7,
+  "box": "name",
+  "jp": "MORNING",
+  "ptr": [
+   402832,
+   402856
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C4AC",
+  "offset": 443564,
+  "size": 7,
+  "max": 6,
+  "box": "category",
+  "jp": "その他",
+  "ptr": [
+   403212
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C4B4",
+  "offset": 443572,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "特殊",
+  "ptr": [
+   403208
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C4BC",
+  "offset": 443580,
+  "size": 3,
+  "max": 2,
+  "box": "category",
+  "jp": "薬",
+  "ptr": [
+   403204
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C4C0",
+  "offset": 443584,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "武器",
+  "ptr": [
+   403200
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C4C8",
+  "offset": 443592,
+  "size": 7,
+  "max": 6,
+  "box": "category",
+  "jp": "マント",
+  "ptr": [
+   403196
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C4D0",
+  "offset": 443600,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "腕輪",
+  "ptr": [
+   403192
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C4D8",
+  "offset": 443608,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "指輪",
+  "ptr": [
+   403188
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C4E0",
+  "offset": 443616,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "月光",
+  "ptr": [
+   403388
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C4E8",
+  "offset": 443624,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "陽光",
+  "ptr": [
+   403384
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C4F0",
+  "offset": 443632,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "幽霊",
+  "ptr": [
+   403380
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C4F8",
+  "offset": 443640,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "消球",
+  "ptr": [
+   403376
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C500",
+  "offset": 443648,
+  "size": 3,
+  "max": 2,
+  "box": "category",
+  "jp": "盾",
+  "ptr": [
+   403372
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C504",
+  "offset": 443652,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "雷地",
+  "ptr": [
+   403368
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C50C",
+  "offset": 443660,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "雷空",
+  "ptr": [
+   403364
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C514",
+  "offset": 443668,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "浄化",
+  "ptr": [
+   403360
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C51C",
+  "offset": 443676,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "押戻",
+  "ptr": [
+   403356
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C524",
+  "offset": 443684,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "敏感",
+  "ptr": [
+   403352
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C52C",
+  "offset": 443692,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "細菌",
+  "ptr": [
+   403348
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C534",
+  "offset": 443700,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "停止",
+  "ptr": [
+   403344
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C53C",
+  "offset": 443708,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "禁武",
+  "ptr": [
+   403340
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C544",
+  "offset": 443716,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "禁飾",
+  "ptr": [
+   403336
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C54C",
+  "offset": 443724,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "雑念",
+  "ptr": [
+   403332
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C554",
+  "offset": 443732,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "闇空",
+  "ptr": [
+   403328
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C55C",
+  "offset": 443740,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "闇地",
+  "ptr": [
+   403324
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C564",
+  "offset": 443748,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "氷空",
+  "ptr": [
+   403320
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C56C",
+  "offset": 443756,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "氷地",
+  "ptr": [
+   403316
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C574",
+  "offset": 443764,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "光空",
+  "ptr": [
+   403312
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C57C",
+  "offset": 443772,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "光地",
+  "ptr": [
+   403308
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C584",
+  "offset": 443780,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "炎空",
+  "ptr": [
+   403304
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "exe_06C58C",
+  "offset": 443788,
+  "size": 5,
+  "max": 4,
+  "box": "category",
+  "jp": "炎地",
+  "ptr": [
+   403300
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,1224 @@
+[
+ {
+  "id": "dungeon_0551FC",
+  "offset": 348668,
+  "size": 5,
+  "max": 4,
+  "box": "hud",
+  "jp": "終了",
+  "ptr": [
+   568736
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055204",
+  "offset": 348676,
+  "size": 5,
+  "max": 4,
+  "box": "hud",
+  "jp": "開始",
+  "ptr": [
+   568732
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05520C",
+  "offset": 348684,
+  "size": 5,
+  "max": 4,
+  "box": "hud",
+  "jp": "　　",
+  "ptr": [
+   568948
+  ],
+  "data": "blank field",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055448",
+  "offset": 349256,
+  "size": 7,
+  "max": 6,
+  "box": "hud",
+  "jp": "を獲得",
+  "ptr": [
+   [
+    423104,
+    423112
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055450",
+  "offset": 349264,
+  "size": 13,
+  "max": 12,
+  "box": "hud",
+  "jp": "ＤＣ　ＧＥＴ",
+  "ptr": [
+   [
+    431680,
+    431684
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055500",
+  "offset": 349440,
+  "size": 13,
+  "max": 12,
+  "box": "hud",
+  "jp": "ＬＰ　ＧＥＴ",
+  "ptr": [
+   [
+    455952,
+    455960
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055510",
+  "offset": 349456,
+  "size": 13,
+  "max": 12,
+  "box": "hud",
+  "jp": "ＷＰ　ＧＥＴ",
+  "ptr": [
+   [
+    456012,
+    456020
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055520",
+  "offset": 349472,
+  "size": 13,
+  "max": 12,
+  "box": "hud",
+  "jp": "ＩＰ　ＧＥＴ",
+  "ptr": [
+   [
+    456056,
+    456064
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055530",
+  "offset": 349488,
+  "size": 13,
+  "max": 12,
+  "box": "hud",
+  "jp": "ＤＣ　ＧＥＴ",
+  "ptr": [
+   [
+    456092,
+    456096
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0557FC",
+  "offset": 350204,
+  "size": 7,
+  "max": 6,
+  "box": "hud",
+  "jp": "消失！",
+  "ptr": [
+   [
+    495020,
+    495028
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055804",
+  "offset": 350212,
+  "size": 11,
+  "max": 10,
+  "box": "hud",
+  "jp": "敵レベル３",
+  "ptr": [
+   576604
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055810",
+  "offset": 350224,
+  "size": 11,
+  "max": 10,
+  "box": "hud",
+  "jp": "敵レベル２",
+  "ptr": [
+   576600
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05581C",
+  "offset": 350236,
+  "size": 11,
+  "max": 10,
+  "box": "hud",
+  "jp": "敵レベル１",
+  "ptr": [
+   576596
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055828",
+  "offset": 350248,
+  "size": 21,
+  "max": 20,
+  "box": "hud",
+  "jp": "特殊能力ランダム装備",
+  "ptr": [
+   576592
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055840",
+  "offset": 350272,
+  "size": 21,
+  "max": 20,
+  "box": "hud",
+  "jp": "特殊能力ランダム削除",
+  "ptr": [
+   576588
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055858",
+  "offset": 350296,
+  "size": 15,
+  "max": 14,
+  "box": "hud",
+  "jp": "プッシュバック",
+  "ptr": [
+   576580,
+   576584
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055868",
+  "offset": 350312,
+  "size": 17,
+  "max": 16,
+  "box": "hud",
+  "jp": "ウェポンシール５",
+  "ptr": [
+   576576
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05587C",
+  "offset": 350332,
+  "size": 17,
+  "max": 16,
+  "box": "hud",
+  "jp": "ウェポンシール４",
+  "ptr": [
+   576572
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055890",
+  "offset": 350352,
+  "size": 17,
+  "max": 16,
+  "box": "hud",
+  "jp": "ウェポンシール３",
+  "ptr": [
+   576568
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0558A4",
+  "offset": 350372,
+  "size": 17,
+  "max": 16,
+  "box": "hud",
+  "jp": "ドラッグシール５",
+  "ptr": [
+   576564
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0558B8",
+  "offset": 350392,
+  "size": 17,
+  "max": 16,
+  "box": "hud",
+  "jp": "ドラッグシール４",
+  "ptr": [
+   576560
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0558CC",
+  "offset": 350412,
+  "size": 15,
+  "max": 14,
+  "box": "hud",
+  "jp": "スキルシール３",
+  "ptr": [
+   576556
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0558DC",
+  "offset": 350428,
+  "size": 15,
+  "max": 14,
+  "box": "hud",
+  "jp": "スキルシール２",
+  "ptr": [
+   576552
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0558EC",
+  "offset": 350444,
+  "size": 15,
+  "max": 14,
+  "box": "hud",
+  "jp": "スキルシール１",
+  "ptr": [
+   576548
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0558FC",
+  "offset": 350460,
+  "size": 11,
+  "max": 10,
+  "box": "hud",
+  "jp": "黒レベル３",
+  "ptr": [
+   576544
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055908",
+  "offset": 350472,
+  "size": 11,
+  "max": 10,
+  "box": "hud",
+  "jp": "黒レベル２",
+  "ptr": [
+   576540
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055914",
+  "offset": 350484,
+  "size": 11,
+  "max": 10,
+  "box": "hud",
+  "jp": "黒レベル１",
+  "ptr": [
+   576536
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055920",
+  "offset": 350496,
+  "size": 11,
+  "max": 10,
+  "box": "hud",
+  "jp": "青レベル３",
+  "ptr": [
+   576532
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05592C",
+  "offset": 350508,
+  "size": 11,
+  "max": 10,
+  "box": "hud",
+  "jp": "青レベル２",
+  "ptr": [
+   576528
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055938",
+  "offset": 350520,
+  "size": 11,
+  "max": 10,
+  "box": "hud",
+  "jp": "青レベル１",
+  "ptr": [
+   576524
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055944",
+  "offset": 350532,
+  "size": 11,
+  "max": 10,
+  "box": "hud",
+  "jp": "白レベル３",
+  "ptr": [
+   576520
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055950",
+  "offset": 350544,
+  "size": 11,
+  "max": 10,
+  "box": "hud",
+  "jp": "白レベル２",
+  "ptr": [
+   576516
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05595C",
+  "offset": 350556,
+  "size": 11,
+  "max": 10,
+  "box": "hud",
+  "jp": "白レベル１",
+  "ptr": [
+   576512
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055968",
+  "offset": 350568,
+  "size": 11,
+  "max": 10,
+  "box": "hud",
+  "jp": "赤レベル３",
+  "ptr": [
+   576508
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055974",
+  "offset": 350580,
+  "size": 11,
+  "max": 10,
+  "box": "hud",
+  "jp": "赤レベル２",
+  "ptr": [
+   576504
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_055980",
+  "offset": 350592,
+  "size": 11,
+  "max": 10,
+  "box": "hud",
+  "jp": "赤レベル１",
+  "ptr": [
+   576500
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0559B0",
+  "offset": 350640,
+  "size": 7,
+  "max": 6,
+  "box": "hud",
+  "jp": "パンチ",
+  "ptr": [
+   [
+    498732,
+    498736
+   ],
+   [
+    500168,
+    500176
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0559B8",
+  "offset": 350648,
+  "size": 9,
+  "max": 8,
+  "box": "hud",
+  "jp": "ｎｏｎｅ",
+  "ptr": [
+   [
+    499832,
+    499840
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0559C4",
+  "offset": 350660,
+  "size": 5,
+  "max": 4,
+  "box": "hud",
+  "jp": "防御",
+  "ptr": [
+   [
+    500180,
+    500184
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0559CC",
+  "offset": 350668,
+  "size": 27,
+  "max": 26,
+  "box": "hud",
+  "jp": "ジャンプ移動に失敗しました",
+  "ptr": [
+   [
+    502596,
+    502600
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0559E8",
+  "offset": 350696,
+  "size": 5,
+  "max": 4,
+  "box": "hud",
+  "jp": "消去",
+  "ptr": [
+   [
+    510356,
+    510364
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0559F0",
+  "offset": 350704,
+  "size": 5,
+  "max": 4,
+  "box": "hud",
+  "jp": "付加",
+  "ptr": [
+   [
+    510440,
+    510448
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0570D6",
+  "offset": 356566,
+  "size": 17,
+  "max": 16,
+  "box": "pause",
+  "jp": "　　ＲＥＳＵＭＥ",
+  "ptr": [
+   355443,
+   355479,
+   356449
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0570E7",
+  "offset": 356583,
+  "size": 15,
+  "max": 14,
+  "box": "pause",
+  "jp": "　　ＲＥＳＥＴ",
+  "ptr": [
+   355455,
+   355491,
+   356457
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0570F6",
+  "offset": 356598,
+  "size": 15,
+  "max": 14,
+  "box": "pause",
+  "jp": "　　　ＳＡＶＥ",
+  "ptr": [
+   355467,
+   355503,
+   356465
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0574B8",
+  "offset": 357560,
+  "size": 66,
+  "max": 65,
+  "box": "pause",
+  "jp": "{reset}現在のデータを破棄し、タイトル画面へ{br}戻ります。{br}よろしいですか？",
+  "ptr": [
+   [
+    502856,
+    502860
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0574FE",
+  "offset": 357630,
+  "size": 66,
+  "max": 65,
+  "box": "pause",
+  "jp": "{reset}迷宮内でセーブをすると{br}タイトル画面へ戻ります。{br}よろしいですか？",
+  "ptr": [
+   [
+    503012,
+    503016
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0576C4",
+  "offset": 358084,
+  "size": 33,
+  "max": 32,
+  "box": "dialogue",
+  "jp": "{reset}{clear}ステータス異常・ノイズ発生！{press}{clear}",
+  "ptr": [
+   357968
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0576E5",
+  "offset": 358117,
+  "size": 41,
+  "max": 40,
+  "box": "dialogue",
+  "jp": "{reset}{clear}ステータス異常・ウェポンシール発生！{press}{clear}",
+  "ptr": [
+   357972
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05770E",
+  "offset": 358158,
+  "size": 39,
+  "max": 38,
+  "box": "dialogue",
+  "jp": "{reset}{clear}武器使用回数が{number:0000000000}回減りました！{press}{clear}",
+  "ptr": [
+   357976
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_057735",
+  "offset": 358197,
+  "size": 66,
+  "max": 65,
+  "box": "dialogue",
+  "jp": "{reset}{clear}ステータス異常・リングシール発生！{br}指輪が使えなくなりました！{press}{clear}",
+  "ptr": [
+   357980
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_057777",
+  "offset": 358263,
+  "size": 72,
+  "max": 71,
+  "box": "dialogue",
+  "jp": "{reset}{clear}ステータス異常・リングシール発生！{br}指輪と腕輪が使えなくなりました！{press}{clear}",
+  "ptr": [
+   357984
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0577BF",
+  "offset": 358335,
+  "size": 41,
+  "max": 40,
+  "box": "dialogue",
+  "jp": "{reset}{clear}ステータス異常・ドラッグシール発生！{press}{clear}",
+  "ptr": [
+   357988
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0577E8",
+  "offset": 358376,
+  "size": 43,
+  "max": 42,
+  "box": "dialogue",
+  "jp": "{reset}{clear}ステータス異常・プロテクトシール発生！{press}{clear}",
+  "ptr": [
+   357992
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_057813",
+  "offset": 358419,
+  "size": 64,
+  "max": 63,
+  "box": "dialogue",
+  "jp": "{reset}{clear}ステータス異常・ムーブシール発生！{br}移動できなくなりました！{press}{clear}",
+  "ptr": [
+   357996
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_057853",
+  "offset": 358483,
+  "size": 76,
+  "max": 75,
+  "box": "dialogue",
+  "jp": "{reset}{clear}ステータス異常・ムーブシール発生！{br}魔法発動と移動ができなくなりました！{press}{clear}",
+  "ptr": [
+   358000
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05789F",
+  "offset": 358559,
+  "size": 41,
+  "max": 40,
+  "box": "dialogue",
+  "jp": "{reset}{clear}ステータス異常・スキルシールが発生！{press}{clear}",
+  "ptr": [
+   358004
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0578C8",
+  "offset": 358600,
+  "size": 43,
+  "max": 42,
+  "box": "dialogue",
+  "jp": "{reset}{clear}未（ヒツジ）を見てたら眠ってしまった！{press}{clear}",
+  "ptr": [
+   358008
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0578F3",
+  "offset": 358643,
+  "size": 29,
+  "max": 28,
+  "box": "dialogue",
+  "jp": "{reset}{clear}マジックシールドが発生！{press}{clear}",
+  "ptr": [
+   358012
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_057910",
+  "offset": 358672,
+  "size": 27,
+  "max": 26,
+  "box": "dialogue",
+  "jp": "{reset}{clear}デリートボールが出現！{press}{clear}",
+  "ptr": [
+   358016
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05792B",
+  "offset": 358699,
+  "size": 35,
+  "max": 34,
+  "box": "dialogue",
+  "jp": "{reset}{clear}ライフポイントの最大値が低下！{press}{clear}",
+  "ptr": [
+   358020
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05794E",
+  "offset": 358734,
+  "size": 33,
+  "max": 32,
+  "box": "dialogue",
+  "jp": "{reset}{clear}ブラインド・デュエルが発生！{press}{clear}",
+  "ptr": [
+   358024
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05796F",
+  "offset": 358767,
+  "size": 41,
+  "max": 40,
+  "box": "dialogue",
+  "jp": "{reset}{clear}ブラインド・ドーピングゲージが発生！{press}{clear}",
+  "ptr": [
+   358028
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_057998",
+  "offset": 358808,
+  "size": 35,
+  "max": 34,
+  "box": "dialogue",
+  "jp": "{reset}{clear}ブラインド・ＬＰゲージが発生！{press}{clear}",
+  "ptr": [
+   358032
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0579BB",
+  "offset": 358843,
+  "size": 43,
+  "max": 42,
+  "box": "dialogue",
+  "jp": "{reset}{clear}魔界の匂いが充満してスキルダウンした！{press}{clear}",
+  "ptr": [
+   358036
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0579E6",
+  "offset": 358886,
+  "size": 23,
+  "max": 22,
+  "box": "dialogue",
+  "jp": "{reset}{clear}スキルダウンした！{press}{clear}",
+  "ptr": [
+   358040
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_0579FD",
+  "offset": 358909,
+  "size": 43,
+  "max": 42,
+  "box": "dialogue",
+  "jp": "{reset}{clear}○ボタンで陽光魔法が放てるようになった{press}{clear}",
+  "ptr": [
+   358044
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_057A28",
+  "offset": 358952,
+  "size": 43,
+  "max": 42,
+  "box": "dialogue",
+  "jp": "{reset}{clear}○ボタンで月光魔法が放てるようになった{press}{clear}",
+  "ptr": [
+   358048
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_057A53",
+  "offset": 358995,
+  "size": 31,
+  "max": 30,
+  "box": "dialogue",
+  "jp": "{reset}{clear}ダークゾーンに光が灯った！{press}{clear}",
+  "ptr": [
+   358052
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_057A72",
+  "offset": 359026,
+  "size": 35,
+  "max": 34,
+  "box": "dialogue",
+  "jp": "{reset}{clear}プッシュバック１パネルが発生！{press}{clear}",
+  "ptr": [
+   358056
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_057A95",
+  "offset": 359061,
+  "size": 35,
+  "max": 34,
+  "box": "dialogue",
+  "jp": "{reset}{clear}プッシュバック２パネルが発生！{press}{clear}",
+  "ptr": [
+   358060
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_057AB8",
+  "offset": 359096,
+  "size": 35,
+  "max": 34,
+  "box": "dialogue",
+  "jp": "{reset}{clear}プッシュバック３パネルが発生！{press}{clear}",
+  "ptr": [
+   358064
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_057ADB",
+  "offset": 359131,
+  "size": 98,
+  "max": 97,
+  "box": "dialogue",
+  "jp": "{reset}{clear}{color:01}イズィム：{br}{color:11}……！　根付の腕輪がない。{br}能力を使い切った根付の腕輪が{br}なくなってしまったわ。{press}{clear}",
+  "ptr": [
+   358068
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_057B3D",
+  "offset": 359229,
+  "size": 104,
+  "max": 103,
+  "box": "dialogue",
+  "jp": "{reset}{clear}{color:02}シリコ：{br}{color:12}……！　根付の腕輪がありません！{br}能力を使い切った根付の腕輪が{br}なくなってしまいました！{press}{clear}",
+  "ptr": [
+   358072
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_057BA5",
+  "offset": 359333,
+  "size": 69,
+  "max": 68,
+  "box": "dialogue",
+  "jp": "{reset}{clear}{color:03}ダクロ：{br}{color:13}……能力を使い切った根付の腕輪が{br}盗まれてしまった。{press}{clear}",
+  "ptr": [
+   358076
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_057BEA",
+  "offset": 359402,
+  "size": 100,
+  "max": 99,
+  "box": "dialogue",
+  "jp": "{reset}{clear}{color:04}カソア：{br}{color:14}……能力を使い切った根付の腕輪が{br}盗まれたわ。{br}あの、猫の化け物が持ち去ったみたい。{press}{clear}",
+  "ptr": [
+   358080
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05A698",
+  "offset": 370328,
+  "size": 18,
+  "max": 17,
+  "box": "dialogue",
+  "jp": "{reset}{reg:00}を取りますか？",
+  "ptr": [
+   [
+    422868,
+    422876
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05A6AA",
+  "offset": 370346,
+  "size": 16,
+  "max": 15,
+  "box": "dialogue",
+  "jp": "{reset}{reg:00}を取ります{press}{clear}",
+  "ptr": [
+   [
+    422868,
+    422880
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05A6BA",
+  "offset": 370362,
+  "size": 126,
+  "max": 125,
+  "box": "dialogue",
+  "jp": "{reset}ＬＰが０になり、奇跡の涙が発動しました{br}ライフポイント、武器使用回数、{br}アイテムの使用回数、ステータス異常を{br}全て回復します！{press}",
+  "ptr": [
+   [
+    481504,
+    481508
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05A738",
+  "offset": 370488,
+  "size": 53,
+  "max": 52,
+  "box": "dialogue",
+  "jp": "{reset}至福の護り手の効果でステータス異常が{br}解消しました{br}{press}",
+  "ptr": [
+   [
+    514256,
+    514260
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05A76D",
+  "offset": 370541,
+  "size": 52,
+  "max": 51,
+  "box": "dialogue",
+  "jp": "{reset}装備アイテムの効果で{br}魔力による盾が発生しました。{press}",
+  "ptr": [
+   [
+    514324,
+    514328
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "dungeon_05A7AC",
+  "offset": 370604,
+  "size": 5,
+  "max": 4,
+  "box": "template",
+  "jp": "{instant}{item:0080}",
+  "ptr": [
+   370596,
+   370600
+  ],
+  "data": "control-only template",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ }
+]

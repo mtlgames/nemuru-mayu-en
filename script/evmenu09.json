@@ -1,0 +1,31 @@
+[
+ {
+  "id": "evmenu09_002776",
+  "offset": 10102,
+  "size": 56,
+  "max": 55,
+  "box": "dialogue",
+  "jp": "{reset}{number:0000000000}ＩＰを消費して{br}ジャンプポイントへ移動しますか？{press}",
+  "ptr": [
+   [
+    12064,
+    12068
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu09_0027AE",
+  "offset": 10158,
+  "size": 47,
+  "max": 46,
+  "box": "dialogue",
+  "jp": "{reset}ジャンプするためには{br}{number:0000000000}ＩＰが必要です。{press}{clear}",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

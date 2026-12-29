@@ -1,0 +1,143 @@
+[
+ {
+  "id": "evmenu08_000004",
+  "offset": 4,
+  "size": 3,
+  "max": 2,
+  "box": "label",
+  "jp": "○",
+  "ptr": [
+   11456
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu08_000008",
+  "offset": 8,
+  "size": 3,
+  "max": 2,
+  "box": "label",
+  "jp": "△",
+  "ptr": [
+   11452
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu08_00000C",
+  "offset": 12,
+  "size": 3,
+  "max": 2,
+  "box": "label",
+  "jp": "□",
+  "ptr": [
+   11448
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu08_000A11",
+  "offset": 2577,
+  "size": 11,
+  "max": 10,
+  "box": "label",
+  "jp": "Ｌｅｖｅｌ",
+  "ptr": [
+   773
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu08_000A8C",
+  "offset": 2700,
+  "size": 71,
+  "max": 70,
+  "box": "help",
+  "jp": "{reset}{color:00}発動可能マジックを{br}発動ボタンに装備します。{br}操作方法を聞きますか？{press}",
+  "ptr": [
+   2620,
+   2640,
+   2660,
+   2680
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu08_000AD3",
+  "offset": 2771,
+  "size": 287,
+  "max": 286,
+  "box": "help",
+  "jp": "{reset}{color:00}１：方向キーの左右で、{br}　　発動ボタンを選択し、{br}　　○ボタンで決定します。{br}　　すると、魔法リストが表示されます。{press}{clear}２：方向キーの左右で、{br}　　装備したい魔法を選択し、{br}　　方向キーの上下で、{br}　　魔法発動レベルを選択します。{press}{clear}３：○ボタンを押して決定すれば、{br}　　魔法が装備されます。{press}{clear}",
+  "ptr": [
+   2624,
+   2644,
+   2664,
+   2684
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu08_000BF2",
+  "offset": 3058,
+  "size": 136,
+  "max": 135,
+  "box": "help",
+  "jp": "{reset}{color:00}特殊能力グラマラスカテゴリにより{br}コネクト大精霊の魔法しか装備できません{br}コードトレーニングで{br}コネクト大精霊の魔法を習得してください{press}",
+  "ptr": [
+   2628,
+   2648,
+   2668,
+   2688
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu08_000C7A",
+  "offset": 3194,
+  "size": 50,
+  "max": 49,
+  "box": "help",
+  "jp": "{reset}{color:00}{reg:01}ボタンに{br}{element:80}魔法レベル{number:0200001000}を装備しました。{press}",
+  "ptr": [
+   2632,
+   2652,
+   2672,
+   2692
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu08_000CAC",
+  "offset": 3244,
+  "size": 38,
+  "max": 37,
+  "box": "help",
+  "jp": "{reset}{color:00}{reg:01}ボタンに{br}{element:80}魔法を装備しました。{press}",
+  "ptr": [
+   2636,
+   2656,
+   2676,
+   2696
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

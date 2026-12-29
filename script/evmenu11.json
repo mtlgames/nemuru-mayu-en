@@ -1,0 +1,211 @@
+[
+ {
+  "id": "evmenu11_000006",
+  "offset": 6,
+  "size": 51,
+  "max": 50,
+  "box": "dialogue",
+  "jp": "{reset}アジト：{br}ＩＰをチャージできる剣を持っていません{press}{clear}",
+  "ptr": [
+   [
+    808,
+    816
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu11_000039",
+  "offset": 57,
+  "size": 46,
+  "max": 45,
+  "box": "dialogue",
+  "jp": "{reset}アジト：{br}霸王の剣にＩＰをチャージしますか？{press}",
+  "ptr": [
+   [
+    1036,
+    1040
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu11_000067",
+  "offset": 103,
+  "size": 111,
+  "max": 110,
+  "box": "dialogue",
+  "jp": "{reset}アジト：{br}方向キーで　チャージするＩＰを設定し{br}○ボタンで　決定してください。{br}現状　{number:0105000000}　　設定ＩＰ　{number:0004000000}",
+  "ptr": [
+   [
+    1604,
+    1608
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu11_0000D6",
+  "offset": 214,
+  "size": 102,
+  "max": 101,
+  "box": "dialogue",
+  "jp": "{reset}アジト：{br}霸王の剣に{br}ＩＰをチャージしました{br}合計チャージポイントは　{number:0005000000}{press}{clear}使用回数を決めてください{br}",
+  "ptr": [
+   [
+    1220,
+    1224
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu11_000150",
+  "offset": 336,
+  "size": 5,
+  "max": 4,
+  "box": "choice",
+  "jp": "１回",
+  "ptr": [
+   328
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu11_000155",
+  "offset": 341,
+  "size": 7,
+  "max": 6,
+  "box": "choice",
+  "jp": "１０回",
+  "ptr": [
+   332
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu11_000178",
+  "offset": 376,
+  "size": 3,
+  "max": 2,
+  "box": "choice",
+  "jp": "　",
+  "ptr": [
+   364
+  ],
+  "data": "blank field",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "evmenu11_00017B",
+  "offset": 379,
+  "size": 3,
+  "max": 2,
+  "box": "choice",
+  "jp": "　",
+  "ptr": [
+   368
+  ],
+  "data": "blank field",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "evmenu11_00017E",
+  "offset": 382,
+  "size": 3,
+  "max": 2,
+  "box": "choice",
+  "jp": "　",
+  "ptr": [
+   372
+  ],
+  "data": "blank field",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "evmenu11_000181",
+  "offset": 385,
+  "size": 80,
+  "max": 79,
+  "box": "dialogue",
+  "jp": "{reset}ＩＰチャージ完了{br}合計チャージポイント　{number:0005000000}{br}１回の使用で全てを放出します。{press}{clear}",
+  "ptr": [
+   [
+    1396,
+    1404
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu11_0001D1",
+  "offset": 465,
+  "size": 95,
+  "max": 94,
+  "box": "dialogue",
+  "jp": "{reset}ＩＰチャージ完了{br}合計チャージポイント　{number:0005000000}{br}１回の使用で　{number:0105000000}ずつ{br}１０回使用できます。{press}{clear}",
+  "ptr": [
+   [
+    1396,
+    1408
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu11_000230",
+  "offset": 560,
+  "size": 32,
+  "max": 31,
+  "box": "dialogue",
+  "jp": "{reset}アジトシステムを終了しました{press}{clear}",
+  "ptr": [
+   [
+    1472,
+    1476
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu11_000250",
+  "offset": 592,
+  "size": 31,
+  "max": 30,
+  "box": "dialogue",
+  "jp": "{reset}アジト：{br}ＩＰが足りません。{press}{clear}",
+  "ptr": [
+   [
+    908,
+    916
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

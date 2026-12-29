@@ -1,0 +1,80 @@
+[
+ {
+  "id": "map_12F00F",
+  "offset": 1241103,
+  "size": 156,
+  "max": 155,
+  "box": "dialogue",
+  "jp": "{color:01}イズィム：{color:11}{br}『誘導界』の隠しクエストをクリアした。{press}{clear}クエストは、全ての扉をチェックする{br}ことだったようね。{br}クエストクリアによって、{br}ＩＰが解放されたわ。{press}",
+  "command": 1241101,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_12F4B1",
+  "offset": 1242289,
+  "size": 40,
+  "max": 39,
+  "box": "dialogue",
+  "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
+  "command": 1242287,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_12F57E",
+  "offset": 1242494,
+  "size": 61,
+  "max": 60,
+  "box": "dialogue",
+  "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
+  "command": 1242492,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_12F90A",
+  "offset": 1243402,
+  "size": 37,
+  "max": 36,
+  "box": "dialogue",
+  "jp": "{color:01}イズィム：{color:11}{br}『決闘界』へ行くか？{press}",
+  "command": 1243400,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_12FBF7",
+  "offset": 1244151,
+  "size": 207,
+  "max": 206,
+  "box": "dialogue",
+  "jp": "{color:00}マシウル：{br}{hero}さんの魂は、{br}懐かしいものを感じさせる。{press}{clear}思い出すわ。{br}昔……なつかしい遠い昔を。{press}{clear}そう……あなたは、{br}まさか、本当に……お兄さまの……？{br}……あの方の……？{br}ならば、もっと深い所へ……お願い……{press}",
+  "command": 1244149,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_13096A",
+  "offset": 1247594,
+  "size": 37,
+  "max": 36,
+  "box": "dialogue",
+  "jp": "{color:01}イズィム：{color:11}{br}『守護界』へ行くか？{press}",
+  "command": 1247592,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

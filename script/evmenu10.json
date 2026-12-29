@@ -1,0 +1,481 @@
+[
+ {
+  "id": "evmenu10_000054",
+  "offset": 84,
+  "size": 9,
+  "max": 8,
+  "box": "card",
+  "jp": "眠ル繭４",
+  "ptr": [
+   10188
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000060",
+  "offset": 96,
+  "size": 9,
+  "max": 8,
+  "box": "card",
+  "jp": "眠ル繭３",
+  "ptr": [
+   10184
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_00006C",
+  "offset": 108,
+  "size": 9,
+  "max": 8,
+  "box": "card",
+  "jp": "眠ル繭２",
+  "ptr": [
+   10180
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000078",
+  "offset": 120,
+  "size": 9,
+  "max": 8,
+  "box": "card",
+  "jp": "眠ル繭１",
+  "ptr": [
+   10176
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000750",
+  "offset": 1872,
+  "size": 44,
+  "max": 43,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードをチェックしています{wait:00}",
+  "ptr": [
+   912
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_00077C",
+  "offset": 1916,
+  "size": 46,
+  "max": 45,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードが初期化されていません{press}{clear}",
+  "ptr": [
+   916
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_0007AA",
+  "offset": 1962,
+  "size": 109,
+  "max": 108,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードが{br}メモリーカード差込口１に{br}差されていません。{br}準備をしてから、再度選択してください。{press}{clear}",
+  "ptr": [
+   920
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000817",
+  "offset": 2071,
+  "size": 90,
+  "max": 89,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードが壊れています。{br}別のカードを差し込んでから{br}再度選択してください。{press}{clear}",
+  "ptr": [
+   924
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000871",
+  "offset": 2161,
+  "size": 156,
+  "max": 155,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードに{br}ゲームデータがありません。{press}{clear}ゲームデータの保存された{br}メモリーカードを{br}メモリーカード差込口１に差し込み{br}始めからやり直してください{press}{clear}",
+  "ptr": [
+   928
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_00090D",
+  "offset": 2317,
+  "size": 26,
+  "max": 25,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}データロード終了{press}{clear}",
+  "ptr": [
+   932
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000927",
+  "offset": 2343,
+  "size": 36,
+  "max": 35,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードが抜けました{press}{clear}",
+  "ptr": [
+   936
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_00094B",
+  "offset": 2379,
+  "size": 32,
+  "max": 31,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}読み込みに失敗しました{press}{clear}",
+  "ptr": [
+   940
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_00096B",
+  "offset": 2411,
+  "size": 34,
+  "max": 33,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカード初期化中　{wait:00}",
+  "ptr": [
+   944
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_00098D",
+  "offset": 2445,
+  "size": 88,
+  "max": 87,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードの{br}空き容量が足りません。{br}準備をしてから、再度選択してください。{press}{clear}",
+  "ptr": [
+   948
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_0009E5",
+  "offset": 2533,
+  "size": 46,
+  "max": 45,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}セーブ中にメモリーカードが抜けました{press}{clear}",
+  "ptr": [
+   952
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000A13",
+  "offset": 2579,
+  "size": 88,
+  "max": 87,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードの{br}空き容量が足りません。{br}準備をしてから、再度選択してください。{press}{clear}",
+  "ptr": [
+   956
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000A6B",
+  "offset": 2667,
+  "size": 32,
+  "max": 31,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}書き込みに失敗しました{press}{clear}",
+  "ptr": [
+   960
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000A8B",
+  "offset": 2699,
+  "size": 26,
+  "max": 25,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}データセーブ終了{press}{clear}",
+  "ptr": [
+   964
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000AA5",
+  "offset": 2725,
+  "size": 91,
+  "max": 90,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードが初期化されていません{br}メモリーカードを{br}初期化してもよろしいですか？{press}",
+  "ptr": [
+   968
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000B00",
+  "offset": 2816,
+  "size": 113,
+  "max": 112,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}初期化している途中で{br}メモリーカードが抜けてしまいました。{br}再度、差し込んで{br}始めからやり直してください。{press}{clear}",
+  "ptr": [
+   972
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000B71",
+  "offset": 2929,
+  "size": 113,
+  "max": 112,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}初期化している途中で{br}メモリーカードが抜けてしまいました。{br}再度、差し込んで{br}始めからやり直してください。{press}{clear}",
+  "ptr": [
+   976
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000BE2",
+  "offset": 3042,
+  "size": 77,
+  "max": 76,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードの初期化に失敗しました。{br}始めからやり直してください。{press}{clear}",
+  "ptr": [
+   980
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000C2F",
+  "offset": 3119,
+  "size": 113,
+  "max": 112,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}初期化している途中で{br}メモリーカードが抜けてしまいました。{br}再度、差し込んで{br}始めからやり直してください。{press}{clear}",
+  "ptr": [
+   984
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000CA0",
+  "offset": 3232,
+  "size": 47,
+  "max": 46,
+  "box": "save",
+  "jp": "{instant}セーブ中{br}メモリーカードを抜かないでください{wait:00}",
+  "ptr": [
+   988
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000CCF",
+  "offset": 3279,
+  "size": 47,
+  "max": 46,
+  "box": "save",
+  "jp": "{instant}ロード中{br}メモリーカードを抜かないでください{wait:00}",
+  "ptr": [
+   992
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000CFE",
+  "offset": 3326,
+  "size": 50,
+  "max": 49,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}セーブデータがあります。{br}上書きしますか？{press}",
+  "ptr": [
+   1000
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000D30",
+  "offset": 3376,
+  "size": 48,
+  "max": 47,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}ギフトによりアイテム効果が変化しました{press}{clear}",
+  "ptr": [
+   1004
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000D60",
+  "offset": 3424,
+  "size": 27,
+  "max": 26,
+  "box": "save",
+  "jp": "{reset}{color:00}セーブを中止しますか？{press}",
+  "ptr": [
+   1008
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000D7B",
+  "offset": 3451,
+  "size": 27,
+  "max": 26,
+  "box": "save",
+  "jp": "{reset}{color:00}ロードを中止しますか？{press}",
+  "ptr": [
+   1012
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000D96",
+  "offset": 3478,
+  "size": 39,
+  "max": 38,
+  "box": "save",
+  "jp": "{reset}{color:00}アイテムの書き出しを中止しますか？{press}",
+  "ptr": [
+   1016
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000DBD",
+  "offset": 3517,
+  "size": 39,
+  "max": 38,
+  "box": "save",
+  "jp": "{reset}{color:00}アイテムの読み込みを中止しますか？{press}",
+  "ptr": [
+   1020
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000DE4",
+  "offset": 3556,
+  "size": 160,
+  "max": 159,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードに{br}アイテムデータがありません。{press}{clear}アイテムデータの保存された{br}メモリーカードを{br}メモリーカード差込口１に差し込み{br}始めからやり直してください{press}{clear}",
+  "ptr": [
+   1024
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_000E84",
+  "offset": 3716,
+  "size": 19,
+  "max": 18,
+  "box": "save",
+  "jp": "データがありません",
+  "ptr": [
+   1204
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu10_0028C0",
+  "offset": 10432,
+  "size": 5,
+  "max": 4,
+  "box": "location",
+  "jp": "結界",
+  "ptr": [
+   [
+    8228,
+    8248
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

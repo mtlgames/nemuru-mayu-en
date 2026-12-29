@@ -1,0 +1,80 @@
+[
+ {
+  "id": "map_548AD7",
+  "offset": 5540567,
+  "size": 166,
+  "max": 165,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{color:14}{br}あら。{br}隠されたクエストを見つけたのね。{br}やるわね、あなた。{press}{clear}クエストは、罠を全て{br}壊すことだったようね。{br}クエストのクリアによって、{br}ＩＰが取り戻せたわ。{press}",
+  "command": 5540565,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_548F83",
+  "offset": 5541763,
+  "size": 40,
+  "max": 39,
+  "box": "dialogue",
+  "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
+  "command": 5541761,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_549050",
+  "offset": 5541968,
+  "size": 61,
+  "max": 60,
+  "box": "dialogue",
+  "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
+  "command": 5541966,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_5493DE",
+  "offset": 5542878,
+  "size": 37,
+  "max": 36,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{color:14}{br}『決闘界』へ行きたい？{press}",
+  "command": 5542876,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_5496BF",
+  "offset": 5543615,
+  "size": 207,
+  "max": 206,
+  "box": "dialogue",
+  "jp": "{color:00}マシウル：{br}{hero}さんの魂は、{br}懐かしいものを感じさせる。{press}{clear}思い出すわ。{br}昔……なつかしい遠い昔を。{press}{clear}そう……あなたは、{br}まさか、本当に……お兄さまの……？{br}……あの方の……？{br}ならば、もっと深い所へ……お願い……{press}",
+  "command": 5543613,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_54A37A",
+  "offset": 5546874,
+  "size": 37,
+  "max": 36,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{color:14}{br}『守護界』へ行きたい？{press}",
+  "command": 5546872,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

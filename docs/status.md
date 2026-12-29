@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Text extraction, not started. Phase 3 completed on 2026-12-29. The build still contains the original Japanese.
+- **Phase:** 5. Engine spike and marker build, not started. Phase 4 completed on 2026-12-29. The build still contains the original Japanese.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `rom.sha1`, `tools/check.py`), PCSX-Redux qa-3, Japanese BIOS, mkpsxiso, armips,
     xdelta3 in `tools/`. `tools/doctor_check.py` and `emu.py --selfcheck` pass.
@@ -28,9 +28,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     directory and preserves normal build outputs. All 7 tests passed, including `tests/test_identity.py`.
     The normal build produced `build/nemuru_en.bin` (SHA-1 `b6f8973e3e8cb5e9ce616044ea5f2bd7238ebef6`) and
     `build/nemuru_en.cue`. PCSX-Redux cold boot reached the main menu (`work/qa/smoke/final.png`).
-- **Next:** Phase 4. Extract the documented text ranges into `script/`, prove full coverage and test that
-  decoding and re-encoding reproduces the original bytes. `tools/build.py` exposes `unpack(folder)` for a fresh
-  `tree/` and `layout.xml` in an existing empty folder.
+  - Phase 4 (extract): `python -X utf8 tools/extract.py --check` passed against a fresh disc unpack.
+    10,868 source rows (814,770 bytes) in 131 JSON banks, 12 blank/control-only data rows, two keyboards
+    and EXE glyph maps. All 13 tests passed, including the slow disc checks. See `docs/re/extraction.md`
+    for coverage, reference formats and exclusions. The map table has 110 records and 6,022 text fields.
+    The 505 battle names include two records absent from the index.
+- **Next:** Phase 5. Read the skill's marker and PS1 notes, decide the font and width strategy, build
+  ID markers and cold-boot them. Measure each box group with proof shots and run `boxes.py`. Check the
+  30 rows without local pointer matches, preserve fixed slots and VM lengths, and recalculate the five
+  relative jumps in `center_02A356` if changing its text. The source gate does not test rendering or graphics.
 - **Not checked:** keyboard input in the emulator's own window (needs a person at the screen; headless input works).
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

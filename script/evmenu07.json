@@ -1,0 +1,67 @@
+[
+ {
+  "id": "evmenu07_000524",
+  "offset": 1316,
+  "size": 63,
+  "max": 62,
+  "box": "dialogue",
+  "jp": "{reset}未解析アイテムがいっぱいです。{br}捨てるものを選んでください。{press}{clear}",
+  "ptr": [
+   1296,
+   [
+    1540,
+    1544
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu07_000563",
+  "offset": 1379,
+  "size": 33,
+  "max": 32,
+  "box": "dialogue",
+  "jp": "{reset}{reg:00}を捨てます。{br}よろしいですか？",
+  "ptr": [
+   1300,
+   [
+    1900,
+    1904
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu07_000584",
+  "offset": 1412,
+  "size": 33,
+  "max": 32,
+  "box": "dialogue",
+  "jp": "{instant}{reg:00}で{br}拾った未解析アイテムです。",
+  "ptr": [
+   1304,
+   1308
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu07_0005A5",
+  "offset": 1445,
+  "size": 34,
+  "max": 33,
+  "box": "dialogue",
+  "jp": "{instant}このアイテムは捨てられません。{press}{clear}",
+  "ptr": [
+   1312
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

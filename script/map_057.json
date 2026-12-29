@@ -1,0 +1,80 @@
+[
+ {
+  "id": "map_417AF3",
+  "offset": 4291315,
+  "size": 181,
+  "max": 180,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{color:13}{br}ほう……　この隠されたクエストを{br}よくもまあ見つけ出しクリアしたものだ。{press}{clear}クエストは、全ての扉を調べる{br}ことだったらしい。{br}クエストのクリアにより、{br}ＩＰが解放されたぜ。{press}",
+  "command": 4291313,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_417FAE",
+  "offset": 4292526,
+  "size": 40,
+  "max": 39,
+  "box": "dialogue",
+  "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
+  "command": 4292524,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_41807B",
+  "offset": 4292731,
+  "size": 61,
+  "max": 60,
+  "box": "dialogue",
+  "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
+  "command": 4292729,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_418406",
+  "offset": 4293638,
+  "size": 37,
+  "max": 36,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{color:13}{br}『決闘界』へ行くかい？{press}",
+  "command": 4293636,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_4186E3",
+  "offset": 4294371,
+  "size": 207,
+  "max": 206,
+  "box": "dialogue",
+  "jp": "{color:00}マシウル：{br}{hero}さんの魂は、{br}懐かしいものを感じさせる。{press}{clear}思い出すわ。{br}昔……なつかしい遠い昔を。{press}{clear}そう……あなたは、{br}まさか、本当に……お兄さまの……？{br}……あの方の……？{br}ならば、もっと深い所へ……お願い……{press}",
+  "command": 4294369,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_41945E",
+  "offset": 4297822,
+  "size": 37,
+  "max": 36,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{color:13}{br}『守護界』へ行くかい？{press}",
+  "command": 4297820,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

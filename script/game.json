@@ -1,0 +1,1061 @@
+[
+ {
+  "id": "game_000024",
+  "offset": 36,
+  "size": 5,
+  "max": 4,
+  "box": "punctuation",
+  "jp": "{half}［{full}",
+  "ptr": [
+   [
+    41028,
+    41032
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_00002C",
+  "offset": 44,
+  "size": 5,
+  "max": 4,
+  "box": "punctuation",
+  "jp": "{half}］{full}",
+  "ptr": [
+   [
+    41124,
+    41128
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_000034",
+  "offset": 52,
+  "size": 3,
+  "max": 2,
+  "box": "punctuation",
+  "jp": "・",
+  "ptr": [
+   [
+    41220,
+    41224
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004854",
+  "offset": 18516,
+  "size": 42,
+  "max": 41,
+  "box": "dialogue",
+  "jp": "{instant}このコマンドは、現在封印されています。{press}{clear}",
+  "ptr": [
+   18512
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B00",
+  "offset": 19200,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "魂",
+  "ptr": [
+   104172
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B04",
+  "offset": 19204,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "魔剣",
+  "ptr": [
+   104164
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B0C",
+  "offset": 19212,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "虹",
+  "ptr": [
+   104156
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B10",
+  "offset": 19216,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "広間",
+  "ptr": [
+   104148
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B18",
+  "offset": 19224,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "界",
+  "ptr": [
+   104140
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B1C",
+  "offset": 19228,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "双子",
+  "ptr": [
+   104132
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B24",
+  "offset": 19236,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "姫",
+  "ptr": [
+   104124
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B28",
+  "offset": 19240,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "王女",
+  "ptr": [
+   104116
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B30",
+  "offset": 19248,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "王子",
+  "ptr": [
+   104108
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B38",
+  "offset": 19256,
+  "size": 9,
+  "max": 8,
+  "box": "name",
+  "jp": "連なる者",
+  "ptr": [
+   104100
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B44",
+  "offset": 19268,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "王",
+  "ptr": [
+   104092
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B48",
+  "offset": 19272,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "女王",
+  "ptr": [
+   104084
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B50",
+  "offset": 19280,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "結界",
+  "ptr": [
+   104076
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B58",
+  "offset": 19288,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "復讐",
+  "ptr": [
+   104068
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B60",
+  "offset": 19296,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "忌",
+  "ptr": [
+   104060
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B64",
+  "offset": 19300,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "呪",
+  "ptr": [
+   104052
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B68",
+  "offset": 19304,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "迷宮",
+  "ptr": [
+   104044
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B70",
+  "offset": 19312,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "魔界",
+  "ptr": [
+   104036
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B78",
+  "offset": 19320,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "幻",
+  "ptr": [
+   104028
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B7C",
+  "offset": 19324,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "夢",
+  "ptr": [
+   104020
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B80",
+  "offset": 19328,
+  "size": 11,
+  "max": 10,
+  "box": "name",
+  "jp": "ドラゴーネ",
+  "ptr": [
+   104012
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B8C",
+  "offset": 19340,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "楽園",
+  "ptr": [
+   104004
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B94",
+  "offset": 19348,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "戦士",
+  "ptr": [
+   103996
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004B9C",
+  "offset": 19356,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "騎士",
+  "ptr": [
+   103988
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004BA4",
+  "offset": 19364,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "転生",
+  "ptr": [
+   103980
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004BAC",
+  "offset": 19372,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "永遠",
+  "ptr": [
+   103972
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004BB4",
+  "offset": 19380,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "秘密",
+  "ptr": [
+   103964
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004BBC",
+  "offset": 19388,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "封印",
+  "ptr": [
+   103956
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004BC4",
+  "offset": 19396,
+  "size": 11,
+  "max": 10,
+  "box": "name",
+  "jp": "デジデリオ",
+  "ptr": [
+   103948
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004BD0",
+  "offset": 19408,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "人形",
+  "ptr": [
+   103940
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004BD8",
+  "offset": 19416,
+  "size": 7,
+  "max": 6,
+  "box": "name",
+  "jp": "ドール",
+  "ptr": [
+   103932
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004BE0",
+  "offset": 19424,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "敵",
+  "ptr": [
+   103924
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004BE4",
+  "offset": 19428,
+  "size": 7,
+  "max": 6,
+  "box": "name",
+  "jp": "シール",
+  "ptr": [
+   103916
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004BEC",
+  "offset": 19436,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "罠",
+  "ptr": [
+   103908
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004BF0",
+  "offset": 19440,
+  "size": 9,
+  "max": 8,
+  "box": "name",
+  "jp": "トラップ",
+  "ptr": [
+   103900
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004BFC",
+  "offset": 19452,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "ドア",
+  "ptr": [
+   103892
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C04",
+  "offset": 19460,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "扉",
+  "ptr": [
+   103884
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C08",
+  "offset": 19464,
+  "size": 9,
+  "max": 8,
+  "box": "name",
+  "jp": "ブレイブ",
+  "ptr": [
+   103876
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C14",
+  "offset": 19476,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "魔書",
+  "ptr": [
+   103868
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C1C",
+  "offset": 19484,
+  "size": 9,
+  "max": 8,
+  "box": "name",
+  "jp": "ロレンス",
+  "ptr": [
+   103860
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C28",
+  "offset": 19496,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "魔法",
+  "ptr": [
+   103852
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C30",
+  "offset": 19504,
+  "size": 17,
+  "max": 16,
+  "box": "name",
+  "jp": "インジェクション",
+  "ptr": [
+   103844
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C44",
+  "offset": 19524,
+  "size": 9,
+  "max": 8,
+  "box": "name",
+  "jp": "特殊能力",
+  "ptr": [
+   103836
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C50",
+  "offset": 19536,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "剣",
+  "ptr": [
+   103828
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C54",
+  "offset": 19540,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "根付",
+  "ptr": [
+   103820
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C5C",
+  "offset": 19548,
+  "size": 7,
+  "max": 6,
+  "box": "name",
+  "jp": "マント",
+  "ptr": [
+   103812
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C64",
+  "offset": 19556,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "腕輪",
+  "ptr": [
+   103804
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C6C",
+  "offset": 19564,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "指輪",
+  "ptr": [
+   103796
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C74",
+  "offset": 19572,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "武器",
+  "ptr": [
+   103788
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C7C",
+  "offset": 19580,
+  "size": 9,
+  "max": 8,
+  "box": "name",
+  "jp": "アイテム",
+  "ptr": [
+   103780
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C88",
+  "offset": 19592,
+  "size": 9,
+  "max": 8,
+  "box": "name",
+  "jp": "イメージ",
+  "ptr": [
+   103772
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C94",
+  "offset": 19604,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "黒",
+  "ptr": [
+   103764
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C98",
+  "offset": 19608,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "青",
+  "ptr": [
+   103756
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004C9C",
+  "offset": 19612,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "白",
+  "ptr": [
+   103748
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004CA0",
+  "offset": 19616,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "赤",
+  "ptr": [
+   103740
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004CA4",
+  "offset": 19620,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "繭",
+  "ptr": [
+   103732
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004CA8",
+  "offset": 19624,
+  "size": 17,
+  "max": 16,
+  "box": "name",
+  "jp": "ドッペルゲンガー",
+  "ptr": [
+   103724
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004CBC",
+  "offset": 19644,
+  "size": 11,
+  "max": 10,
+  "box": "name",
+  "jp": "ネガティブ",
+  "ptr": [
+   103716
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004CC8",
+  "offset": 19656,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "精霊",
+  "ptr": [
+   103708
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004CD0",
+  "offset": 19664,
+  "size": 7,
+  "max": 6,
+  "box": "name",
+  "jp": "封印王",
+  "ptr": [
+   103700
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004CD8",
+  "offset": 19672,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "覇王",
+  "ptr": [
+   103692
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004CE0",
+  "offset": 19680,
+  "size": 9,
+  "max": 8,
+  "box": "name",
+  "jp": "マシウル",
+  "ptr": [
+   103684
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004CEC",
+  "offset": 19692,
+  "size": 7,
+  "max": 6,
+  "box": "name",
+  "jp": "ローブ",
+  "ptr": [
+   103676
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004CF4",
+  "offset": 19700,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "彼",
+  "ptr": [
+   103668
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004CF8",
+  "offset": 19704,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "君",
+  "ptr": [
+   103660
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004CFC",
+  "offset": 19708,
+  "size": 7,
+  "max": 6,
+  "box": "name",
+  "jp": "あなた",
+  "ptr": [
+   103644
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004D04",
+  "offset": 19716,
+  "size": 7,
+  "max": 6,
+  "box": "name",
+  "jp": "あたし",
+  "ptr": [
+   103636
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004D0C",
+  "offset": 19724,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "俺",
+  "ptr": [
+   103628
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004D10",
+  "offset": 19728,
+  "size": 5,
+  "max": 4,
+  "box": "name",
+  "jp": "ボク",
+  "ptr": [
+   103620
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_004D18",
+  "offset": 19736,
+  "size": 3,
+  "max": 2,
+  "box": "name",
+  "jp": "私",
+  "ptr": [
+   103612
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "game_005AA4",
+  "offset": 23204,
+  "size": 410,
+  "max": 409,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}これが、魔法発動呪文『コード』。{press}{clear}コードが浮かび上がったら、{br}コードに付いているボタンを１回押す。{br}すると、コードが光で書かれていく。{press}{clear}光がコードを書きながら進み、{br}途中と最後にあるボタンマークに到達する{br}そのタイミングに合わせて、{br}コードに付いているボタンを押す。{press}{clear}正しいタイミングで、３回ボタンを押せば{br}精霊力が解放され、魔法が発動する。{br}これが『コーディング』魔法さ。{br}まずは、練習してみてくれ。{press}",
+  "ptr": [
+   23200
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

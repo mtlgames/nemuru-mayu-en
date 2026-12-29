@@ -1,0 +1,15 @@
+[
+ {
+  "id": "map_632E92",
+  "offset": 6499986,
+  "size": 42,
+  "max": 41,
+  "box": "dialogue",
+  "jp": "{color:00}カットアップダンジョンを終了しますか？{press}",
+  "command": 6499984,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

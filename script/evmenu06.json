@@ -1,0 +1,1079 @@
+[
+ {
+  "id": "evmenu06_001820",
+  "offset": 6176,
+  "size": 41,
+  "max": 40,
+  "box": "stat",
+  "jp": "理解記憶認識応用想像集中器用速さ適応獲得",
+  "ptr": [
+   61
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001849",
+  "offset": 6217,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "累計値",
+  "ptr": [
+   102
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_00185B",
+  "offset": 6235,
+  "size": 123,
+  "max": 122,
+  "box": "help",
+  "jp": "{instant}ＵＮＩＴ（ユニットパラメータ）{br}大精霊とドールがコネクトした状態の{br}パラメータ値を確認できます。{br}大精霊の姿が確認できます。",
+  "ptr": [
+   5980
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_0018D6",
+  "offset": 6358,
+  "size": 96,
+  "max": 95,
+  "box": "help",
+  "jp": "{instant}ＳＰＩＲＩＴ（大精霊パラメータ）{br}コネクトしたことのある大精霊の{br}姿とパラメータが確認できます。",
+  "ptr": [
+   5984
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001936",
+  "offset": 6454,
+  "size": 78,
+  "max": 77,
+  "box": "help",
+  "jp": "{instant}ＤＯＬＬ（ドールパラメータ）{br}現在使用中の{br}ドールのパラメータを確認できます。",
+  "ptr": [
+   5988
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001984",
+  "offset": 6532,
+  "size": 49,
+  "max": 48,
+  "box": "help",
+  "jp": "{instant}ＥＸＩＴ（出口）{br}パラメータメニューから出ます。",
+  "ptr": [
+   5992
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_0019B5",
+  "offset": 6581,
+  "size": 117,
+  "max": 116,
+  "box": "help",
+  "jp": "{reset}{color:00}現在のユニットのレベルを表わします。{br}レベルは、{br}４つのスキルランクによって決定する、{br}強さの目安となる数値です。{press}{clear}",
+  "ptr": [
+   6008
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001A2A",
+  "offset": 6698,
+  "size": 90,
+  "max": 89,
+  "box": "help",
+  "jp": "{reset}{color:00}パラメータの項目名です。{br}この９つのパラメータから、{br}４つのスキルランクが決定します。{press}{clear}",
+  "ptr": [
+   6012
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001A84",
+  "offset": 6788,
+  "size": 103,
+  "max": 102,
+  "box": "help",
+  "jp": "{reset}{color:00}ユニットのパラメータ値です。{br}この数値は、{br}大精霊のパラメータ値と{br}ドールのパラメータ値の合計です。{press}{clear}",
+  "ptr": [
+   6016
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001AEB",
+  "offset": 6891,
+  "size": 49,
+  "max": 48,
+  "box": "help",
+  "jp": "{reset}{color:00}コネクトしている大精霊の{br}パラメータ値です。{press}{clear}",
+  "ptr": [
+   6020
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001B1C",
+  "offset": 6940,
+  "size": 32,
+  "max": 31,
+  "box": "help",
+  "jp": "{reset}{color:00}ドールのパラメータ値です。{press}{clear}",
+  "ptr": [
+   6024
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001B3C",
+  "offset": 6972,
+  "size": 247,
+  "max": 246,
+  "box": "help",
+  "jp": "{reset}{color:00}ユニットパラメータ値によって決定する{br}４種類のスキルランクです。{press}{clear}ＰＯＷＥＲは、魔法威力に影響します。{br}ＬＩＦＥは、ライフポイントに影響します{press}{clear}ＴＥＣＨは、{br}コーディングの成功度合に影響します。{br}ＳＰＥＥＤは、{br}ブランクタイムの長さに影響します。{press}{clear}",
+  "ptr": [
+   6028
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001C33",
+  "offset": 7219,
+  "size": 75,
+  "max": 74,
+  "box": "help",
+  "jp": "{reset}{color:00}結界内で獲得したＩＰと迷宮で獲得し結界{br}へ持ち帰ったＩＰの累計値です。{press}{clear}",
+  "ptr": [
+   6032
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001C7E",
+  "offset": 7294,
+  "size": 69,
+  "max": 68,
+  "box": "help",
+  "jp": "{instant}相手の魔法を同じ{br}魔法ではじき返す{br}リターンの発生可{br}能時間を延長する",
+  "ptr": [
+   6056
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001CC3",
+  "offset": 7363,
+  "size": 69,
+  "max": 68,
+  "box": "help",
+  "jp": "{instant}大いなるハッタリ{br}の力が宿る。１０{br}％確率で相手がコ{br}ーディングをミス",
+  "ptr": [
+   6060
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001D08",
+  "offset": 7432,
+  "size": 69,
+  "max": 68,
+  "box": "help",
+  "jp": "{instant}プレイヤーが行動{br}するまで、相手も{br}動かない。決闘突{br}入時４０％で発生",
+  "ptr": [
+   6064
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001D4D",
+  "offset": 7501,
+  "size": 42,
+  "max": 41,
+  "box": "help",
+  "jp": "{instant}全てのダメージを{br}５％確率で無効化{br}する。",
+  "ptr": [
+   6068
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001D77",
+  "offset": 7543,
+  "size": 67,
+  "max": 66,
+  "box": "help",
+  "jp": "{instant}コネクト精霊の魔{br}法しか装備できな{br}いが、全スキルを{br}３０％アップ。",
+  "ptr": [
+   6072
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001DBA",
+  "offset": 7610,
+  "size": 69,
+  "max": 68,
+  "box": "help",
+  "jp": "{instant}特殊能力リターン{br}の効果をアップ。{br}リターン発生可能{br}時間を更に延長。",
+  "ptr": [
+   6076
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001DFF",
+  "offset": 7679,
+  "size": 52,
+  "max": 51,
+  "box": "help",
+  "jp": "{instant}ＬＰが２５％未満{br}になると、攻撃力{br}が２５％低下する",
+  "ptr": [
+   6080
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001E33",
+  "offset": 7731,
+  "size": 52,
+  "max": 51,
+  "box": "help",
+  "jp": "{instant}ＬＰが７５％以上{br}あると、攻撃力が{br}２５％上昇する。",
+  "ptr": [
+   6084
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001E67",
+  "offset": 7783,
+  "size": 69,
+  "max": 68,
+  "box": "help",
+  "jp": "{instant}ＬＰ２５％未満で{br}攻撃力２５％低下{br}ＬＰ７５％以上で{br}攻撃力２５％上昇",
+  "ptr": [
+   6088
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001EAC",
+  "offset": 7852,
+  "size": 69,
+  "max": 68,
+  "box": "help",
+  "jp": "{instant}ＬＰ２５％未満で{br}攻撃力２５％上昇{br}ＬＰ７５％以上で{br}攻撃力２５％低下",
+  "ptr": [
+   6092
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001EF1",
+  "offset": 7921,
+  "size": 69,
+  "max": 68,
+  "box": "help",
+  "jp": "{instant}一定確率によって{br}効果が生ずる特殊{br}能力の効果発生確{br}率を１０％上げる",
+  "ptr": [
+   6096
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001F36",
+  "offset": 7990,
+  "size": 48,
+  "max": 47,
+  "box": "help",
+  "jp": "{instant}少ない消費ＬＰで{br}魔法を発動できる{br}ようになる。",
+  "ptr": [
+   6100
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001F66",
+  "offset": 8038,
+  "size": 52,
+  "max": 51,
+  "box": "help",
+  "jp": "{instant}運が良くなる。バ{br}ッドラック装備時{br}その効果を相殺。",
+  "ptr": [
+   6104
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001F9A",
+  "offset": 8090,
+  "size": 52,
+  "max": 51,
+  "box": "help",
+  "jp": "{instant}運が悪くなる。ス{br}マートラック装備{br}時その効果を相殺",
+  "ptr": [
+   6108
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001FCE",
+  "offset": 8142,
+  "size": 35,
+  "max": 34,
+  "box": "help",
+  "jp": "{instant}ブランクタイムが{br}まれに短縮される",
+  "ptr": [
+   6112
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_001FF1",
+  "offset": 8177,
+  "size": 33,
+  "max": 32,
+  "box": "help",
+  "jp": "{instant}決闘後の獲得ＩＰ{br}の量が増える。",
+  "ptr": [
+   6116
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_002012",
+  "offset": 8210,
+  "size": 31,
+  "max": 30,
+  "box": "help",
+  "jp": "{instant}決闘後の獲得ＩＰ{br}の量が減る。",
+  "ptr": [
+   6120
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_002031",
+  "offset": 8241,
+  "size": 31,
+  "max": 30,
+  "box": "help",
+  "jp": "{instant}魔法威力が、低く{br}なりやすい。",
+  "ptr": [
+   6124
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_002050",
+  "offset": 8272,
+  "size": 44,
+  "max": 43,
+  "box": "help",
+  "jp": "{instant}魔法威力が、平均{br}的な値にまとまり{br}やすい。",
+  "ptr": [
+   6128
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_00207C",
+  "offset": 8316,
+  "size": 31,
+  "max": 30,
+  "box": "help",
+  "jp": "{instant}魔法威力が、高く{br}なりやすい。",
+  "ptr": [
+   6132
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_00209B",
+  "offset": 8347,
+  "size": 35,
+  "max": 34,
+  "box": "help",
+  "jp": "{instant}魔法威力が、不安{br}定な状態になる。",
+  "ptr": [
+   6136
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_0020BE",
+  "offset": 8382,
+  "size": 42,
+  "max": 41,
+  "box": "help",
+  "jp": "{instant}決闘空間から敵も{br}自分も逃走できな{br}くなる",
+  "ptr": [
+   6140
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_0020E8",
+  "offset": 8424,
+  "size": 2,
+  "max": 1,
+  "box": "help",
+  "jp": "{instant}",
+  "ptr": [
+   6144
+  ],
+  "data": "control-only template",
+  "en": "",
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_0020EA",
+  "offset": 8426,
+  "size": 69,
+  "max": 68,
+  "box": "help",
+  "jp": "{instant}コーディング強制{br}キャンセル状態。{br}高レベル異常では{br}コードが見にくい",
+  "ptr": [
+   6148
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_00212F",
+  "offset": 8495,
+  "size": 65,
+  "max": 64,
+  "box": "help",
+  "jp": "{instant}武器の使用不能状{br}態。高レベルの異{br}常では、武器使用{br}回数が減る。",
+  "ptr": [
+   6152
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_002170",
+  "offset": 8560,
+  "size": 29,
+  "max": 28,
+  "box": "help",
+  "jp": "{instant}指輪や腕輪の使用{br}不能状態。",
+  "ptr": [
+   6156
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_00218D",
+  "offset": 8589,
+  "size": 31,
+  "max": 30,
+  "box": "help",
+  "jp": "{instant}消費アイテムの使{br}用不能状態。",
+  "ptr": [
+   6160
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_0021AC",
+  "offset": 8620,
+  "size": 35,
+  "max": 34,
+  "box": "help",
+  "jp": "{instant}ダメージ値が増加{br}してしまう状態。",
+  "ptr": [
+   6164
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_0021CF",
+  "offset": 8655,
+  "size": 57,
+  "max": 56,
+  "box": "help",
+  "jp": "{instant}移動不能状態。高{br}レベルの異常では{br}行動不能状態とな{br}る。",
+  "ptr": [
+   6168
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_002208",
+  "offset": 8712,
+  "size": 35,
+  "max": 34,
+  "box": "help",
+  "jp": "{instant}４種のランク全て{br}が低下する状態。",
+  "ptr": [
+   6172
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_0035FC",
+  "offset": 13820,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "理解力",
+  "ptr": [
+   11785
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003603",
+  "offset": 13827,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "記憶力",
+  "ptr": [
+   11793
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_00360A",
+  "offset": 13834,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "認識力",
+  "ptr": [
+   11801
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003611",
+  "offset": 13841,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "応用力",
+  "ptr": [
+   11809
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003618",
+  "offset": 13848,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "想像力",
+  "ptr": [
+   11817
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_00361F",
+  "offset": 13855,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "集中力",
+  "ptr": [
+   11825
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003626",
+  "offset": 13862,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "器用力",
+  "ptr": [
+   11833
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_00362D",
+  "offset": 13869,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "素早さ",
+  "ptr": [
+   11841
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003634",
+  "offset": 13876,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "適応力",
+  "ptr": [
+   11849
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_0036AC",
+  "offset": 13996,
+  "size": 297,
+  "max": 296,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}魔書の世界『魔界』に、{br}君を引きずり込む人形が生まれてしまった{br}いいか、よく聞いてくれ。{press}{clear}これから、『奴』が現われる。{br}……俺の時もそうだった。{br}『奴』との決闘に負けると、{br}君は俺たちのように魔界に転生してしまう{press}{clear}君が、人として生きていきたいのなら、{br}『奴』との決闘に負けてはならない。{press}{clear}",
+  "ptr": [
+   13912
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_0037D5",
+  "offset": 14293,
+  "size": 59,
+  "max": 58,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}ドールの性能を決めよう。{br}私が決めようか？{press}",
+  "ptr": [
+   13920
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003810",
+  "offset": 14352,
+  "size": 75,
+  "max": 74,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}ドールの性能を決めてくだサイ。{br}ボクが決めた方がいいデスか？{press}",
+  "ptr": [
+   13924
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_00385B",
+  "offset": 14427,
+  "size": 73,
+  "max": 72,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}ドールの性能を決めてもらおう。{br}それとも、俺が決めるかい？{press}",
+  "ptr": [
+   13928
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_0038A4",
+  "offset": 14500,
+  "size": 71,
+  "max": 70,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}ドールの性能を決めなさい。{br}どう？　あたしが決めようか？{press}",
+  "ptr": [
+   13932
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_0038EB",
+  "offset": 14571,
+  "size": 103,
+  "max": 102,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}○ボタンを押して、性能値を決める。{br}分からなくなったら{br}ＳＥＬＥＣＴボタンを押すこと。{press}{clear}",
+  "ptr": [
+   13944
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003952",
+  "offset": 14674,
+  "size": 111,
+  "max": 110,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}○ボタンを押し、性能値を決めてくだサイ{br}分からなくなったら{br}ＳＥＬＥＣＴボタンを押してくだサイ。{press}{clear}",
+  "ptr": [
+   13948
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_0039C1",
+  "offset": 14785,
+  "size": 107,
+  "max": 106,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}○ボタンを押し、性能値を決定する。{br}分からなくなった場合は{br}ＳＥＬＥＣＴボタンを押せばいい。{press}{clear}",
+  "ptr": [
+   13952
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003A2C",
+  "offset": 14892,
+  "size": 115,
+  "max": 114,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}○ボタンを押して、性能値を決めなさい。{br}何か分からないことがあれば{br}ＳＥＬＥＣＴボタンを押しなさい。{press}{clear}",
+  "ptr": [
+   13956
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003A9F",
+  "offset": 15007,
+  "size": 162,
+  "max": 161,
+  "box": "dialogue",
+  "jp": "{reset}{color:00}操作方法：{br}○ボタンを２回押し、性能値を決めます。{br}方向キーの上下で、項目選択が行なえます{br}全ての項目の数値を決定してください。{press}{clear}大精霊に決定してもらいますか？{press}",
+  "ptr": [
+   13968
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003B41",
+  "offset": 15169,
+  "size": 44,
+  "max": 43,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}この性能値で、構わないか？{press}",
+  "ptr": [
+   13972
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003B6D",
+  "offset": 15213,
+  "size": 42,
+  "max": 41,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}この性能値で、いいデスか？{press}",
+  "ptr": [
+   13976
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003B97",
+  "offset": 15255,
+  "size": 42,
+  "max": 41,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}この性能値で、いいのかい？{press}",
+  "ptr": [
+   13980
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003BC1",
+  "offset": 15297,
+  "size": 44,
+  "max": 43,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}この性能値で、満足するのね？{press}",
+  "ptr": [
+   13984
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003BED",
+  "offset": 15341,
+  "size": 46,
+  "max": 45,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}性能値のバランスが良かった。{br}",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003C1B",
+  "offset": 15387,
+  "size": 59,
+  "max": 58,
+  "box": "dialogue",
+  "jp": "{color:00}{sound:0C}{item:0080}{color:01}が手に入った{br}これは、私がドールに装備しておく。{press}{clear}",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003C56",
+  "offset": 15446,
+  "size": 54,
+  "max": 53,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}ボクたちは、運命に祝福されていマスね。{br}",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003C8C",
+  "offset": 15500,
+  "size": 63,
+  "max": 62,
+  "box": "dialogue",
+  "jp": "{color:00}{sound:0C}{item:0080}{color:02}が手に入りました{br}ボクが、ドールに装備しておきマス。{press}{clear}",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003CCB",
+  "offset": 15563,
+  "size": 40,
+  "max": 39,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}性能値のバランスに応じて{br}",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003CF3",
+  "offset": 15603,
+  "size": 63,
+  "max": 62,
+  "box": "dialogue",
+  "jp": "{color:00}{sound:0C}{item:0080}{color:03}が手に入ったぜ{br}これは、俺がドールに装備しておこう。{press}{clear}",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003D32",
+  "offset": 15666,
+  "size": 50,
+  "max": 49,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}性能値がちょうどいい具合だったから{br}",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003D64",
+  "offset": 15716,
+  "size": 67,
+  "max": 66,
+  "box": "dialogue",
+  "jp": "{color:00}{sound:0C}{item:0080}{color:04}が手に入ったわ。{br}あたしがドールに装備しておいてあげる。{press}{clear}",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003DB8",
+  "offset": 15800,
+  "size": 92,
+  "max": 91,
+  "box": "help",
+  "jp": "{instant}　　　　　　　闘神人形{br}　　　（ＰＯＷＥＲ　ＤＯＬＬ）{br}　パワースキルを重点的にアップします",
+  "ptr": [
+   15784
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003E14",
+  "offset": 15892,
+  "size": 92,
+  "max": 91,
+  "box": "help",
+  "jp": "{instant}　　　　　　　法皇人形{br}　　　　（ＬＩＦＥ　ＤＯＬＬ）{br}　ライフスキルを重点的にアップします",
+  "ptr": [
+   15788
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003E70",
+  "offset": 15984,
+  "size": 94,
+  "max": 93,
+  "box": "help",
+  "jp": "{instant}　　　　　　　賢者人形{br}　　　　（ＴＥＣＨ　ＤＯＬＬ）{br}テクニックスキルを重点的にアップします",
+  "ptr": [
+   15792
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu06_003ECE",
+  "offset": 16078,
+  "size": 94,
+  "max": 93,
+  "box": "help",
+  "jp": "{instant}　　　　　　　魔王人形{br}　　　（ＳＰＥＥＤ　ＤＯＬＬ）{br}　スピードスキルを重点的にアップします",
+  "ptr": [
+   15796
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

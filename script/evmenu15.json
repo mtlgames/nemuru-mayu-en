@@ -1,0 +1,126 @@
+[
+ {
+  "id": "evmenu15_000058",
+  "offset": 88,
+  "size": 165,
+  "max": 164,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}…………この……霧！{br}毒ガスのような、{br}眠くなる煙のような…………{press}{clear}この霧の中では、{br}装備品は使えそうもない。{br}飲み薬を飲むことだけはできそうだけれど{press}{clear}",
+  "ptr": [
+   56
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu15_0000FD",
+  "offset": 253,
+  "size": 123,
+  "max": 122,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}…………この……霧！{br}毒ガスのような、{br}眠くなる煙のような…………{press}{clear}この霧の中では、魔法が撃てそうもない。{press}{clear}",
+  "ptr": [
+   60
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu15_000178",
+  "offset": 376,
+  "size": 101,
+  "max": 100,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}…………この、白い闇の中で{br}装備品は使えそうもないデス。{br}飲み薬だけは使えそうデスよ。{press}{clear}",
+  "ptr": [
+   64
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu15_0001DD",
+  "offset": 477,
+  "size": 72,
+  "max": 71,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}…………この、白い闇の中で、{br}魔法は撃てそうもないデス。{press}{clear}",
+  "ptr": [
+   68
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu15_000225",
+  "offset": 549,
+  "size": 205,
+  "max": 204,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}この霧…………ただの霧じゃない。{br}永遠の眠りに誘う歌声のように、{br}踏み入れた者にしみ込んでくる…………{press}{clear}一種の結界のようなものか？{br}装備品が使えなくなっている……{br}飲み薬は……使えるようだぜ。{press}{clear}",
+  "ptr": [
+   72
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu15_0002F2",
+  "offset": 754,
+  "size": 111,
+  "max": 110,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}この霧…………封印結界のような{br}まとわりつく感じがある。{br}この中では、魔法は一切使えないようだ。{press}{clear}",
+  "ptr": [
+   76
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu15_000361",
+  "offset": 865,
+  "size": 145,
+  "max": 144,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}……う…………すごく臭いわ…………{br}まとわりつくような匂い……{br}なんなの？　装備品が使えないわ……{press}{clear}飲み薬は……飲めるみたいね……。",
+  "ptr": [
+   80
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu15_0003F2",
+  "offset": 1010,
+  "size": 92,
+  "max": 91,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}…………目まいがするくらい臭いわ……{br}この霧の中じゃ、魔法なんか使えない……{press}{clear}",
+  "ptr": [
+   84
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu15_000472",
+  "offset": 1138,
+  "size": 34,
+  "max": 33,
+  "box": "dialogue",
+  "jp": "{reset}獲得アイテムから{reg:00}が消えました。",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

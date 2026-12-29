@@ -1,0 +1,80 @@
+[
+ {
+  "id": "map_28F387",
+  "offset": 2683783,
+  "size": 202,
+  "max": 201,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{color:12}{br}すごい！　よく見つけだしたものデス！{br}『誘導界』に隠されてた{br}クエストをクリアしまシタよ。{press}{clear}クエストは、トラップを全て{br}壊すことだったみたい。{br}クエストクリアしたから{br}ＩＰが解放されまシタよ。{press}",
+  "command": 2683781,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_28F857",
+  "offset": 2685015,
+  "size": 40,
+  "max": 39,
+  "box": "dialogue",
+  "jp": "{color:00}　ソウルストーカーの気配が消えました{press}",
+  "command": 2685013,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_28F924",
+  "offset": 2685220,
+  "size": 61,
+  "max": 60,
+  "box": "dialogue",
+  "jp": "{color:00}　　　　　　　　警告！{br}　　ソウルストーカーが接近中です！{press}",
+  "command": 2685218,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_28FCB2",
+  "offset": 2686130,
+  "size": 39,
+  "max": 38,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{color:12}{br}『決闘界』へ行きますカ？{press}",
+  "command": 2686128,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_28FF9B",
+  "offset": 2686875,
+  "size": 207,
+  "max": 206,
+  "box": "dialogue",
+  "jp": "{color:00}マシウル：{br}{hero}さんの魂は、{br}懐かしいものを感じさせる。{press}{clear}思い出すわ。{br}昔……なつかしい遠い昔を。{press}{clear}そう……あなたは、{br}まさか、本当に……お兄さまの……？{br}……あの方の……？{br}ならば、もっと深い所へ……お願い……{press}",
+  "command": 2686873,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "map_290C56",
+  "offset": 2690134,
+  "size": 39,
+  "max": 38,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{color:12}{br}『守護界』へ行きますカ？{press}",
+  "command": 2690132,
+  "length_width": 1,
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

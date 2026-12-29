@@ -1,0 +1,184 @@
+[
+ {
+  "id": "evmenu05_001ADC",
+  "offset": 6876,
+  "size": 60,
+  "max": 59,
+  "box": "config",
+  "jp": "{instant}決闘相手のデータ表示切り替え。{br}ＯＮ　：表示{br}ＯＦＦ：非表示",
+  "ptr": [
+   6824
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu05_001B18",
+  "offset": 6936,
+  "size": 90,
+  "max": 89,
+  "box": "config",
+  "jp": "{instant}画面の表示位置の設定。{br}ＣＵＳＴＯＭ　：位置を変更する{br}ＤＥＦＡＵＬＴ：初期設定位置に戻す",
+  "ptr": [
+   6828
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu05_001B72",
+  "offset": 7026,
+  "size": 100,
+  "max": 99,
+  "box": "config",
+  "jp": "{instant}魔法発動方法の切り替え。{br}ＡＵＴＯ　　：自動コーディングで発動{br}ＭＡＮＵＡＬ：手動コーディングで発動",
+  "ptr": [
+   6832
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu05_001BD6",
+  "offset": 7126,
+  "size": 111,
+  "max": 110,
+  "box": "config",
+  "jp": "{instant}ウィンドウ開閉{br}／ＭＣＭ反転アニメーションの切り替え。{br}ＯＮ　：アニメーションする{br}ＯＦＦ：アニメーションしない",
+  "ptr": [
+   6836
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu05_001C45",
+  "offset": 7237,
+  "size": 110,
+  "max": 109,
+  "box": "config",
+  "jp": "{instant}メニュー展開時のコマンド選択位置。{br}ＭＥＭＯＲＹ　：前回のコマンド選択位置{br}ＤＥＦＡＵＬＴ：常に初期位置に戻る",
+  "ptr": [
+   6840
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu05_001CB3",
+  "offset": 7347,
+  "size": 68,
+  "max": 67,
+  "box": "config",
+  "jp": "{instant}コントローラの振動機能の使用。{br}ＯＮ　：振動する{br}ＯＦＦ：振動しない",
+  "ptr": [
+   6844
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu05_001CF7",
+  "offset": 7415,
+  "size": 101,
+  "max": 100,
+  "box": "config",
+  "jp": "{instant}ＢＧＭの音量設定。{br}１　　　２　　　３　　　４　　　５{br}小さい←　　　　　　　　　→大きい{br}０：ＯＦＦ",
+  "ptr": [
+   6848
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu05_001D5C",
+  "offset": 7516,
+  "size": 101,
+  "max": 100,
+  "box": "config",
+  "jp": "{instant}効果音の音量設定。{br}１　　　２　　　３　　　４　　　５{br}小さい←　　　　　　　　　→大きい{br}０：ＯＦＦ",
+  "ptr": [
+   6852
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu05_001DC1",
+  "offset": 7617,
+  "size": 103,
+  "max": 102,
+  "box": "config",
+  "jp": "{instant}精霊の声の音量設定。{br}１　　　２　　　３　　　４　　　５{br}小さい←　　　　　　　　　→大きい{br}０：ＯＦＦ",
+  "ptr": [
+   6856
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu05_001E28",
+  "offset": 7720,
+  "size": 101,
+  "max": 100,
+  "box": "config",
+  "jp": "{instant}メニュー選択時のヘルプ表示設定。{br}ＯＮ　：表示{br}ＯＦＦ：非表示{br}※このウィンドウも、ヘルプメッセージ。",
+  "ptr": [
+   6860
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu05_001E8D",
+  "offset": 7821,
+  "size": 32,
+  "max": 31,
+  "box": "config",
+  "jp": "{instant}全ての設定変更を、決定します。",
+  "ptr": [
+   6864
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu05_001EAD",
+  "offset": 7853,
+  "size": 38,
+  "max": 37,
+  "box": "config",
+  "jp": "{instant}全ての設定変更を、キャンセルします。",
+  "ptr": [
+   6868
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu05_001ED3",
+  "offset": 7891,
+  "size": 36,
+  "max": 35,
+  "box": "config",
+  "jp": "{instant}全ての設定を、初期設定に戻します。",
+  "ptr": [
+   6872
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

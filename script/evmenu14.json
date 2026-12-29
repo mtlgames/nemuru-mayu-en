@@ -1,0 +1,36 @@
+[
+ {
+  "id": "evmenu14_000004",
+  "offset": 4,
+  "size": 65,
+  "max": 64,
+  "box": "dialogue",
+  "jp": "{reset}ドリンクアイテムがいっぱいです。{br}捨てるものを選んでください。{press}{clear}",
+  "ptr": [
+   [
+    128,
+    132
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu14_000045",
+  "offset": 69,
+  "size": 34,
+  "max": 33,
+  "box": "dialogue",
+  "jp": "{reset}{item:0080}を捨てます。{br}よろしいですか？",
+  "ptr": [
+   [
+    292,
+    296
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -92,7 +92,10 @@ The dialogue box engine lives in `game.bin` (`DAT003.BIN`, loaded at `0x80147390
 > **Extractor / inserter warning:** `0x16` and `0x1E` carry signed 16-bit relative byte offsets inside strings! Any
 > string containing `0x16` or `0x1E` must split or recalculate relative offsets on re-insertion.
 
-## Complete inventory of text containers and pointer formats (**verified**)
+## Text containers and pointer formats
+
+Phase 4 supersedes the initial string estimates. See [extraction.md](extraction.md) for exact counts,
+checked boundaries, non-text exclusions and relocation constraints. Offsets in the script are file-relative.
 
 | Source file | Disc file | RAM base | Est. strings / size | Pointer / storage format |
 |---|---|---|---|---|
@@ -103,10 +106,11 @@ The dialogue box engine lives in `game.bin` (`DAT003.BIN`, loaded at `0x80147390
 | `center.bin` | `SUB000/DAT015.BIN` | `0x80163058` | ~1,050 (~112 KB) | `u32` pointer tables + `lui`/`addiu` (`0x1F669..0x8957A`: sanctuary dialogue, spirit conversations, skill/upgrade descriptions, filing/menu text) |
 | `dungeon.bin` | `SUB001/DAT044.BIN` | `0x80163058` | ~109 (~2.4 KB) | `u32` pointers + `lui`/`addiu` (`0x55804..0x8A773`: dungeon HUD/popup messages). **Do NOT grow file** |
 | `evmenu02`–`16.bin` | `SUB003/DAT100`–`114.BIN` | `0x801F3728` | ~230 (~20 KB) | `u32` pointers + `lui`/`addiu` in 12 active overlays (`evmenu02,03,05,06,07,08,09,10,11,14,15,16`: observatory, injection room, config, status/unit help, discard prompts, magic equip, jump point, memory-card save/load `BISLPS-02597`, hideout, mist event, Lawrence's shadow) |
-| `map.bin` | `SUB003/DAT118.BIN` | External | **~4,555 (~339 KB)** | **113 maps** indexed by 40-byte records in `dungeon.bin @ 0x801F2380` (file `0x8F328`, 125 slots). Each map's `w2` chunk (`words[2] & 0x07FFFFFF`, size `words[8] & 0x0001FFFF`) holds an event pointer table followed by **map event VM bytecode** (159-entry VM table in `dungeon.bin @ 0x801EF018`). Dialogue strings are inline length-prefixed opcodes (`0x10 <u8 len> <str> \0`) and choice menus (`0x3A ... <u8 len> <str> \0`) |
+| `map.bin` | `SUB003/DAT118.BIN` | External | **6,022** | **110 maps** indexed by 40-byte records in `dungeon.bin @ 0x801F2380` (file `0x8F328`). Event chunk offset is `words[2] & 0x07FFFFFF`, size `words[8] & 0x0001FFFF`. Inline dialogue uses opcodes `0x10`, `0x3B`, `0x42`, choices use `0x3A`. |
 | `enmfile.tbl` | `SUB001/DAT038.BIN` | External | **700** (16.8 KB) | Fixed **24-byte records** (`700 × 24 = 16,800` B): bytes `0..22` = NUL-terminated enemy name; **byte `23` is a non-zero flag/type byte (`0x40`, `0x50`, `0x84`, `0xF0`, etc.) — NEVER overwrite byte 23!** |
-| `enmfile.bin` | `SUB001/DAT039.BIN` | External | **630** (6.6 MB) | Enemy bestiary (name + lore + LZ16 portrait). Indexed by **630 `(u32 offset, u32 size)` pairs** in `center.bin @ 0x546E8` (RAM `0x801B7740`), covering `0x000000..0x6507BA` byte-exact. Each record starts with `u32 hdr_len` (offset to the 256-col CLUT `00 01 01 00`), 24B name, stats, and NUL-terminated description with `0x05` newlines |
-| `enmtbl.bin` + `enemy.bin` | `SUB004/DAT124.BIN` + `DAT133.BIN` | External | **504** (205.6 MB) | Battle enemy data (**3rd copy of enemy names!**). `enmtbl.bin` holds 504 × 20-byte records (`id, offset_in_enemy_bin, size1, offset2, count`). At `offset_in_enemy_bin + 0x44` sits a fixed 24-byte NUL-padded enemy name (`ネガティブ・イズィム` verified at `0x123CBC + 0x44 = 0x123D00`) |
+| `enmfile.bin` | `SUB001/DAT039.BIN` | External | **630 names + 630 descriptions** | Bestiary indexed by 630 `(u32 offset, u32 size)` pairs in `center.bin @ 0x546E8` (RAM `0x801B7740`), with 0 or 2 bytes of alignment between records. Each starts with `u32 hdr_len` (offset to CLUT `00 01 01 00`), 24B name at +4, stats, and description at +55 decimal. |
+| `enmtbl.bin` + `enemy.bin` | `SUB004/DAT124.BIN` + `DAT133.BIN` | External | **505 names** | 503 × 20-byte records (`u16 id, u16 extra, u32 offset, size1, offset2, count`) plus an end marker. Names occupy 24 bytes at +0x44. The archive has two additional unindexed copies. |
+| `battle.bin` | `SUB004/DAT123.BIN` | `0x801F3728` | **1** | HUD `ＤＣ　ＧＥＴ` at +0x10. |
 
 > **Verified clean (no player-facing Japanese text):** `opening.bin`, `ending.bin`, `evmenu00/01/04/12/13.bin`,
-> `battle.bin`, `mapdebug.bin`, `map.rtr`, `object.bin`, `tenbo.lim`, `tenbo.bin`, all 83 VAB soundbanks.
+> `mapdebug.bin`, `map.rtr`, `object.bin`, `tenbo.lim`, `tenbo.bin`, all 83 VAB soundbanks.

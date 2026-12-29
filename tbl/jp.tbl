@@ -1,0 +1,33 @@
+# Game dialogue controls. Arguments are raw bytes in disc order.
+# The codec adds ASCII, half-width kana and CP932 glyphs at load time.
+00={end}
+01={wait:1}
+02={flags:1}
+03={press}
+05={br}
+06={clear}
+08={hero}
+09={spirit:1}
+0C={speed:1}
+0D={voice:2}
+0E={param32:2}
+0F={param36:1}
+10={color:1}
+11={item:2}
+12={magic:1}
+13={reset}
+14={instant}
+15={number:5}
+16={branch:7}
+17={set:5}
+18={sound:1}
+19={skip:1}
+1A={nop}
+1B={string:2}
+1C={reg:1}
+1D={element:1}
+1E={jump:2}
+1F={right:2}
+FD={icon:1}
+FE={half}
+FF={full}

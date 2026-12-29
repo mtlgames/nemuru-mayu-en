@@ -1,0 +1,1060 @@
+[
+ {
+  "id": "prolog_03075C",
+  "offset": 198492,
+  "size": 11,
+  "max": 10,
+  "box": "name",
+  "jp": "デジデリオ",
+  "ptr": [
+   260908
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_030768",
+  "offset": 198504,
+  "size": 7,
+  "max": 6,
+  "box": "name",
+  "jp": "錬金術",
+  "ptr": [
+   260904
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_030A68",
+  "offset": 199272,
+  "size": 204,
+  "max": 203,
+  "box": "keyboard_help",
+  "jp": "{reset}{color:00}君の名は？{press}{clear}方向キーで文字選択{br}上下左右の△マークを選び{br}○ボタンを押すと{br}文字リストが切り替わる。{press}{clear}○ボタン：文字入力、決定{br}×ボタン：１文字消去{br}ＳＴＡＲＴボタン：名前決定{br}ＳＥＬＥＣＴボタン：ヘルプ{press}{clear}",
+  "ptr": [
+   199256
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_030B34",
+  "offset": 199476,
+  "size": 27,
+  "max": 26,
+  "box": "keyboard_help",
+  "jp": "{reset}{color:00}君の名は{br}{hero}　でよいか？{press}",
+  "ptr": [
+   199264
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_030B4F",
+  "offset": 199503,
+  "size": 18,
+  "max": 17,
+  "box": "keyboard_help",
+  "jp": "{reset}{color:00}{hero}　の性別は？{press}",
+  "ptr": [
+   199268
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_030B61",
+  "offset": 199521,
+  "size": 192,
+  "max": 191,
+  "box": "keyboard_help",
+  "jp": "{reset}{color:00}方向キーで文字選択{br}上下左右の△マークを選び{br}○ボタンを押すと{br}文字リストが切り替わる。{press}{clear}○ボタン：文字入力、決定{br}×ボタン：１文字消去{br}ＳＴＡＲＴボタン：名前決定{br}ＳＥＬＥＣＴボタン：ヘルプ{press}{clear}",
+  "ptr": [
+   199260
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0348A4",
+  "offset": 215204,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "理解力",
+  "ptr": [
+   213441
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0348AB",
+  "offset": 215211,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "記憶力",
+  "ptr": [
+   213449
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0348B2",
+  "offset": 215218,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "認識力",
+  "ptr": [
+   213457
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0348B9",
+  "offset": 215225,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "応用力",
+  "ptr": [
+   213465
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0348C0",
+  "offset": 215232,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "想像力",
+  "ptr": [
+   213473
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0348C7",
+  "offset": 215239,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "集中力",
+  "ptr": [
+   213481
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0348CE",
+  "offset": 215246,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "器用力",
+  "ptr": [
+   213489
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0348D5",
+  "offset": 215253,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "素早さ",
+  "ptr": [
+   213497
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0348DC",
+  "offset": 215260,
+  "size": 7,
+  "max": 6,
+  "box": "stat",
+  "jp": "適応力",
+  "ptr": [
+   213505
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0349A8",
+  "offset": 215464,
+  "size": 297,
+  "max": 296,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}魔書の世界『魔界』に、{br}君を引きずり込む人形が生まれてしまった{br}いいか、よく聞いてくれ。{press}{clear}これから、『奴』が現われる。{br}……俺の時もそうだった。{br}『奴』との決闘に負けると、{br}君は俺たちのように魔界に転生してしまう{press}{clear}君が、人として生きていきたいのなら、{br}『奴』との決闘に負けてはならない。{press}{clear}",
+  "ptr": [
+   215380
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034AD1",
+  "offset": 215761,
+  "size": 59,
+  "max": 58,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}ドールの性能を決めよう。{br}私が決めようか？{press}",
+  "ptr": [
+   215388
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034B0C",
+  "offset": 215820,
+  "size": 75,
+  "max": 74,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}ドールの性能を決めてくだサイ。{br}ボクが決めた方がいいデスか？{press}",
+  "ptr": [
+   215392
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034B57",
+  "offset": 215895,
+  "size": 73,
+  "max": 72,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}ドールの性能を決めてもらおう。{br}それとも、俺が決めるかい？{press}",
+  "ptr": [
+   215396
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034BA0",
+  "offset": 215968,
+  "size": 71,
+  "max": 70,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}ドールの性能を決めなさい。{br}どう？　あたしが決めようか？{press}",
+  "ptr": [
+   215400
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034BE7",
+  "offset": 216039,
+  "size": 103,
+  "max": 102,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}○ボタンを押して、性能値を決める。{br}分からなくなったら{br}ＳＥＬＥＣＴボタンを押すこと。{press}{clear}",
+  "ptr": [
+   215412
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034C4E",
+  "offset": 216142,
+  "size": 111,
+  "max": 110,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}○ボタンを押し、性能値を決めてくだサイ{br}分からなくなったら{br}ＳＥＬＥＣＴボタンを押してくだサイ。{press}{clear}",
+  "ptr": [
+   215416
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034CBD",
+  "offset": 216253,
+  "size": 107,
+  "max": 106,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}○ボタンを押し、性能値を決定する。{br}分からなくなった場合は{br}ＳＥＬＥＣＴボタンを押せばいい。{press}{clear}",
+  "ptr": [
+   215420
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034D28",
+  "offset": 216360,
+  "size": 115,
+  "max": 114,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}○ボタンを押して、性能値を決めなさい。{br}何か分からないことがあれば{br}ＳＥＬＥＣＴボタンを押しなさい。{press}{clear}",
+  "ptr": [
+   215424
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034D9B",
+  "offset": 216475,
+  "size": 162,
+  "max": 161,
+  "box": "dialogue",
+  "jp": "{reset}{color:00}操作方法：{br}○ボタンを２回押し、性能値を決めます。{br}方向キーの上下で、項目選択が行なえます{br}全ての項目の数値を決定してください。{press}{clear}大精霊に決定してもらいますか？{press}",
+  "ptr": [
+   215436
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034E3D",
+  "offset": 216637,
+  "size": 44,
+  "max": 43,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}この性能値で、構わないか？{press}",
+  "ptr": [
+   215440
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034E69",
+  "offset": 216681,
+  "size": 42,
+  "max": 41,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}この性能値で、いいデスか？{press}",
+  "ptr": [
+   215444
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034E93",
+  "offset": 216723,
+  "size": 42,
+  "max": 41,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}この性能値で、いいのかい？{press}",
+  "ptr": [
+   215448
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034EBD",
+  "offset": 216765,
+  "size": 44,
+  "max": 43,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}この性能値で、満足するのね？{press}",
+  "ptr": [
+   215452
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034EE9",
+  "offset": 216809,
+  "size": 46,
+  "max": 45,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}性能値のバランスが良かった。{br}",
+  "ptr": [
+   215344
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034F17",
+  "offset": 216855,
+  "size": 59,
+  "max": 58,
+  "box": "dialogue",
+  "jp": "{color:00}{sound:0C}{item:0080}{color:01}が手に入った{br}これは、私がドールに装備しておく。{press}{clear}",
+  "ptr": [
+   215360
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034F52",
+  "offset": 216914,
+  "size": 54,
+  "max": 53,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}ボクたちは、運命に祝福されていマスね。{br}",
+  "ptr": [
+   215348
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034F88",
+  "offset": 216968,
+  "size": 63,
+  "max": 62,
+  "box": "dialogue",
+  "jp": "{color:00}{sound:0C}{item:0080}{color:02}が手に入りました{br}ボクが、ドールに装備しておきマス。{press}{clear}",
+  "ptr": [
+   215364
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034FC7",
+  "offset": 217031,
+  "size": 40,
+  "max": 39,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}性能値のバランスに応じて{br}",
+  "ptr": [
+   215352
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_034FEF",
+  "offset": 217071,
+  "size": 63,
+  "max": 62,
+  "box": "dialogue",
+  "jp": "{color:00}{sound:0C}{item:0080}{color:03}が手に入ったぜ{br}これは、俺がドールに装備しておこう。{press}{clear}",
+  "ptr": [
+   215368
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_03502E",
+  "offset": 217134,
+  "size": 50,
+  "max": 49,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}性能値がちょうどいい具合だったから{br}",
+  "ptr": [
+   215356
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_035060",
+  "offset": 217184,
+  "size": 67,
+  "max": 66,
+  "box": "dialogue",
+  "jp": "{color:00}{sound:0C}{item:0080}{color:04}が手に入ったわ。{br}あたしがドールに装備しておいてあげる。{press}{clear}",
+  "ptr": [
+   215372
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_036C68",
+  "offset": 224360,
+  "size": 49,
+  "max": 48,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}……この呪われし魔書を覗くな。{press}{clear}",
+  "ptr": [
+   220023
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_036C99",
+  "offset": 224409,
+  "size": 50,
+  "max": 49,
+  "box": "dialogue",
+  "jp": "{color:02}シリコ：{br}{color:12}今すぐデス！　今すぐに目を閉じて！{press}{clear}",
+  "ptr": [
+   220232
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_036CCB",
+  "offset": 224459,
+  "size": 52,
+  "max": 51,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{br}{color:13}このままでは、君は呪われてしまう……{press}{clear}",
+  "ptr": [
+   220441
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_036CFF",
+  "offset": 224511,
+  "size": 46,
+  "max": 45,
+  "box": "dialogue",
+  "jp": "{color:04}カソア：{br}{color:14}この魔書から目を背けなさい……{press}{clear}",
+  "ptr": [
+   220650
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_036D2D",
+  "offset": 224557,
+  "size": 63,
+  "max": 62,
+  "box": "dialogue",
+  "jp": "{color:03}ダクロ：{br}{color:13}呪いの……烙印が……{br}…………もう、手遅れか……{press}{clear}",
+  "ptr": [
+   220870
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_036EE0",
+  "offset": 224992,
+  "size": 42,
+  "max": 41,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}私の灼熱の力を貸そうか？{press}",
+  "ptr": [
+   224722
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_036F0A",
+  "offset": 225034,
+  "size": 48,
+  "max": 47,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}ボクの輝きの力を貸しましょうか？{press}",
+  "ptr": [
+   224739
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_036F3A",
+  "offset": 225082,
+  "size": 51,
+  "max": 50,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}俺と手を組み、{br}凍結の力を使うかい？{press}",
+  "ptr": [
+   224756
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_036F6D",
+  "offset": 225133,
+  "size": 44,
+  "max": 43,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}あたしの闇の力を使いたいの？{press}",
+  "ptr": [
+   224773
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_036F99",
+  "offset": 225177,
+  "size": 74,
+  "max": 73,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}では、私と同じ色を持つドール{br}『闘神人形』を用意しよう。{press}{clear}",
+  "ptr": [
+   224790
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_036FE3",
+  "offset": 225251,
+  "size": 76,
+  "max": 75,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}じゃあ、ボクと同じ色のドール{br}『法皇人形』を用意しましょう。{press}{clear}",
+  "ptr": [
+   224807
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_03702F",
+  "offset": 225327,
+  "size": 76,
+  "max": 75,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}ならば、俺と同じ色をしたドール{br}『賢者人形』を用意しようか。{press}{clear}",
+  "ptr": [
+   224824
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_03707B",
+  "offset": 225403,
+  "size": 66,
+  "max": 65,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}よろしい。{br}あたしに似合う『魔王人形』を用意するわ{press}{clear}",
+  "ptr": [
+   224841
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_037156",
+  "offset": 225622,
+  "size": 72,
+  "max": 71,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}…………なぜ？　なぜ『奴』は、{br}最後まで闘わなかった？{press}{clear}",
+  "ptr": [
+   225471
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_03719E",
+  "offset": 225694,
+  "size": 56,
+  "max": 55,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}もしかして、{br}もしかして、{br}{hero}さんって……{press}{clear}",
+  "ptr": [
+   225488
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0371D6",
+  "offset": 225750,
+  "size": 62,
+  "max": 61,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}待てよ……{br}まだ、そうと決まったわけじゃない。{press}{clear}",
+  "ptr": [
+   225505
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_037214",
+  "offset": 225812,
+  "size": 101,
+  "max": 100,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}でも、{br}そうじゃないと決まったわけでもないわ。{br}あたしも感じる。この人は、似ている……{press}{clear}",
+  "ptr": [
+   225522
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_037279",
+  "offset": 225913,
+  "size": 100,
+  "max": 99,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}……{hero}さん。{br}あなたが何者だろうと、これ以上{br}『魔界』に力を与えるわけにはいかない。{press}{clear}",
+  "ptr": [
+   225539
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0372DD",
+  "offset": 226013,
+  "size": 93,
+  "max": 92,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}そうデスね。{br}あなたにかけられた『呪い』を解くために{br}ボクたちが力を貸します。{press}{clear}",
+  "ptr": [
+   225556
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_03733A",
+  "offset": 226106,
+  "size": 122,
+  "max": 121,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}君は、君にかけられた呪いを解くために。{br}俺たちは、俺たちの目的のために。{br}どうかな？　ひとつ手を組まないか？{press}",
+  "ptr": [
+   225573
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0373B4",
+  "offset": 226228,
+  "size": 268,
+  "max": 267,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}あなた、死にたいの？{press}{clear}『呪い』が効果を現わすと、{br}あなたの肉体は死に、魂だけが{br}この『魔界』に転生することになるのよ。{br}……あたしたちのようにね。{press}{clear}……あたしたちを信じなさい。{br}悪いようにはしないから。{br}さ、あたしたちと一緒に{br}『魔界』へ行くのよ。いいわね？{press}",
+  "ptr": [
+   225590
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0374C0",
+  "offset": 226496,
+  "size": 88,
+  "max": 87,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}さあ、見て。{br}これが、私たちが封じられた{br}魔書・眠ル繭に描かれた世界……{press}",
+  "ptr": [
+   225607
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_037518",
+  "offset": 226584,
+  "size": 753,
+  "max": 752,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}……封印王……結界の繭……{br}…………封じられた私達…………{br}そして……姿なき姿…………{press}{clear}…………ここから先は、{br}あなた自身の手で{br}魔書を読み進まなければならない。{press}{clear}あなたにかけられた『呪い』を解く方法は{br}私たちにもわからない。{br}けれど、必ず方法がある筈。{press}{clear}私たちは知っている。{br}呪われながらも、{br}『魔界』に封じられることのなかった{br}偉大なる人物がいたことを。{press}{clear}『魔界』を探れば、{br}きっと『呪い』を解く方法が見つかる。{press}{clear}さあ、私たち４人のうち、{br}誰の力を使う？{press}{clear}私は、魔書に魂を封じ込められ、{br}炎の大精霊となった者。{press}{clear}私が覚えているのは……幼なじみの笑顔…{br}……大切な人の声……{br}誰よりも強くなりたいと願ったこと……{press}{clear}けれど、よく思い出せない。{br}私と一緒に『魔界』の奥へ行こう。{br}そこには、私の記憶も、あなたの呪いを{br}解く方法も封じられているだろうから。{press}",
+  "ptr": [
+   224858
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_037809",
+  "offset": 227337,
+  "size": 333,
+  "max": 332,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}ボクも、魔書に魂を転生させられた{br}元人間デス。{br}転生して、光の大精霊となりました。{press}{clear}ボクが覚えているのは……夏の暑い昼間、{br}アリの行列……雨上がりの濡れた父上……{br}……ボクは、父上が大好きでした……{br}昔のこと、何も思い出せないんデス。{press}{clear}ボクも自分の思い出を取り返したいデス！{br}だから、一緒に、{br}『魔界』の奥へ行きましょうよ？{press}",
+  "ptr": [
+   224875
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_037956",
+  "offset": 227670,
+  "size": 413,
+  "max": 412,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}……さっきの魔法の撃ち方だが…………{br}なかなか筋が良かった。{br}さすが……というところか？{press}{clear}言うまでもないが、俺も元人間。{br}『魔界』に転生して、{br}氷の大精霊となったのさ。{press}{clear}俺の記憶かい？{br}……鎖の鞭が目に浮かぶ……折れた剣……{br}血塗られた剣を持つ男が寝室に立っている{br}…………何の記憶か、わからないんだ……{press}{clear}俺は、俺自身の記憶を取り戻したい。{br}君は、君自身の呪いを解きたい。{br}どうかな？　俺と手を組まないか？{press}",
+  "ptr": [
+   224892
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_037AF3",
+  "offset": 228083,
+  "size": 333,
+  "max": 332,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}『魔界』に転生したあたしは、{br}闇の大精霊になったの。{press}{clear}転生する前のこと……{br}……誰かが、あたしを狙ってた……{br}踊るように斬りかかる黒い影……{br}……手ごわい相手だった……あれは、誰？{press}{clear}あなたが『呪い』を解きたいように、{br}あたしも『魔界』から解放されたい。{br}だから、あなたに闇の力を貸してあげる。{br}どう？　あたしの力を使いたい？{press}",
+  "ptr": [
+   224909
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_037C40",
+  "offset": 228416,
+  "size": 64,
+  "max": 63,
+  "box": "dialogue",
+  "jp": "{reset}{color:01}イズィム：{br}{color:11}では、完成した『闘神人形』と{br}コネクトしよう。{press}{clear}",
+  "ptr": [
+   224926
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_037C80",
+  "offset": 228480,
+  "size": 66,
+  "max": 65,
+  "box": "dialogue",
+  "jp": "{reset}{color:02}シリコ：{br}{color:12}それじゃ、完成した{br}『法皇人形』とコネクトしマス。{press}{clear}",
+  "ptr": [
+   224943
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_037CC2",
+  "offset": 228546,
+  "size": 62,
+  "max": 61,
+  "box": "dialogue",
+  "jp": "{reset}{color:03}ダクロ：{br}{color:13}では、完成した『賢者人形』と{br}コネクトするぜ。{press}{clear}",
+  "ptr": [
+   224960
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_037D00",
+  "offset": 228608,
+  "size": 56,
+  "max": 55,
+  "box": "dialogue",
+  "jp": "{reset}{color:04}カソア：{br}{color:14}完成した『魔王人形』と{br}コネクトするわ。{press}{clear}",
+  "ptr": [
+   224977
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_038188",
+  "offset": 229768,
+  "size": 5,
+  "max": 4,
+  "box": "stat",
+  "jp": "理解",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_03818D",
+  "offset": 229773,
+  "size": 5,
+  "max": 4,
+  "box": "stat",
+  "jp": "記憶",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_038192",
+  "offset": 229778,
+  "size": 5,
+  "max": 4,
+  "box": "stat",
+  "jp": "認識",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_038197",
+  "offset": 229783,
+  "size": 5,
+  "max": 4,
+  "box": "stat",
+  "jp": "応用",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_03819C",
+  "offset": 229788,
+  "size": 5,
+  "max": 4,
+  "box": "stat",
+  "jp": "想像",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0381A1",
+  "offset": 229793,
+  "size": 5,
+  "max": 4,
+  "box": "stat",
+  "jp": "集中",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0381A6",
+  "offset": 229798,
+  "size": 5,
+  "max": 4,
+  "box": "stat",
+  "jp": "器用",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0381AB",
+  "offset": 229803,
+  "size": 5,
+  "max": 4,
+  "box": "stat",
+  "jp": "速さ",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0381B0",
+  "offset": 229808,
+  "size": 5,
+  "max": 4,
+  "box": "stat",
+  "jp": "適応",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "prolog_0381B5",
+  "offset": 229813,
+  "size": 5,
+  "max": 4,
+  "box": "stat",
+  "jp": "獲得",
+  "ptr": [],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

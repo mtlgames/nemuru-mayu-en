@@ -1,0 +1,663 @@
+[
+ {
+  "id": "title_068F3C",
+  "offset": 429884,
+  "size": 60,
+  "max": 59,
+  "box": "config",
+  "jp": "{instant}決闘相手のデータ表示切り替え。{br}ＯＮ　：表示{br}ＯＦＦ：非表示",
+  "ptr": [
+   429832
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_068F78",
+  "offset": 429944,
+  "size": 90,
+  "max": 89,
+  "box": "config",
+  "jp": "{instant}画面の表示位置の設定。{br}ＣＵＳＴＯＭ　：位置を変更する{br}ＤＥＦＡＵＬＴ：初期設定位置に戻す",
+  "ptr": [
+   429836
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_068FD2",
+  "offset": 430034,
+  "size": 100,
+  "max": 99,
+  "box": "config",
+  "jp": "{instant}魔法発動方法の切り替え。{br}ＡＵＴＯ　　：自動コーディングで発動{br}ＭＡＮＵＡＬ：手動コーディングで発動",
+  "ptr": [
+   429840
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069036",
+  "offset": 430134,
+  "size": 111,
+  "max": 110,
+  "box": "config",
+  "jp": "{instant}ウィンドウ開閉{br}／ＭＣＭ反転アニメーションの切り替え。{br}ＯＮ　：アニメーションする{br}ＯＦＦ：アニメーションしない",
+  "ptr": [
+   429844
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_0690A5",
+  "offset": 430245,
+  "size": 110,
+  "max": 109,
+  "box": "config",
+  "jp": "{instant}メニュー展開時のコマンド選択位置。{br}ＭＥＭＯＲＹ　：前回のコマンド選択位置{br}ＤＥＦＡＵＬＴ：常に初期位置に戻る",
+  "ptr": [
+   429848
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069113",
+  "offset": 430355,
+  "size": 68,
+  "max": 67,
+  "box": "config",
+  "jp": "{instant}コントローラの振動機能の使用。{br}ＯＮ　：振動する{br}ＯＦＦ：振動しない",
+  "ptr": [
+   429852
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069157",
+  "offset": 430423,
+  "size": 101,
+  "max": 100,
+  "box": "config",
+  "jp": "{instant}ＢＧＭの音量設定。{br}１　　　２　　　３　　　４　　　５{br}小さい←　　　　　　　　　→大きい{br}０：ＯＦＦ",
+  "ptr": [
+   429856
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_0691BC",
+  "offset": 430524,
+  "size": 101,
+  "max": 100,
+  "box": "config",
+  "jp": "{instant}効果音の音量設定。{br}１　　　２　　　３　　　４　　　５{br}小さい←　　　　　　　　　→大きい{br}０：ＯＦＦ",
+  "ptr": [
+   429860
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069221",
+  "offset": 430625,
+  "size": 103,
+  "max": 102,
+  "box": "config",
+  "jp": "{instant}精霊の声の音量設定。{br}１　　　２　　　３　　　４　　　５{br}小さい←　　　　　　　　　→大きい{br}０：ＯＦＦ",
+  "ptr": [
+   429864
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069288",
+  "offset": 430728,
+  "size": 101,
+  "max": 100,
+  "box": "config",
+  "jp": "{instant}メニュー選択時のヘルプ表示設定。{br}ＯＮ　：表示{br}ＯＦＦ：非表示{br}※このウィンドウも、ヘルプメッセージ。",
+  "ptr": [
+   429868
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_0692ED",
+  "offset": 430829,
+  "size": 32,
+  "max": 31,
+  "box": "config",
+  "jp": "{instant}全ての設定変更を、決定します。",
+  "ptr": [
+   429872
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_06930D",
+  "offset": 430861,
+  "size": 38,
+  "max": 37,
+  "box": "config",
+  "jp": "{instant}全ての設定変更を、キャンセルします。",
+  "ptr": [
+   429876
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069333",
+  "offset": 430899,
+  "size": 36,
+  "max": 35,
+  "box": "config",
+  "jp": "{instant}全ての設定を、初期設定に戻します。",
+  "ptr": [
+   429880
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_0693A8",
+  "offset": 431016,
+  "size": 9,
+  "max": 8,
+  "box": "card",
+  "jp": "眠ル繭４",
+  "ptr": [
+   456216
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_0693B4",
+  "offset": 431028,
+  "size": 9,
+  "max": 8,
+  "box": "card",
+  "jp": "眠ル繭３",
+  "ptr": [
+   456212
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_0693C0",
+  "offset": 431040,
+  "size": 9,
+  "max": 8,
+  "box": "card",
+  "jp": "眠ル繭２",
+  "ptr": [
+   456208
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_0693CC",
+  "offset": 431052,
+  "size": 9,
+  "max": 8,
+  "box": "card",
+  "jp": "眠ル繭１",
+  "ptr": [
+   456204
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069A8C",
+  "offset": 432780,
+  "size": 44,
+  "max": 43,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードをチェックしています{wait:00}",
+  "ptr": [
+   431820
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069AB8",
+  "offset": 432824,
+  "size": 46,
+  "max": 45,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードが初期化されていません{press}{clear}",
+  "ptr": [
+   431824
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069AE6",
+  "offset": 432870,
+  "size": 109,
+  "max": 108,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードが{br}メモリーカード差込口１に{br}差されていません。{br}準備をしてから、再度選択してください。{press}{clear}",
+  "ptr": [
+   431828
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069B53",
+  "offset": 432979,
+  "size": 90,
+  "max": 89,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードが壊れています。{br}別のカードを差し込んでから{br}再度選択してください。{press}{clear}",
+  "ptr": [
+   431832
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069BAD",
+  "offset": 433069,
+  "size": 156,
+  "max": 155,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードに{br}ゲームデータがありません。{press}{clear}ゲームデータの保存された{br}メモリーカードを{br}メモリーカード差込口１に差し込み{br}始めからやり直してください{press}{clear}",
+  "ptr": [
+   431836
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069C49",
+  "offset": 433225,
+  "size": 26,
+  "max": 25,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}データロード終了{press}{clear}",
+  "ptr": [
+   431840
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069C63",
+  "offset": 433251,
+  "size": 36,
+  "max": 35,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードが抜けました{press}{clear}",
+  "ptr": [
+   431844
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069C87",
+  "offset": 433287,
+  "size": 32,
+  "max": 31,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}読み込みに失敗しました{press}{clear}",
+  "ptr": [
+   431848
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069CA7",
+  "offset": 433319,
+  "size": 34,
+  "max": 33,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカード初期化中　{wait:00}",
+  "ptr": [
+   431852
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069CC9",
+  "offset": 433353,
+  "size": 88,
+  "max": 87,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードの{br}空き容量が足りません。{br}準備をしてから、再度選択してください。{press}{clear}",
+  "ptr": [
+   431856
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069D21",
+  "offset": 433441,
+  "size": 46,
+  "max": 45,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}セーブ中にメモリーカードが抜けました{press}{clear}",
+  "ptr": [
+   431860
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069D4F",
+  "offset": 433487,
+  "size": 88,
+  "max": 87,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードの{br}空き容量が足りません。{br}準備をしてから、再度選択してください。{press}{clear}",
+  "ptr": [
+   431864
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069DA7",
+  "offset": 433575,
+  "size": 32,
+  "max": 31,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}書き込みに失敗しました{press}{clear}",
+  "ptr": [
+   431868
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069DC7",
+  "offset": 433607,
+  "size": 26,
+  "max": 25,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}データセーブ終了{press}{clear}",
+  "ptr": [
+   431872
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069DE1",
+  "offset": 433633,
+  "size": 91,
+  "max": 90,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードが初期化されていません{br}メモリーカードを{br}初期化してもよろしいですか？{press}",
+  "ptr": [
+   431876
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069E3C",
+  "offset": 433724,
+  "size": 113,
+  "max": 112,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}初期化している途中で{br}メモリーカードが抜けてしまいました。{br}再度、差し込んで{br}始めからやり直してください。{press}{clear}",
+  "ptr": [
+   431880
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069EAD",
+  "offset": 433837,
+  "size": 113,
+  "max": 112,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}初期化している途中で{br}メモリーカードが抜けてしまいました。{br}再度、差し込んで{br}始めからやり直してください。{press}{clear}",
+  "ptr": [
+   431884
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069F1E",
+  "offset": 433950,
+  "size": 77,
+  "max": 76,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードの初期化に失敗しました。{br}始めからやり直してください。{press}{clear}",
+  "ptr": [
+   431888
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069F6B",
+  "offset": 434027,
+  "size": 113,
+  "max": 112,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}初期化している途中で{br}メモリーカードが抜けてしまいました。{br}再度、差し込んで{br}始めからやり直してください。{press}{clear}",
+  "ptr": [
+   431892
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_069FDC",
+  "offset": 434140,
+  "size": 47,
+  "max": 46,
+  "box": "save",
+  "jp": "{instant}セーブ中{br}メモリーカードを抜かないでください{wait:00}",
+  "ptr": [
+   431896
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_06A00B",
+  "offset": 434187,
+  "size": 47,
+  "max": 46,
+  "box": "save",
+  "jp": "{instant}ロード中{br}メモリーカードを抜かないでください{wait:00}",
+  "ptr": [
+   431900
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_06A03A",
+  "offset": 434234,
+  "size": 50,
+  "max": 49,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}セーブデータがあります。{br}上書きしますか？{press}",
+  "ptr": [
+   431908
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_06A06C",
+  "offset": 434284,
+  "size": 48,
+  "max": 47,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}ギフトによりアイテム効果が変化しました{press}{clear}",
+  "ptr": [
+   431912
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_06A09C",
+  "offset": 434332,
+  "size": 27,
+  "max": 26,
+  "box": "save",
+  "jp": "{reset}{color:00}セーブを中止しますか？{press}",
+  "ptr": [
+   431916
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_06A0B7",
+  "offset": 434359,
+  "size": 27,
+  "max": 26,
+  "box": "save",
+  "jp": "{reset}{color:00}ロードを中止しますか？{press}",
+  "ptr": [
+   431920
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_06A0D2",
+  "offset": 434386,
+  "size": 39,
+  "max": 38,
+  "box": "save",
+  "jp": "{reset}{color:00}アイテムの書き出しを中止しますか？{press}",
+  "ptr": [
+   431924
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_06A0F9",
+  "offset": 434425,
+  "size": 39,
+  "max": 38,
+  "box": "save",
+  "jp": "{reset}{color:00}アイテムの読み込みを中止しますか？{press}",
+  "ptr": [
+   431928
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_06A120",
+  "offset": 434464,
+  "size": 160,
+  "max": 159,
+  "box": "save",
+  "jp": "{speed:00}{color:00}{voice:0010}メモリーカードに{br}アイテムデータがありません。{press}{clear}アイテムデータの保存された{br}メモリーカードを{br}メモリーカード差込口１に差し込み{br}始めからやり直してください{press}{clear}",
+  "ptr": [
+   431932
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_06A1C0",
+  "offset": 434624,
+  "size": 19,
+  "max": 18,
+  "box": "save",
+  "jp": "データがありません",
+  "ptr": [
+   432112
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "title_06F70C",
+  "offset": 456460,
+  "size": 5,
+  "max": 4,
+  "box": "location",
+  "jp": "結界",
+  "ptr": [
+   [
+    450740,
+    450760
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

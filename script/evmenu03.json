@@ -1,0 +1,159 @@
+[
+ {
+  "id": "evmenu03_000004",
+  "offset": 4,
+  "size": 9,
+  "max": 8,
+  "box": "label",
+  "jp": "ｎｏｎｅ",
+  "ptr": [
+   [
+    11900,
+    11920
+   ]
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu03_002778",
+  "offset": 10104,
+  "size": 67,
+  "max": 66,
+  "box": "dialogue",
+  "jp": "{reset}インジェクションルーム：{br}今回、注入できる特殊能力は、これです。{press}{clear}",
+  "ptr": [
+   10072
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu03_0027BB",
+  "offset": 10171,
+  "size": 94,
+  "max": 93,
+  "box": "dialogue",
+  "jp": "{reset}インジェクションルーム：{br}新たな特殊能力を注入しました。{br}ステータス画面で確認してください。{press}{clear}",
+  "ptr": [
+   10076
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu03_002819",
+  "offset": 10265,
+  "size": 96,
+  "max": 95,
+  "box": "dialogue",
+  "jp": "{reset}インジェクションルーム：{br}特殊能力は限界まで装備されています。{br}削除する能力を選んでください。{press}{clear}",
+  "ptr": [
+   10080
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu03_002879",
+  "offset": 10361,
+  "size": 75,
+  "max": 74,
+  "box": "dialogue",
+  "jp": "{reset}インジェクションルーム：{br}選択した特殊能力を削除します。{br}よろしいですか？{press}",
+  "ptr": [
+   10084
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu03_0028C4",
+  "offset": 10436,
+  "size": 96,
+  "max": 95,
+  "box": "dialogue",
+  "jp": "{reset}インジェクションルーム：{br}特殊能力注入処理を完了しました。{br}ステータス画面で確認してください。{press}{clear}",
+  "ptr": [
+   10088
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu03_002924",
+  "offset": 10532,
+  "size": 59,
+  "max": 58,
+  "box": "dialogue",
+  "jp": "{reset}インジェクションルーム：{br}御希望の項目を選択してください。",
+  "ptr": [
+   10092
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu03_002974",
+  "offset": 10612,
+  "size": 21,
+  "max": 20,
+  "box": "dialogue",
+  "jp": "新たな特殊能力の注入",
+  "ptr": [
+   10604
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu03_002989",
+  "offset": 10633,
+  "size": 21,
+  "max": 20,
+  "box": "dialogue",
+  "jp": "不要な特殊能力の削除",
+  "ptr": [
+   10608
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu03_00299E",
+  "offset": 10654,
+  "size": 59,
+  "max": 58,
+  "box": "dialogue",
+  "jp": "{reset}インジェクションルーム：{br}削除する能力を選んでください。{press}{clear}",
+  "ptr": [
+   10096
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "evmenu03_0029D9",
+  "offset": 10713,
+  "size": 96,
+  "max": 95,
+  "box": "dialogue",
+  "jp": "{reset}インジェクションルーム：{br}特殊能力削除処理を完了しました。{br}ステータス画面で確認してください。{press}{clear}",
+  "ptr": [
+   10100
+  ],
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]
