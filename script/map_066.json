@@ -970,7 +970,7 @@
   "jp": "{color:04}クリニカ：{br}憎しみは、すぐに心を満たします。{press}{clear}愛と憎しみ、喜びと怒り、{br}心の動き『感情』が持つ強さこそ、{br}永遠に通ずる力ではないか、{br}という仮説に基づく研究をしていた。{press}{clear}それが、{br}ドラゴーネ錬金術工房の研究でした。{press}{clear}さあ、この部屋から通ずる{br}『回復の広間』をお使いください。{br}そして、この『魔界』を{br}滅ぼしてください。{press}",
   "command": 4913932,
   "length_width": 2,
-  "en": "Hatred is quick to fill the heart.{page}Love and hate, joy and anger. Might the strength of our emotions, those movements of the heart, be the very power that leads to eternity?{page}They carried out research based on that hypothesis. That was the research of the Dragone Alchemy Workshop.{page}Now, please use the Hall of Recovery, which you can enter from this room. And please, destroy this Makai.",
+  "en": "Hatred is quick to fill the heart.{page}Love and hate, joy and anger. Might the strength of our emotions, those movements of the heart, be the very power that leads to eternity?{page}That was the theory behind the research at the Dragone Alchemy Workshop.{page}Now, please use the Hall of Recovery, which you can enter from this room. And please, destroy this Makai.",
   "status": "done",
   "notes": ""
  },

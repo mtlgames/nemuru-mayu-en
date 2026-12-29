@@ -6859,7 +6859,7 @@
   "box": "bestiary",
   "jp": "生前、妖術士の弟子だったが、妖術{br}士ヨウに破門され、転生し魔精霊と{br}なった者。妖精ヨウの封印を望む。",
   "enemy": 285,
-  "en": "A sorcerer's pupil expelled by Fairy You, reborn as a Demon Spirit. Wants Fairy You sealed.",
+  "en": "Pupil expelled by the sorcerer You. Reborn a Demon Spirit, wants Fairy You sealed.",
   "status": "done",
   "notes": ""
  },
@@ -7003,7 +7003,7 @@
   "box": "bestiary",
   "jp": "生前、妖術士の弟子だったが、妖術{br}士ヨウに破門され、転生し魔精霊と{br}なった者。妖精ヨウの封印を望む。",
   "enemy": 291,
-  "en": "A sorcerer's pupil expelled by Fairy You, reborn as a Demon Spirit. Wants Fairy You sealed.",
+  "en": "Pupil expelled by the sorcerer You. Reborn a Demon Spirit, wants Fairy You sealed.",
   "status": "done",
   "notes": ""
  },
@@ -8491,7 +8491,7 @@
   "box": "bestiary",
   "jp": "魔鏡に映った、古の精霊の姿。陽光{br}魔法をあなたに授けた妖精・ヨウの{br}幻影。",
   "enemy": 353,
-  "en": "Ancient Spirit in a demon mirror: Fairy You Shade, who gave you Sunlight Magic.",
+  "en": "A demon mirror's Fairy You Shade: the Ancient Spirit who gave you Sunlight Magic.",
   "status": "done",
   "notes": ""
  },
@@ -8539,7 +8539,7 @@
   "box": "bestiary",
   "jp": "魔鏡に映った、古の精霊の姿。月光{br}魔法をあなたに授けた妖精・インの{br}幻影。",
   "enemy": 355,
-  "en": "Ancient Spirit in a demon mirror: Fairy In Shade, who gave you Moonlight Magic.",
+  "en": "A demon mirror's Fairy In Shade: the Ancient Spirit who gave you Moonlight Magic.",
   "status": "done",
   "notes": ""
  },
@@ -8947,7 +8947,7 @@
   "box": "bestiary",
   "jp": "ある人物を守護するために、封印王{br}によって作られた魔物。天空の蛇の{br}輝ける四天王の一人、と呼ばれる。",
   "enemy": 372,
-  "en": "Made by the Sealing King to guard someone. One of the Four Heavenly Kings of the Celestial Serpent.",
+  "en": "Made by the Sealing King to guard someone. One of the Heavenly Serpent's Four Heavenly Kings.",
   "status": "done",
   "notes": ""
  },
@@ -8971,7 +8971,7 @@
   "box": "bestiary",
   "jp": "ある人物を守護するために、封印王{br}によって作られた魔物。天空の蛇の{br}輝ける四天王の一人、と呼ばれる。",
   "enemy": 373,
-  "en": "Made by the Sealing King to guard someone. One of the Four Heavenly Kings of the Celestial Serpent.",
+  "en": "Made by the Sealing King to guard someone. One of the Heavenly Serpent's Four Heavenly Kings.",
   "status": "done",
   "notes": ""
  },
@@ -8995,7 +8995,7 @@
   "box": "bestiary",
   "jp": "ある人物を守護するために、封印王{br}によって作られた魔物。天空の蛇の{br}輝ける四天王の一人、と呼ばれる。",
   "enemy": 374,
-  "en": "Made by the Sealing King to guard someone. One of the Four Heavenly Kings of the Celestial Serpent.",
+  "en": "Made by the Sealing King to guard someone. One of the Heavenly Serpent's Four Heavenly Kings.",
   "status": "done",
   "notes": ""
  },
@@ -9019,7 +9019,7 @@
   "box": "bestiary",
   "jp": "ある人物を守護するために、封印王{br}によって作られた魔物。天空の蛇の{br}輝ける四天王の一人、と呼ばれる。",
   "enemy": 375,
-  "en": "Made by the Sealing King to guard someone. One of the Four Heavenly Kings of the Celestial Serpent.",
+  "en": "Made by the Sealing King to guard someone. One of the Heavenly Serpent's Four Heavenly Kings.",
   "status": "done",
   "notes": ""
  },
@@ -11611,7 +11611,7 @@
   "box": "bestiary",
   "jp": "ある人物を守護するために、封印王{br}によって作られた魔物。天空の蛇の{br}輝ける四天王の一人、と呼ばれる。",
   "enemy": 483,
-  "en": "Made by the Sealing King to guard someone. One of the Four Heavenly Kings of the Celestial Serpent.",
+  "en": "Made by the Sealing King to guard someone. One of the Heavenly Serpent's Four Heavenly Kings.",
   "status": "done",
   "notes": ""
  },
@@ -11635,7 +11635,7 @@
   "box": "bestiary",
   "jp": "ある人物を守護するために、封印王{br}によって作られた魔物。天空の蛇の{br}輝ける四天王の一人、と呼ばれる。",
   "enemy": 484,
-  "en": "Made by the Sealing King to guard someone. One of the Four Heavenly Kings of the Celestial Serpent.",
+  "en": "Made by the Sealing King to guard someone. One of the Heavenly Serpent's Four Heavenly Kings.",
   "status": "done",
   "notes": ""
  },
@@ -11659,7 +11659,7 @@
   "box": "bestiary",
   "jp": "ある人物を守護するために、封印王{br}によって作られた魔物。天空の蛇の{br}輝ける四天王の一人、と呼ばれる。",
   "enemy": 485,
-  "en": "Made by the Sealing King to guard someone. One of the Four Heavenly Kings of the Celestial Serpent.",
+  "en": "Made by the Sealing King to guard someone. One of the Heavenly Serpent's Four Heavenly Kings.",
   "status": "done",
   "notes": ""
  },
@@ -11683,7 +11683,7 @@
   "box": "bestiary",
   "jp": "ある人物を守護するために、封印王{br}によって作られた魔物。天空の蛇の{br}輝ける四天王の一人、と呼ばれる。",
   "enemy": 486,
-  "en": "Made by the Sealing King to guard someone. One of the Four Heavenly Kings of the Celestial Serpent.",
+  "en": "Made by the Sealing King to guard someone. One of the Heavenly Serpent's Four Heavenly Kings.",
   "status": "done",
   "notes": ""
  },

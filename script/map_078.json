@@ -190,7 +190,7 @@
   "jp": "{color:04}研究者コーツ：{br}ふむ。{br}人の愛を破滅させずに、{br}自分の愛する心を犠牲にするというのだな{press}{clear}夢の塔の頂上でも、{br}その考えを変える気はないかな？{press}",
   "command": 5604797,
   "length_width": 1,
-  "en": "Hm. So you'd sacrifice your own loving heart, rather than bring ruin on the love of another.{page}Wouldn't you reconsider, even at the top of the Tower of Dreams?",
+  "en": "Hm. So you'd sacrifice your own love rather than bring ruin on someone else's.{page}Would you stand by that choice even at the top of the Tower of Dreams?",
   "status": "done",
   "notes": ""
  },
@@ -372,7 +372,7 @@
   "jp": "{color:04}研究者タレンティ：{br}謀略の数々を企んだのは、ロレンス。{br}『ロレンス』という名の老錬金術師だ。{press}{clear}ロレンスこそ、{br}『魔書』を作った『デジデリオ』の父だ。{press}",
   "command": 5621143,
   "length_width": 1,
-  "en": "The one behind all those schemes was Laurence. An old alchemist by the name of Laurence.{page}And it's Laurence who is the father of Desiderio, the maker of the grimoire.",
+  "en": "The one behind all those schemes was Laurence. An old alchemist by the name of Laurence.{page}And Laurence is the father of Desiderio, the man who made the grimoire.",
   "status": "done",
   "notes": ""
  },

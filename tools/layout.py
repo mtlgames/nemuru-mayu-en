@@ -74,7 +74,7 @@ def choice_x():
 def group(row):
     if row["id"] in PACK:
         return "packed"
-    if row["box"] in ("data", "system", "template"):
+    if row["box"] in ("data", "template"):
         return row["box"]
     return windows.group(row, columns(), _Offsets())
 

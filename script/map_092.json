@@ -34,7 +34,7 @@
   "jp": "{color:00}封印王：{br}それでいい！{br}ソノ　モルト　フェリーチェ（大満足だ）{press}{clear}貴様の記憶の中へ『魔書』を寄生させよう{br}そして、貴様の記憶の中で、{br}貴様の肉体が{br}『第３の魔書』となる日を待とう。{press}{clear}貴様の肉体が、{br}どのような『魔書』となるか楽しみだ。{press}{clear}ファッハッハッハッハッハッハ！{br}貴様の肉体に死が訪れるまで、{br}この『第２の魔書』を楽しむがいい。{br}これを与えてやろう。{press}",
   "command": 6137557,
   "length_width": 2,
-  "en": "That is well! Sono molto felice! I am most content!{page}Let us plant the grimoire in your memory, to live there and feed. And there, in your memory, let us await the day when your flesh becomes the Third Grimoire.{page}I look forward to seeing what manner of grimoire your flesh will make.{page}Fwa ha ha ha ha ha ha! Until death comes to your flesh, enjoy this Second Grimoire. I give it to you.",
+  "en": "That is as it should be! Sono molto felice! I am most content!{page}Let us plant the grimoire in your memory, to live there and feed. And there, in your memory, let us await the day when your flesh becomes the Third Grimoire.{page}I look forward to seeing what manner of grimoire your flesh will make.{page}Fwa ha ha ha ha ha ha! Until death comes to your flesh, enjoy this Second Grimoire. Here. Take it.",
   "status": "done",
   "notes": ""
  },
@@ -47,7 +47,7 @@
   "jp": "{color:00}マシウル・ドラゴーネ：{br}…………………………………どうして？{press}{clear}新たな『魔書事件』が始まってしまう……{press}{clear}……また……{br}呪われた歴史がくり返されてしまう………{press}",
   "command": 6138002,
   "length_width": 1,
-  "en": "...Why?{page}A new Grimoire Incident will begin...{page}...Again... The cursed history will repeat itself all over again...",
+  "en": "...Why?{page}Another Grimoire Incident is going to begin...{page}...Again... That same cursed history... all over again...",
   "status": "done",
   "notes": ""
  },
@@ -73,7 +73,7 @@
   "jp": "{color:00}封印王：{br}…………あくまでも運命に逆らうのか……{br}……『連なる者』よ…………{press}",
   "command": 6138330,
   "length_width": 1,
-  "en": "...So you defy your fate to the very end... ...Linked One...",
+  "en": "...So you defy your fate to the very end...{page}...Linked One...",
   "status": "done",
   "notes": ""
  },
@@ -164,7 +164,7 @@
   "jp": "{color:00}錬金術師ドラゴーネ：{br}グラッツェ！　モルト　ジェンティーレ！{br}（ありがとう！　心やさしき者よ！）{press}{clear}それでいい。{br}これで、この『楽園』は、まだまだもつ。{press}{clear}再びここへ来るがいい。{br}その時こそ、『楽園』を受け入れよ。{br}待っているぞ。{press}",
   "command": 6140253,
   "length_width": 1,
-  "en": "Grazie! Molto gentile! I thank you, kind heart!{page}That is well. Now this Eden will last a good while longer.{page}Come here again. And when you do, accept Eden. I shall be waiting.",
+  "en": "Grazie! Molto gentile! I thank you, kind heart!{page}That is as it should be. Now this Eden will last a good while longer.{page}Come here again. And when you do, accept Eden. I shall be waiting.",
   "status": "done",
   "notes": ""
  },
@@ -190,7 +190,7 @@
   "jp": "さようなら……{hero}さん{br}愛するお兄さま…デジデリオ・ドラゴーネ{br}愛する人……デジデリオ・ティグレ様……{br}……これでいいのよ……これで…………{press}",
   "command": 6140742,
   "length_width": 1,
-  "en": "Goodbye... {hero}-san...{page}My beloved brother... Desiderio Dragone...{page}The man I love... Desiderio Tigre-sama...{page}...It's all right now... It's all right...",
+  "en": "Goodbye... {hero}-san...{page}My beloved brother... Desiderio Dragone...{page}The man I love... Desiderio Tigre-sama...{page}...This is as it should be... This is...",
   "status": "done",
   "notes": ""
  },
@@ -203,7 +203,7 @@
   "jp": "{color:00}錬金術師ドラゴーネ：{br}……マシウル……マシウル………{br}マシウルマシマシマシウルゥゥゥゥ………",
   "command": 6141056,
   "length_width": 1,
-  "en": "...Mashiuru... Mashiuru... Mashi... Mashi... Mashiuruuu",
+  "en": "...Mashiuru... Mashiuru... Mashiuru-Mashi-Mashiuruuu...",
   "status": "done",
   "notes": ""
  },
@@ -268,7 +268,7 @@
   "jp": "{color:04}カソア：{color:14}{br}愛する心が生みだした{br}愚かな『魔書事件』を終わらせるのよ。{br}アタシも一緒に、行くわ。{press}",
   "command": 6141702,
   "length_width": 1,
-  "en": "Love gave rise to this foolish Grimoire Incident. We're going to end it. I'm coming, too. With you.",
+  "en": "Love started this whole stupid Grimoire Incident. We're going to end it. And I'm coming with you.",
   "status": "done",
   "notes": ""
  },
@@ -281,7 +281,7 @@
   "jp": "{color:00}封印王：{br}コンプリメンティ！（おめでとう！）{br}貴様は、我らに『連なる者』として{br}『楽園』に認められた。{press}{clear}さあ、こっちへ来るのだ。{press}",
   "command": 6141836,
   "length_width": 1,
-  "en": "Complimenti! I congratulate you! Eden has acknowledged you as the Linked One, linked to us.{page}Now, come to me.",
+  "en": "Complimenti! Eden has acknowledged you as the Linked One, linked to us.{page}Now, come to me.",
   "status": "done",
   "notes": ""
  },
@@ -333,7 +333,7 @@
   "jp": "{color:00}ルブルム：{br}…………僕は間違えていたのか？{br}やはり、ここは『楽園』ではなく、{br}『魔界』なのか…………{press}",
   "command": 6142610,
   "length_width": 1,
-  "en": "...Was I wrong?{page}Is this not Eden after all? Is it the Makai...?",
+  "en": "...Was I wrong?{page}So this isn't Eden after all? It's the Makai...?",
   "status": "done",
   "notes": ""
  },

@@ -17,3 +17,7 @@ One line each: the reference file it belongs in, then the fact.
 - `references/graphics.md`: look on the disc for a textless copy of a movie before painting out burned-in text.
 - `references/platform-ps1.md`: an 8bpp image can carry its 512-byte palette between the size header and the packed stream; decode from header + 8 + 512 when header + 8 gives noise.
 - `references/translation.md` (Story pass): `qa_gate.py` dates a verdict file by its content, so writing the same verdict again after a later edit does not count. Put the hash of the text in the note.
+- `references/translation.md` (Story pass): a verdict written from "the suggested lines changed" passes text nobody read: later polish edits had changed 95 lines in 27 chapters. Keep a copy of the exact text sent to the reviewer beside the report, and accept a verdict only while the chapter still equals it (`tools/review.py story`).
+- `references/translation.md` (batches): a box in the SKIP set hides its rows from split, lint and story pass alike. Test the composed strings of the whole script for Japanese; two save-slot labels had slipped through as `system`.
+- `references/translation.md` (Review): check a reviewer's rewrite against the scene, not only the line. Codex turned an accusation about an absent third person into "You killed my father".
+- `references/translation.md` (batches): scenes repeated per route expose misprinted speakers. Where three routes give two lines to one ruler and the fourth names two, the fourth is the slip.

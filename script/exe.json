@@ -9514,7 +9514,7 @@
   "offset": 402620,
   "size": 11,
   "max": 10,
-  "box": "system",
+  "box": "hero",
   "jp": "呪われし者",
   "ptr": [
    [
@@ -9522,8 +9522,8 @@
     67668
    ]
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Cursed One",
+  "status": "done",
   "notes": ""
  },
  {
@@ -9531,7 +9531,7 @@
   "offset": 443016,
   "size": 257,
   "max": 256,
-  "box": "system",
+  "box": "data",
   "jp": "　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　！”＃＄％＆’（）＊＋，－．／０１２３４５６７８９：；＜＝＞？＠ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ［￥］＾＿　ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ｛｜｝～　",
   "ptr": [
    [
@@ -9549,13 +9549,13 @@
   "offset": 443368,
   "size": 7,
   "max": 6,
-  "box": "system",
+  "box": "area",
   "jp": "鏡の間",
   "ptr": [
    336112
   ],
-  "en": "",
-  "status": "todo",
+  "en": "Hall of Mirrors",
+  "status": "done",
   "notes": ""
  },
  {

@@ -99,7 +99,7 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}父を殺し、母とあたしを………{br}そして、母を殺し、{br}あたしだけを残して去った。{press}",
   "command": 5701061,
   "length_width": 1,
-  "en": "Killed my father. Then... what happened to my mother and me...{page}Then killed my mother too. Walked away and left me all alone.",
+  "en": "She killed my father. And what she did to my mother and me...{page}Then she killed my mother too. Walked away and left me all alone.",
   "status": "done",
   "notes": ""
  },
@@ -125,7 +125,7 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}死にかけたアタシのところに来たのが{br}ロレンスだった。{br}ロレンスは魔書を持っていた。{press}",
   "command": 5701347,
   "length_width": 1,
-  "en": "And while I lay there dying, who should come to me but Laurence? He had a grimoire with him.",
+  "en": "I was lying there dying when Laurence came to me. He had a grimoire with him.",
   "status": "done",
   "notes": ""
  },
@@ -164,7 +164,7 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}父を殺し、母とあたしを………{br}そして、母を殺し、{br}あたしだけを残して去った。{press}",
   "command": 5701746,
   "length_width": 1,
-  "en": "Killed my father. Then... what happened to my mother and me...{page}Then killed my mother too. Walked away and left me all alone.",
+  "en": "She killed my father. And what she did to my mother and me...{page}Then she killed my mother too. Walked away and left me all alone.",
   "status": "done",
   "notes": ""
  },
@@ -190,7 +190,7 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}死にかけたアタシのところに来たのが{br}ロレンスだった。{br}ロレンスは魔書を持っていた。{press}",
   "command": 5701970,
   "length_width": 1,
-  "en": "And while I lay there dying, who should come to me but Laurence? He had a grimoire with him.",
+  "en": "I was lying there dying when Laurence came to me. He had a grimoire with him.",
   "status": "done",
   "notes": ""
  },
@@ -268,7 +268,7 @@
   "jp": "{color:00}楽園守護騎士・メラン：{br}嘘よ…………{br}ローブを着た『デジデリオ』様が{br}教えてくれた…………カソアが…………{press}",
   "command": 5702632,
   "length_width": 1,
-  "en": "Liar...{page}Desiderio-sama told me. He came in a robe, and he told me... that Kasoa...",
+  "en": "That can't be true...{page}Desiderio-sama told me. He came in a robe, and he told me... that Kasoa...",
   "status": "done",
   "notes": ""
  },
@@ -749,7 +749,7 @@
   "jp": "{color:00}マシウル：{br}……やった…………やったわ……{br}ついに『御剣』を解放できた…………{br}長かった……本当に…………{press}{clear}御剣は、結界に飛んでいったわ。{br}結界に戻って確かめてみて。{press}{clear}……{hero}さんは、{br}本当に似ている。{br}わたしの愛したあの人に、お兄さまに……{press}{clear}ロミオ様やジュリア様よりも{br}ずっと、似ている。{press}{clear}お兄さまは、この塔の最上階にいるはずよ{br}この塔にある{br}閉ざされた扉を開けられるのはあなただけ{br}わたしは、あなたについていくわ。{press}{clear}どうか、お兄さまを止めて…………{press}",
   "command": 5714947,
   "length_width": 2,
-  "en": "...I did it... I did it...{page}The Holy Sword is free at last... It's been so long... so very long...{page}The Holy Sword flew off to the Sanctuary. Go back to the Sanctuary and see for yourself.{page}...{hero}-san, you really do look like him. Like the man I loved... Like my brother...{page}More than Romeo-sama, more than Giulia-sama. Much, much more.{page}My brother should be on the top floor of this tower. Only you can open the closed doors here. I'll go with you.{page}Please, stop my brother...",
+  "en": "...I did it... I did it...{page}The Holy Sword is free at last... It's been so long... so very long...{page}The Holy Sword flew off to the Sanctuary. Go back to the Sanctuary and see for yourself.{page}...{hero}-san, you really do look so much like the man I loved... And so much like my brother...{page}More than Romeo-sama, more than Giulia-sama. Much, much more.{page}My brother should be on the top floor of this tower. Only you can open the closed doors here. I'll go with you.{page}Please, stop my brother...",
   "status": "done",
   "notes": ""
  },

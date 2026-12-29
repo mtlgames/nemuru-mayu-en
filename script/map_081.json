@@ -372,7 +372,7 @@
   "jp": "{color:01}イズィム：{color:11}{br}ドラゴーネ錬金術工房が{br}領内の賊までも雇って作ったという{br}楽園守護者なる私設軍隊。{press}{clear}それを統べていたルブルム……{br}それを組織したロレンス……{br}……ロレンス？{press}{clear}そう言えば、その名をどこかで聞いた……{br}いや、迷宮でではない。{br}生前、どこかで…………{press}",
   "command": 5754134,
   "length_width": 1,
-  "en": "The Eden Wardens. A private army, raised by the Dragone Alchemy Workshop. They hired even the bandits of our own domain for it.{page}Rubrum, who commanded them... Laurence, who organized them... ...Laurence?{page}Now that I think of it, I have heard that name somewhere... No, not in the labyrinth. When I was alive, somewhere...",
+  "en": "The Eden Wardens. A private army, raised by the Dragone Alchemy Workshop. They hired even the bandits of our own domain for it.{page}Rubrum, who commanded them... Laurence, who organized them...{page}...Laurence?{page}Now that I think of it, I have heard that name somewhere... No, not in the labyrinth. When I was alive, somewhere...",
   "status": "done",
   "notes": ""
  },

@@ -60,7 +60,7 @@
   "jp": "{color:00}マシウル：{br}{hero}さんの魂は、{br}懐かしいものを感じさせる。{press}{clear}思い出すわ。{br}昔……なつかしい遠い昔を。{press}{clear}そう……あなたは、{br}まさか、本当に……お兄さまの……？{br}……あの方の……？{br}ならば、もっと深い所へ……お願い……{press}",
   "command": 5543613,
   "length_width": 1,
-  "en": "{hero}-san, there's something so familiar about your soul...{page}It brings it all back. The old days... the dear old days, so long ago.{page}Yes... You... It can't be... Are you really... my brother's...? ...His...? Then go deeper, to somewhere deeper... please...",
+  "en": "{hero}-san, there's something so familiar about your soul...{page}It brings it all back. The old days... the dear old days, so long ago.{page}Yes... You... It can't be... Are you really... my brother's...? ...That man's...? Then go deeper... please...",
   "status": "done",
   "notes": ""
  },

@@ -164,7 +164,7 @@
   "jp": "{color:02}シリコ：{color:12}{br}この広間に入れば、{br}ステンドグラスが粉々に砕けマスよ。{br}入りますか？",
   "command": 2583594,
   "length_width": 1,
-  "en": "The stained glass will shatter if we enter this hall! Go in?",
+  "en": "If we go into this hall, the stained glass will shatter! Do you want to go in?",
   "status": "done",
   "notes": ""
  },
@@ -190,7 +190,7 @@
   "jp": "{color:02}シリコ：{color:12}{br}この広間に入れば、{br}ステンドグラスが粉々に砕けマスよ。{br}入りますか？",
   "command": 2584069,
   "length_width": 1,
-  "en": "The stained glass will shatter if we enter this hall! Go in?",
+  "en": "If we go into this hall, the stained glass will shatter! Do you want to go in?",
   "status": "done",
   "notes": ""
  },
@@ -216,7 +216,7 @@
   "jp": "{color:02}シリコ：{color:12}{br}この広間に入れば、{br}ステンドグラスが粉々に砕けマスよ。{br}入りますか？",
   "command": 2584810,
   "length_width": 1,
-  "en": "The stained glass will shatter if we enter this hall! Go in?",
+  "en": "If we go into this hall, the stained glass will shatter! Do you want to go in?",
   "status": "done",
   "notes": ""
  },
@@ -242,7 +242,7 @@
   "jp": "{color:02}シリコ：{color:12}{br}この広間に入れば、{br}ステンドグラスが粉々に砕けマスよ。{br}入りますか？",
   "command": 2585288,
   "length_width": 1,
-  "en": "The stained glass will shatter if we enter this hall! Go in?",
+  "en": "If we go into this hall, the stained glass will shatter! Do you want to go in?",
   "status": "done",
   "notes": ""
  },

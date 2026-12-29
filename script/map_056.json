@@ -372,7 +372,7 @@
   "jp": "{color:03}ソウル・ストーカー：{br}………………キサマニ　恐怖ヲ与エテヤル{br}夢ノ樹木ヲ使イ　オレヲ　解放シロ……{press}",
   "command": 4240870,
   "length_width": 1,
-  "en": "...I WILL GIVE YOU TERROR. USE THE DREAM TREE. SET ME FREE...",
+  "en": "...YOU WILL KNOW FEAR. USE THE DREAM TREE. SET ME FREE...",
   "status": "done",
   "notes": ""
  },
@@ -385,7 +385,7 @@
   "jp": "{color:03}ソウル・ストーカー：{br}………………キサマニ　恐怖ヲ与エテヤル{press}",
   "command": 4240979,
   "length_width": 1,
-  "en": "...I WILL GIVE YOU TERROR.",
+  "en": "...YOU WILL KNOW FEAR.",
   "status": "done",
   "notes": ""
  },

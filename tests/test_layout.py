@@ -33,6 +33,19 @@ def test_speaker_corrections(script):
         assert layout.speaker(script[key], name) != layout.speakers()[name], key
 
 
+def test_no_japanese_is_composed(script):
+    """Checked on the string the build encodes, so a row the translation checks skip can't stay Japanese unseen."""
+    left = [k for k, r in script.items() if "data" not in r and batches.JAPANESE.search(layout.compose(r))]
+    assert left == []
+
+
+def test_save_slot_labels(script):
+    """The default hero and the last floor name lie apart from the other names in the EXE."""
+    for key, group, english in (("exe_0624BC", "hero", "Cursed One"), ("exe_06C3E8", "area", "Hall of Mirrors")):
+        assert (layout.group(script[key]), layout.compose(script[key])) == (group, english)
+        assert layout.width(english, script[key]) <= layout.limits(script[key])[0]
+
+
 def test_envelope_is_kept(script):
     """Colours, waits and page ends around the text come from the Japanese."""
     for row in script.values():

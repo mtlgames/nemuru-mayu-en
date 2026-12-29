@@ -437,7 +437,7 @@
   "jp": "{color:01}霧王イグニス：{br}{hero}……{br}君はイズィムのことが好きか？{br}私はイズィムを憎んでいた。{press}{clear}持って生まれた才能。{br}恵まれた環境。{br}何ひとつ不自由のない生活。{br}うらやましかった。嫉ましかった。{press}{clear}私は、いつも劣等感を持っていた。{br}イズィムが、私を友達と言うたびに{br}私はイズィムを憎んだ。{press}{clear}だから、森に賊がいる事を知って、{br}わざとイズィムを呼び出した。{br}イズィムを傷つけるために！{press}{clear}今こそ、私はイズィムを越える！{br}『封印王』にもらった、この力で！{press}",
   "command": 625632,
   "length_width": 2,
-  "en": "{hero}... Are you fond of Izimu? I hated Izimu.{page}The talent she was born with. The privileged life. She never wanted for a thing. I envied her. I was jealous of her.{page}I always felt inferior. Every time Izimu called me her friend, I hated her.{page}So when I learned there were bandits in the forest, I called Izimu there on purpose. To hurt her!{page}Now I'll surpass Izimu! With this power the Sealing King gave me!",
+  "en": "{hero}... Are you fond of Izimu? I hated Izimu.{page}The talent she was born with. The privileged life. She never wanted for a thing. I envied her. I resented her.{page}I always felt inferior. Every time Izimu called me her friend, I hated her.{page}So when I learned there were bandits in the forest, I called Izimu there on purpose. To hurt her!{page}Now I'll surpass Izimu! With this power the Sealing King gave me!",
   "status": "done",
   "notes": ""
  },

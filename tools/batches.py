@@ -58,7 +58,7 @@ PADS = set()
 WIDTH_UNIT = "chars"
 LISTS = set()
 LATIN = re.compile(r"[Ａ-Ｚａ-ｚ]{2,}")  # full-width English labels become ASCII too
-SKIP = {"data", "system", "template"}  # tables and bare substitutions, nothing to translate
+SKIP = {"data", "template"}  # tables and bare substitutions, nothing to translate
 RAW_JP = {"center_02A356"}  # branch script: its body keeps the jump tokens
 
 

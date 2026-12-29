@@ -2647,7 +2647,7 @@
   "jp": "{color:02}ツァイト：{br}ム！　シリコが人間だったころ、{br}『魔界』に飲み込まれ、ソナタと同様に{br}『魔界』をさまよったことがある。{press}{clear}その時、力を貸した大精霊がいた……{br}あの方の復活を、我らは望ム！　ム！{br}では、ソナタの痛手を癒そう。{press}{clear}この寺院から、回復の祭壇へと{br}９枚の扉を抜けて行け。{br}さすれば、ソナタの受けた痛手の全てが{br}回復されよう。{press}{clear}ム！　ただし、{br}扉は『封印王』の魔力で封じられている。{br}扉の色に応じた魔法を当てれば{br}扉の封印が解かれる。{press}",
   "command": 2365980,
   "length_width": 2,
-  "en": "Mm! When Cirico was human, Cirico too was swallowed by the Makai and wandered it, just as you do.{page}There was a Great Spirit who lent aid in those days... We wish for that one's return! Mm! Now, let us heal your wounds.{page}From this temple, pass through the 9 doors to the Altar of Recovery. Do so, and every wound you have taken shall be healed.{page}Mm! However, the doors are sealed by the Sealing King's magic. Strike a door with magic that matches its color, and its seal shall be undone.",
+  "en": "Mm! When Cirico was human, he too was swallowed by the Makai and wandered through it, just as you do.{page}A Great Spirit came to his aid then... We wish for that spirit's return! Mm! Now, let us heal your wounds.{page}From this temple, pass through the 9 doors to the Altar of Recovery. Do so, and every wound you have taken shall be healed.{page}Mm! However, the doors are sealed by the Sealing King's magic. Strike a door with magic that matches its color, and its seal shall be undone.",
   "status": "done",
   "notes": ""
  },
@@ -2777,7 +2777,7 @@
   "jp": "{color:02}ツァイト：{br}ムム！　いよいよ、最後……。{press}{clear}ムーーーー。もう分かっているだろうが、{br}ソナタが回復の祭壇を使うたびに、{br}一人ずつ、ワが仲間は死んでいく。{br}身代わりなのだよ、ソナタの。{press}{clear}ワが命さえ残っていれば、{br}再び仲間を作りだすこともできるので{br}気に病むことはない。ム！{press}{clear}だが、ワが命が消えてしまえば、{br}仲間は二度とよみがえれず、{br}回復の祭壇は二度と使えなくなる。{press}{clear}一度『結界』に帰り、{br}ワが仲間を復活させることをススめるが！{br}ムム……。{press}",
   "command": 2367653,
   "length_width": 2,
-  "en": "Mm, mm! So this is the last one...{page}Hmmmm... You must know by now. Each time you use the Altar of Recovery, one of my comrades dies. In your place, you see.{page}So long as my own life remains, I can make more comrades. You need not let it trouble you. Mm!{page}But if my life should go out, my comrades can never come back, and the Altar of Recovery can never be used again.{page}I do advise you to go back to the Sanctuary once, and let my comrades revive! Mmm...",
+  "en": "Mm, mm! So this is the last one...{page}Hmmmm... You must know by now. Each time you use the Altar of Recovery, one of my comrades dies. In your place, you see.{page}So long as I live, I can bring my comrades back. You need not let it trouble you. Mm!{page}But if my life should go out, my comrades can never come back, and the Altar of Recovery can never be used again.{page}I do advise you to go back to the Sanctuary once, and let my comrades revive! Mmm...",
   "status": "done",
   "notes": ""
  },

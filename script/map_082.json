@@ -450,7 +450,7 @@
   "jp": "{color:00}アスール：{br}…………ダクロ…………{br}ノ　ネ　ニエンテ…………{br}（たいしたことじゃない…………）{press}",
   "command": 5785066,
   "length_width": 1,
-  "en": "...Dakuro...{page}Non e' niente...",
+  "en": "...Dakuro...{page}Non e' niente... (It's nothing...)",
   "status": "done",
   "notes": ""
  },

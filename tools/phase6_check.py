@@ -15,7 +15,10 @@ STEPS = {
     "graphics": ["tools/gfx.py", "check"],
     "tests": ["-m", "pytest", "-q", "-m", "not slow", "tests"],
 }
-STORY = ["tools/skill.py", "qa_gate.py", "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts"]
+STORY = {  # after the chapters are rewritten
+    "story pass": ["tools/skill.py", "qa_gate.py", "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts"],
+    "story text read": ["tools/review.py", "story"],  # each verdict comes from a report on the text as it now stands
+}
 
 
 def start(step):
@@ -24,11 +27,10 @@ def start(step):
 
 
 def main():
-    failed = []
-    running = {name: start(step) for name, step in STEPS.items()}
-    results = [(name, process.communicate()[0], process.returncode) for name, process in running.items()]
-    story = start(STORY)  # after the chapters are rewritten
-    results.append(("story pass", story.communicate()[0], story.returncode))
+    failed, results = [], []
+    for steps in (STEPS, STORY):
+        running = {name: start(step) for name, step in steps.items()}
+        results += [(name, process.communicate()[0], process.returncode) for name, process in running.items()]
     for name, output, code in results:
         print(f"{'ok  ' if code == 0 else 'FAIL'} {name}: {(output.strip().splitlines() or [''])[-1]}")
         if code:

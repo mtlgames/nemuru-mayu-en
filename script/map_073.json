@@ -372,7 +372,7 @@
   "jp": "{color:04}カソア：{color:14}{br}『魔剣』の入った宝箱は、{br}姫と名乗る者の放ったキースペルにより{br}どこかへ飛ばされてしまった。{press}{clear}おそらく、{br}『サルヴァレンサ姫』のもとへ{br}飛んだんだのだろう。{br}姫は、どこにいるのか……{press}",
   "command": 5366856,
   "length_width": 1,
-  "en": "The chest with the Demon Sword was sent flying somewhere. Someone who calls herself a princess cast the keyspell.{page}It must have flown to her, this Princess Salvarenza. Now where is the princess...?",
+  "en": "That so-called princess used a keyspell to send the chest with the Demon Sword flying off somewhere.{page}It probably went straight to Princess Salvarenza. Now, where is she...?",
   "status": "done",
   "notes": ""
  },

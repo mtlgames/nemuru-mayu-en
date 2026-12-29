@@ -38,8 +38,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     all 26 window descriptors, all printable ASCII and six full pages verified. `boxes.py` reported zero
     problems for 42 groups. All 18 tests passed. See `docs/re/markers.md` for the image, token lookup,
     real scene vs viewer measurements, fixed-slot and branch handling, and limits of the check.
-  - Phase 6 (translate): `python -X utf8 tools/phase6_check.py` passes. All 10,868 rows are in English or need none: 43 batches,
-    each reviewed by codex, then 28 chapters read through twice (story pass). 1,640 lines were filled from another route by `tools/route_twins.py`.
+  - Phase 6 (translate): `python -X utf8 tools/phase6_check.py` passes. All 10,868 rows are in English or need none: 44 batches,
+    each reviewed by codex, then 28 chapters read through until codex had read the final text of each and had nothing Critical or
+    Important left (story pass 3 on, after the phase review failed; `tools/review.py story` compares each verdict with the text read). 1,640 lines were filled from another route by `tools/route_twins.py`.
     `docs/notes/review-rulings.tsv` holds the reason for each suggestion not taken, `docs/polish.md` the minor ones.
     Seven graphics groups drawn (`tools/gfx.py`, sources in `gfx/`, outputs in `gfx/out/`), the title logo kept (D5).
 - **Next:** Phase 7. `layout.compose(row)` gives the exact string to encode for a row. Nothing of the English has been on screen yet.
@@ -52,9 +53,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   4. Test on screen first, because the original never does it: `{wait:78}{clear}` in 26 item descriptions (page change without a button);
      the blank second row of `center_04E8C4` and `center_04E8D5`; leading ASCII spaces in picture frames and warnings
      (`layout.is_centred`); the title screen's own text box (`docs/boxes.tsv` row `title`, measured in the viewer only).
-  5. Tick `docs/polish.md`.
+  5. Tick `docs/polish.md`. Its open lines are the phase 6 review's Minor findings (in-game pilot first, voice cue words, one-bit
+     lettering) and the wording notes of story pass 3; apply the wording in one go, since each edit makes a chapter stale.
   6. A text edit makes its story chapter stale: `batches.py chapters`, `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`,
-     `tools/review.py chapter NAME --force`, then `qa_gate.py verdict` on the report.
+     `tools/review.py chapter NAME ...` (skips chapters whose current text was read), fix or rule on the findings, repeat until
+     `tools/review.py verdicts` exits 0. Never write a verdict by hand.
 - **Not checked:** keyboard input in the emulator's own window (needs a person at the screen; headless input works).
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

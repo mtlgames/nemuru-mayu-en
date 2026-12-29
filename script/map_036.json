@@ -86,7 +86,7 @@
   "jp": "{color:02}シリコ：{color:12}{br}この邪力に満ちた鏡は……何デス？{press}",
   "command": 2636799,
   "length_width": 1,
-  "en": "This mirror, so full of evil power... What is it?",
+  "en": "There's so much evil power in this mirror... What is it?",
   "status": "done",
   "notes": ""
  },
@@ -333,7 +333,7 @@
   "jp": "{color:02}ソウル・ストーカー：{br}………………キサマニ　恐怖ヲ与エテヤル{br}夢ノ樹木ヲ使イ　オレヲ　解放シロ……{press}",
   "command": 2641242,
   "length_width": 1,
-  "en": "...I WILL GIVE YOU TERROR. USE THE DREAM TREE. SET ME FREE...",
+  "en": "...YOU WILL KNOW FEAR. USE THE DREAM TREE. SET ME FREE...",
   "status": "done",
   "notes": ""
  },
@@ -346,7 +346,7 @@
   "jp": "{color:02}ソウル・ストーカー：{br}………………キサマニ　恐怖ヲ与エテヤル{press}",
   "command": 2641351,
   "length_width": 1,
-  "en": "...I WILL GIVE YOU TERROR.",
+  "en": "...YOU WILL KNOW FEAR.",
   "status": "done",
   "notes": ""
  },

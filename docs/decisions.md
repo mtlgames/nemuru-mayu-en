@@ -29,7 +29,7 @@ Taken by the agent under D6 (pre-approved) during phase 6; the owner can overrul
 | D14 | 2026-12-29 | 妖猫シット | Shitto, Envie, Envy | Demon Cat Envy. The name is 嫉妬 "envy" and stands beside the Envy Door. |
 | D15 | 2026-12-29 | Numbered monks (イゾレー, デゼルイト) | romanise, stem plus number | Stem plus English number (Isoltwo, Desereight): clues in the text point at the number. |
 | D16 | 2026-12-29 | LP, IP, DC, WP | spell out, keep | Keep: the Japanese prints the same letters. Spelled out where the Japanese spells them out. |
-| D17 | 2026-12-29 | Romeo's Italian with a bracketed Japanese gloss | keep both, drop the gloss | Italian only. "Grazie!" needs no gloss in English. |
+| D17 | 2026-12-29 | Romeo's Italian with a bracketed Japanese gloss | keep both, drop the gloss | Italian only. "Grazie!" needs no gloss in English. Exception (2026-12-30): Azul's "Non e' niente..." keeps "(It's nothing...)", since the scene turns on its meaning and a reader can't guess it. |
 | D18 | 2026-12-29 | Slips in the original (wrong floor or speaker name) | copy, correct | Correct them where the intent is certain; listed in `docs/notes/`. |
 | D19 | 2026-12-29 | 魔人 / 魔物 / 魔精霊 | demon for all, three words | Fiend, monster, Demon Spirit: the four fiends are a separate rank and the summit bargains hang on it. |
 | D20 | 2026-12-29 | 細菌 (ailment, rings) | Bacteria, Virus | Virus: "Bacteria" does not fit the six-letter cell, and every place uses one word. |

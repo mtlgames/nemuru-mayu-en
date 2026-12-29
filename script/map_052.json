@@ -918,7 +918,7 @@
   "jp": "{color:03}クロノス：{br}ムム！　いよいよ、最後……。{press}{clear}ムーーーー。もう分かっているだろうが、{br}ソナタが回復の祭壇を使うたびに、{br}一人ずつ、ワが仲間は死んでいく。{br}身代わりなのだよ、ソナタの。{press}{clear}ワが命さえ残っていれば、{br}再び仲間を作りだすこともできるので{br}気に病むことはない。ム！{press}{clear}だが、ワが命が消えてしまえば、{br}仲間は二度とよみがえれず、{br}回復の祭壇は二度と使えなくなる。{press}{clear}一度『結界』に帰り、{br}ワが仲間を復活させることをススめるが！{br}ムム……。{press}",
   "command": 3914695,
   "length_width": 2,
-  "en": "Mm, mm! So this is the last one...{page}Hmmmm... You must know by now. Each time you use the Altar of Recovery, one of my comrades dies. In your place, you see.{page}So long as my own life remains, I can make more comrades. You need not let it trouble you. Mm!{page}But if my life should go out, my comrades can never come back, and the Altar of Recovery can never be used again.{page}I do advise you to go back to the Sanctuary once, and let my comrades revive! Mmm...",
+  "en": "Mm, mm! So this is the last one...{page}Hmmmm... You must know by now. Each time you use the Altar of Recovery, one of my comrades dies. In your place, you see.{page}So long as I live, I can bring my comrades back. You need not let it trouble you. Mm!{page}But if my life should go out, my comrades can never come back, and the Altar of Recovery can never be used again.{page}I do advise you to go back to the Sanctuary once, and let my comrades revive! Mmm...",
   "status": "done",
   "notes": ""
  },
@@ -2686,7 +2686,7 @@
   "jp": "{color:03}デゼルー：{br}ダクロの魂など知らん！{press}",
   "command": 3946742,
   "length_width": 1,
-  "en": "I know nothing of Dakuro's soul!",
+  "en": "I don't know a damn thing about Dakuro's soul!",
   "status": "done",
   "notes": ""
  },

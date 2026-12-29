@@ -242,6 +242,7 @@ Tables below are enforced by `tools/batches.py check`. `/` separates alternate f
 ## Recurring story and system words
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 呪われし者 | Cursed One | 10 | default hero name in the save slot | |
 | 剣王 | Sword King / Sword Queen / King / Queen | | the steel-floor rulers are women: Sword Queen | |
 | 決闘空間 | Duel Space | | | |
 | 降臨攻撃 | Advent Attack | | | |

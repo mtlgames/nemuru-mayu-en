@@ -7,12 +7,13 @@ Keep different uses separate even where a compiler shared the same text.
 # DAT number (0 denotes the EXE), logical bank, load base, group -> pools
 BANKS = {
     0: ("exe", 0x8000F800, {
-        "area": [(0x1440, 0x18C5)],
+        "area": [(0x1440, 0x18C5), (0x6C3E8, 0x6C3EF)],
+        "hero": [(0x624BC, 0x624C7)],
+        "data": [(0x6C288, 0x6C389)],
         "spirit": [(0x18E4, 0x1B67)],
         "item": [(0x2C2C, 0x3D26)],
         "weapon": [(0x6006, 0x600B), (0x601C, 0x601F), (0x6030, 0x6033), (0x6044, 0x6047)],
         "spell": [(0x6754, 0x754F)],
-        "system": [(0x624BC, 0x624C7), (0x6C288, 0x6C389), (0x6C3E8, 0x6C3EF)],
         "name": [(0x6C3F4, 0x6C469), (0x6C46C, 0x6C490)],
         "category": [(0x6C4AC, 0x6C591)],
     }),

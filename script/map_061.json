@@ -112,7 +112,7 @@
   "jp": "{color:04}テロワール：{br}わたしには、何もない……{press}{clear}何も覚えていない……{br}やりたい事もない……{br}何も、ない…………{press}{clear}人の心の残虐性が形を成した{br}この戒めに囚われていても、{br}何も心は動かない。{press}{clear}だから、目的を持っているあなたに{br}協力させて。{br}わたしも、誰かのために、{br}目的を持って行動したい。{press}{clear}わたしに何度も会いに来て。{br}あなたが会いに来てくれることが{br}わたしの望み。{press}{clear}そして、いつしか、{br}この在ってはならない戒めから{br}わたしを解き放って。{press}",
   "command": 4574894,
   "length_width": 2,
-  "en": "I have nothing...{page}I remember nothing... There is nothing I want to do... Nothing... at all...{page}These bonds are the cruelty of the human heart given shape. Even trapped in them, I feel nothing.{page}You have a purpose. So let me help you. I want a purpose, too. I want to do something for someone else.{page}Come and see me again and again. That is all I wish for.{page}And one day, set me free from these bonds that should never have existed.",
+  "en": "I have nothing...{page}I remember nothing... There is nothing I want to do... Nothing... at all...{page}These bonds are the cruelty of the human heart given shape. Even trapped in them, nothing stirs my heart.{page}You have a purpose. So let me help you. I want a purpose, too. I want to do something for someone else.{page}Come and see me again and again. That is all I wish for.{page}And one day, set me free from these bonds that should never have existed.",
   "status": "done",
   "notes": ""
  },

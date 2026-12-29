@@ -62,7 +62,8 @@ Copy these exactly wherever the Japanese has them (breaks are `\n`; add `{page}`
 
 ## Voices
 One role, one voice: a role that returns on another route under another name (priest, butler, gatekeeper) speaks the same way.
-Italian exclamations of Romeo, Giulia and Laurence stay Italian, correctly spelt; drop the Japanese gloss in brackets.
+Italian exclamations of Romeo, Giulia and Laurence stay Italian, correctly spelt; drop the Japanese gloss in brackets
+(except map_5845EC, D17). The font has no accents: "Non c'e' male", "Non e' niente" (D25).
 
 ### Spirits, hub and menus
 

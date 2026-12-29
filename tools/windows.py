@@ -36,10 +36,6 @@ def group(r, columns=None, data=None):
         return "packed"
     if key == "center_041D59":
         return "ending"
-    if key == "exe_06C3E8":
-        return "area"
-    if key == "exe_0624BC":
-        return "hero"
     if box == "choice" and "command" in r:
         split = columns[r["command"]]
         if split:
