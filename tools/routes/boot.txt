@@ -1,0 +1,19 @@
+# Cold boot to the main menu (zodiac ring with NEW at the top): Start skips the Asmik Ace logo, the copyright card and
+# the intro movie. The menu is up by about frame 1300.
+480 -
+6 start
+114 -
+6 start
+114 -
+6 start
+114 -
+6 start
+114 -
+6 start
+114 -
+6 start
+114 -
+6 start
+114 -
+6 start
+400 -
