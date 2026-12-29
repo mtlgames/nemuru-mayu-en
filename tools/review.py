@@ -22,7 +22,10 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import batches
-from skill import SKILL
+from skill import SCRIPTS, SKILL
+
+sys.path.append(SCRIPTS)
+import qa_gate  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 REVIEW = ROOT / "work/review"
@@ -121,6 +124,7 @@ def story(write):
         line = f"{name}\t{word}\t{note}\n"
         if write:
             out.write_text(line, encoding="utf-8", newline="\n")
+            qa_gate.forget_time(out)  # the note holds the hash of the text read: filing it again after `init` is current
         elif word == "ok" and (not out.exists() or out.read_text(encoding="utf-8") != line):
             word, note = "issue", "the verdict filed is not from this report"
         if word != "ok":

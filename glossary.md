@@ -279,11 +279,12 @@ Tables below are enforced by `tools/batches.py check`. `/` separates alternate f
 ## Speaker labels
 Printed by the build from `tbl/speakers.tsv`; use the same spelling when a line mentions the person. Robed monks, altar
 helpers and flower children are a stem plus an English number (イゾレー Isoltwo, デゼルイト Desereight), because clues
-point at the number.
+point at the number. A label names one speaker: 楽園守護騎士・四天王 is "Eden Knight, Heavenly King", never the Four.
+`tests/test_layout.py` checks every label against this file.
 
 ## Item, magic and enemy names
 Binding list in `docs/names.tsv` (from the game's own tables). `tools/batches.py` checks it like the rows above.
-| 魔人 | fiend / Fiend / Flamefiend / Icefiend / demon | | Moonlight Fiend, Sunlight Fiend; "demon" is 悪魔 and 魔- compounds | |
+| 魔人 | fiend / Fiend / Flamefiend / Icefiend | | Moonlight Fiend, Sunlight Fiend; never "demon", which is 悪魔 and 魔- compounds | |
 | 宝石王国 | Kingdom of Gems | | | |
 | 雷鳴騎士 | Thunder Knight | | Romeo | |
 | 封印虫 | Seal Bug | | | |

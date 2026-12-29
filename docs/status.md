@@ -41,6 +41,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 6 (translate): `python -X utf8 tools/phase6_check.py` passes. All 10,868 rows are in English or need none: 44 batches,
     each reviewed by codex, then 28 chapters read through until codex had read the final text of each and had nothing Critical or
     Important left (story pass 3 on, after the phase review failed; `tools/review.py story` compares each verdict with the text read). 1,640 lines were filled from another route by `tools/route_twins.py`.
+    Speaker labels are held to the glossary by `tests/test_layout.py`, since `batches.py check` reads message bodies only.
     `docs/notes/review-rulings.tsv` holds the reason for each suggestion not taken, `docs/polish.md` the minor ones.
     Seven graphics groups drawn (`tools/gfx.py`, sources in `gfx/`, outputs in `gfx/out/`), the title logo kept (D5).
 - **Next:** Phase 7. `layout.compose(row)` gives the exact string to encode for a row. Nothing of the English has been on screen yet.

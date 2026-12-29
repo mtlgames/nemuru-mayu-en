@@ -1,4 +1,5 @@
 """The string the build encodes: envelope, speaker label, centring."""
+import re
 import sys
 from pathlib import Path
 
@@ -31,6 +32,31 @@ def test_speaker_corrections(script):
     for key in layout.speaker_fixes():
         name = layout.parts(script[key])["name"]
         assert layout.speaker(script[key], name) != layout.speakers()[name], key
+
+
+def test_speaker_labels_follow_the_glossary():
+    """`batches.py check` reads the message body only, so the labels are held to the same rows here."""
+    # both titles do not fit beside "Voice of"
+    allowed = {("楽園守護騎士・四天王の声", "楽園守護騎士")}
+    wrong = [(jp, en, jps[0]) for jp, en in layout.speakers().items() for jps, ens, avoid in batches.glossary()
+             if any(batches.has_term(jp, j) for j in jps)
+             and (not any(e.lower() in en.lower() for e in ens) or any(re.search(rf"\b{re.escape(a)}\b", en) for a in avoid))
+             and (jp, jps[0]) not in allowed]
+    assert wrong == []
+
+
+def test_tower_speaker_labels(script):
+    """One Eden Knight waits on each floor, and Solis is a fiend from the quest to the fight."""
+    knight, voice = "Eden Knight, Heavenly King", "Voice of the Heavenly King"
+    labels = {"map_5B406D": "Sunlight Fiend's Voice", "map_5B426F": "Sunlight Fiend Solis"}
+    for key, row in script.items():
+        if (name := layout.parts(row)["name"]) and "四天王" in name:
+            labels[key] = voice if name.endswith("の声") else knight
+    assert sum(label == knight for label in labels.values()) == 6
+    for key, label in labels.items():
+        first = layout.compose(script[key]).removeprefix("{color:00}").split("{br}")[0]
+        assert first == f"{label}:", key
+        assert layout.width(first, script[key]) <= layout.limits(script[key])[0], key
 
 
 def test_no_japanese_is_composed(script):

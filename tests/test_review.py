@@ -40,6 +40,15 @@ def test_an_edit_after_the_read_needs_a_new_read(chapter):
     assert review.story(write=False) == 1
 
 
+def test_a_verdict_filed_before_init_can_be_filed_again(chapter):
+    """qa_gate.py dates a verdict by its content, so the same line filed after `init` looked older than the manifest."""
+    chapter(CLEAN)
+    out, seen = review.STORY / "verdicts/one.tsv", review.STORY / "verdicts/.mtimes"
+    seen.write_text(f"one.tsv\t{review.qa_gate.sha1(out)}\t1.0\n", encoding="utf-8")
+    review.story(write=True)
+    assert review.qa_gate.read_verdicts(str(out.parent))["one"][3] > 1.0
+
+
 def test_a_finding_stays_open_until_ruled_on(chapter, monkeypatch):
     assert chapter(FOUND) == "issue"
     assert review.assessment("one") == ("issue", ["prolog_03733A"])  # the id it is compared with is no finding

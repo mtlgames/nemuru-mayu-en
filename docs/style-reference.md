@@ -188,7 +188,7 @@ Italian exclamations of Romeo, Giulia and Laurence stay Italian, correctly spelt
 | 亡霊シナーシア | Ghost Sinarcia | 4F, black-market dealer | オマエ; stretched katakana | stretched vowels | ウゥラメシイィィ -> Cuuurse youuu... |
 | 亡霊ツーラ | Ghost Tsura | 4F | 僕, 我 / 貴様 | low, bitter, dots | 消えてなるものか -> I will not fade away... |
 | プラータ, プラ〜 / アウルム, アウ〜 | Plata, Aurum, see Watch out 1 | monks of 6F and 8F, servants of In and You | 我ら, 私, オレ (アウー), ボク-like (アウォー) / あなた, キミ | earnest; babble while possessed | 気をつけろ -> Be careful... |
-| ルーメン（・ルナーエ） / ソーリス（・ルクス） | Lumen (Lunae) / Solis (Lux) | moon / sun demon | 我 / 貴様; カカカカカ (Solis) | Lumen quiet and tempting, Solis loud | 願いを言え。 -> Name your wish. |
+| ルーメン（・ルナーエ） / ソーリス（・ルクス） | Lumen (Lunae) / Solis (Lux) | Moonlight / Sunlight Fiend (魔人, D19) | 我 / 貴様; カカカカカ (Solis) | Lumen quiet and tempting, Solis loud | 願いを言え。 -> Name your wish. |
 | セレーネ, セレーネ・ガード | Selene, Selene Guard | dolls, 9F | 私 / 貴様; だろう？ | cool, obsessive repetition | 倒して倒して倒して -> Beat you and beat you and beat you |
 | ヘリオス, ヘリオス・ガード | Helios, Helios Guard | dolls, 9F | 我; guard 僕 / 君 | Helios formal; guard flirty | うれしいよ。 -> You've made me happy. |
 | 記憶の宝箱 | Chest of Memories | 10F | 貴様; 蘇れ！ | booming imperatives | 今一度、思い出せ！ -> Remember once more! |
