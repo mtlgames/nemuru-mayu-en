@@ -44,8 +44,11 @@ Frames count from 1. No speech: a voice detector and Whisper found only music in
 | 578–638 | 歴史の闇に葬られた書物 / 眠ル繭の謎とは？ |
 
 `tools/fmv_text.py` measured the colour of the Japanese text in each of the 211 frames and draws the English in that colour
-over the clean frame. Phase 7: re-encode only those frames (jPSXdec `-replaceframes` or an own MDEC encoder), taking the clean
-picture from the player's own disc at build time, and keep `patchaudit.py` under its 16 MB carry limit.
+over the clean frame. The build (`tools/fmv_insert.py` with `tools/mdec.py`) re-encodes only those frames into their own
+sectors, taking the clean picture from the player's own disc. Version 2 STR frames; the MDEC run/level codes are kept for
+every macroblock the two movies share, and the frame's quantiser step goes up (at most 3) when the English needs the room.
+The Japanese glow also tints a soft rectangle around the lettering, so "differs from the clean movie" decides what is
+redrawn. mkpsxiso recomputes the sectors' EDC/ECC.
 
 ### Prologue crawl
 

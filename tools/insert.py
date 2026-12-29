@@ -50,7 +50,7 @@ class Disc:
         self.tree, self.data, self.original, self.spans = tree, {}, {}, {}
 
     def path(self, number):
-        return self.tree / "SLPS_025.97" if not number else next(self.tree.glob(f"SUB*/DAT{number:03}.BIN"))
+        return self.tree / "SLPS_025.97" if not number else next(self.tree.glob(f"SUB*/DAT{number:03}.*"))  # .BIN, or .STR for a movie
 
     def get(self, number):
         if number not in self.data:

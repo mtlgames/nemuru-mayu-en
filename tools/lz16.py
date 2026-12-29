@@ -3,6 +3,8 @@ Flag 1 is a literal halfword; 0 is a copy of 2..65 halfwords from 1..1024 halfwo
 """
 import struct
 
+import numpy as np
+
 
 def decompress(data, start, size):
     """(size bytes, number of compressed bytes read)"""
@@ -32,27 +34,23 @@ def compress(raw):
     """Fewest tokens: at each halfword the longest earlier match is known, and any shorter length of it is valid."""
     if len(raw) % 2:
         raise ValueError("odd length")
-    words = struct.unpack(f"<{len(raw) // 2}H", raw)
+    words = np.frombuffer(raw, "<u2")
     n = len(words)
-    seen, match = {}, [(0, 0)] * n
-    for i in range(n - 1):
-        best, where = 0, 0
-        for j in reversed(seen.get((words[i], words[i+1]), ())):
-            if i - j > 1024:
-                break
-            length = 2
-            while length < 65 and i + length < n and words[j+length] == words[i+length]:
-                length += 1
-            if length > best:
-                best, where = length, j
-                if length == 65:
-                    break
-        match[i] = best, where
-        seen.setdefault((words[i], words[i+1]), []).append(i)
+    longest, back = np.zeros(n, np.int64), np.zeros(n, np.int64)
+    place = np.arange(n)
+    for distance in range(1, min(n, 1025)):
+        same = np.zeros(n, bool)
+        same[distance:] = words[distance:] == words[:-distance]
+        # the run of equal halfwords from each position: up to the next difference
+        stop = np.minimum.accumulate(np.where(same, n, place)[::-1])[::-1]
+        run = np.minimum(stop - place, 65)
+        better = run > longest  # the nearest of equally long matches
+        longest[better], back[better] = run[better], distance
+    words, longest, back = words.tolist(), longest.tolist(), back.tolist()
     cost, step = [0] * (n + 1), [1] * n
     for i in range(n - 1, -1, -1):
         cost[i] = cost[i+1] + 1
-        for length in range(2, match[i][0] + 1):
+        for length in range(2, longest[i] + 1):
             if cost[i+length] + 1 < cost[i]:
                 cost[i], step[i] = cost[i+length] + 1, length
     tokens, i = [], 0
@@ -60,8 +58,7 @@ def compress(raw):
         if step[i] == 1:
             tokens.append((1, words[i]))
         else:
-            distance = i - match[i][1]
-            tokens.append((0, (step[i] - 2) << 10 | (0x400 - distance)))
+            tokens.append((0, (step[i] - 2) << 10 | (0x400 - back[i])))
         i += step[i]
     out = bytearray()
     for at in range(0, len(tokens), 16):
