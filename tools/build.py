@@ -37,6 +37,16 @@ def verify_identity(folder: Path) -> None:
         raise ValueError("Expected a single MODE2/2352 track pointing to the rebuilt BIN")
 
 
+def english(tree: Path) -> None:
+    """Translate the unpacked disc in place and refuse any change outside the declared ranges."""
+    import insert  # insert imports this module through extract
+
+    disc = insert.texts(tree)
+    stray = insert.outside(disc)
+    if stray:
+        raise ValueError(f"{len(stray)} bytes changed outside the declared ranges, first {stray[:5]}")
+
+
 def build(*, identity: bool = False) -> None:
     check_rom.check()
     output = ROOT / "build"
@@ -50,6 +60,7 @@ def build(*, identity: bool = False) -> None:
             print("Identity check passed. Rebuilt track is byte-identical and the cue sheet matches.")
             return
 
+        english(folder / "tree")
         pack(folder)
         for name in (IMAGE, CUE):
             (folder / name).replace(output / name)

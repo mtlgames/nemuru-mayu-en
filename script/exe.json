@@ -6453,7 +6453,7 @@
   "box": "item",
   "jp": "＜使用時説明文＞",
   "ptr": [],
-  "en": "<Use Description>",
+  "en": "<When Used>",
   "status": "done",
   "notes": ""
  },
