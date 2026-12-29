@@ -154,6 +154,15 @@ L.on_exec(0x801C73B4, function()
   if peek32(SLOT2_ID) ~= 0x0A or vm_patched then return end
   vm_patched = true
   local pos = VM_BUF + 5  -- right after 23 <w_lo> <w_hi> 38 01 (5 bytes)
+  if VIEW_VM then  -- one raw script command (hex), such as a 3A choice menu copied from the built map.bin
+    for byte in VIEW_VM:gmatch("%x%x") do
+      poke(pos, tonumber(byte, 16))
+      pos = pos + 1
+    end
+    poke(pos, 0x49)
+    L.log("VIEWER_VM frame " .. L.frame)
+    return
+  end
   for i = 1, #items do
     poke(pos + 0, 0x10)
     poke(pos + 1, 0x01)
