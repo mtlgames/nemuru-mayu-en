@@ -76,7 +76,13 @@ def crawl():
     pages = {}
     for r in table("crawl.tsv"):
         page = pages.setdefault(r["page"], Image.new("L", (320, 256)))
-        put(pen(page), 160, int(r["row"]) * 14 + 13, r["en"], face, "center", 304)
+        # Centred on its ink, measured on a trial line: one-bit letters advance by whole pixels, unlike getlength().
+        trial = Image.new("L", (640, 32))
+        pen(trial).text((0, 20), r["en"], font=face, fill=255, anchor="ls")
+        left, _, right, _ = trial.getbbox()
+        if right - left > 308:
+            raise ValueError(f"{r['en']!r} is {right - left} px wide")
+        put(pen(page), 160 - (left + right) // 2, int(r["row"]) * 14 + 13, r["en"], face)
     for n, page in pages.items():
         # three steps of glow: a smooth one does not compress into the room of the original
         glow = page.filter(ImageFilter.GaussianBlur(1.2)).point([min(90, v // 30 * 30) for v in range(256)])

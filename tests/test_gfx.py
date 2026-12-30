@@ -25,6 +25,16 @@ def test_sizes():
             assert image.size == size, name
 
 
+def test_crawl_lines_are_centred_on_the_screen():
+    """Each line's ink, glow included, in the middle of the 320 px and clear of both edges."""
+    for name in ("crawl_1.png", "crawl_2.png"):
+        with Image.open(gfx.OUT / name) as page:
+            for row in range(18):
+                box = page.crop((0, row * 14 + 5, 320, row * 14 + 13)).getbbox()  # below the last line's descenders
+                if box:
+                    assert box[0] >= 4 and box[2] <= 316 and abs(box[0] + box[2] - 320) <= 4, (name, row, box)
+
+
 def test_plaque_cels():
     data = json.loads((gfx.OUT / "plaque_cels.json").read_text(encoding="utf-8"))
     assert [len(s) for s in data["cels"].values()] == [6, 6, 2, 3, 3]  # sprite counts the code relies on

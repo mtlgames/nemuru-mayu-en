@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, not started. Phase 7 passed (`python -X utf8 tools/phase7_check.py`): the build has
-  all the English text, graphics and movie frames (`docs/re/insertion.md`, `docs/re/graphics.md`).
+- **Phase:** 9. Release, not started. Phase 8 passed (`python -X utf8 tools/phase8_check.py`): the built disc was toured in
+  the emulator and every contact sheet has a passing verdict.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `rom.sha1`, `tools/check.py`), PCSX-Redux qa-3, Japanese BIOS, mkpsxiso, armips,
     xdelta3 in `tools/`. `tools/doctor_check.py` and `emu.py --selfcheck` pass.
@@ -56,25 +56,28 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (`docs/re/insertion.md` §Save summary; seen on the title LOAD and center DATA panels and the DUEL screen), and the
     build checks the files on disk and a per-table string inventory. Minor 2 fixed (tests unpack the disc if needed).
     Minor 1 (`boxes.py` on the final text in `tools/check.py`) is not done.
-- **Next:** Phase 8 (QA in the emulator).
-  Things phase 8 must look at, none seen on screen yet:
-  1. A floor-select menu (script opcode 3A) in a real map: its options now use the engine codes (`docs/re/insertion.md`).
-     The menu code draws through the same handlers as the dialogue box, but the string viewer can't show it (it stalls on a
-     bare 3A on the original disc too).
-  2. A bestiary description that continues out of line, and the voice clips on lines with "Linked One" or "Sealing King".
-  3. `{wait:78}{clear}` in 26 item descriptions (page change without a button); the blank second row of `center_04E8C4` and
-     `center_04E8D5`; leading ASCII spaces in picture frames and warnings (`layout.is_centred`); the title screen's own text
-     box (`docs/boxes.tsv` row `title`, measured in the viewer only).
-  4. The contest credits pages and the two prologue captions (read back from the build, not yet shot in game).
+  - Phase 8 (QA in the emulator): `python -X utf8 tools/phase8_check.py` passes. `tools/tour.py` plays the built disc from
+    cold boots: 69 scenes (also on the original disc, for pairs), all messages and choices of 109 maps, and every other string in
+    the game's own windows; 10,833 of 10,855 strings were shown, the other 22 are symbols or English of the original
+    (`docs/text_unshown.tsv`). codex read every contact sheet (`tools/visual_review.py`, brief `docs/visual-qa-brief.md`).
+    Fixed on the way: cut goal, weapon-type and effect labels in the Sanctuary, the DUEL screen's labels, the crawl's
+    centring, labyrinth notices, the doll's name, tiny labels off centre, "IPTotal", one-word last lines (the wrapper now
+    tries every break), a save title that overlapped the hero's name (D32-D34). Word cues in dialogue ("Linked One", "Sealing
+    King") reach the game's voice table, logged in the emulator. Of the 495 sheets, one verdict is the controller's own
+    (`work/qa/verdicts/controller_1.tsv`, a misread "White B1"). The two prologue captions are redrawn but nothing in the
+    game refers to them, so they were not seen.
+- **Next:** Phase 9 (release): `tools/release.py` from the skill's `assets/release.py`, README, four page screenshots, agent
+  playtests of every chapter on the release candidate, `patchaudit.py`. Never `gh release create`.
   - A text edit makes its story chapter stale: `batches.py chapters`, `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`,
     `tools/review.py chapter NAME ...` (skips chapters whose current text was read), fix or rule on the findings, repeat until
     `tools/review.py verdicts` exits 0. Never write a verdict by hand.
-- **Not checked:** keyboard input in the emulator's own window (needs a person at the screen; headless input works).
-- **Open bugs:**
-  1. DUEL screen (CONNECT, needs a second card): the labels "Duel", "Quest Time", "Lv" and "win" come out garbled
-     ("QuesTime", "wjn"), likely sprites cut for the full-width originals. The original disc shows them whole. Seen by
-     calling the screen's builder `center.bin @ 0x801E7480` from a per-frame hook after warping to `center_data`,
-     with two records poked at `0x8012AD60` (`+0` title, `+3` class) and `0x8012AD70`.
-  - Not seen on screen: the `evmenu10` save panel (same code as the other two, hook bytes checked at build).
-- **Waiting on the user:** nothing blocking. Kanji in the name entry now come from the console's BIOS font, shrunk; dense
-  ones look rough (D29).
+  - Any change to the build: `tools/tour.py scenes`, `maps`, `texts`, `sheets` (blocks whose input did not change are skipped),
+    then `tools/visual_review.py`, then `tools/phase8_check.py`.
+- **Not checked:** keyboard input in the emulator's own window (needs a person at the screen; headless input works). The voice
+  clips by ear.
+- **Open bugs:** none known in the build. The same on the original disc, so left alone: maps 45, 51, 52, 53 and 56 crash after
+  a debug warp (not in normal play as far as known), the field shows through the camp STATUS screen after a warp, and the
+  arrow of a long spell list runs past its frame on SET MAGIC.
+- **Waiting on the user:** nothing blocking. Two choices of mine to confirm: all four saves are called "Mayu", without their
+  number, in the console's own card manager, since only 8 bytes are free there (D32); and kanji typed in the name entry
+  come from the console's BIOS font, where dense ones look rough (D29).

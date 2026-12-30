@@ -1,0 +1,72 @@
+# Menu, battle and flow screens for tools/tour.py scenes. Columns: name, warp.lua scene, frame limit, steps
+# (tools/debug/scene.lua), then extra variables or SAV=<card>, separated by ";" ("-" for none).
+# The labyrinth ignores the pad for about 600 frames after a warp.
+title_press	title_press	3000	120 s	-
+title_ring	title_ring	3000	150 s right 60 s right 60 s right 60 s	-
+title_config	title_config	6000	200 s down 200 s down 200 s down 200 s down 200 s down 200 s down 200 s down 200 s down 200 s down 200 s	-
+title_load	title_load	4000	200 talk/s 60 s	-
+title_load_card	title_load	5000	250 talk/s 60 s circle 120 s talk/s 60 s circle 200 s	SAV=work/saves/base.mcd
+title_credits	title_credits	30000	300 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s 500 s	-
+prologue_crawl	prologue_intro	9000	400 s 600 s 600 s 600 s 600 s 600 s	-
+prologue_names	prologue_intro	30000	200 start 300 talk/s 150 circle 150 s circle 150 s circle 150 circle 150 s circle 100 s up 40 circle 90 s circle 90 s 500 talk/s 300 s circle 300 s circle 300 s circle 300 s circle 300 s circle 300 s circle 300 s circle 300 s circle 300 s circle 300 s circle 300 s circle 300 s circle 300 s	-
+center_hub	center_hub	6000	300 talk/s right 80 s right 80 s right 80 s right 80 s right 80 s right 80 s right 80 s right 80 s	UNSEAL=1
+center_dream	center_dream	6000	300 talk/s 60 s right 80 s right 80 s right 80 s right 80 s right 80 s	UNSEAL=1
+center_dream_dungeon	center_dream	6000	300 talk circle 100 talk/s 60 s right 80 s right 80 s right 80 s	UNSEAL=1
+center_dream_lesson	center_dream	6000	300 talk right 80 circle 100 talk/s 60 s right 80 s right 80 s right 80 s right 80 s	UNSEAL=1
+center_dream_image	center_dream	6000	300 talk right 60 right 80 circle 100 talk/s 60 s right 80 s right 80 s right 80 s right 80 s	UNSEAL=1
+center_dream_guide	center_dream	6000	300 talk right 60 right 60 right 80 circle 100 talk/s 60 s right 80 s right 80 s right 80 s right 80 s	UNSEAL=1
+center_data	center_data	6000	300 talk/s 60 s right 80 s right 80 s right 80 s right 80 s	UNSEAL=1
+center_data_save	center_data	8000	300 talk circle 100 talk/s 60 s circle 120 s talk/s 60 s circle 200 s talk/s 60 s	UNSEAL=1;SAV=work/saves/base.mcd
+center_data_load	center_data	8000	300 talk right 80 circle 100 talk/s 60 s circle 120 s 200 talk/s 60 s	UNSEAL=1;SAV=work/saves/base.mcd
+center_parameter	center_parameter	6000	300 talk/s 60 s right 80 s right 80 s right 80 s	UNSEAL=1
+center_parameter_unit	center_parameter	6000	300 talk circle 200 talk/s right 60 circle 90 s talk/s right 60 s right 60 s	UNSEAL=1
+center_parameter_spirit	center_parameter	6000	300 talk right 80 circle 200 talk/s right 60 circle 90 s talk/s right 60 s	UNSEAL=1
+center_parameter_doll	center_parameter	6000	300 talk right 60 right 80 circle 200 talk/s right 60 circle 90 s talk/s right 60 s	UNSEAL=1
+center_item	center_item	6000	300 talk/s 60 s right 80 s right 80 s right 80 s right 80 s	UNSEAL=1
+center_item_look	center_item	9000	300 talk @items circle 300 s talk/s 60 s circle 250 s talk/s 60 s circle 250 s talk/s 100 s circle 100 s	UNSEAL=1
+center_item_kinds	center_item	9000	300 talk @items circle 300 talk 60 right 90 s circle 250 s talk/s 60 s cross 120 right 90 s circle 250 s talk/s 60 s cross 120 right 90 s circle 250 s talk/s 60 s	UNSEAL=1
+center_item_equip	center_item	9000	300 talk @items right 80 circle 300 s talk/s 60 s circle 250 s talk/s 60 s circle 250 s talk/s 60 s circle 200 s talk/s 60 s	UNSEAL=1
+center_item_exchange	center_item	9000	300 talk @items right 60 right 80 circle 300 s talk/s 60 s circle 250 s talk/s 60 s circle 250 s talk/s 60 s	UNSEAL=1
+center_item_transform	center_item	9000	300 talk @items right 60 right 60 right 80 circle 300 s talk/s 60 s circle 250 s talk/s 60 s down 90 s circle 200 s talk/s circle 200 s talk/s 60 s	UNSEAL=1
+center_connect	center_connect	6000	300 talk/s 60 s right 80 s right 80 s right 80 s right 80 s	UNSEAL=1
+center_connect_1	center_connect	8000	300 talk circle 100 talk/s 60 s circle 200 s talk/s circle 200 s	UNSEAL=1
+center_connect_2	center_connect	8000	300 talk right 80 circle 100 talk/s 60 s circle 200 s talk/s circle 200 s	UNSEAL=1
+center_connect_3	center_connect	8000	300 talk right 60 right 80 circle 100 talk/s 60 s circle 200 s talk/s circle 200 s	UNSEAL=1
+center_magic	center_magic	6000	300 talk/s right 40 circle 90 s talk/s 60 s right 60 s circle 90 s down 40 s down 40 s	UNSEAL=1
+center_filing	center_filing	6000	300 talk/s 60 s right 80 s right 80 s right 80 s	UNSEAL=1
+center_filing_far	center_filing	9000	300 talk circle 200 talk 60 down 40 circle 200 circle 150 triangle 300 triangle 300 triangle 300 triangle 300 triangle 300 triangle 300 triangle 300 triangle 300 triangle 300 triangle 300 triangle 300 triangle 300 triangle 300 triangle 300 s	UNSEAL=1
+center_filing_1	center_filing	6000	300 talk circle 200 talk/s 60 s down 40 s circle 200 s circle 120 s circle 120 s	UNSEAL=1
+center_filing_2	center_filing	6000	300 talk right 80 circle 200 talk/s 60 s down 40 s circle 200 s	UNSEAL=1
+center_dream_goals	center_dream	9000	300 talk right 60 right 60 right 80 circle 100 talk 60 s circle 150 s talk/s 60 s cross 150 down 60 circle 150 s talk 60 s cross 150 down 60 down 60 circle 150 s talk 60 s	UNSEAL=1
+center_config	center_config	9000	300 talk/s 60 s down 200 s down 200 s down 200 s down 200 s down 200 s down 200 s down 200 s down 200 s down 200 s	-
+camp_pause	warp_1	4000	700 start 60 s down 30 circle 90 talk/s 60 s	NOENC=1
+camp_save	title_load	12000	@labyrinth start 60 down 30 down 30 s circle 90 talk/s circle 400 s talk/s 60 s circle 200 s talk/s 60 s circle 200 s talk/s 60 s	NOENC=1;UNSEAL=1;SAV=work/saves/base.mcd
+camp_menu	warp_1	4000	700 r1 60 s down*4 30 s down*4 30 s	NOENC=1
+camp_items	warp_1	4000	700 l1 60 s l2 60 s down*2 30 s r2 60 s down*2 30 s	NOENC=1
+camp_magic_use	warp_1	4000	700 r1 60 down*3 30 circle 90 s circle 60 s	NOENC=1
+camp_magic_setup	title_load	12000	@labyrinth r1 60 down*4 30 circle 250 talk/s 60 right 30 circle 200 s right 60 s circle 200 s down 40 s	NOENC=1;UNSEAL=1;SAV=work/saves/base.mcd
+camp_map	warp_1	4000	700 r1 60 down*5 30 circle 200 s circle 120 s talk/s 60 s	NOENC=1
+camp_get_item	warp_1	4000	700 r1 60 down*6 30 circle 200 s	NOENC=1
+camp_status	warp_1	5000	700 r1 60 down*8 30 circle 250 s talk/s right 60 s right 60 s down 60 s	NOENC=1
+battle_normal	battle_normal	8000	300 s 200 s 200 s 200 s 300 s 300 s 300 s 300 s 600 s	-
+battle_boss	battle_boss	8000	300 s 200 s 200 s 300 s 300 s 300 s	-
+observatory	evmenu_observatory	8000	300 talk/s 60 s	-
+hideout	evmenu_hideout	6000	300 talk/s 60 s circle 90 s talk/s 60 s	GOD=1
+mist	evmenu_mist	6000	300 talk/s 60 s	-
+battle_lost	battle_1_3	9000	500 s 8012AB06:=0100 600 s 300 s 300 s talk/s 300 s	-
+battle_won	battle_1_1	12000	900 s r2 60 circle 200 s 801B327E:=0100 801B3288:=0100 r2 60 circle 300 s 100 s 100 s talk/s 200 s talk/s 200 s	FAST=1;GOD=1
+injection	vm_212_7400000000	9000	700 talk/s 60 s down 30 s circle 90 s talk/s 60 s	-
+pickup_ring	vm_212_2F200000	9000	700 talk/s 20 s 60 s 60 s	-
+pickup_named	vm_212_2F010100	9000	700 talk/s 20 s 60 s 60 s	-
+opening		9000	2000 s 200 s 200 s 200 s 200 s 200 s 200 s 200 s 200 s 200 s	-
+duel	center_data	6000	300 talk 8012AD60:=01000002 8012AD70:=05000003 call:801E7480 300 s 300 s	UNSEAL=1
+duel_late	center_data	6000	300 talk 8012AD60:=01000002 8012AD70:=05000003 8012AD6C:=00DE2700 8012AD7C:=58020000 call:801E7480 300 s 300 s	UNSEAL=1
+stress_save	title_load	12000	@load right 80 s circle 100 talk circle 100 talk/s 60 s circle 100 s talk/s 60 s	UNSEAL=1;SAV=work/saves/stress_max.mcd
+stress_parameter	title_load	12000	@load right 80 right 80 circle 300 talk circle 300 talk/s 60 s right 60 s	UNSEAL=1;SAV=work/saves/stress_max.mcd
+stress_item	title_load	12000	@load right 80 right 80 right 80 right 80 s circle 300 talk right 80 circle 300 talk/s 60 s circle 200 s	UNSEAL=1;SAV=work/saves/stress_max.mcd
+stress_magic	title_load	12000	@load left 80 left 80 s circle 120 talk right 40 circle 90 s right 60 s circle 200 s down 40 s down 40 s	UNSEAL=1;SAV=work/saves/stress_max.mcd
+stress_filing	title_load	12000	@load left 80 s circle 300 talk circle 300 talk/s 60 s down 40 s circle 200 s circle 120 s circle 120 s	UNSEAL=1;SAV=work/saves/stress_max.mcd
+stress_status	title_load	12000	@labyrinth s r1 60 down*8 30 circle 300 s right 60 s	NOENC=1;UNSEAL=1;SAV=work/saves/stress_max.mcd
+stress_mid	title_load	12000	250 s @load right 80 right 80 circle 300 talk circle 300 talk/s 60 s	UNSEAL=1;SAV=work/saves/stress_mid.mcd
+name_kanji	title_load	6000	250 talk/s 60 s	SAV=work/qa/kanji_name.mcd
+name_long	title_load	6000	250 talk/s 60 s	SAV=work/qa/long_name.mcd

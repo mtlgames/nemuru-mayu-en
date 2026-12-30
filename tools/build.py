@@ -66,6 +66,34 @@ def english(tree: Path, log: Path | None = None) -> None:
         raise ValueError(f"{len(errors)} build check errors:\n" + "\n".join(errors[:60]))
     print(f"checks: {sum(map(len, read.values()))} strings read back in {len(read)} tables; every write logged and in "
           f"range; {listed} listed non-text runs, no Japanese left")
+    if log:
+        export(disc, meant, log.parent)
+
+
+def string_numbers(banks: dict) -> dict:
+    """A number for every string the game can show, the same in every build: the QA tour's coverage logs use it."""
+    ids = [row["id"] for name in sorted(banks) for row in banks[name] if not row.get("data")]
+    return {key: i + 1 for i, key in enumerate(ids)}
+
+
+def export(disc, meant: dict, folder: Path) -> None:
+    """For the QA tour: text.tsv (id, group, jp, en, the bytes the game reads) and strings.tsv (id, number)."""
+    import layout
+
+    numbers = string_numbers(meant["banks"])
+    lines = ["id\tgroup\tjp\ten\tbytes"]
+    for name, rows in meant["banks"].items():
+        for row in rows:
+            if row["id"] not in numbers:
+                continue
+            raw = meant["encoded"].get(row["id"], b"")  # nothing for a row that needed no English
+            if name == "lore" and raw:  # as it stands in its slot: a long one continues out of line
+                lore = disc.get(39)
+                raw = lore[row["offset"]:lore.index(0, row["offset"])]
+            lines.append("\t".join([row["id"], layout.group(row), row["jp"], layout.compose(row), raw.hex()]))
+    (folder / "text.tsv").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+    (folder / "strings.tsv").write_text("".join(f"{key}\t{n:X}\n" for key, n in numbers.items()), encoding="utf-8",
+                                        newline="\n")
 
 
 def build(*, identity: bool = False, audit: bool = False) -> None:

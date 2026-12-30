@@ -71,20 +71,26 @@ def pair(text):
     return _bitmap([a << 7 | b << 1 for a, b in zip(_narrow_rows(left), _narrow_rows(right))])
 
 
-def tiny(top, bottom=""):
-    """Glyph with up to three tiny letters on each of two rows; a lone row sits in the middle."""
+def tiny(top, bottom="", half=None):
+    """Glyph with up to three tiny letters on each of two rows; a lone row sits in the middle. `half` is the left (0)
+    or right (1) glyph of a 24 px cell instead: up to six letters a row, each row centred by whole letters. Ink in a
+    glyph's last column would put its shadow in the first column of the next row, so letters keep to the 4 px grid."""
+    width = 12 if half is None else 24
     rows = [0] * ROWS
-    for text, y in ((top, 0), (bottom, 6)) if bottom.strip() else ((top, 3),):
-        if len(text) > 3:
+    for text, y in ((top, 0), (bottom, 6)) if bottom else ((top, 3),):
+        if len(text) > width // 4:
             raise ValueError(f"tiny row too long: {text!r}")
+        left = 0 if half is None else (6 - len(text)) // 2 * 4
         for i, char in enumerate(text):
             for line, digit in enumerate(TINY[char.upper()]):
-                rows[y + line] |= int(digit) << (9 - 4 * i)
+                rows[y + line] |= int(digit) << (width - 3 - left - 4 * i)
+    if half is not None:
+        rows = [row >> 12 if half == 0 else row & 0xFFF for row in rows]
     return _bitmap(rows)
 
 
 def draw(glyph):
-    """Draw one glyph key: ("pair", "ab") or ("tiny", top, bottom)."""
+    """Draw one glyph key: ("pair", "ab") or ("tiny", top, bottom[, half])."""
     return pair(glyph[1]) if glyph[0] == "pair" else tiny(*glyph[1:])
 
 

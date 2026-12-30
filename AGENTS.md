@@ -11,6 +11,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/nemuru_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the main menu; original disc: `"rom/Nemuru Mayu (Japan).cue"`)
 - Warp:     `python -X utf8 tools/skill.py emu.py "rom/Nemuru Mayu (Japan).cue" --out work/qa/warp --debugger --script tools/debug/warp.lua --var "SCENE='NAME'" --frames 1800 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom "rom/Nemuru Mayu (Japan).cue" --warp tools/debug/warp.lua --out work/states --jobs 3 --debugger` (save editor: `tools/debug/save.py`, `tools/debug/make_saves.py`; string viewer: `tools/debug/viewer.lua`)
+- Tour:     `python -X utf8 tools/tour.py scenes|maps|texts [NAME ...]`, `scenes --jp`, then `sheets` (every scene, map message and string of the build, `work/qa/sheets/`; re-runs only what a change touched)
+- Review:   `python -X utf8 tools/visual_review.py` (codex reads the sheets without a current verdict, brief `docs/visual-qa-brief.md`), then `python -X utf8 tools/phase8_check.py` (smoke, verdicts, text coverage, centring, story pass)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (planned, phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

@@ -127,6 +127,21 @@ end
 
 local cfg = (SCENE and SCENE ~= "") and SCENES[SCENE] or nil
 local warped = (SCENE == nil or SCENE == "")
+if not cfg and not warped then
+  -- 'warp_<n>': any entry of the warp table, with nothing after the fade
+  local n = SCENE:match("^warp_(%d+)$")
+  if n then cfg = { title_ret = -4, dng_warp = tonumber(n), dng_vm_ops = {}, stage = 0x27 } end
+  -- 'vm_<n>_<hex>': the same, then these event commands (docs/re/debug-and-state.md lists the opcodes)
+  local at, code = SCENE:match("^vm_(%d+)_(%x+)$")
+  if at then
+    local ops = {}
+    for byte in code:gmatch("%x%x") do ops[#ops + 1] = tonumber(byte, 16) end
+    cfg = { title_ret = -4, dng_warp = tonumber(at), dng_vm_ops = ops, stage = 0x28 }
+  end
+  -- 'battle_<n>_<enemy>': the same, then a battle with that enemy
+  local map, enemy = SCENE:match("^battle_(%d+)_(%d+)$")
+  if map then cfg = { title_ret = -4, dng_warp = tonumber(map), dng_battle = tonumber(enemy), stage = 0x29 } end
+end
 if not warped and not cfg then error("warp.lua: no scene " .. tostring(SCENE)) end
 
 local intro_skipped = false

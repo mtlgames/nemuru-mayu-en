@@ -55,3 +55,27 @@ All addresses below are **verified** by MIPS disassembly of `SLPS_025.97`, `game
 - `game.bin @ 0x80153C14` fires once per `0x03` (wait-for-button) control code once the page finishes drawing into
   VRAM. Prepending `0x14` (instant text speed) and appending `0x03 0x06 0x00` lets `viewer.lua` display and shoot up
   to 1,000 arbitrary strings per cold boot and log `TEXT <id>` for `textcover.py`.
+- The last line of a page reaches the screen about 10 frames after the hook fires: shoot 16 frames later.
+- A string ending in `04 lo hi` goes on out of line and never returns to an appended page end, so the viewer shows it as
+  two messages, the second only a wait. A zero at the end of a string can be the last argument of a `15` number: don't trim.
+- The windows of the item screens have no arrow tile; there a long wait (`01 3C`) takes the shot instead of `03`.
+- Names come from the message registers (`0x80162FE4 + 4n`): `1C n` a string pointer, `11 n 80` an item number, `1D 80` an
+  element number. The viewer clears them before each string (a pointer left where `1D` wants a number hangs the game) and
+  sets a sample floor, button or item.
+
+## QA tour hooks (`tools/tour.py`)
+
+- `tools/debug/maptext.lua` runs a map's own messages: warp to the map, then point the event interpreter's fetch
+  (`game.bin @ 0x801C73B8`, `s0` = next command) at each text, choice (`3A`) and yes/no (`37`) command in turn.
+- Maps 45, 51, 52, 53 and 56 crash in the texture unpacker after a warp on the original disc too, so their events are
+  copied into map 0's chunk, as far back as they fit, and run there.
+- `tools/debug/scene.lua` plays button steps. Sanctuary ring from DREAM: right = DATA, PARAMETER, CONFIG, ITEM, CONNECT,
+  MAGIC, FILING. In YES/NO the white button is the selected one and YES is the default.
+- A game warped to has no save behind it, so some screens read through bad pointers and PCSX-Redux pauses ("stalled").
+  All of them did the same on the original disc. `scene.lua` guards the string drawer and measurer; screens that still
+  need real data (saving, SET MAGIC in the labyrinth) are reached by loading `work/saves/base.mcd` (`@load`, `@labyrinth`).
+- Item store: `0x8012A576`, 356 slots `{u16 id, u8 count, u8 0}` (`EXE @ 0x80020410`). `@items` in `scene.lua` stocks it.
+- Duel screen (`center.bin @ 0x801E7480`): two records of 16 bytes at `0x8012AD60`; `+0x0C` holds the wins (first) and the
+  play time in 1/60 s (second), which pick the two titles.
+- VM opcode `2F <u16 item> <x>` gives an item with its messages; `13` starts a battle; `74` opens `evmenu03` (injection
+  room, 4 operand bytes). They hang after warp 1: use warp 212 (`vm_212_...`).

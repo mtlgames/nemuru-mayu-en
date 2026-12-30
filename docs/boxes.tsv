@@ -26,6 +26,7 @@ magic_caption	px	40	work/qa/marker/tour/center_bestiary_entry.png	1 row, x152 to
 packed	px	24	work/qa/marker/tour/center_bestiary_entry.png	1 row per field. Concatenate 3 ASCII bytes per caption
 stat	px	24	work/qa/marker/center_parameter/final.png	1 row, stat grid, 31 px pitch less gutters
 effect	px	168	work/qa/marker/layout/5128/effect_ink.png	1 row, 14-cell caption
+plate	px	40	work/qa/shots/center_item_detail.png	1 row, green plate x49 to x89 of the item detail screen
 label	px	72	work/qa/marker/layout/53C4/label_ink.png	1 row, short label
 pause	px	112	work/qa/marker/tour/dng_camp_menu.png	1 row, left origin x104
 hud	px	120	work/qa/marker/layout/5460/hud_ink.png	1 row, 10-cell notice

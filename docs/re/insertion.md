@@ -60,6 +60,34 @@ title. `draw_class_line` (`asm/hook.asm`) replaces it, with narrow strings the b
 
 `tests/test_hook.py` runs both routines over every title and class and every legal name length.
 
+## Joined strings (names the game glues together)
+
+Every `strcpy`/`strcat` (`0x8003370C`, `0x800336DC`) of a name was read for its buffer (phase 8):
+
+- **Notice line** (labyrinth): `dungeon.bin @ 0x801C4BB4` (string, slot 0/1) copies into 27-byte slots at `0x80163120`;
+  `0x801C4A5C` centres it in 156 px. Six words are joined onto an item or ability name with no space of their own:
+  `layout.JOINED` adds it and picks narrow letters. `tests/test_layout.py` tries every name with every word.
+- **Item type** (`EXE @ 0x80024078`, table `0x80071EF4`): what an unidentified ring, bracelet, cloak or weapon is called,
+  always inside a sentence, so plain words, unlike the tiny labels stored next to them.
+- **Doll screen** (`center.bin @ 0x801D344C`): class + "'s Doll" went into 16 bytes of stack, 72 px shown. The build makes
+  the five names whole (`insert.doll_names`), `asm/hook.asm` draws them and widens the sprite (`0x8019B6D6`) to 108 px.
+- **Save title** (`center.bin @ 0x801CF450`, `evmenu10 @ 0x801F4D7C`): the header title is 64 bytes from `+4`, but the game
+  puts the hero's name at `+4+9` and the numbers of the load panel after it. Title: 8 bytes and a NUL (D32).
+- Labels that are Latin on the original disc and are cut or placed at 12 px steps keep the original bytes
+  (`layout.FULL_WIDTH`: duel screen, pause menu, "Level", "LP GET").
+
+## Sprite labels of the Sanctuary (`center.bin`)
+
+Its still screens are data: `50|51 00 <v> <style> <string ptr>` draws a string on texture row `v`; the picture is a sprite
+`{u, v, width, height, 0}` as wide as the Japanese (12 px a character), placed by its centre (`x, y, shape ptr`). Longer
+English is cut unless the width, and for lists the centre, change too. Every such label was compared (phase 8). Changed in
+`asm/hook.asm`, checked by `tests/test_hook.py`:
+
+- the six goals of DREAM > GUIDE: shapes `0x80187E3C` (list) and `0x80187E5F` (chosen), centres `0x80188D01`-`0x80188E0D`;
+- "Effect" (`0x801AFC32`), in narrow letters: the plate behind it is 40 px;
+- the weapon types of ITEM > TRANSFORM (records of 11 bytes at `0x801AF676`): "Staff" gets 24 px, "Bow" 12. The row must
+  stay 108 px: the weapon's kind is drawn right behind it.
+
 ## Free space
 
 Both kanji glyph tables, `80063C10`-`800703B4`, in the EXE and therefore always resident. In order: the narrow and
@@ -70,7 +98,10 @@ and overflow from the string pools. The build prints what is left.
 
 A kanji code draws one 12x11 glyph. A narrow glyph holds two 5 px letters; a tiny one holds three 3 px letters on
 each of two rows. They take codes the game never draws (leads `85`, `86`, `EB`-`EF`), so kanji keep theirs.
-A pair of letters costs two bytes, one per letter.
+A pair of letters costs two bytes, one per letter. A 24 px cell of tiny letters is drawn as a whole, each row centred
+by whole letters, then cut into its two glyphs; only a cell with room for one code holds a single, left-aligned glyph.
+The last column of any glyph stays blank: the renderer adds a shadow one pixel to the right, and from the last column
+that lands at the start of the next row.
 
 ## Pools
 

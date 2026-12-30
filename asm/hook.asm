@@ -31,6 +31,7 @@ HIDDEN          equ 0x200       ; a sprite y that is off the screen
 SECOND_ROW      equ 0xD8        ; free texture rows under every save summary (and the one after it)
 WIDTH           equ 0x8005BB5C  ; (string) -> 4 px units
 DRAW            equ 0x8005B6FC  ; (VRAM x, y, 0, string)
+DOLL_WIDTH      equ 108         ; px, "Demon King's Doll" in the narrow font
 
 .open GAME, 0x80147390
 .org DIALOGUE_TABLE + 6*4       ; 04
@@ -78,6 +79,53 @@ DRAW            equ 0x8005B6FC  ; (VRAM x, y, 0, string)
 .org 0x801CFEB4
   sll   v0, v0, 2
   .fill 5 * 4, 0
+; The doll screen's name. The original joins class and suffix in 16 bytes of stack and shows 72 px; DOLL_NAMES holds
+; the five names whole. The suffix's own lui/addiu pair stays between the patches, loading a1 for nobody.
+.org 0x801D3464
+  li    v0, DOLL_WIDTH / 4      ; of the texture it clears
+.org 0x801D34B4
+  lui   t0, hi(DOLL_NAMES)
+  addiu t0, t0, lo(DOLL_NAMES)
+  sll   t1, s0, 2               ; s0 = class
+  addu  t1, t0, t1
+  lw    a3, 0(t1)
+  nop
+.org 0x801D34D0
+  nop
+.org 0x801D34E8
+  nop
+.org 0x8019B6D6                 ; width of its sprite
+  .byte DOLL_WIDTH
+; Labels whose sprite was as wide as the Japanese text. A sprite is centred on its place, so each gets the width of
+; its own English text (tests/test_hook.py compares them).
+; Dream > GUIDE: the six goals, in the list and alone once chosen
+.org 0x80187E3E :: .byte 144
+.org 0x80187E43 :: .byte 144
+.org 0x80187E48 :: .byte 168
+.org 0x80187E4D :: .byte 132
+.org 0x80187E52 :: .byte 120
+.org 0x80187E57 :: .byte 144
+.org 0x80187E61 :: .byte 144
+.org 0x80187E66 :: .byte 144
+.org 0x80187E6B :: .byte 168
+.org 0x80187E70 :: .byte 132
+.org 0x80187E75 :: .byte 120
+.org 0x80187E7A :: .byte 144
+; their centres (low byte of x), so that all still start at x = -88; the last two kept their width
+.org 0x80188D01 :: .byte -16
+.org 0x80188D0A :: .byte -16
+.org 0x80188D13 :: .byte -4
+.org 0x80188D1C :: .byte -22
+.org 0x80188D71 :: .byte -16
+.org 0x80188DAB :: .byte -16
+.org 0x80188DF7 :: .byte -4
+.org 0x80188E0D :: .byte -22
+.org 0x801AFC34 :: .byte 36     ; "Effect" on its plate beside an item's description
+; The weapon types of ITEM > TRANSFORM share one string of 108 px, with the weapon's kind right behind it. Four cells
+; of 24 px and one of 12: the short one was the fourth, now it is the fifth ("Bow").
+.org 0x801AF69B :: .byte 0x39   ; low byte of the fourth's shape: 24 px
+.org 0x801AF6A6 :: .byte 0x34   ; the fifth's: 12 px
+.org 0x801AF6AA :: .byte 96     ; where the fifth starts
 .close
 
 .open EVMENU, 0x801F3728
@@ -539,7 +587,7 @@ draw_class_line:
   sll   t3, s7, 2               ; of the ability
   bnez  t0, @@place
   li    t4, -6                  ; y of the first line
-  li    t4, -15
+  li    t4, -13
 @@place:
   ; A zero width draws a 256 px band, so each name is split across its two sprites (12 px and the rest, every one
   ; being longer) and the separator's sprite, whose dot the class string carries, is put off the screen.
@@ -577,7 +625,7 @@ draw_class_line:
   subu  t6, t2, t3              ; two lines: the ability centred under the first
   sra   t6, t6, 1
   sh    t6, 0x58(s0)
-  li    t7, -4
+  li    t7, -4                  ; clear of the duel screen's divider
   sh    t7, 0x5A(s0)
   sb    zero, 0x5E(s0)
   lw    t6, 0x18(sp)

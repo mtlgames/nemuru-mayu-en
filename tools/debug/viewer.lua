@@ -7,7 +7,8 @@
 --       --script tools/debug/viewer.lua --var "VIEW_FILE='work/qa/viewer_batch.tsv'" --frames 6000 --sheet
 --
 -- VIEW_FILE format (TSV, UTF-8, '#' comments ignored):
---   id<TAB>hex_bytes        (raw Shift-JIS/control-code bytes as hex, e.g. "center_001\t83438359...")
+--   id<TAB>hex_bytes[<TAB>ids]  (raw Shift-JIS/control-code bytes as hex, e.g. "center_001\t83438359..."; the ids
+--                            logged for it, comma separated, when one page shows several strings)
 --   OR pass VIEW_ADDRS='0x80010C40,0x80010C4C' to display live NUL-terminated RAM strings directly.
 --
 -- Optional vars:
@@ -26,6 +27,13 @@ end
 local SLOT2_ID = 0x80163058
 local VM_BUF   = 0x801B4188   -- 0x1E00 bytes; we put VM op chain at +0, current string at +0x1600 (2 KB)
 local STR_BUF  = 0x801B5788   -- safe top 2 KB inside dungeon.bin's VM script buffer
+local BUTTON   = STR_BUF - 0x10  -- "○"
+local REGS     = 0x80162FE4   -- message registers
+local FLOORS   = 0x80061768   -- table of floor names
+local SAMPLE_FLOOR, SAMPLE_ITEM = 20, 20
+local function poke32(a, v)
+  for i = 0, 3 do poke(a + i, math.floor(v / 256 ^ i)) end
+end
 local WARP_ID  = VIEW_WARP or 212
 local INSTANT  = (VIEW_INSTANT == nil) and 1 or VIEW_INSTANT
 
@@ -75,9 +83,9 @@ if VIEW_FILE and VIEW_FILE ~= "" then
   for line in f:lines() do
     local s = line:gsub("\r$", "")
     if s ~= "" and not s:match("^%s*#") then
-      local id, hx = s:match("^([^\t]+)\t(.+)$")
+      local id, hx, ids = s:match("^([^\t]+)\t(%x+)\t?([^\t]*)$")
       if id and hx then
-        items[#items + 1] = { id = id, bytes = hex_to_bytes(hx) }
+        items[#items + 1] = { id = id, bytes = hex_to_bytes(hx), ids = ids ~= "" and ids or id }
       end
     end
   end
@@ -98,6 +106,24 @@ end
 
 if #items == 0 then error("viewer.lua: empty item list") end
 if #items > 1000 then error("viewer.lua: max 1000 strings per cold boot (split into blocks)") end
+
+-- 04 lo hi at the end: the rest is out of line (asm/hook.asm) and doesn't come back to the page end added below. A
+-- second message without letters, 1A 01 3C, then keeps the text on screen: its long wait takes the shot.
+local COUNT = #items
+do
+  local all = {}
+  for no, it in ipairs(items) do
+    it.no = no
+    all[#all + 1] = it
+    local b = it.bytes
+    if b and #b >= 3 and b[#b - 2] == 4 and b[#b] > 0 and b[#b] <= 8 then
+      it.far = true
+      all[#all + 1] = { id = it.id, no = no, hold = true }
+    end
+  end
+  items = all
+  if #items > 1390 then error("viewer.lua: too many out-of-line strings for one boot") end  -- 4 bytes each before BUTTON
+end
 
 local intro_skipped = false
 local ring_entered = false
@@ -180,7 +206,7 @@ L.on_exec(0x8015682C, function()
   cur_idx = cur_idx + 1
   if cur_idx > #items then
     all_done = true
-    L.log("VIEWER_DONE count=" .. #items .. " frame " .. L.frame)
+    L.log("VIEWER_DONE count=" .. COUNT .. " frame " .. L.frame)
     L.stop()
     return
   end
@@ -202,12 +228,18 @@ L.on_exec(0x8015682C, function()
       raw[#raw + 1] = b
     end
   end
-  -- Strip trailing NULs
-  while #raw > 0 and raw[#raw] == 0 do raw[#raw] = nil end
+  -- Bytes from the file have no terminator: a zero at the end is the last argument of a 15 number.
+  -- 01 00 at the end waits until the game closes the box ("Checking the memory card"): replaced by the page end.
+  if raw[#raw] == 0 and raw[#raw - 1] == 0x01 and raw[#raw - 5] ~= 0x15 then
+    raw[#raw], raw[#raw - 1] = nil, nil
+  end
   -- Ensure every string pauses on 0x03 (so ctrl_03_wait shoots it!) and clears the box with 0x06 before next string
   local last1 = raw[#raw]
   local last2 = raw[#raw - 1]
-  if last1 == 0x03 then
+  if VIEW_BOX and not (last1 == 0x03 or (last2 == 0x03 and last1 == 0x06)) then
+    -- The game's item windows never wait for a button, so they have no arrow tile: a long wait takes the shot.
+    for _, b in ipairs({ 0x1A, 0x01, 0x3C, 0x06 }) do raw[#raw + 1] = b end
+  elseif last1 == 0x03 then
     raw[#raw + 1] = 0x06
   elseif not (last2 == 0x03 and last1 == 0x06) then
     raw[#raw + 1] = 0x03
@@ -215,10 +247,26 @@ L.on_exec(0x8015682C, function()
   end
   raw[#raw + 1] = 0x00
 
+  -- Sample values for the names a message takes from the registers: 1C reg = a string (a floor, then a button),
+  -- 11 reg 80 = the number of an item. Not after 07, whose argument is a dictionary word.
+  for reg = 0, 2 do poke32(REGS + 4 * reg, 0) end
+  for i = 1, #raw - 2 do
+    local reg = raw[i + 1]
+    if raw[i - 1] ~= 0x07 and reg < 3 then
+      if raw[i] == 0x1C then
+        poke32(REGS + 4 * reg, reg == 0 and peek32(FLOORS + 4 * SAMPLE_FLOOR) or BUTTON)
+      elseif raw[i] == 0x11 and raw[i + 2] == 0x80 then
+        poke32(REGS + 4 * reg, SAMPLE_ITEM)
+      end
+    end
+  end
+  for i, b in ipairs({ 0x81, 0x9B, 0 }) do poke(BUTTON + i - 1, b) end
+  if it.hold then raw = { 0x1A, 0x01, 0x3C, 0x06, 0x00 } end
   if #raw > 0x800 then error("viewer.lua: string too large " .. it.id) end
   for i = 1, #raw do poke(STR_BUF + i - 1, raw[i]) end
   PCSX.getRegisters().GPR.n.a0 = STR_BUF
-  L.log("TEXT " .. it.id)
+  if it.hold then return end
+  for id in (it.ids or it.id):gmatch("[^,]+") do L.log("TEXT " .. id) end
 end)
 
 -- Width probes for fields without a wait arrow use 01 1E before the page end.
@@ -231,6 +279,14 @@ if VIEW_BOX then
     end
   end)
 end
+
+-- A long timed wait (01 78) can end a page with no button press: shoot that page too.
+local wait_at = nil
+L.on_exec(0x80153A68, function()
+  if vm_patched and cur_idx > 0 and not all_done and peek(PCSX.getRegisters().GPR.n.a0 + 1) >= 0x20 then
+    wait_at = L.frame + 16  -- the box is on screen about 10 frames after its text is drawn
+  end
+end)
 
 -- 6. Hook 0x80153C14 (ctrl 0x03 wait-for-button): fires when a page finishes drawing.
 --    Wait 10 frames for VRAM upload + box fade-in, shoot, then release latch and press Circle to advance.
@@ -246,12 +302,21 @@ end)
 L.on_exec(0x801568BC, function()
   if vm_patched and cur_idx >= #items and not all_done then
     all_done = true
-    L.log("VIEWER_DONE count=" .. #items .. " frame " .. L.frame)
+    L.log("VIEWER_DONE count=" .. COUNT .. " frame " .. L.frame)
     L.stop()
   end
 end)
 
 L.on_frame(function(n)
+  if vm_patched and INSTANT ~= 0 then  -- {reset} at the start of a line brings the normal speed back
+    poke(0x8016219D, 0)
+    poke(0x8016219E, 0)
+  end
+  if wait_at and n >= wait_at then
+    wait_at = nil
+    cur_page = cur_page + 1
+    L.shot(string.format("v%04d_%s_p%d.png", items[cur_idx].no, items[cur_idx].id:gsub("[^%w_%-]", "_"), cur_page))
+  end
   if ink_at and n >= ink_at then
     L.shot(items[ink_idx].id:gsub("[^%w_%-]", "_") .. "_ink.png")
     ink_at = nil
@@ -264,7 +329,7 @@ L.on_frame(function(n)
     shot_at = nil
     local it = items[cur_idx]
     local safe_id = it.id:gsub("[^%w_%-]", "_")
-    L.shot(string.format("v%04d_%s_p%d.png", cur_idx, safe_id, cur_page))
+    L.shot(string.format("v%04d_%s_p%d.png", it.no, safe_id, cur_page))
   end
   if press_at and n >= press_at then
     press_at = nil

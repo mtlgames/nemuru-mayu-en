@@ -19,7 +19,7 @@ from mipsrun import Machine  # noqa: E402
 BIOS = ROOT / "tools/bios/scph5500.bin"
 FONT, CODE = 0x80063C10, 0x80068000
 TITLES, NAME_PAIRS, NAME_BUFFER = CODE + 0x5000, CODE + 0x5100, CODE + 0x5200
-STRINGS, RECORDS = CODE + 0x5300, CODE + 0x6000
+STRINGS, RECORDS, DOLL_NAMES = CODE + 0x5300, CODE + 0x6000, CODE + 0x5080
 KROM, WIDTH, DRAW, MEMCPY, COLOURS = 0x8003384C, 0x8005BB5C, 0x8005B6FC, 0x800492F8, 0x80151558
 CLASS_LINE, HIDDEN = 0x8015138C, 0x200
 
@@ -42,7 +42,7 @@ def assembled(tmp_path_factory):
         paths[number].write_bytes(insert.Disc(tree).path(number).read_bytes())
     insert.assemble(paths, narrow=FONT, code=CODE, code_room=verify.CODE_ROOM, dict_offs=CODE + 0x1000,
                     dict_words=CODE + 0x2000, ext_table=CODE + 0x3000, scan=CODE + 0x4000, titles=TITLES,
-                    name_pairs=NAME_PAIRS, name_buffer=NAME_BUFFER)
+                    doll_names=DOLL_NAMES, name_pairs=NAME_PAIRS, name_buffer=NAME_BUFFER)
     return {number: path.read_bytes() for number, path in paths.items()}
 
 
@@ -217,6 +217,63 @@ def test_every_class_line_fits_and_shows_exactly_what_it_drew(summary, y):
                 width = 4 * units(strings[16 + title])
                 assert laid[1][0] == [(4 * first - width) // 2, (4 * first - width) // 2 + width]
     assert lines_seen == {False, True}
+
+
+def test_the_doll_screen_shows_the_whole_name(assembled):
+    rows = {bank: json.loads((ROOT / f"script/{bank}.json").read_text(encoding="utf-8")) for bank in ("exe", "center")}
+    suffix = next(r for r in rows["center"] if r["id"] == insert.DOLL)
+    names = insert.doll_names(assembled[0], rows["exe"], suffix, encode.Glyphs())
+    m, seen = load(assembled), {}
+    m.load(verify.CODE_FILES[15], assembled[15])
+    for i, raw in enumerate(names):
+        m.load(STRINGS + 0x40 * i, raw + b"\0")
+        m.write(DOLL_NAMES + 4 * i, STRINGS + 0x40 * i, 4)
+
+    def note(key):
+        def call(a0):
+            seen.setdefault(key, []).append((a0, m.r[5], m.r[7]))
+            return 0
+        return call
+
+    # clear, draw, small draw, time of day, one stat, number to text
+    m.calls.update({0x8002FA1C: lambda at: note("clear")(m.read(at + 4, 2)), DRAW: note("draw"), 0x8005B8D8: note("small"),
+                    0x80022748: lambda _: 0, 0x800212B4: lambda _: 0, 0x8005BE10: lambda _: 0})
+    for rank in range(5):
+        seen.clear()
+        m.write(0x8012AD80, rank, 1)
+        m.run(0x801D344C)
+        assert seen["draw"] == [(0x240, 0x50, STRINGS + 0x40 * rank)]
+        shown = m.read(0x8019B6D6, 1)
+        assert 4 * units(names[rank]) <= shown == 4 * seen["clear"][0][0], rank
+        assert [x for x, *_ in seen["small"]] == [0x240, *range(0x240, 0x240 + 54, 6)]
+
+
+def test_label_sprites_are_as_wide_as_their_english(assembled):
+    """center.bin's {u, v, width, height} records. Two narrow letters or one full character take 12 px, an ASCII
+    letter 8."""
+    center = {r["id"]: r for r in json.loads((ROOT / "script/center.json").read_text(encoding="utf-8"))}
+    data, base, glyphs = assembled[15], verify.OVERLAYS[15], encode.Glyphs()
+
+    def pixels(key):
+        raw, total, i = encode.encode(center[key], glyphs), 0, 0
+        while i < len(raw):
+            wide = raw[i] >= 0x80
+            total, i = total + (12 if wide else 8), i + 1 + wide
+        return total
+
+    goals = ["center_025F0E", "center_025F21", "center_025F36", "center_025F4F", "center_025F60", "center_025F75"]
+    for at in (0x80187E3E, 0x80187E61):
+        assert [data[at + 5 * i - base] for i in range(6)] == [pixels(k) for k in goals]
+        for i, key in enumerate(goals):  # {x, y, shape}: x is the centre, and the list is flush left
+            place = data.index((at - 2 + 5 * i).to_bytes(4, "little")) - 4
+            assert int.from_bytes(data[place:place + 2], "little", signed=True) - pixels(key) // 2 == -88, key
+    assert data[0x801AFC34 - base] == pixels("center_04D59D")
+    # the weapon types: x, y, shape, u, v, palette
+    types = [data[0x801AF676 + 11 * i - base:][:11] for i in range(5)]
+    assert [t[8] for t in types] == [24 * i for i in range(5)]
+    shapes = [data[int.from_bytes(t[4:8], "little") - base:][:4] for t in types]
+    assert shapes == [bytes([0, 0xC0, width, 12]) for width in (24, 24, 24, 24, 12)]
+    assert pixels("center_04D5A2") == 108
 
 
 def test_every_legal_name_fits_its_120_px(summary, assembled):

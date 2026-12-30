@@ -191,7 +191,7 @@
   "ptr": [
    456216
   ],
-  "en": "Nemuru Mayu 4",
+  "en": "Mayu",
   "status": "done",
   "notes": ""
  },
@@ -205,7 +205,7 @@
   "ptr": [
    456212
   ],
-  "en": "Nemuru Mayu 3",
+  "en": "Mayu",
   "status": "done",
   "notes": ""
  },
@@ -219,7 +219,7 @@
   "ptr": [
    456208
   ],
-  "en": "Nemuru Mayu 2",
+  "en": "Mayu",
   "status": "done",
   "notes": ""
  },
@@ -233,7 +233,7 @@
   "ptr": [
    456204
   ],
-  "en": "Nemuru Mayu 1",
+  "en": "Mayu",
   "status": "done",
   "notes": ""
  },
@@ -303,7 +303,7 @@
   "ptr": [
    431836
   ],
-  "en": "There is no game data on the memory card.{page}Insert a memory card with saved game data into memory card slot 1, then start again from the beginning",
+  "en": "There is no game data on the memory card.{page}Insert a memory card with saved game data into memory card slot 1, then start again from the beginning.",
   "status": "done",
   "notes": ""
  },
@@ -513,7 +513,7 @@
   "ptr": [
    431896
   ],
-  "en": "Saving. Do not remove the memory card",
+  "en": "Saving. Do not remove the memory card.",
   "status": "done",
   "notes": ""
  },
@@ -527,7 +527,7 @@
   "ptr": [
    431900
   ],
-  "en": "Loading. Do not remove the memory card",
+  "en": "Loading. Do not remove the memory card.",
   "status": "done",
   "notes": ""
  },
@@ -625,7 +625,7 @@
   "ptr": [
    431932
   ],
-  "en": "There is no item data on the memory card.{page}Insert a memory card with saved item data into memory card slot 1, then start again from the beginning",
+  "en": "There is no item data on the memory card.{page}Insert a memory card with saved item data into memory card slot 1, then start again from the beginning.",
   "status": "done",
   "notes": ""
  },

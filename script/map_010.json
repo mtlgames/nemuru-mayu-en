@@ -658,7 +658,7 @@
   "jp": "{color:01}魔精霊となった者：{br}うふふ、かーわーいーなー{press}{clear}んん？{br}なんだ、あんた？{press}{clear}！{br}サソリ！　お前サソリだな！{br}ひいいいいいいっ！　とうとう来たな！{br}うおおおおおおお！{press}",
   "command": 784096,
   "length_width": 1,
-  "en": "Hee hee, sooo cuuute...{page}Hmm? Who're you?{page}! Scorpion! You're the scorpion! Eeeeek! You've come at last! Uoooooooh!",
+  "en": "Hee hee, sooo cuuute...{page}Hmm? Who're you?{page}...! Scorpion! You're the scorpion! Eeeeek! You've come at last! Uoooooooh!",
   "status": "done",
   "notes": ""
  },

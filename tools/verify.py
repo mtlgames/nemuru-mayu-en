@@ -47,6 +47,20 @@ HOOKS += [(number, address - OVERLAYS[number], bytes.fromhex(original), True)
                                                (15, 0x801CFCC4, 0x801CFEA4, 0x801CFEB4),
                                                (108, 0x801F5598, 0x801F5778, 0x801F5788))
           for address, original in ((name, "d76e010c"), (location, "c7cd000c"), (size, _WIDTH_PX))]
+# the doll screen's name: clear width, the join (around the suffix's own lui pair), sprite width
+HOOKS += [(15, address - OVERLAYS[15], bytes.fromhex(original), is_code) for address, original, is_code in (
+    (0x801D3464, "12000224", True), (0x801D34B4, "c489000c2120000221206002c3cd000c2128400021206002", True),
+    (0x801D34D0, "b7cd000c", True), (0x801D34E8, "21386002", True), (0x8019B6D6, "48", False))]
+# Dream > GUIDE: sprite widths of its six goals, in the list and alone
+HOOKS += [(15, address + 5 * i - OVERLAYS[15], bytes([width]), False) for address in (0x80187E3E, 0x80187E61)
+          for i, width in enumerate((0x6C, 0x78, 0x90, 0x60, 0x78, 0x90))]
+# and the centres of the first four, in the list and alone
+HOOKS += [(15, address - OVERLAYS[15], bytes([x]), False) for address, x in (
+    (0x80188D01, 0xDE), (0x80188D0A, 0xE4), (0x80188D13, 0xF0), (0x80188D1C, 0xD8),
+    (0x80188D71, 0xDE), (0x80188DAB, 0xE4), (0x80188DF7, 0xF0), (0x80188E0D, 0xD8))]
+# "Effect" beside an item; shapes of the fourth and fifth weapon type, start of the fifth
+HOOKS += [(15, address - OVERLAYS[15], bytes([value]), False)
+          for address, value in ((0x801AFC34, 0x18), (0x801AF69B, 0x34), (0x801AF6A6, 0x39), (0x801AF6AA, 0x54))]
 
 # graphics tables (docs/re/graphics.md): sprite counts of the five plaque cels, rows of the spirit and floor tables
 CELS = {0x801BB6B0: 6, 0x801BB6FA: 6, 0x801BB744: 2, 0x801BB75E: 3, 0x801BB784: 3}

@@ -55,7 +55,7 @@
     423112
    ]
   ],
-  "en": "obtained",
+  "en": "GET",
   "status": "done",
   "notes": ""
  },
@@ -72,7 +72,7 @@
     431684
    ]
   ],
-  "en": "DC GAINED",
+  "en": "DC GET",
   "status": "done",
   "notes": ""
  },
@@ -140,7 +140,7 @@
     456096
    ]
   ],
-  "en": "DC GAINED",
+  "en": "DC GET",
   "status": "done",
   "notes": ""
  },
@@ -611,7 +611,7 @@
     510364
    ]
   ],
-  "en": "Erased",
+  "en": "Lost",
   "status": "done",
   "notes": ""
  },
@@ -1133,7 +1133,7 @@
     422876
    ]
   ],
-  "en": "Take {reg:00}?",
+  "en": "Take this? {reg:00}",
   "status": "done",
   "notes": ""
  },
@@ -1150,7 +1150,7 @@
     422880
    ]
   ],
-  "en": "You take {reg:00}.",
+  "en": "Item taken:\\n{reg:00}",
   "status": "done",
   "notes": ""
  },

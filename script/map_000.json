@@ -3648,7 +3648,7 @@
   "jp": "使用方法",
   "command": 103348,
   "length_width": 1,
-  "en": "How to use them",
+  "en": "How to use it",
   "status": "done",
   "notes": ""
  },
@@ -3986,7 +3986,7 @@
   "jp": "{color:01}イズィム：{color:11}{br}？{br}…………今のは、誰？{br}何か、言いたそうな顔に見えたが……{press}",
   "command": 108608,
   "length_width": 1,
-  "en": "? ...Who was that just now? It looked as though they wanted to say something...",
+  "en": "...? Who was that just now? It looked as though they wanted to say something...",
   "status": "done",
   "notes": ""
  },

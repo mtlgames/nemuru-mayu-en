@@ -29,7 +29,7 @@
     296
    ]
   ],
-  "en": "Throwing away {item:0080}. Proceed?",
+  "en": "Throw this item away?\\n{item:0080}",
   "status": "done",
   "notes": ""
  }

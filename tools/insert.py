@@ -212,6 +212,7 @@ def pool(disc, arena, number, base, rows, encoded):
 # The save summary's three tables in the EXE: title, class, and the ability that goes with the title.
 TITLE_TABLES = (0x80071D4C, 0x80071D7C, 0x80071D64)
 HERO = "exe_0624BC"
+DOLL = "center_0356D8"
 
 
 def summary_strings(exe, rows, glyphs):
@@ -230,6 +231,13 @@ def summary_strings(exe, rows, glyphs):
     records = b"".join(p.encode("ascii") + encode._narrow_bytes(p, glyphs) for p in pairs)
     require(len(records) == 40, f"name_fit holds 10 pairs, {hero!r} gives {len(pairs)}")
     return strings, records
+
+
+def doll_names(exe, rows, suffix, glyphs):
+    """The doll screen's five names, class and suffix joined, in narrow letters."""
+    rows = {r["offset"]: r for r in rows}
+    classes = [layout.compose(rows[extract.word(exe, TITLE_TABLES[1] - EXE_BASE + 4 * i) - EXE_BASE]) for i in range(5)]
+    return [encode._narrow_bytes(name + layout.compose(suffix), glyphs) for name in classes]
 
 
 def texts(tree):
@@ -269,8 +277,9 @@ def texts(tree):
     require(len(entries) <= dictionary.SIZE, f"{len(entries)} dictionary entries")
     require(all(0 not in e for e in entries), "NUL inside a dictionary entry")
 
-    titles, pairs = summary_strings(disc.original[0] if 0 in disc.original else bytes(disc.get(0)), banks["exe"],
-                                    glyphs)
+    exe = disc.original[0] if 0 in disc.original else bytes(disc.get(0))
+    titles, pairs = summary_strings(exe, banks["exe"], glyphs)
+    dolls = doll_names(exe, banks["exe"], next(r for r in banks["center"] if r["id"] == DOLL), glyphs)
     font = glyphs.bitmaps()
     arena = Arena(*FREE)
     arena.take(len(font), 1)
@@ -280,8 +289,8 @@ def texts(tree):
     stored = arena.take(sum(len(e) + 1 for e in entries), 1)
     table = arena.take(len(external) * 4)
     scan = arena.take(SCAN_ROOM)
-    title_table = arena.take(4 * len(titles))
-    for i, raw in enumerate(titles):
+    title_table = arena.take(4 * len(titles + dolls))
+    for i, raw in enumerate(titles + dolls):
         disc.write(0, title_table - EXE_BASE + 4 * i, struct.pack("<I", arena.put(disc, raw + b"\0")))
     name_pairs = arena.take(len(pairs))
     disc.write(0, name_pairs - EXE_BASE, pairs)
@@ -323,7 +332,7 @@ def texts(tree):
 
     enemy_banks(disc, banks, encoded | {r["id"]: index[r["id"]] for r in lore if r["id"] in index})
     hook(disc, narrow=FREE[0], code=code, offsets=offsets, stored=stored, table=table, scan=scan,
-         titles=title_table, name_pairs=name_pairs, name_buffer=name_buffer)
+         titles=title_table, doll_names=title_table + 4 * len(titles), name_pairs=name_pairs, name_buffer=name_buffer)
     print(f"{len(encoded)} strings; {len(words)} words and {len(alias)} aliases in the dictionary, "
           f"{len(external)} map messages out of line; {len(glyphs.index)} narrow glyphs; "
           f"{spilled} bytes of menu text moved to the EXE; {FREE[1] - arena.next} bytes free")

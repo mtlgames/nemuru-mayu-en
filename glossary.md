@@ -8,7 +8,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
   Latin spelling of a foreign word, else Hepburn without macrons.
 - Credits: English.
 - Three names for one world, never swapped: the spirits say "the Makai" (魔界), Laurence and the fairies "the World of
-  Souls" (魂の世界), its makers and guardians "Eden" (楽園). Dakuro points this out as a clue.
+  Souls" (魂の世界), its makers and guardians "Eden" (楽園). Dakuro points this out as a clue. The word printed in the line
+  decides, also where a speaker breaks this habit (Fairy You says 魔界 in three lines).
 - Two men are called Desiderio. Add no surname, "Lord", "brother" or "twin" that the Japanese line lacks.
 - The player's sex is chosen at the start: never he/she/him/her/sir/lady/my boy/lad for {hero}.
 - LP, IP, DC and WP stay as printed; write Life Points, Image Points, Dream Credits where the Japanese spells them out.
@@ -135,7 +136,7 @@ Tables below are enforced by `tools/batches.py check`. `/` separates alternate f
 ## Terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 眠ル繭 | Nemuru Mayu / Mayu Gift | | title of the book; 繭 alone is "cocoon" | |
+| 眠ル繭 | Nemuru Mayu / Mayu Gift / Mayu | | title of the book; 繭 alone is "cocoon". "Mayu" only as the save's title in the console's card manager, which holds 4 letters (D32) | |
 | 繭 | cocoon / Cocoon / Mayu | | "Mayu" only inside the title | |
 | 魔書 | grimoire | | First, Second, Third Grimoire | |
 | 魔書事件 | Grimoire Incident | | | |
@@ -158,7 +159,8 @@ Tables below are enforced by `tools/batches.py check`. `/` separates alternate f
 | 夜想騎士団 | Nocturne Knights | | | |
 | 白き騎士 | White Knight | | | |
 | 青き騎士 | Blue Knight / blue knight | | | |
-| 闘神人形 | War God Doll | | | |
+| 闘神人形 | War God Doll | | the monster | |
+| 闘神のドール | War God's Doll | | the hero's doll of that spirit; likewise "Sage's Doll" and the others | |
 | 法皇人形 | Pontiff Doll | | | |
 | 賢者人形 | Sage Doll | | | |
 | 魔王人形 | Demon King Doll | | | |
@@ -230,6 +232,7 @@ Tables below are enforced by `tools/batches.py check`. `/` separates alternate f
 | 雑念 | Noise | | status names match the spells | |
 | 禁飾 | Lost Accessory / Ring Ban / Accessory Shield | | Ring Ban is the short status name | |
 | 禁武 | Lost Weapon / Weapon Ban / Weapon Shield Ring | | Weapon Ban is the short status name | |
+| ウェポンシール / アクセサリーシール / リングシール | Weapon Seal / Accessory Seal / Ring Seal | | the ailments; the same for Drug, Skill, Move, Code and Protect Seal | |
 | 敏感 | Sensitive / Sensi- tive | | | |
 | 押戻 | Push Back | | | |
 | 消球 | Delete Ball | | | |
@@ -308,6 +311,7 @@ Binding list in `docs/names.tsv` (from the game's own tables). `tools/batches.py
 | 宝石の剣王 | Sword King of Gems | | | |
 | 鋼鉄の剣王 | Sword Queen of Steel | | | |
 | 岩石の剣王 | Sword King of Stone | | | |
+| 岩石の王 / 樹木の王 / 宝石の王 / 鋼鉄の女王 | King of Stone / King of Trees / King of Gems / Queen of Steel | | monsters of their own, not the Sword Kings | |
 | 樹木の剣王 | Sword King of Trees | | | |
 | 赤き花の王 | King of Red Flowers | | | |
 | 白き花の王 | King of White Flowers | | | |

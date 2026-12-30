@@ -29,6 +29,18 @@ WIDE = "○×△□★☆♪♥→←↑↓▲▼"  # 12 px glyphs of the origin
 MICRO = {"category", "stat", "packed", "weapon"}  # 24 px cells: tiny two-row lettering drawn over unused kanji
 MICRO_WIDTH, MICRO_ROWS = 6, 2
 PACK = {"center_0388B4": 10, "center_054692": 9, "evmenu06_001820": 10, "center_04D5A2": 5}  # one word per 24 px cell
+# Latin in the original already, and drawn as sprites cut or placed at its 12 px steps: these keep the original's text.
+FULL_WIDTH = {
+    "center_055E84", "center_055EC0", "center_055F50", "center_055F70",  # duel screen
+    "center_04D5D0", "center_0529F5", "evmenu08_000A11", "center_0546D4", "center_02D8A0",  # Level, Magic, Miss!!
+    # (Miss!! read a byte off looks like kanji: docs/notes/japanese-kept.tsv)
+    "dungeon_0570D6", "dungeon_0570E7", "dungeon_0570F6",  # pause menu
+    "battle_000010", "dungeon_055450", "dungeon_055500", "dungeon_055510", "dungeon_055520", "dungeon_055530",  # .. GET
+}
+# The labyrinth's notice line joins these onto an item or ability name: 26 bytes and 156 px for both. The value is the
+# style; narrow letters where the longest name leaves no room for plain ones.
+JOINED = {"dungeon_055448": "plain", "dungeon_055204": "narrow", "dungeon_0551FC": "narrow", "dungeon_0557FC": "narrow",
+          "dungeon_0559E8": "narrow", "dungeon_0559F0": "narrow"}
 SLOT_LIMIT = {"prefix": 10, "suffix": 6}  # one title part; asm/hook.asm lays the assembled save-summary line out
 # Text in these stays on one page, so a line too long at 8 px is drawn 6 px wide: two letters share one 12 px glyph.
 # Dialogue keeps the 8 px font and adds a page instead.
@@ -154,17 +166,33 @@ def wrap(text, limit, row):
     return [line.replace("\xa0", " ") for line in out]
 
 
+def lonely(line, row):
+    """One word, or next to nothing: poor as the last line of a message."""
+    return " " not in line or width(line, row) < 7
+
+
 def balanced(text, limit, row):
-    """wrap(), narrowed when it leaves a short word alone on the last line."""
+    """wrap(), narrowed when it leaves one word alone on the last line, as long as the number of lines stays."""
     lines = wrap(text, limit, row)
-    if len(lines) > 1 and width(lines[-1], row) < 7:
+    if len(lines) > 1 and lonely(lines[-1], row):
         for w in range(limit - 1, limit // 2, -1):
             trial = wrap(text, w, row)
             if len(trial) != len(lines):
                 break
-            if width(trial[-1], row) >= 7:
+            if not lonely(trial[-1], row):
                 return trial
     return lines
+
+
+def cut(text, limit, rows, row):
+    """A sentence longer than the page: (the lines of this page, the rest). At least three words go over to the next."""
+    for w in range(limit, limit // 2, -1):
+        lines = wrap(text, w, row)
+        rest = " ".join(lines[rows:])
+        if rest.count(" ") >= 2:
+            return lines[:rows], rest
+    lines = wrap(text, limit, row)
+    return lines[:rows], " ".join(lines[rows:])
 
 
 def paginate(text, limit, first, rows, row):
@@ -188,9 +216,9 @@ def paginate(text, limit, first, rows, row):
                     pages.append(balanced(cur, limit, row))
                     cur = ""
                 else:
-                    keep = size()
-                    pages.append(got[:keep])
-                    cur, sentence = "", " ".join(got[keep:])
+                    page, sentence = cut(trial, limit, size(), row)
+                    pages.append(page)
+                    cur = ""
                 glue = ""
     if cur:
         pages.append(balanced(cur, limit, row))

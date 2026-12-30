@@ -9,6 +9,7 @@
 4	ac36	ac3a	16-bit palette and pixel values
 9	25bf5	25bf9	picture data
 15	1f66c	1f670	truncated copy of the LP description; the code's address is the NUL before it, an empty string (extract.py check_runs)
+15	2d8a7	2d8ad	the duel's full-width "Miss!!", Latin on the original too, read one byte off
 15	2e31a	2e31e	16-bit palette values (c0b9 e0bd c200 ...)
 15	4ab84	4ab88	sprite / animation records
 15	4b069	4b06d	sprite / animation records

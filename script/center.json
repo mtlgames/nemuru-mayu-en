@@ -1305,7 +1305,7 @@
   "ptr": [
    151980
   ],
-  "en": "This mock labyrinth's for practicing duels. The idea's to gather Power Stones. The bigger your haul, the more IP you get.",
+  "en": "This mock labyrinth's for practicing duels. The idea's to gather Power Stones. The stones you bring back decide how much IP you get.",
   "status": "done",
   "notes": ""
  },
@@ -5076,7 +5076,7 @@
   "ptr": [
    561748
   ],
-  "en": "Nemuru Mayu 4",
+  "en": "Mayu",
   "status": "done",
   "notes": ""
  },
@@ -5090,7 +5090,7 @@
   "ptr": [
    561744
   ],
-  "en": "Nemuru Mayu 3",
+  "en": "Mayu",
   "status": "done",
   "notes": ""
  },
@@ -5104,7 +5104,7 @@
   "ptr": [
    561740
   ],
-  "en": "Nemuru Mayu 2",
+  "en": "Mayu",
   "status": "done",
   "notes": ""
  },
@@ -5118,7 +5118,7 @@
   "ptr": [
    561736
   ],
-  "en": "Nemuru Mayu 1",
+  "en": "Mayu",
   "status": "done",
   "notes": ""
  },
@@ -5202,7 +5202,7 @@
   "ptr": [
    213100
   ],
-  "en": "There is no game data on the memory card.{page}Insert a memory card with saved game data into memory card slot 1, then start again from the beginning",
+  "en": "There is no game data on the memory card.{page}Insert a memory card with saved game data into memory card slot 1, then start again from the beginning.",
   "status": "done",
   "notes": ""
  },
@@ -5412,7 +5412,7 @@
   "ptr": [
    213160
   ],
-  "en": "Saving. Do not remove the memory card",
+  "en": "Saving. Do not remove the memory card.",
   "status": "done",
   "notes": ""
  },
@@ -5426,7 +5426,7 @@
   "ptr": [
    213164
   ],
-  "en": "Loading. Do not remove the memory card",
+  "en": "Loading. Do not remove the memory card.",
   "status": "done",
   "notes": ""
  },
@@ -5524,7 +5524,7 @@
   "ptr": [
    213196
   ],
-  "en": "There is no item data on the memory card.{page}Insert a memory card with saved item data into memory card slot 1, then start again from the beginning",
+  "en": "There is no item data on the memory card.{page}Insert a memory card with saved item data into memory card slot 1, then start again from the beginning.",
   "status": "done",
   "notes": ""
  },
@@ -5771,7 +5771,7 @@
   "ptr": [
    215992
   ],
-  "en": "There is no game data on the memory card.{page}Insert a memory card with saved game data into memory card slot 1, then start again from the beginning",
+  "en": "There is no game data on the memory card.{page}Insert a memory card with saved game data into memory card slot 1, then start again from the beginning.",
   "status": "done",
   "notes": ""
  },
@@ -9574,7 +9574,7 @@
   "ptr": [
    563820
   ],
-  "en": "Doubles Child of the Blaze and Magus King's Shield. All skills +5 ranks. Blocks 25% of ailments",
+  "en": "Doubles Child of the Blaze and Magus King's Shield. Skills +5 ranks. Blocks 25% of ailments.",
   "status": "done",
   "notes": ""
  },
@@ -12857,7 +12857,7 @@
    316088,
    316344
   ],
-  "en": "You will receive {item:0080}. Proceed?",
+  "en": "Receive this item?\\n{item:0080}",
   "status": "done",
   "notes": ""
  },
@@ -12993,7 +12993,7 @@
    316120,
    316376
   ],
-  "en": "Equipped {item:0080}.",
+  "en": "Item equipped:\\n{item:0080}",
   "status": "done",
   "notes": ""
  },
@@ -13010,7 +13010,7 @@
    316124,
    316380
   ],
-  "en": "Took off {item:0080}.",
+  "en": "Item removed:\\n{item:0080}",
   "status": "done",
   "notes": ""
  },
@@ -15905,7 +15905,7 @@
   "box": "dialogue",
   "jp": "{reset}{color:03}ダクロ：{br}{color:13}性能値のバランスに応じて{br}",
   "ptr": [],
-  "en": "With stats so balanced,",
+  "en": "With that mix of stats,",
   "status": "done",
   "notes": ""
  },

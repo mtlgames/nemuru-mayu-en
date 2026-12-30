@@ -2395,7 +2395,7 @@
   "box": "bestiary",
   "jp": "錬金術師と取り引きし、転生して幻{br}霧界を手に入れた魔精霊。生前、あ{br}る黄昏騎士の剣に細工をした。",
   "enemy": 99,
-  "en": "Reborn a Demon Spirit. Alchemist deal won Phantom Mist Realm. Sabotaged a Dusk Knight's sword.",
+  "en": "Reborn Demon Spirit. Dealt with alchemist for Phantom Mist Realm. Sabotaged a Dusk Knight's sword.",
   "status": "done",
   "notes": ""
  },
@@ -7411,7 +7411,7 @@
   "box": "bestiary",
   "jp": "魔法甲冑の右足部分。光の魔法甲冑{br}の魂の力によって動く。",
   "enemy": 308,
-  "en": "Right greave of a Magic Armor. Moves by the power of the soul of the Magic Armor of Light.",
+  "en": "Right greave of a Magic Armor. Moves by the power of the soul of the Magic Armor of Ice.",
   "status": "done",
   "notes": ""
  },
@@ -12019,7 +12019,7 @@
   "box": "bestiary",
   "jp": "錬金術師と取り引きし、転生して幻{br}霧界を手に入れた魔精霊。生前、あ{br}る黄昏騎士の剣に細工をした。",
   "enemy": 500,
-  "en": "Reborn a Demon Spirit. Alchemist deal won Phantom Mist Realm. Sabotaged a Dusk Knight's sword.",
+  "en": "Reborn Demon Spirit. Dealt with alchemist for Phantom Mist Realm. Sabotaged a Dusk Knight's sword.",
   "status": "done",
   "notes": ""
  },
@@ -12115,7 +12115,7 @@
   "box": "bestiary",
   "jp": "魔書の世界に多くの魂を飲み込むべ{br}く、転生の呪いをかける封印の王。{br}永遠の象徴たる蛇と融合している。",
   "enemy": 504,
-  "en": "The Sealing King, fused with eternity's snake, curses souls to rebirth in the grimoire.",
+  "en": "The Sealing King, one with eternity's snake. His curse of rebirth feeds the grimoire souls.",
   "status": "done",
   "notes": ""
  },

@@ -32,3 +32,9 @@ One line each: the reference file it belongs in, then the fact.
 - `scripts/jp_left.py`: exits 1 with no runs on a file over 4 MB; scan extracted text regions instead of the archive.
 - `references/graphics.md` (movie text): burned-in Japanese can tint a soft rectangle around itself. Redraw every macroblock that differs from the clean movie, not only those under the letters.
 - `references/emulator-qa.md`: PCSX-Redux run with `--debugger` pauses on a CPU fault; emu.py then reports a timeout with almost no CPU used. Run the same step on the original disc before blaming the patch.
+- `scripts/vqa.py`: image pairs are prepared one at a time before any review starts; give the chunks to several processes (`tools/visual_review.py`).
+- `references/emulator-qa.md` (string viewer): three viewer habits looked like bugs in the build to the reviewer: a page end appended after a jump out of line is never reached (missing first letters), trimming zeros cuts the last argument of a number code (text spills into the next string), and empty name registers give "Throwing away . Proceed?". Check the tool before the build.
+- `references/platform-ps1.md` (menu sprites): a label drawn to VRAM and shown by a sprite is as wide as the original string, and the sprite is often placed by its centre: a wider one also needs a new x. Compare every such width with the English text in a test.
+- `references/emulator-qa.md` (Visual QA): a reviewer reports each one-word last line. Let the wrapper try every break that keeps the line count, then tell the brief that what remains is unavoidable.
+- `references/graphics.md`: PIL's `getlength` and `textbbox` ignore the rounded advance of one-bit drawing, so centre a drawn line on its measured ink.
+- `SKILL.md` (TSV edits): the Edit tool drops a tab at the end of a line; end an edit inside a column.

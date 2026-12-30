@@ -50,7 +50,7 @@ def group(r, columns=None, data=None):
     if key.startswith("center_"):
         if 0x42991 <= p < 0x42F3E or 0x4E8C4 <= p < 0x4EAC5:
             return "side"
-        if 0x44F38 <= p < 0x49A3B:
+        if 0x44F38 <= p < 0x49A3B or p == 0x4EADF:  # the TRANSFORM help shows in the item description's box
             return "description"
         if 0x25F0E <= p < 0x25F8E:
             return "effect"
@@ -58,12 +58,16 @@ def group(r, columns=None, data=None):
             return "title"
         if p == 0x546D4:
             return "magic_caption"
+        if p == 0x4D59D:
+            return "plate"
     if key.startswith("evmenu06_") and 0x1C7E <= p < 0x222B:
         return "side"
     if box == "pause" and "{reset}" in r["jp"]:
         return "dialogue"
     if box == "save" and "{" not in r["jp"]:
         return "slot"
+    if box == "category" and p < 0x6C4E0:  # item types: only ever put into a sentence, never into the grid
+        return "name"
     if box == "name" and key.startswith("exe_") and p < 0x6C46C:
         return "prefix" if not 0x6C41C <= p <= 0x6C43C else "suffix"
     if box == "spirit":
@@ -86,6 +90,6 @@ def reserve(token, row):
         if token == "{reg:01}":
             return 2  # controller glyph
         if row["id"].startswith("center_02B"):
-            return 6
+            return 19  # a floor: "Tower of Dreams 13F"
         return 15
     return {"hero": HERO_CELLS, "number": 10, "item": 15, "element": 3}[m[1]]
