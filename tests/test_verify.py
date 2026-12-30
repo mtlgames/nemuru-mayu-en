@@ -6,6 +6,7 @@ from pathlib import Path
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import encode  # noqa: E402
 import insert  # noqa: E402
 import leftover  # noqa: E402
 import mips  # noqa: E402
@@ -41,6 +42,36 @@ def test_two_writers_may_not_collide(disc):
     with pytest.raises(ValueError, match="overwrites"):
         disc.write(0, 0x104, b"second")
     assert verify.writes(disc) == []
+
+
+def test_a_write_to_the_file_after_the_last_save_is_reported(disc, tmp_path):
+    """The packer reads the files, not the buffers the other checks read."""
+    before = verify.digests(tmp_path)
+    disc.write(0, 0x100, b"text")
+    disc.save()
+    assert verify.files(tmp_path, disc, before) == []
+    raw = bytearray(disc.path(0).read_bytes())
+    raw[0] = ord("X")
+    disc.path(0).write_bytes(raw)
+    assert verify.writes(disc) == []  # the buffer still reads "PS-X EXE"
+    assert verify.files(tmp_path, disc, before) == ["SLPS_025.97: the file on disk differs from the audited bytes"]
+
+
+def test_the_file_set_may_not_change(disc, tmp_path):
+    before = verify.digests(tmp_path)
+    (tmp_path / "EXTRA.BIN").write_bytes(b"x")
+    assert verify.files(tmp_path, disc, before) == ["EXTRA.BIN: added or removed"]
+
+
+def test_an_omitted_table_is_reported(monkeypatch):
+    """What must be read back comes from the script rows, so an encoder that skips a table cannot lower the bar."""
+    banks = insert.script()
+    required = verify.inventory(banks)
+    monkeypatch.setattr(encode, "english", lambda row: False)
+    assert verify.inventory(banks) == required and required["battle"] == {"battle_000010"}
+    read = {name: set(ids) for name, ids in required.items() if name != "battle"}
+    assert verify.missing(required, read) == ["battle_000010: in battle but not read back"]
+    assert sum(map(len, required.values())) == 10833 and len([t for t in required.values() if t]) == 131
 
 
 def words(*values):

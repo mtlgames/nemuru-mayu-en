@@ -93,6 +93,13 @@ def test_the_longest_name_fits_every_line(script):
     assert seen > 300 and wide == []
 
 
+def test_every_place_name_fits_the_save_panel(script):
+    """Its sprite and the rectangle it clears are 120 px wide."""
+    places = [r for r in script.values() if r["en"] and layout.group(r) in ("area", "location")]
+    wide = [r["id"] for r in places if len(layout.compose(r)) * (6 if layout.is_narrow(r) else 8) > 120]
+    assert len(places) == 96 and wide == []
+
+
 def test_save_slot_labels(script):
     """The default hero and the last floor name lie apart from the other names in the EXE."""
     for key, group, english in (("exe_0624BC", "hero", "Cursed One"), ("exe_06C3E8", "area", "Hall of Mirrors")):

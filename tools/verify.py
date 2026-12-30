@@ -3,15 +3,20 @@
   allowed()   what may change at all: original pools, proven pointer slots, hook sites, free space, asset bounds
   writes()    every byte changed belongs to a logged write and to an allowed range; writes don't collide
   relocations() every consumer of a rewritten `lui`, nothing still reading an old slot, nothing jumping into a hook
-  readback()  every string read back off the built disc the way the game reads it, counted table by table
+  readback()  every string read back off the built disc the way the game reads it
+  missing()   the ids read back are exactly inventory()'s, taken from the script, table by table
+  files()     the files handed to the packer hold the audited bytes
 """
+import hashlib
+import re
 import struct
-from collections import Counter, defaultdict
+from collections import defaultdict
 
 import fmv_text
 import gfx_insert
 import keyboard
 import latin
+import layout
 import lz16
 import mdec
 import mips
@@ -22,7 +27,7 @@ from text_ranges import BANKS
 EXE_BASE = 0x8000F800
 GAME_BASE = 0x80147390
 FREE = (0x80063C10, 0x800700F8)  # the level-1 kanji font; kanji now come from the BIOS (asm/hook.asm)
-CODE_ROOM = 0x600
+CODE_ROOM = 0xA00
 OVERLAYS = {2: GAME_BASE, 3: GAME_BASE, 8: GAME_BASE, 4: 0x80163058, 9: 0x80163058, 15: 0x80163058,
             44: 0x80163058, **{n: 0x801F3728 for n in (*range(97, 115), 123)}}
 CODE_FILES = {0: EXE_BASE, **OVERLAYS}
@@ -33,6 +38,15 @@ HOOKS = [(0, address - EXE_BASE, bytes.fromhex(original), True) for address, ori
 HOOKS += [(3, 0x801523CC - GAME_BASE, bytes.fromhex("0000a29000000000"), True)]
 HOOKS += [(3, table + 4 * position - GAME_BASE, bytes(4 * count), False)
           for table in (0x80160730, 0x801607BC) for position, count in ((6, 1), (9, 1), (12, 2))]
+# the save summary: the class line's drawer (game.bin), then the name and location draws of its three panels
+CLASS_LINE = 0x8015138C
+HOOKS += [(3, CLASS_LINE - GAME_BASE, bytes.fromhex("c8ffbd272400b3af"), True)]
+_WIDTH_PX = "c21f02002118620043180300401003002110430080100200"  # length / 2 * 12, the location sprite's width
+HOOKS += [(number, address - OVERLAYS[number], bytes.fromhex(original), True)
+          for number, name, location, size in ((4, 0x801D0F58, 0x801D1138, 0x801D1148),
+                                               (15, 0x801CFCC4, 0x801CFEA4, 0x801CFEB4),
+                                               (108, 0x801F5598, 0x801F5778, 0x801F5788))
+          for address, original in ((name, "d76e010c"), (location, "c7cd000c"), (size, _WIDTH_PX))]
 
 # graphics tables (docs/re/graphics.md): sprite counts of the five plaque cels, rows of the spirit and floor tables
 CELS = {0x801BB6B0: 6, 0x801BB6FA: 6, 0x801BB744: 2, 0x801BB75E: 3, 0x801BB784: 3}
@@ -50,6 +64,8 @@ COINCIDENCES = {
     (0, 0x525B0), (4, 0x32798), (15, 0x2E76C), (15, 0x55D78),
     # odd offsets straddling two MIPS instructions (sw/addiu/lui, sll/jr)
     (44, 0x708B5), (44, 0x70991), (15, 0x6F432), (15, 0x6F726), (44, 0x62556),
+    # picture data whose bytes decode as a branch into the title panel's hook
+    (4, 0x52100),
 }
 
 
@@ -191,6 +207,48 @@ def writes(disc, log_path=None):
     return errors
 
 
+def digests(tree):
+    out = {}
+    for path in tree.rglob("*"):
+        if path.is_file():
+            with path.open("rb") as f:
+                out[path] = hashlib.file_digest(f, "sha1").digest()
+    return out
+
+
+def files(tree, disc, before):
+    """The packer reads the files, so they must be what was audited: the same set as `before` (digests of the fresh
+    unpack), each patched file holding its audited buffer and every other one untouched."""
+    after = digests(tree)
+    errors = [f"{p.name}: added or removed" for p in sorted(before.keys() ^ after.keys())]
+    patched = {disc.path(number): data for number, data in disc.data.items() if disc.path(number) in after}
+    for path in sorted(before.keys() & after.keys()):
+        if path in patched:
+            if path.read_bytes() != patched[path]:
+                errors.append(f"{path.name}: the file on disk differs from the audited bytes")
+        elif before[path] != after[path]:
+            errors.append(f"{path.name}: changed without a logged write")
+    return errors
+
+
+def inventory(banks):
+    """{table: ids} that must come back translated: every row but the data ones that has English, or a speaker label
+    the build translates. From the script rows alone, not from what the encoder chose to write."""
+    label = re.compile("(?:%s)：" % "|".join(map(re.escape, layout.speakers())))
+    return {name: {r["id"] for r in rows if not r.get("data") and (r["en"] or label.search(r["jp"]))}
+            for name, rows in banks.items()}
+
+
+def missing(required, read):
+    """Errors where the ids read back off the disc are not the inventory."""
+    errors = []
+    for name in sorted(required.keys() | read.keys()):
+        want, got = required.get(name, set()), read.get(name, set())
+        errors += [f"{key}: in {name} but not read back" for key in sorted(want - got)]
+        errors += [f"{key}: read back from {name} but not in its inventory" for key in sorted(got - want)]
+    return errors
+
+
 def _luis(data, spans):
     """Offsets of the lui instructions whose high half can reach into one of the address spans."""
     highs = {(a >> 16) + d for a, b in spans for d in (0, 1)} | {b >> 16 for _, b in spans}
@@ -269,7 +327,8 @@ def relocations(tree, disc, banks):
         for reader in (CODE_FILES if number == 0 else (number, 0)):
             errors += [f"DAT{reader:03}+{at:#x}: jumps into the hook at {start:#x}"
                        for at in mips.jumps_into(original(disc, reader) if reader in disc.original else code[reader],
-                                                 CODE_FILES[reader], start, start + len(raw))]
+                                                 CODE_FILES[reader], start, start + len(raw))
+                       if (reader, at) not in COINCIDENCES]
     return errors
 
 
@@ -296,7 +355,7 @@ class Reader:
 
 
 def readback(disc, banks, encoded, *, entries, font, offsets, stored, table):
-    """(rows read back per table, errors). `encoded` is what the build meant to write, before any code swapping."""
+    """({table: ids read back}, errors). `encoded` is what the build meant to write, before any code swapping."""
     def final(number):
         return disc.data[number] if number in disc.data else disc.path(number).read_bytes()
 
@@ -312,7 +371,7 @@ def readback(disc, banks, encoded, *, entries, font, offsets, stored, table):
     meant = Reader(lambda i: (entries[i] + b"\0", 0), None)
     numbers = {name: number for number, (name, _, _) in BANKS.items()}
     numbers |= {"names": 38, "lore": 39, "battle_names": 133}
-    counts, errors = Counter(), []
+    read, errors = defaultdict(set), []
     if bytes(exe[FREE[0]-EXE_BASE:FREE[0]-EXE_BASE+len(font)]) != font:
         errors.append("the narrow and tiny glyphs in the EXE differ from the ones the text was encoded with")
     for name, rows in banks.items():
@@ -346,5 +405,5 @@ def readback(disc, banks, encoded, *, entries, font, offsets, stored, table):
                     errors.append(f"{key}: {how} reads {got[:40].hex()}, expected {want[:40].hex()}")
                     break
             else:
-                counts[name] += 1
-    return counts, errors
+                read[name].add(key)
+    return dict(read), errors

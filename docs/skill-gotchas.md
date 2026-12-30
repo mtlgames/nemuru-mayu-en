@@ -25,6 +25,8 @@ One line each: the reference file it belongs in, then the fact.
 - `references/platform-ps1.md`: armips labels are case-insensitive and share the namespace with `-equ` symbols: a label `scan:` and `-equ SCAN` give a bare "Parse error".
 - `references/platform-ps1.md` (STR): a movie and its textless twin share their first sectors, so finding a file in the image by its first sector lands in the wrong one. Match on a later frame.
 - `references/platform-ps1.md` (MIPS hooks): `sw ra` in the delay slot of `jal` saves the new return address, so the routine never returns. Assemble and run hooks in a small interpreter test (`tests/mipsrun.py`).
+- `references/emulator-qa.md`: PCSX-Redux ignores a `pc` set inside an exec breakpoint; set it (and `ra`) from `L.on_frame` to call a screen's routine directly. `L.dump_ppu` gives VRAM for finding free texture rows.
+- `references/platform-ps1.md` (menu sprites): when a menu cuts text out of VRAM with its own sprites, longer English needs the sprite's x, w, u patched too; a width of 0 draws a 256 px band.
 - `references/platform-ps1.md` (repointing): a `lui` in a branch delay slot belongs to the branch target and has a twin on the fall-through path; rewrite every `lui` that reaches the `addiu`.
 - `references/pipeline.md` (§Checks): a write check that allows whatever the patcher wrote checks nothing; build the allowlist from the original. A resident font table may still be selectable somewhere (name-entry kanji) after the script stops using it.
 - `scripts/jp_left.py`: exits 1 with no runs on a file over 4 MB; scan extracted text regions instead of the archive.

@@ -23,6 +23,15 @@ SCAN_LOAD       equ 0x801523CC  ; the voice-cue scanner reads the message here
 SCAN_BACK       equ 0x801523D4
 SCAN_LIMIT      equ 1000
 
+CLASS_LINE      equ 0x8015138C  ; (records, x, y, title, class) the save summary's class line
+SPRITE_COLOURS  equ 0x80151558  ; (sprite record + 0x0E, title or class) its gradient
+SPRITE_TEMPLATE equ 0x8014BB72  ; the class line's sprites as the original lays them out
+MEMCPY          equ 0x800492F8
+HIDDEN          equ 0x200       ; a sprite y that is off the screen
+SECOND_ROW      equ 0xD8        ; free texture rows under every save summary (and the one after it)
+WIDTH           equ 0x8005BB5C  ; (string) -> 4 px units
+DRAW            equ 0x8005B6FC  ; (VRAM x, y, 0, string)
+
 .open GAME, 0x80147390
 .org DIALOGUE_TABLE + 6*4       ; 04
   .word expand_external
@@ -41,6 +50,44 @@ SCAN_LIMIT      equ 1000
 .org SCAN_LOAD
   j     spell_out
   nop
+.close
+
+.open GAME, 0x80147390
+.org CLASS_LINE
+  j     draw_class_line
+  nop
+.close
+
+; The load and save panels, three copies of one routine. The name is measured by name_fit; the location's sprite is
+; as wide as the measured text (the original took 6 px a byte, which only two-byte characters are).
+.open TITLE, 0x80163058
+.org 0x801D0F58
+  jal   name_fit
+.org 0x801D1138
+  jal   WIDTH
+.org 0x801D1148
+  sll   v0, v0, 2
+  .fill 5 * 4, 0
+.close
+
+.open CENTER, 0x80163058
+.org 0x801CFCC4
+  jal   name_fit
+.org 0x801CFEA4
+  jal   WIDTH
+.org 0x801CFEB4
+  sll   v0, v0, 2
+  .fill 5 * 4, 0
+.close
+
+.open EVMENU, 0x801F3728
+.org 0x801F5598
+  jal   name_fit
+.org 0x801F5778
+  jal   WIDTH
+.org 0x801F5788
+  sll   v0, v0, 2
+  .fill 5 * 4, 0
 .close
 
 .open EXE, 0x8000F800
@@ -379,6 +426,240 @@ spell_out:
   lbu   v0, 0(a1)
   j     SCAN_BACK
   nop
+
+; The save summary's class line, "[title]class.ability", replaces 8015138C (game.bin), which gave each title a fixed
+; 24 px. TITLES holds narrow strings: 6 titles, 5 classes with the separator, the 5 without it, 6 abilities. A line
+; over 128 px (the texture row's free width, up to the "LIFE POINT" label) puts the ability below, without the
+; separator; it is drawn into a free texture row and reached by the sprite's v.
+; a0 = three records of two sprites (x, y, w, u, v at +4, and at +0x10), a1, a2 = VRAM x (4 px units) and y,
+; a3 = title, 0x10(sp) = class. Returns the units of the first line, which the caller centres.
+draw_class_line:
+  addiu sp, sp, -0x40
+  sw    ra, 0x3C(sp)
+  sw    s0, 0x1C(sp)
+  sw    s1, 0x20(sp)
+  sw    s2, 0x24(sp)
+  sw    s3, 0x28(sp)
+  sw    s4, 0x2C(sp)
+  sw    s5, 0x30(sp)            ; units of the title
+  sw    s6, 0x34(sp)            ; and with the class
+  sw    s7, 0x38(sp)            ; units of the ability
+  move  s0, a0
+  move  s1, a1
+  move  s2, a2
+  move  s3, a3
+  lw    s4, 0x50(sp)
+  li    a1, SPRITE_TEMPLATE     ; as the original did: a0 is still the records
+  jal   MEMCPY
+  li    a2, 0x6E
+  sll   s4, s4, 2               ; from here on, the class's offset in its tables
+  li    t0, TITLES
+  sll   t1, s3, 2
+  addu  t0, t0, t1
+  lw    a0, 0(t0)
+  nop
+  sw    a0, 0x10(sp)
+  jal   WIDTH
+  nop
+  move  s5, v0
+  move  a0, s1
+  move  a1, s2
+  lw    a3, 0x10(sp)
+  jal   DRAW
+  li    a2, 0
+
+  li    t0, TITLES + 24         ; class with the separator
+  addu  t0, t0, s4
+  lw    a0, 0(t0)
+  nop
+  sw    a0, 0x10(sp)
+  jal   WIDTH
+  nop
+  addu  s6, s5, v0
+  li    t0, TITLES + 64         ; ability
+  sll   t1, s3, 2
+  addu  t0, t0, t1
+  lw    a0, 0(t0)
+  nop
+  sw    a0, 0x14(sp)
+  jal   WIDTH
+  nop
+  move  s7, v0
+  addu  t0, s6, s7
+  slti  t0, t0, 33
+  bnez  t0, @@class
+  sw    zero, 0x18(sp)          ; the second line's texture row, 0 for a single line
+  slti  t0, s2, 0xB4            ; the second of two class lines (duel screen) has its own row
+  bnez  t0, @@row
+  li    t1, SECOND_ROW
+  li    t1, SECOND_ROW + 12
+@@row:
+  sw    t1, 0x18(sp)
+  li    t0, TITLES + 44         ; two lines: the class alone
+  addu  t0, t0, s4
+  lw    a0, 0(t0)
+  nop
+  sw    a0, 0x10(sp)
+  jal   WIDTH
+  nop
+  addu  s6, s5, v0
+@@class:
+  addu  a0, s1, s5
+  move  a1, s2
+  lw    a3, 0x10(sp)
+  jal   DRAW
+  li    a2, 0
+
+  lw    t0, 0x18(sp)            ; the ability follows the class, or starts the free row
+  addu  a0, s1, s6
+  beqz  t0, @@ability
+  move  a1, s2
+  move  a0, s1
+  move  a1, t0
+@@ability:
+  lw    a3, 0x14(sp)
+  jal   DRAW
+  li    a2, 0
+
+  addiu a0, s0, 0x0E
+  jal   SPRITE_COLOURS
+  move  a1, s3
+  addiu a0, s0, 0x32
+  jal   SPRITE_COLOURS
+  srl   a1, s4, 2
+  addiu a0, s0, 0x56
+  jal   SPRITE_COLOURS
+  move  a1, s3
+
+  lw    t0, 0x18(sp)
+  nop
+  sltiu t0, t0, 1               ; t0 = one line
+  sll   t1, s5, 2               ; px of the title
+  sll   t2, s6, 2               ; of title and class
+  sll   t3, s7, 2               ; of the ability
+  bnez  t0, @@place
+  li    t4, -6                  ; y of the first line
+  li    t4, -15
+@@place:
+  ; A zero width draws a 256 px band, so each name is split across its two sprites (12 px and the rest, every one
+  ; being longer) and the separator's sprite, whose dot the class string carries, is put off the screen.
+  li    t9, 12
+  sh    zero, 4(s0)
+  sh    t4, 6(s0)
+  sb    t9, 8(s0)
+  sb    zero, 0x0A(s0)
+  sh    t9, 0x10(s0)
+  sh    t4, 0x12(s0)
+  subu  t6, t1, t9
+  sb    t6, 0x14(s0)
+  sb    t9, 0x16(s0)
+
+  sh    t1, 0x28(s0)
+  sh    t4, 0x2A(s0)
+  sb    t9, 0x2C(s0)
+  sb    t1, 0x2E(s0)
+  addu  t6, t1, t9
+  sh    t6, 0x34(s0)
+  sh    t4, 0x36(s0)
+  sb    t6, 0x3A(s0)
+  subu  t6, t2, t6
+  sb    t6, 0x38(s0)
+
+  li    t6, HIDDEN
+  sh    t6, 0x4E(s0)
+  sb    t3, 0x5C(s0)
+  sb    t2, 0x5E(s0)
+  sh    t2, 0x58(s0)
+  li    t7, -6
+  sh    t7, 0x5A(s0)
+  bnez  t0, @@return
+  addu  v0, s6, s7
+  subu  t6, t2, t3              ; two lines: the ability centred under the first
+  sra   t6, t6, 1
+  sh    t6, 0x58(s0)
+  li    t7, -4
+  sh    t7, 0x5A(s0)
+  sb    zero, 0x5E(s0)
+  lw    t6, 0x18(sp)
+  nop
+  subu  t6, t6, s2
+  sb    t6, 0x5F(s0)
+  move  v0, s6
+@@return:
+  lw    ra, 0x3C(sp)
+  lw    s0, 0x1C(sp)
+  lw    s1, 0x20(sp)
+  lw    s2, 0x24(sp)
+  lw    s3, 0x28(sp)
+  lw    s4, 0x2C(sp)
+  lw    s5, 0x30(sp)
+  lw    s6, 0x34(sp)
+  lw    s7, 0x38(sp)
+  jr    ra
+  addiu sp, sp, 0x40
+
+; Stands in for the measuring call before the save summary draws the name, into a 120 px texture. s0 = a0 = name.
+; A wider one gets its leading default "Cursed One" in the narrow font (NAME_PAIRS: two letters, their code), which
+; leaves the longest name 120 px, and s0 points at that copy. Returns the units.
+name_fit:
+  addiu sp, sp, -0x18
+  sw    ra, 0x14(sp)
+  jal   WIDTH
+  nop
+  slti  t0, v0, 31
+  bnez  t0, @@out
+  nop
+  move  t0, s0
+  li    t1, NAME_BUFFER
+@@pair:
+  lbu   t2, 0(t0)
+  lbu   t3, 1(t0)
+  nop
+  beqz  t2, @@rest
+  sltiu t4, t2, 0x80
+  beqz  t4, @@rest
+  li    t5, 2                   ; bytes taken
+  addiu t4, t3, -1
+  sltiu t4, t4, 0x7F            ; a second ASCII letter
+  bnez  t4, @@key
+  nop
+  li    t3, 0x20
+  li    t5, 1
+@@key:
+  li    t6, NAME_PAIRS
+  li    t7, 10
+@@find:
+  lbu   t8, 0(t6)
+  lbu   t9, 1(t6)
+  bne   t8, t2, @@no
+  nop
+  bne   t9, t3, @@no
+  nop
+  lbu   t8, 2(t6)
+  lbu   t9, 3(t6)
+  sb    t8, 0(t1)
+  sb    t9, 1(t1)
+  addiu t1, t1, 2
+  b     @@pair
+  addu  t0, t0, t5
+@@no:
+  addiu t7, t7, -1
+  bnez  t7, @@find
+  addiu t6, t6, 4
+@@rest:
+  lbu   t2, 0(t0)
+  addiu t0, t0, 1
+  sb    t2, 0(t1)
+  bnez  t2, @@rest
+  addiu t1, t1, 1
+  li    s0, NAME_BUFFER
+  jal   WIDTH
+  move  a0, s0
+@@out:
+  lw    ra, 0x14(sp)
+  nop
+  jr    ra
+  addiu sp, sp, 0x18
 
 ; argument bytes of controls 00-1F (tbl/jp.tbl)
 arguments:

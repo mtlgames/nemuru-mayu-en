@@ -209,6 +209,29 @@ def pool(disc, arena, number, base, rows, encoded):
     return spilled
 
 
+# The save summary's three tables in the EXE: title, class, and the ability that goes with the title.
+TITLE_TABLES = (0x80071D4C, 0x80071D7C, 0x80071D64)
+HERO = "exe_0624BC"
+
+
+def summary_strings(exe, rows, glyphs):
+    """(the narrow strings class_line draws, NAME_PAIRS records), in the glyphs of this build."""
+    rows = {r["offset"]: r for r in rows}
+    strings = []
+    # titles, classes with the separator, the same without it, abilities (the class table has five entries)
+    for table, form, count in ((TITLE_TABLES[0], "[{}]", 6), (TITLE_TABLES[1], "{}.", 5), (TITLE_TABLES[1], "{}", 5),
+                               (TITLE_TABLES[2], "{}", 6)):
+        for i in range(count):
+            english = layout.compose(rows[extract.word(exe, table - EXE_BASE + 4 * i) - EXE_BASE])
+            strings.append(encode._narrow_bytes(form.format(english) if english else "", glyphs))
+    # the default name in two-letter steps from its start, each step also cut short after its first letter
+    hero = next(layout.compose(r) for r in rows.values() if r["id"] == HERO)
+    pairs = dict.fromkeys(p for i in range(0, len(hero), 2) for p in (hero[i:i+2], hero[i] + " "))
+    records = b"".join(p.encode("ascii") + encode._narrow_bytes(p, glyphs) for p in pairs)
+    require(len(records) == 40, f"name_fit holds 10 pairs, {hero!r} gives {len(pairs)}")
+    return strings, records
+
+
 def texts(tree):
     """Write every translated string, the fonts and the engine hook. Returns the Disc and what to read back."""
     banks = script()
@@ -246,6 +269,8 @@ def texts(tree):
     require(len(entries) <= dictionary.SIZE, f"{len(entries)} dictionary entries")
     require(all(0 not in e for e in entries), "NUL inside a dictionary entry")
 
+    titles, pairs = summary_strings(disc.original[0] if 0 in disc.original else bytes(disc.get(0)), banks["exe"],
+                                    glyphs)
     font = glyphs.bitmaps()
     arena = Arena(*FREE)
     arena.take(len(font), 1)
@@ -255,6 +280,12 @@ def texts(tree):
     stored = arena.take(sum(len(e) + 1 for e in entries), 1)
     table = arena.take(len(external) * 4)
     scan = arena.take(SCAN_ROOM)
+    title_table = arena.take(4 * len(titles))
+    for i, raw in enumerate(titles):
+        disc.write(0, title_table - EXE_BASE + 4 * i, struct.pack("<I", arena.put(disc, raw + b"\0")))
+    name_pairs = arena.take(len(pairs))
+    disc.write(0, name_pairs - EXE_BASE, pairs)
+    name_buffer = arena.take(32)
     at = 0
     for i, entry in enumerate(entries):
         disc.write(0, offsets - EXE_BASE + 2 * i, struct.pack("<H", at))
@@ -291,7 +322,8 @@ def texts(tree):
         spilled += pool(disc, arena, number, base, banks[name], bank)
 
     enemy_banks(disc, banks, encoded | {r["id"]: index[r["id"]] for r in lore if r["id"] in index})
-    hook(disc, narrow=FREE[0], code=code, offsets=offsets, stored=stored, table=table, scan=scan)
+    hook(disc, narrow=FREE[0], code=code, offsets=offsets, stored=stored, table=table, scan=scan,
+         titles=title_table, name_pairs=name_pairs, name_buffer=name_buffer)
     print(f"{len(encoded)} strings; {len(words)} words and {len(alias)} aliases in the dictionary, "
           f"{len(external)} map messages out of line; {len(glyphs.index)} narrow glyphs; "
           f"{spilled} bytes of menu text moved to the EXE; {FREE[1] - arena.next} bytes free")
@@ -325,15 +357,27 @@ def enemy_banks(disc, banks, encoded):
             disc.write(number, row["offset"], raw.ljust(field, b"\0"))
 
 
-def hook(disc, *, narrow, code, offsets, stored, table, scan):
-    """Assemble asm/hook.asm over the EXE and game.bin, and log what it changed."""
-    disc.save()
-    paths = {0: disc.path(0), 3: disc.path(3)}
-    values = {"NARROW": narrow, "CODE": code, "CODE_ROOM": CODE_ROOM, "DICT_OFFS": offsets,
-              "DICT_WORDS": stored, "EXT_TABLE": table, "SCAN": scan}
+# asm/hook.asm's name for each file it patches
+HOOKED = {0: "EXE", 3: "GAME", 4: "TITLE", 15: "CENTER", 108: "EVMENU"}
+
+
+def assemble(paths, **values):
+    """asm/hook.asm over copies of the files it patches. `paths` is {file number: path}."""
     subprocess.run(
-        [ARMIPS, ROOT / "asm/hook.asm", "-strequ", "EXE", paths[0].as_posix(), "-strequ", "GAME", paths[3].as_posix(),
-         *(x for name, value in values.items() for x in ("-equ", name, hex(value)))], check=True)
+        [ARMIPS, ROOT / "asm/hook.asm",
+         *(x for number, path in paths.items() for x in ("-strequ", HOOKED[number], path.as_posix())),
+         *(x for name, value in values.items() for x in ("-equ", name.upper(), hex(value)))], check=True)
+
+
+def hook(disc, **addresses):
+    """Assemble asm/hook.asm over the files it patches, and log what it changed."""
+    for number in HOOKED:
+        disc.get(number)
+    disc.save()
+    paths = {number: disc.path(number) for number in HOOKED}
+    code = addresses["code"]  # the free-space area the routines are assembled into
+    assemble(paths, code_room=CODE_ROOM, dict_offs=addresses.pop("offsets"), dict_words=addresses.pop("stored"),
+             ext_table=addresses.pop("table"), **addresses)
     patched = [(number, offset, offset + len(raw)) for number, offset, raw, _ in HOOKS]
     patched.append((0, code - EXE_BASE, code - EXE_BASE + CODE_ROOM))
     for number, path in paths.items():

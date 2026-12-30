@@ -1,6 +1,6 @@
-"""The glyph routines of asm/hook.asm, assembled and run (tests/mipsrun.py): narrow codes, the code check, and the
-kanji the BIOS font supplies. Needs the unpacked original in work/disc and the BIOS dump."""
-import subprocess
+"""The routines of asm/hook.asm, assembled and run (tests/mipsrun.py): narrow codes, the code check, the kanji the
+BIOS font supplies, and the save summary's class line and name. Needs the original disc (or work/disc) and the BIOS."""
+import json
 import sys
 from pathlib import Path
 
@@ -9,30 +9,56 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(Path(__file__).parent))
+import build  # noqa: E402
+import encode  # noqa: E402
+import insert  # noqa: E402
 import narrow  # noqa: E402
 import verify  # noqa: E402
 from mipsrun import Machine  # noqa: E402
 
-EXE, GAME = ROOT / "work/disc/SLPS_025.97", ROOT / "work/disc/SUB000/DAT003.BIN"
 BIOS = ROOT / "tools/bios/scph5500.bin"
 FONT, CODE = 0x80063C10, 0x80068000
-KROM = 0x8003384C
+TITLES, NAME_PAIRS, NAME_BUFFER = CODE + 0x5000, CODE + 0x5100, CODE + 0x5200
+STRINGS, RECORDS = CODE + 0x5300, CODE + 0x6000
+KROM, WIDTH, DRAW, MEMCPY, COLOURS = 0x8003384C, 0x8005BB5C, 0x8005B6FC, 0x800492F8, 0x80151558
+CLASS_LINE, HIDDEN = 0x8015138C, 0x200
 
 
 @pytest.fixture(scope="module")
-def machine(tmp_path_factory):
-    if not (EXE.exists() and GAME.exists() and BIOS.exists()):
-        pytest.skip("needs work/disc and the BIOS")
+def assembled(tmp_path_factory):
+    """{file number: bytes} of the hooked files, assembled over the originals."""
+    tree = ROOT / "work/disc"
+    if not (tree / "SLPS_025.97").exists():
+        if not build.SOURCE.exists():
+            pytest.skip("needs the original disc")
+        build.check_rom.check()
+        folder = tmp_path_factory.mktemp("disc")
+        build.unpack(folder)
+        tree = folder / "tree"
     folder = tmp_path_factory.mktemp("hook")
-    for source, name in ((EXE, "exe"), (GAME, "game")):
-        (folder / name).write_bytes(source.read_bytes())
-    values = {"NARROW": FONT, "CODE": CODE, "CODE_ROOM": verify.CODE_ROOM, "DICT_OFFS": CODE + 0x1000,
-              "DICT_WORDS": CODE + 0x2000, "EXT_TABLE": CODE + 0x3000, "SCAN": CODE + 0x4000}
-    subprocess.run([ROOT / "tools/armips/armips.exe", ROOT / "asm/hook.asm",
-                    "-strequ", "EXE", (folder / "exe").as_posix(), "-strequ", "GAME", (folder / "game").as_posix(),
-                    *(x for n, v in values.items() for x in ("-equ", n, hex(v)))], check=True)
+    paths = {}
+    for number in insert.HOOKED:
+        paths[number] = folder / insert.HOOKED[number]
+        paths[number].write_bytes(insert.Disc(tree).path(number).read_bytes())
+    insert.assemble(paths, narrow=FONT, code=CODE, code_room=verify.CODE_ROOM, dict_offs=CODE + 0x1000,
+                    dict_words=CODE + 0x2000, ext_table=CODE + 0x3000, scan=CODE + 0x4000, titles=TITLES,
+                    name_pairs=NAME_PAIRS, name_buffer=NAME_BUFFER)
+    return {number: path.read_bytes() for number, path in paths.items()}
+
+
+def load(assembled):
     m = Machine()
-    m.load(verify.EXE_BASE, (folder / "exe").read_bytes())
+    for number, data in assembled.items():
+        if number in (0, 3):
+            m.load(verify.CODE_FILES[number], data)
+    return m
+
+
+@pytest.fixture(scope="module")
+def machine(assembled):
+    if not BIOS.exists():
+        pytest.skip("needs the BIOS")
+    m = load(assembled)
     bios = BIOS.read_bytes()
     m.load(0xBFC00000 + 0x69D68, bios[0x69D68:0x69D68 + 30 * 2965])
     m.calls[KROM] = lambda code: 0xBFC00000 + 0x69D68 + 30 * level1(code)
@@ -94,3 +120,128 @@ def test_the_code_check_accepts_narrow_codes_and_nothing_new_besides(machine):
     ok = lambda code: bool(machine.run(0x8001FE8C, a0=code))
     assert all(map(ok, (0x8140, 0x889F, 0x9872, 0x8540, 0x86FC, 0xEB40, 0xEFFC)))
     assert not any(map(ok, (0x813F, 0x9873, 0x989F, 0xE040, 0xEAA4, 0xF040)))
+
+
+def units(text):
+    """The game's measure in 4 px units: 2 for a one-byte letter, 3 for a two-byte cell."""
+    total, i = 0, 0
+    while i < len(text):
+        total, i = (total + 3, i + 2) if text[i] >= 0x80 else (total + 2, i + 1)
+    return total
+
+
+@pytest.fixture(scope="module")
+def summary(assembled):
+    """The save summary's routines, with the strings the build makes and stand-ins for the game's own calls."""
+    rows = json.loads((ROOT / "script/exe.json").read_text(encoding="utf-8"))
+    glyphs = encode.Glyphs()
+    strings, pairs = insert.summary_strings(assembled[0], rows, glyphs)
+    m, draws = load(assembled), []
+    at = STRINGS
+    for i, raw in enumerate(strings):
+        m.load(at, raw + b"\0")
+        m.write(TITLES + 4 * i, at, 4)
+        at += len(raw) + 1
+    m.load(NAME_PAIRS, pairs)
+
+    def text(address):
+        out = bytearray()
+        while m.read(address + len(out), 1):
+            out.append(m.read(address + len(out), 1))
+        return bytes(out)
+
+    def clobber(value=0):
+        for register in (*range(3, 16), 24, 25):  # what a real call may leave behind
+            m.r[register] = 0xBAD0BAD0
+        return value
+
+    def draw(x):
+        draws.append((x, m.r[5], text(m.r[7])))
+        return clobber()
+
+    def memcpy(to):
+        source, size = m.r[5], m.r[6]
+        m.load(to, bytes(m.read(source + i, 1) for i in range(size)))
+        return clobber(to)
+
+    m.calls.update({WIDTH: lambda s: clobber(units(text(s))), DRAW: draw, MEMCPY: memcpy,
+                    COLOURS: lambda _: clobber()})
+    return m, draws, strings, pairs
+
+
+def merged(intervals):
+    out = []
+    for start, end in sorted(intervals):
+        if out and start <= out[-1][1]:
+            assert start == out[-1][1], f"overlap at {start}"
+            out[-1][1] = end
+        else:
+            out.append([start, end])
+    return out
+
+
+@pytest.mark.parametrize("y", (0x60, 0xA8, 0xB4))  # the panels' class line and the duel screen's two
+def test_every_class_line_fits_and_shows_exactly_what_it_drew(summary, y):
+    m, draws, strings, _ = summary
+    lines_seen = set()
+    for title in range(6):
+        for rank in range(5):
+            draws.clear()
+            m.r[5], m.r[6], m.r[7] = 0x240, y, title
+            m.write(0x801FF000 + 0x10, rank, 4)
+            first = m.run(CLASS_LINE, a0=RECORDS)
+            whole = sum(map(units, (strings[title], strings[6 + rank], strings[16 + title])))
+            two = whole > 32  # 128 px: the texture row is free up to the "LIFE POINT" label
+            lines_seen.add(two)
+            assert [s for *_, s in draws] == [strings[title], strings[(11 if two else 6) + rank], strings[16 + title]]
+
+            texture, screen = {}, {}
+            for x, row, s in draws:
+                assert 0x240 <= x and x + units(s) <= 0x240 + 32
+                texture.setdefault(row, []).append(((x - 0x240) * 4, (x - 0x240 + units(s)) * 4))
+            shown = {}
+            for record in range(3):
+                for at in (RECORDS + 0x24 * record + 4, RECORDS + 0x24 * record + 0x10):
+                    sx, sy = ((m.read(at + i, 2) ^ 0x8000) - 0x8000 for i in (0, 2))
+                    w, u, v = m.read(at + 4, 1), m.read(at + 6, 1), m.read(at + 7, 1)
+                    if sy == HIDDEN:
+                        continue
+                    assert w > 0  # a zero width draws a 256 px band
+                    shown.setdefault(y + v, []).append((u, u + w))
+                    screen.setdefault(sy, []).append((sx, sx + w))
+            assert {row: merged(v) for row, v in shown.items()} == {row: merged(v) for row, v in texture.items()}
+            laid = [merged(screen[sy]) for sy in sorted(screen)]
+            assert len(laid) == (2 if two else 1) and all(len(line) == 1 for line in laid)
+            assert laid[0][0] == [0, 4 * first] and 4 * first <= 128  # what the caller centres
+            if two:  # with or without the separator, so never one line with nothing between class and ability
+                width = 4 * units(strings[16 + title])
+                assert laid[1][0] == [(4 * first - width) // 2, (4 * first - width) // 2 + width]
+    assert lines_seen == {False, True}
+
+
+def test_every_legal_name_fits_its_120_px(summary, assembled):
+    """The default name's one-byte letters, cut anywhere, then full-width characters up to 20 bytes."""
+    m, _, _, pairs = summary
+    jal = int.from_bytes(assembled[4][0x801D0F58 - 0x80163058:][:4], "little")
+    name_fit, source = 0x80000000 | (jal & 0x3FFFFFF) << 2, STRINGS + 0x400
+    back = {pairs[i+2:i+4]: pairs[i:i+2] for i in range(0, len(pairs), 4)}
+    for letters in range(11):
+        for count in range((20 - letters) // 2 + 1):
+            name = b"Cursed One"[:letters] + ("Ｗ" * count).encode("cp932")
+            m.load(source, name + b"\0")
+            m.r[16] = source
+            width = m.run(name_fit, a0=source)
+            drawn = bytes(iter((lambda at=iter(range(64)): m.read(m.r[16] + next(at), 1)), 0))
+            assert width == units(drawn) <= 30, name
+            if units(name) <= 30:
+                assert m.r[16] == source and drawn == name
+                continue
+            assert m.r[16] == NAME_BUFFER
+            plain, i = b"", 0
+            while i < len(drawn):
+                if drawn[i:i+2] in back:
+                    plain, i = plain + back[drawn[i:i+2]], i + 2
+                else:
+                    plain, i = plain + drawn[i:i+1], i + 1
+            pad = b" " if letters % 2 else b""
+            assert plain == name[:letters] + pad + name[letters:]

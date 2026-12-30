@@ -52,6 +52,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 7 review findings (all five Important) fixed: kanji drawn from the BIOS font (D29), wrapping reserves the
     longest name (D30), build checks for writes, relocations, read-back and leftover Japanese
     (`docs/re/insertion.md`), run by `tools/check.py`. Seen in game: kanji tab, pick, confirm, dialogue, a loaded save.
+  - Phase 7 second review (three Important) fixed: the save summary's title, name and place are whole
+    (`docs/re/insertion.md` §Save summary; seen on the title LOAD and center DATA panels and the DUEL screen), and the
+    build checks the files on disk and a per-table string inventory. Minor 2 fixed (tests unpack the disc if needed).
+    Minor 1 (`boxes.py` on the final text in `tools/check.py`) is not done.
 - **Next:** Phase 8 (QA in the emulator).
   Things phase 8 must look at, none seen on screen yet:
   1. A floor-select menu (script opcode 3A) in a real map: its options now use the engine codes (`docs/re/insertion.md`).
@@ -66,9 +70,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `tools/review.py chapter NAME ...` (skips chapters whose current text was read), fix or rule on the findings, repeat until
     `tools/review.py verdicts` exits 0. Never write a verdict by hand.
 - **Not checked:** keyboard input in the emulator's own window (needs a person at the screen; headless input works).
-- **Open bugs** (load screen, title menu LOAD with `work/saves/base.mcd`; the original disc shows all labels whole):
-  1. The class line reads "[Daw]War.(Izimu" and the place "The Sanct": both cut short.
-  2. With the longest name (10 letters + 5 full-width, 140 px) the name loses its first and last character.
-     Check the other fixed fields that show the name too.
+- **Open bugs:**
+  1. DUEL screen (CONNECT, needs a second card): the labels "Duel", "Quest Time", "Lv" and "win" come out garbled
+     ("QuesTime", "wjn"), likely sprites cut for the full-width originals. The original disc shows them whole. Seen by
+     calling the screen's builder `center.bin @ 0x801E7480` from a per-frame hook after warping to `center_data`,
+     with two records poked at `0x8012AD60` (`+0` title, `+3` class) and `0x8012AD70`.
+  - Not seen on screen: the `evmenu10` save panel (same code as the other two, hook bytes checked at build).
 - **Waiting on the user:** nothing blocking. Kanji in the name entry now come from the console's BIOS font, shrunk; dense
   ones look rough (D29).

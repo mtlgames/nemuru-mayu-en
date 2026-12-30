@@ -29,7 +29,7 @@ WIDE = "○×△□★☆♪♥→←↑↓▲▼"  # 12 px glyphs of the origin
 MICRO = {"category", "stat", "packed", "weapon"}  # 24 px cells: tiny two-row lettering drawn over unused kanji
 MICRO_WIDTH, MICRO_ROWS = 6, 2
 PACK = {"center_0388B4": 10, "center_054692": 9, "evmenu06_001820": 10, "center_04D5A2": 5}  # one word per 24 px cell
-SLOT_LIMIT = {"prefix": 10, "suffix": 6}  # with brackets and separator on one 16-cell line of the save slot
+SLOT_LIMIT = {"prefix": 10, "suffix": 6}  # one title part; asm/hook.asm lays the assembled save-summary line out
 # Text in these stays on one page, so a line too long at 8 px is drawn 6 px wide: two letters share one 12 px glyph.
 # Dialogue keeps the 8 px font and adds a page instead.
 WIDE_ONLY = {"dialogue", "training", "ending", "prefix", "suffix", "punctuation", "hero"} | MICRO

@@ -44,6 +44,8 @@ class Machine:
                     value = b << shamt
                 elif funct == 2:
                     value = b >> shamt
+                elif funct == 3:
+                    value = signed(b) >> shamt
                 elif funct == 4:
                     value = b << (a & 31)
                 elif funct == 6:

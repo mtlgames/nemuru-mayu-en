@@ -1,10 +1,8 @@
 """Rebuild the single-track Nemuru Mayu disc from a fresh extraction."""
 import argparse
 import filecmp
-import hashlib
 import subprocess
 import tempfile
-from collections import Counter
 from pathlib import Path
 
 import check_rom
@@ -48,39 +46,26 @@ def english(tree: Path, log: Path | None = None) -> None:
     import leftover
     import verify
 
-    before = digests(tree)
+    before = verify.digests(tree)
     disc, meant = insert.texts(tree)
     keyboard.patch(disc)
     gfx_insert.patch(disc)
     fmv_insert.patch(disc)
     errors = verify.writes(disc, log)
-    # no file was written behind the range check's back
-    after = digests(tree)
-    unknown = {p for p in before.keys() | after.keys() if before.get(p) != after.get(p)} - {disc.path(n) for n in disc.data}
-    errors += [f"{p.name}: changed without a logged write" for p in sorted(unknown)]
     errors += verify.relocations(tree, disc, meant["banks"])
-    counts, unread = verify.readback(disc, **meant)
+    read, unread = verify.readback(disc, **meant)
     errors += unread
-    expected = Counter(name for name, rows in meant["banks"].items() for r in rows if r["id"] in meant["encoded"])
-    errors += [f"{name}: {counts[name]} of {n} strings read back" for name, n in expected.items() if counts[name] != n]
+    errors += verify.missing(verify.inventory(insert.script()), read)
     # an untouched copy of every file the scan reads
     pristine = {n: disc.original[n] if n in disc.original else disc.path(n).read_bytes()
                 for n in {*leftover.PROGRAMS, 38, 39, 118, 133}}
     japanese, listed = leftover.scan(tree, pristine, disc.allowed, meant["banks"])
     errors += japanese
+    errors += verify.files(tree, disc, before)  # last, so nothing can write after it and before the packer
     if errors:
         raise ValueError(f"{len(errors)} build check errors:\n" + "\n".join(errors[:60]))
-    print(f"checks: {sum(counts.values())} strings read back in {len(counts)} tables; every write logged and in range; "
-          f"{listed} listed non-text runs, no Japanese left")
-
-
-def digests(tree: Path) -> dict:
-    out = {}
-    for path in tree.rglob("*"):
-        if path.is_file():
-            with path.open("rb") as f:
-                out[path] = hashlib.file_digest(f, "sha1").digest()
-    return out
+    print(f"checks: {sum(map(len, read.values()))} strings read back in {len(read)} tables; every write logged and in "
+          f"range; {listed} listed non-text runs, no Japanese left")
 
 
 def build(*, identity: bool = False, audit: bool = False) -> None:

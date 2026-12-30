@@ -10,7 +10,10 @@ sector moves, so `FILELOC.DAT` stays as it is.
   bytes (`build/writes.log`); two writers may not overlap; `tools/romdiff.py` compares the log and the ranges.
 - Relocations: every consumer of a rewritten `lui` high half is followed, every `lui` feeding an `addiu` is repointed
   (branch delay slots have twins), stale readers are searched, and no branch may land inside a hooked pair.
-- Read-back: each table's built slots are decoded through dictionary and out-of-line references.
+- Read-back: each table's built slots are decoded through dictionary and out-of-line references. The ids read back
+  must be exactly `verify.inventory()`'s, taken from the script rows, so a skipped table fails.
+- Files: last before packing, each patched file on disk must hold its audited buffer, every other file must be
+  untouched and the file set unchanged.
 - Leftover Japanese (`tools/leftover.py`): `jp_left.py` over text regions and program files. Exceptions, with their
   evidence, are in `docs/notes/japanese-kept.tsv`; it also fails if the scan would miss a known original string.
 
@@ -41,6 +44,21 @@ groups marked `self` in `docs/boxes.tsv`. Never use them in a directly drawn fie
 The dictionary (`tools/dictionary.py`) is rebuilt from the script at each build. A message still too long for its
 operand goes out of line. A 3-byte operand has room for one code only, so such a message becomes its own dictionary
 entry.
+
+## Save summary (load, save and duel screens)
+
+Every caller goes through `game.bin @ 0x8015138C` (title, `center.bin` three times, `evmenu10`): three records of two
+sprites over a text texture at VRAM x `0x240`, in 4 px units. The original set each part at a fixed column, 24 px per
+title. `draw_class_line` (`asm/hook.asm`) replaces it, with narrow strings the build makes from the script:
+
+- The class row is free up to 32 units; the "LIFE POINT" label follows. A longer line puts the ability on a second
+  screen line without the separator, drawn at texture row `0xD8` (`0xE4` for the duel screen's second fighter) and
+  shown through the sprite's `v`. Rows from `0xCC` down were blank on the load and duel screens.
+- A sprite of zero width draws a 256 px band, so unused sprites are moved off screen.
+- The three load/save panels also measure the name (`name_fit`: over 120 px, the default name's one-byte letters are
+  drawn narrow) and size the location sprite from the measured text (the original took 6 px a byte).
+
+`tests/test_hook.py` runs both routines over every title and class and every legal name length.
 
 ## Free space
 

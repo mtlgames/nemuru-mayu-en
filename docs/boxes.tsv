@@ -35,10 +35,10 @@ weapon	px	24	work/qa/marker/layout/5328/weapon_ink.png	1 row, short type
 name	px	120	work/qa/marker/layout/55AC/name_ink.png	1 row, standalone term
 spirit	px	120	work/qa/marker/layout/528C/spirit_ink.png	1 row, account for expansion in dialogue too
 hero	px	80	work/qa/marker/center_data/final.png	1 row, default hero in save slot
-prefix	px	24	work/qa/marker/center_data/final.png	1 row, two titles share a 16-cell line with delimiters and name
+prefix	px	24	work/qa/marker/center_data/final.png	1 row, one title; the save-summary line is assembled and fitted by asm/hook.asm
 suffix	px	48	work/qa/marker/center_data/final.png	1 row, last name part in the slot
 punctuation	px	8	work/qa/marker/center_data/final.png	1 row, reserve one ASCII cell for each separator
 slot	px	128	work/qa/marker/layout/51C4/slot_ink.png	1 row, save detail interior x96 to x224
-area	px	128	work/qa/marker/layout/51C4/area_ink.png	1 row, floor on slot line 3
-location	px	128	work/qa/marker/center_data/final.png	1 row, hub on slot line 3
+area	px	120	work/qa/marker/layout/51C4/area_ink.png	1 row, floor on slot line 3, sprite and clear rect are 120 px
+location	px	120	work/qa/marker/center_data/final.png	1 row, hub on slot line 3, sprite and clear rect are 120 px
 card	px	96	work/qa/marker/layout/508C/card_ink.png	1 row, file caption, retain original fixed byte limit
