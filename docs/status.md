@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release, not started. Phase 8 passed (`python -X utf8 tools/phase8_check.py`): the built disc was toured in
-  the emulator and every contact sheet has a passing verdict.
+- **Phase:** 9. Release done (`python -X utf8 tools/release.py --version 1.0 --force`): release candidate playtested
+  across every chapter, all gates green, and `release/Nemuru_Mayu_EN_v1.0.zip` built, re-applied, and audited.
 - **Done:**
   - Phase 0 (setup): repo wired (hooks, `rom.sha1`, `tools/check.py`), PCSX-Redux qa-3, Japanese BIOS, mkpsxiso, armips,
     xdelta3 in `tools/`. `tools/doctor_check.py` and `emu.py --selfcheck` pass.
@@ -66,18 +66,37 @@ Updated at the end of every session. Keep it to what the next session needs; his
     King") reach the game's voice table, logged in the emulator. Of the 495 sheets, one verdict is the controller's own
     (`work/qa/verdicts/controller_1.tsv`, a misread "White B1"). The two prologue captions are redrawn but nothing in the
     game refers to them, so they were not seen.
-- **Next:** Phase 9 (release): `tools/release.py` from the skill's `assets/release.py`, README, four page screenshots, agent
-  playtests of every chapter on the release candidate, `patchaudit.py`. Never `gh release create`.
+  - Phase 9 (release): `python -X utf8 tools/release.py --version 1.0 --force` passes.
+    - Release candidate `build/nemuru_en.bin` (744,523,248 B, CRC32 `F8D2F117`, SHA-1
+      `7bb7e62baada5c527b7624adea2b2e7116cf9c90`) verified through `tools/build.py`, `tools/check.py` (94 passed,
+      `batches.py lint` 0 problems, `gfx.py check` ok, `tools/boxes_check.py` 0 problems, `build.py --audit` ok), cold
+      smoke (`work/qa/release-smoke`), `tools/leftover.py` (no Japanese left), `qa_gate.py check` (495 visual sheets +
+      28 story chapters, `qa_gate.py scope` = 0 scenes to re-tour), `textcover.py` (10,833/10,855 shown, 22 waived),
+      `tools/debug_off.py` (debug flag 0, warp stage 0, no debug code in `asm/hook.asm`), and `docs/polish.md` +
+      `docs/bugs.md` all ticked.
+    - Eight agent playtester sessions (~395 `play.py` steps across `ch1_opening` Parts 1–2, `ch2_sanctuary`, `ch3_red`,
+      `ch4_white`, `ch5_blue`, `ch6_black`, `ch7_tower`, `ch8_paradise`) played every chapter, hub facility, labyrinth,
+      and battle type on the release candidate; all 5 filed items in `docs/bugs.md` were verified against the original
+      script and `docs/decisions.md` (D27, D30, D31) with 0 blockers or translation bugs found.
+    - Four native 320x240 page screenshots committed in `docs/screenshots/` (`01-title.png`, `02-dialogue.png`,
+      `03-play.png`, `04-menu.png`); `README.md` and `docs/release/README.md` filled with base/patched hashes,
+      translation status, cold-boot note, emulator tested, and known issues.
+    - Patch built and verified: `release/Nemuru_Mayu_EN_v1.0.xdelta` (5,010,343 B, SHA-1
+      `8aba9141cd83b71c69cad64043d9cee0cb878f0b`; re-applied to clean original byte-for-byte; `patchaudit.py` ok, 5.0 MB
+      carried, no original data) packaged into `release/Nemuru_Mayu_EN_v1.0.zip` (`Nemuru_Mayu_EN_v1.0.xdelta` +
+      `README.md`).
+- **Next:** Ready for the owner's review and publishing (`gh release create` is never run automatically).
   - A text edit makes its story chapter stale: `batches.py chapters`, `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`,
     `tools/review.py chapter NAME ...` (skips chapters whose current text was read), fix or rule on the findings, repeat until
     `tools/review.py verdicts` exits 0. Never write a verdict by hand.
   - Any change to the build: `tools/tour.py scenes`, `maps`, `texts`, `sheets` (blocks whose input did not change are skipped),
-    then `tools/visual_review.py`, then `tools/phase8_check.py`.
+    then `tools/visual_review.py`, then `tools/phase8_check.py`, then `tools/release.py --version X.Y`.
 - **Not checked:** keyboard input in the emulator's own window (needs a person at the screen; headless input works). The voice
   clips by ear.
 - **Open bugs:** none known in the build. The same on the original disc, so left alone: maps 45, 51, 52, 53 and 56 crash after
   a debug warp (not in normal play as far as known), the field shows through the camp STATUS screen after a warp, and the
   arrow of a long spell list runs past its frame on SET MAGIC.
-- **Waiting on the user:** nothing blocking. Two choices of mine to confirm: all four saves are called "Mayu", without their
-  number, in the console's own card manager, since only 8 bytes are free there (D32); and kanji typed in the name entry
-  come from the console's BIOS font, where dense ones look rough (D29).
+- **Waiting on the user:** nothing blocking. Three non-blocking design choices to confirm: all four saves are called "Mayu",
+  without their number, in the console's own card manager, since only 8 bytes are free there (D32); kanji typed in the name
+  entry come from the console's BIOS font, where dense ones look rough (D29); and erasing the 1-byte default name
+  ("Cursed One") in the 2-byte Name Entry editor deletes two characters per Cross press until cleared (D27, D30).
