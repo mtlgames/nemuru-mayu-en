@@ -1,7 +1,8 @@
 """Two letters in one 12 px kanji cell, and tiny two-row lettering for the 24 px cells.
 
-Both are drawn into glyph slots of the unused level-1 kanji font (12x11 pixels, 17 bytes, one bit per pixel, MSB
-first), which `draw_str_12x12` reaches through the Shift-JIS codes from 889F upwards. A narrow letter is 5 px wide
+Both are glyphs in the game's 12x11 kanji format (17 bytes, one bit per pixel, MSB first). The build stores them
+where the level-1 kanji font was, and asm/hook.asm hands them to `draw_str_12x12` for Shift-JIS lead bytes the
+game has no characters on (LEADS), so every real kanji code still means its kanji. A narrow letter is 5 px wide
 in a 6 px cell; a tiny one is 3 px wide in a 4 px cell, three to a glyph row, two rows to a glyph.
 """
 
@@ -87,7 +88,12 @@ def draw(glyph):
     return pair(glyph[1]) if glyph[0] == "pair" else tiny(*glyph[1:])
 
 
+# Unassigned rows of JIS X 0208 (cp932 puts some IBM kanji on ED and EE; the game has no glyphs for them).
+# asm/hook.asm numbers them the same way.
+LEADS = (0x85, 0x86, 0xEB, 0xEC, 0xED, 0xEE, 0xEF)
+
+
 def code(index):
-    """Shift-JIS bytes of the n-th kanji glyph slot (0 is 889F)."""
-    lead, trail = divmod(index + 94, 188)
-    return bytes([0x88 + lead, 0x40 + trail + (trail >= 63)])
+    """Two bytes that draw the n-th narrow or tiny glyph."""
+    lead, trail = divmod(index, 188)
+    return bytes([LEADS[lead], 0x40 + trail + (trail >= 63)])

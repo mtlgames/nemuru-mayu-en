@@ -567,7 +567,7 @@
   "jp": "{color:02}タヤルリー：{br}『白き騎士』の秘密は、{br}{hero}にとっても{br}重要な意味を持つものです。{press}",
   "command": 1928181,
   "length_width": 1,
-  "en": "The White Knight's secret is one that holds great meaning for {hero} as well.",
+  "en": "The White Knight's secret is one that holds great meaning for {hero}, too.",
   "status": "done",
   "notes": ""
  },

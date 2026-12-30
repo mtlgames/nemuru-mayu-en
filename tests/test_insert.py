@@ -33,10 +33,11 @@ def test_dictionary_roundtrip():
         assert 0 not in raw and len(raw) <= len(piece.encode("cp932")) and expand(raw, words) == piece
 
 
-def test_narrow_codes_are_shift_jis_kanji():
-    codes = [narrow.code(n) for n in range(1200)]
-    assert len(set(codes)) == len(codes) and codes[0] == bytes.fromhex("889f")
-    assert [len(c.decode("cp932")) for c in codes[:94]] == [1] * 94
+def test_narrow_codes_keep_clear_of_the_games_characters():
+    """Two-byte codes to the game (lead 81-9F or E0-FC) that no kana, symbol or kanji of its fonts uses."""
+    codes = [narrow.code(n) for n in range(188 * len(narrow.LEADS))]
+    assert len(set(codes)) == len(codes) and codes[0] == bytes.fromhex("8540")
+    assert all(lead in (0x85, 0x86) or 0xEB <= lead <= 0xEF for lead, _ in codes)
     assert all(0x40 <= trail <= 0xFC and trail != 0x7F for _, trail in codes)
 
 

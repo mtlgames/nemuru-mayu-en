@@ -18,6 +18,12 @@ import windows
 from extract import require
 from text_ranges import BANKS
 
+
+def reserve(token, row):
+    """windows.reserve, but with the default name's 10 cells: this disc predates the longest-name budget, which
+    tests/test_layout.py checks."""
+    return 10 if token.startswith("{hero") else windows.reserve(token, row)
+
 OUT = build.ROOT / "work/qa/marker"
 NUMBERS = {name: n for n, (name, _, _) in BANKS.items()}
 NUMBERS.update(names=38, lore=39, battle_names=133, map=118)
@@ -40,7 +46,7 @@ def marker(r, key, width):
     lengths = [len(p.encode("cp932")) if not i % 2 else 0 for i, p in enumerate(parts)]
     limits = []
     for line in re.split(r"\{(?:br|clear)\}", r["jp"]):
-        limits.append(width - sum(windows.reserve(m[0], r) for m in windows.VARIABLE.finditer(line)))
+        limits.append(width - sum(reserve(m[0], r) for m in windows.VARIABLE.finditer(line)))
     result = bytearray()
     lines = [""]
     used = 0
@@ -57,7 +63,7 @@ def marker(r, key, width):
                 lines.append("")
                 used = 0
             else:
-                lines[-1] += "W"*windows.reserve(part, r)
+                lines[-1] += "W"*reserve(part, r)
             continue
         n = min(lengths[i], limits[len(lines)-1]-used)
         token = "[" + key + "]" if n >= len(key)+2 else key
@@ -121,7 +127,7 @@ def patch(tree):
             require(all(page.count("{br}") < height for page in decoded.split("{clear}")), r["id"])
         index[key] = dict(id=r["id"], group=group, hex=raw.hex(), lines=lines)
         jp = re.sub(r"\{(?:br|clear)\}", r"\\n", r["jp"])
-        jp = windows.VARIABLE.sub(lambda m: "W"*windows.reserve(m[0], r), jp)
+        jp = windows.VARIABLE.sub(lambda m: "W"*reserve(m[0], r), jp)
         tsv.append("\t".join([r["id"], group, CTRL.sub("", jp), "\\n".join(lines)]))
     require(len(index) == 10855, "incomplete markers")
     require(set(limits) == {entry["group"] for entry in index.values()}, "unused window group")

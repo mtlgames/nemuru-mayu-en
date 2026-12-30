@@ -7,6 +7,12 @@ PACKED = {"center_0388B4", "center_054692", "evmenu06_001820"}
 VARIABLE = re.compile(r"\{(hero|number|reg|item|element)(?::\w+)?\}")
 
 
+# The longest name the name entry accepts, in pixels. It holds 10 two-byte cells (20 bytes); the 10-byte default
+# "Cursed One" takes 5 of them at 8 px a letter, and 5 full-width characters of 12 px can follow it.
+HERO_PIXELS = 10 * 8 + 5 * 12
+HERO_CELLS = HERO_PIXELS / 8
+
+
 def budgets():
     result = {}
     for line in BOXES.read_text(encoding="utf8").splitlines():
@@ -82,4 +88,4 @@ def reserve(token, row):
         if row["id"].startswith("center_02B"):
             return 6
         return 15
-    return {"hero": 10, "number": 10, "item": 15, "element": 3}[m[1]]
+    return {"hero": HERO_CELLS, "number": 10, "item": 15, "element": 3}[m[1]]

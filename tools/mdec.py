@@ -216,5 +216,5 @@ class Movie:
             struct.pack_into("<I", self.data, at + 20, len(stream))
             struct.pack_into("<HHH", self.data, at + 28, count, 0x3800, qscale)
             self.data[at+40:at+40+PAYLOAD] = full[i*PAYLOAD:(i+1)*PAYLOAD]
-            spans.append((at + 20, at + 40 + PAYLOAD))
+            spans += [(at + 20, at + 24), (at + 28, at + 34), (at + 40, at + 40 + PAYLOAD)]
         return spans

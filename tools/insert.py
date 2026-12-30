@@ -9,6 +9,7 @@ Nothing changes size and nothing moves on the disc. See docs/re/insertion.md.
 import json
 import struct
 import subprocess
+import sys
 from pathlib import Path
 
 import dictionary
@@ -16,16 +17,16 @@ import encode
 import extract
 import latin
 import layout
+import mips
+import verify
 import windows
 from extract import require
 from text_ranges import BANKS
+from verify import CODE_ROOM, EXE_BASE, FREE, HOOKS
 
 ROOT = Path(__file__).resolve().parents[1]
 ARMIPS = ROOT / "tools/armips/armips.exe"
-EXE_BASE = 0x8000F800
-GAME_BASE = 0x80147390
-FREE = (0x80063C10, 0x800703B4)  # both kanji glyph tables, resident at all times
-CODE_ROOM, SCAN_ROOM = 0x300, 0x400
+SCAN_ROOM = 0x400
 ALIASES = 16  # dictionary slots held back for whole messages whose operand has room for one code only
 ENEMY_BANKS = {"names": 38, "lore": 39, "battle_names": 133}
 
@@ -44,10 +45,11 @@ def script():
 
 
 class Disc:
-    """The files of the unpacked tree. Every write is remembered, for the range check."""
+    """The files of the unpacked tree. Writes are refused outside `allowed` (verify.allowed) and logged."""
 
-    def __init__(self, tree):
-        self.tree, self.data, self.original, self.spans = tree, {}, {}, {}
+    def __init__(self, tree, allowed=None):
+        self.tree, self.data, self.original, self.log = tree, {}, {}, {}
+        self.allowed = allowed or {}
 
     def path(self, number):
         return self.tree / "SLPS_025.97" if not number else next(self.tree.glob(f"SUB*/DAT{number:03}.*"))  # .BIN, or .STR for a movie
@@ -58,14 +60,32 @@ class Disc:
             self.original[number] = bytes(self.data[number])
         return self.data[number]
 
-    def write(self, number, offset, raw):
-        data = self.get(number)
-        require(0 <= offset and offset + len(raw) <= len(data), f"DAT{number:03}: write past the end at {offset:#x}")
-        data[offset:offset+len(raw)] = raw
-        self.allow(number, offset, offset + len(raw))
+    def write(self, number, offset, raw, writer=None, *, clear=False):
+        """One logical write. `clear` empties a slot that later writes may refill; no other two may differ."""
+        data, end, raw = self.get(number), offset + len(raw), bytes(raw)
+        writer = writer or sys._getframe(1).f_code.co_name
+        where = f"DAT{number:03}+{offset:#x} ({writer})"
+        require(0 <= offset and end <= len(data), f"{where}: write past the end")
+        self.check(number, offset, end, where)
+        for at, have, other, emptied in self.log.get(number, []):
+            low, high = max(at, offset), min(at + len(have), end)
+            require(emptied or low >= high or have[low-at:high-at] == raw[low-offset:high-offset],
+                    f"{where}: overwrites what {other} wrote")
+        data[offset:end] = raw
+        self.log.setdefault(number, []).append((offset, raw, writer, clear))
 
-    def allow(self, number, start, end):
-        self.spans.setdefault(number, []).append((start, end))
+    def check(self, number, start, end, where):
+        """The range must lie inside one allowed span, or a run of touching ones."""
+        reach = start
+        for a, b in sorted(self.allowed.get(number, [])):
+            if a <= reach < b:
+                reach = b
+        require(reach >= end, f"{where}: {end - start} bytes outside the allowed ranges")
+
+    def note(self, number, start, end, writer):
+        """Log bytes another tool already put into get(number)."""
+        self.check(number, start, end, f"DAT{number:03}+{start:#x} ({writer})")
+        self.log.setdefault(number, []).append((start, bytes(self.data[number][start:end]), writer, False))
 
     def save(self):
         for number, data in self.data.items():
@@ -98,11 +118,13 @@ def repoint(disc, number, base, row, address):
     data = disc.get(number)
     for ref in row["ptr"]:
         if isinstance(ref, list):
-            high, low = ref
-            signed = extract.word(data, low) >> 26 == 9  # addiu sign-extends its half, ori does not
+            low = ref[1]
+            signed = extract.word(data, low) >> 26 == mips.ADDIU  # addiu sign-extends its half, ori does not
             half = (address + (0x8000 if signed else 0)) >> 16
-            disc.write(number, high, struct.pack("<H", half))
-            disc.write(number, low, struct.pack("<H", address & 0xFFFF))
+            # every lui that feeds this instruction, found in the original: the recorded one may not be among them
+            for high in mips.reaching(disc.original[number], low, base):
+                disc.write(number, high, struct.pack("<H", half), row["id"])
+            disc.write(number, low, struct.pack("<H", address & 0xFFFF), row["id"])
         else:
             require(extract.word(data, ref) == base + row["offset"], f"{row['id']}: stale pointer at {ref:#x}")
             disc.write(number, ref, struct.pack("<I", address))
@@ -158,7 +180,7 @@ def pool(disc, arena, number, base, rows, encoded):
         else:
             spans.append([start, end])
     for start, end in spans:
-        disc.write(number, start, bytes(end - start))
+        disc.write(number, start, bytes(end - start), "pool", clear=True)
 
     spilled = 0
     for row in sorted(movable, key=lambda r: (-len(encoded[r["id"]]), r["offset"])):
@@ -180,15 +202,18 @@ def pool(disc, arena, number, base, rows, encoded):
             disc.write(number, row["offset"], raw.ljust(row["size"], b"\0"))
         else:
             require(row["ptr"], f"{row['id']}: {len(raw)} bytes in a fixed {row['size']}-byte slot, no pointer")
+            # no Japanese left behind; verify.relocations checks that nothing still reads the slot
+            disc.write(number, row["offset"], bytes(row["size"]), "relocated", clear=True)
             repoint(disc, number, base, row, arena.put(disc, raw))
             spilled += len(raw)
     return spilled
 
 
 def texts(tree):
-    """Write every translated string, the fonts and the engine hook. Returns the Disc."""
+    """Write every translated string, the fonts and the engine hook. Returns the Disc and what to read back."""
     banks = script()
     disc = Disc(tree)
+    disc.allowed = verify.allowed(disc, banks)
     rows = [r for bank in banks.values() for r in bank if encode.english(r)]
     maps = [r for r in rows if "command" in r]
     lore = [r for r in rows if r["id"].startswith("lore_") and r["box"] == "bestiary"]
@@ -254,8 +279,11 @@ def texts(tree):
             raw = bytes([dictionary.CODES[i // 255], i % 255 + 1])
         disc.write(118, r["offset"], raw.ljust(size, b"\0"))
 
-    latin.install(disc.get(0))
-    disc.allow(0, latin.BASE, latin.BASE + 128 * 12)
+    lettered = bytearray(disc.get(0))
+    latin.install(lettered)
+    for char in latin.GLYPHS:
+        at = latin.BASE + 12 * ord(char)
+        disc.write(0, at, lettered[at:at+12], "latin")
 
     spilled = 0
     for number, (name, base, _) in BANKS.items():
@@ -263,11 +291,13 @@ def texts(tree):
         spilled += pool(disc, arena, number, base, banks[name], bank)
 
     enemy_banks(disc, banks, encoded | {r["id"]: index[r["id"]] for r in lore if r["id"] in index})
-    hook(disc, code=code, offsets=offsets, stored=stored, table=table, scan=scan)
+    hook(disc, narrow=FREE[0], code=code, offsets=offsets, stored=stored, table=table, scan=scan)
     print(f"{len(encoded)} strings; {len(words)} words and {len(alias)} aliases in the dictionary, "
           f"{len(external)} map messages out of line; {len(glyphs.index)} narrow glyphs; "
           f"{spilled} bytes of menu text moved to the EXE; {FREE[1] - arena.next} bytes free")
-    return disc
+    meant = dict(banks=banks, encoded=encoded, entries=entries, font=font,
+                 offsets=offsets, stored=stored, table=table)
+    return disc, meant
 
 
 def description_rooms(disc, rows):
@@ -295,33 +325,24 @@ def enemy_banks(disc, banks, encoded):
             disc.write(number, row["offset"], raw.ljust(field, b"\0"))
 
 
-def hook(disc, *, code, offsets, stored, table, scan):
-    """Assemble asm/hook.asm over the EXE and game.bin."""
+def hook(disc, *, narrow, code, offsets, stored, table, scan):
+    """Assemble asm/hook.asm over the EXE and game.bin, and log what it changed."""
     disc.save()
-    exe, game = disc.path(0), disc.path(3)
+    paths = {0: disc.path(0), 3: disc.path(3)}
+    values = {"NARROW": narrow, "CODE": code, "CODE_ROOM": CODE_ROOM, "DICT_OFFS": offsets,
+              "DICT_WORDS": stored, "EXT_TABLE": table, "SCAN": scan}
     subprocess.run(
-        [ARMIPS, ROOT / "asm/hook.asm", "-strequ", "EXE", exe.as_posix(), "-strequ", "GAME", game.as_posix(),
-         "-equ", "CODE", hex(code), "-equ", "DICT_OFFS", hex(offsets), "-equ", "DICT_WORDS", hex(stored),
-         "-equ", "EXT_TABLE", hex(table), "-equ", "SCAN", hex(scan)], check=True)
-    dialogue, instant = 0x80160730 - GAME_BASE, 0x801607BC - GAME_BASE
-    for start in (dialogue, instant):
-        for position, count in ((6, 1), (9, 1), (12, 2)):
-            disc.allow(3, start + 4 * position, start + 4 * (position + count))
-    disc.allow(3, 0x801523CC - GAME_BASE, 0x801523D4 - GAME_BASE)
-    disc.allow(0, code - EXE_BASE, code - EXE_BASE + CODE_ROOM)
-    for number in (0, 3):
-        disc.data[number] = bytearray(disc.path(number).read_bytes())
-
-
-def outside(disc):
-    """(file, offset) of bytes that changed but were never declared. Empty when the build is clean."""
-    bad = []
-    for number, data in disc.data.items():
-        before = disc.original[number]
-        require(len(before) == len(data), f"DAT{number:03}: size changed")
-        allowed = bytearray(len(data))
-        for start, end in disc.spans.get(number, []):
-            allowed[start:end] = b"\x01" * (end - start)
-        if before != data:
-            bad += [(number, i) for i, (a, b) in enumerate(zip(before, data)) if a != b and not allowed[i]]
-    return bad
+        [ARMIPS, ROOT / "asm/hook.asm", "-strequ", "EXE", paths[0].as_posix(), "-strequ", "GAME", paths[3].as_posix(),
+         *(x for name, value in values.items() for x in ("-equ", name, hex(value)))], check=True)
+    patched = [(number, offset, offset + len(raw)) for number, offset, raw, _ in HOOKS]
+    patched.append((0, code - EXE_BASE, code - EXE_BASE + CODE_ROOM))
+    for number, path in paths.items():
+        before, after = disc.data[number], bytearray(path.read_bytes())
+        inside = bytearray(before)
+        for n, start, end in patched:
+            if n == number:
+                inside[start:end] = after[start:end]
+        require(inside == after, f"DAT{number:03}: asm/hook.asm wrote outside its sites")
+        disc.data[number] = after
+    for number, start, end in patched:
+        disc.note(number, start, end, "asm/hook.asm")

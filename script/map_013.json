@@ -775,7 +775,7 @@
   "jp": "{color:01}剣王の声：{br}……{hero}殿よ……{br}ある人物に関わる秘密を教えよう……{br}……来たれ……私のもとへ……{press}",
   "command": 1021489,
   "length_width": 1,
-  "en": "...{hero}-dono... I shall tell you a secret about a certain person... ...Come... to me...",
+  "en": "... {hero}-dono... I shall tell you a secret about a certain person... ...Come... to me...",
   "status": "done",
   "notes": ""
  },

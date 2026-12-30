@@ -62,7 +62,7 @@ def patch(disc):
             fresh = _tiles(japanese | english)
             stream, count, q = fit(qscale, blocks, fresh, picture, movie.room(n), f"movie frame {n}")
             for start, end in movie.replace(n, stream, count):
-                disc.allow(OPENING, start, end)
+                disc.note(OPENING, start, end, f"movie frame {n}")
             steps.append(q - qscale)
     print(f"{len(steps)} movie frames redrawn, {sum(s > 0 for s in steps)} with a coarser step (at most {max(steps)})")
     disc.save()

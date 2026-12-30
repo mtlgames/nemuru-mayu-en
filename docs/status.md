@@ -49,6 +49,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (`tools/keyboard.py`), the graphics (`tools/gfx_insert.py`) and the 211 movie frames (`tools/fmv_insert.py`), and stops on
     any write outside the declared ranges. 33/33 debug scenes pass on the built disc; long, dictionary and out-of-line
     messages checked in the string viewer; movie, plaque, credits list and name entry seen in game.
+  - Phase 7 review findings (all five Important) fixed: kanji drawn from the BIOS font (D29), wrapping reserves the
+    longest name (D30), build checks for writes, relocations, read-back and leftover Japanese
+    (`docs/re/insertion.md`), run by `tools/check.py`. Seen in game: kanji tab, pick, confirm, dialogue, a loaded save.
 - **Next:** Phase 8 (QA in the emulator).
   Things phase 8 must look at, none seen on screen yet:
   1. A floor-select menu (script opcode 3A) in a real map: its options now use the engine codes (`docs/re/insertion.md`).
@@ -63,5 +66,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `tools/review.py chapter NAME ...` (skips chapters whose current text was read), fix or rule on the findings, repeat until
     `tools/review.py verdicts` exits 0. Never write a verdict by hand.
 - **Not checked:** keyboard input in the emulator's own window (needs a person at the screen; headless input works).
-- **Open bugs:** none.
-- **Waiting on the user:** nothing.
+- **Open bugs** (load screen, title menu LOAD with `work/saves/base.mcd`; the original disc shows all labels whole):
+  1. The class line reads "[Daw]War.(Izimu" and the place "The Sanct": both cut short.
+  2. With the longest name (10 letters + 5 full-width, 140 px) the name loses its first and last character.
+     Check the other fixed fields that show the name too.
+- **Waiting on the user:** nothing blocking. Kanji in the name entry now come from the console's BIOS font, shrunk; dense
+  ones look rough (D29).

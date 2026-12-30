@@ -1,8 +1,18 @@
 # Text insertion
 
 `tools/insert.py` (called by `tools/build.py`) writes the English into a fresh unpack. No file changes size and no
-sector moves, so `FILELOC.DAT` stays as it is. Every write is declared, and the build stops if a byte changed
-outside the declared ranges.
+sector moves, so `FILELOC.DAT` stays as it is.
+
+## Build checks (`tools/build.py`, or `--audit` for a fresh unpack with no outputs; `tools/check.py` runs the audit)
+
+- Writes (`tools/verify.py`): the allowlist comes from the original disc (pools, verified pointer slots, hook sites,
+  the two kanji tables, asset spans), not from the writes themselves. Every logical write is logged with old and new
+  bytes (`build/writes.log`); two writers may not overlap; `tools/romdiff.py` compares the log and the ranges.
+- Relocations: every consumer of a rewritten `lui` high half is followed, every `lui` feeding an `addiu` is repointed
+  (branch delay slots have twins), stale readers are searched, and no branch may land inside a hooked pair.
+- Read-back: each table's built slots are decoded through dictionary and out-of-line references.
+- Leftover Japanese (`tools/leftover.py`): `jp_left.py` over text regions and program files. Exceptions, with their
+  evidence, are in `docs/notes/japanese-kept.tsv`; it also fails if the scan would miss a known original string.
 
 ## Why nothing grows
 
@@ -21,6 +31,10 @@ draw-at-once `801607BC`) get one:
 | `04 lo hi` | continue at entry `(lo-1) + (hi-1)*255` of the out-of-line table |
 
 The voice-cue scanner (`801523CC`) reads raw bytes, so the hook first spells the message out into a scratch buffer.
+Two EXE hooks serve the glyphs: the lookup (`8001FDBC`) and the code check (`8001FE8C`). Narrow codes read the
+build's glyphs; level-1 kanji (`889F`-`9872`), whose table now holds data, are drawn from the BIOS 16x15 font
+(`Krom2RawAdd`) folded to 11x11. `tests/test_hook.py` assembles and runs them.
+
 Dictionary codes only work in text drawn by the box engine: map messages and choices, bestiary descriptions, and the
 groups marked `self` in `docs/boxes.tsv`. Never use them in a directly drawn field.
 
@@ -37,7 +51,8 @@ and overflow from the string pools. The build prints what is left.
 ## Narrow and tiny letters (`tools/narrow.py`)
 
 A kanji code draws one 12x11 glyph. A narrow glyph holds two 5 px letters; a tiny one holds three 3 px letters on
-each of two rows. They take the codes from `889F` upwards, so a narrow letter costs one byte.
+each of two rows. They take codes the game never draws (leads `85`, `86`, `EB`-`EF`), so kanji keep theirs.
+A pair of letters costs two bytes, one per letter.
 
 ## Pools
 

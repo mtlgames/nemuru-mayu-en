@@ -7,7 +7,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-STEPS = (["-m", "pytest", "-q", "-m", "not slow", "tests"], ["tools/batches.py", "lint"], ["tools/gfx.py", "check"])
+STEPS = (["-m", "pytest", "-q", "-m", "not slow", "tests"], ["tools/batches.py", "lint"], ["tools/gfx.py", "check"],
+         ["tools/build.py", "--audit"])  # a fresh translated unpack: write, pointer, read-back and leftover checks
 
 if __name__ == "__main__":
     running = [subprocess.Popen([sys.executable, "-X", "utf8", *step], cwd=ROOT) for step in STEPS]

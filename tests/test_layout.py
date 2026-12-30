@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 import batches  # noqa: E402
 import layout  # noqa: E402
+import windows  # noqa: E402
 
 
 @pytest.fixture(scope="module")
@@ -63,6 +64,33 @@ def test_no_japanese_is_composed(script):
     """Checked on the string the build encodes, so a row the translation checks skip can't stay Japanese unseen."""
     left = [k for k, r in script.items() if "data" not in r and batches.JAPANESE.search(layout.compose(r))]
     assert left == []
+
+
+def test_the_longest_name_fits_every_line(script):
+    """The hero can be 140 px wide: the 10-byte default plus five full-width characters. Measured in pixels here,
+    apart from layout's cell arithmetic, on the string the build encodes."""
+    default = layout.compose(script["exe_0624BC"])
+    cells = 10  # the name entry counts two-byte cells, ten at most
+    longest = 8 * len(default) + 12 * (cells - len(default) // 2)
+    assert longest == windows.HERO_PIXELS == 140
+
+    def pixels(line):
+        plain = layout.TOKEN.sub("", line)
+        others = sum(windows.reserve(t, {"id": ""}) for t in layout.TOKEN.findall(line) if t != "{hero}")
+        return (8 * sum(c < "\x80" for c in plain) + 12 * sum(c >= "\x80" for c in plain)
+                + 8 * others + longest * line.count("{hero}"))
+
+    wide, seen = [], 0
+    for key, row in script.items():
+        if not row["en"] or "{hero}" not in layout.compose(row) or layout.group(row) != "dialogue":
+            continue
+        limit, rows = layout.limits(row)
+        for page in re.split(r"\{clear\}", layout.compose(row)):
+            lines = re.split(r"\{br\}", page)
+            seen += 1
+            if len(lines) > max(rows, len(row["jp"].split("{br}"))) or any(pixels(x) > 8 * limit for x in lines):
+                wide.append(key)
+    assert seen > 300 and wide == []
 
 
 def test_save_slot_labels(script):

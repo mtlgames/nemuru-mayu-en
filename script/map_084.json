@@ -385,7 +385,7 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}…………{hero}殿{br}………シリコと会わせてくれぬか…………{press}",
   "command": 5857505,
   "length_width": 1,
-  "en": "...{hero}-dono...{page}...Will you not let me see Cirico...",
+  "en": "... {hero}-dono...{page}...Will you not let me see Cirico...",
   "status": "done",
   "notes": ""
  },
@@ -671,7 +671,7 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}…………{hero}殿{br}………シリコと会わせてくれぬか…………{press}",
   "command": 5860553,
   "length_width": 1,
-  "en": "...{hero}-dono...{page}...Will you not let me see Cirico...",
+  "en": "... {hero}-dono...{page}...Will you not let me see Cirico...",
   "status": "done",
   "notes": ""
  },
@@ -957,7 +957,7 @@
   "jp": "{color:00}楽園守護騎士・ヴァイス：{br}…………{hero}殿{br}………シリコと会わせてくれぬか…………{press}",
   "command": 5863601,
   "length_width": 1,
-  "en": "...{hero}-dono...{page}...Will you not let me see Cirico...",
+  "en": "... {hero}-dono...{page}...Will you not let me see Cirico...",
   "status": "done",
   "notes": ""
  },

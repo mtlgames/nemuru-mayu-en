@@ -1,0 +1,17 @@
+# Japanese left on the built disc on purpose, or bytes that only look like it (tools/leftover.py).
+# A listed range the scan no longer meets fails the build.
+# file	start	end	why
+9	30f61	33574	name entry: the katakana and kanji pages stay (D27)
+15	58859	5ae6c	name entry: the katakana and kanji pages stay (D27)
+0	608f1	608f5	1bpp kanji font rows (8001 xxxx refs fall inside the glyph block), past the end of the English data
+0	60a59	60a5d	1bpp glyph rows of the 41 level-2 kanji, kept as they are
+3	3b4	3ba	table data before game.bin's strings (repeating e7a0 words), not text
+4	ac36	ac3a	16-bit palette and pixel values
+9	25bf5	25bf9	picture data
+15	1f66c	1f670	truncated copy of the LP description; the code's address is the NUL before it, an empty string (extract.py check_runs)
+15	2e31a	2e31e	16-bit palette values (c0b9 e0bd c200 ...)
+15	4ab84	4ab88	sprite / animation records
+15	4b069	4b06d	sprite / animation records
+15	4b0cf	4b0d3	sprite / animation records
+15	4b133	4b137	sprite / animation records
+15	4f403	4f407	offset table (xx 00 entries), not text

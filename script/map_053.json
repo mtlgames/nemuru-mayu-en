@@ -749,7 +749,7 @@
   "jp": "{color:03}剣王の声：{br}……{hero}殿よ……{br}魔書事件を起こした者の……秘密を………{br}……来たれ……私のもとへ……{press}",
   "command": 4032391,
   "length_width": 1,
-  "en": "...{hero}-dono... The secret... of the one who caused the Grimoire Incident... ...Come... to me...",
+  "en": "... {hero}-dono... The secret... of the one who caused the Grimoire Incident... ...Come... to me...",
   "status": "done",
   "notes": ""
  },
