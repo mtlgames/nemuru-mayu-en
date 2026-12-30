@@ -13,7 +13,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom "rom/Nemuru Mayu (Japan).cue" --warp tools/debug/warp.lua --out work/states --jobs 3 --debugger` (save editor: `tools/debug/save.py`, `tools/debug/make_saves.py`; string viewer: `tools/debug/viewer.lua`)
 - Tour:     `python -X utf8 tools/tour.py scenes|maps|texts [NAME ...]`, `scenes --jp`, then `sheets` (every scene, map message and string of the build, `work/qa/sheets/`; re-runs only what a change touched)
 - Review:   `python -X utf8 tools/visual_review.py` (codex reads the sheets without a current verdict, brief `docs/visual-qa-brief.md`), then `python -X utf8 tools/phase8_check.py` (smoke, verdicts, text coverage, centring, story pass)
-- Release:  `python -X utf8 tools/release.py --version X.Y` (planned, phase 9; patch + verify; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y` (build, full gate, xdelta3 patch + verify + audit + zip; never publish without the user)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths

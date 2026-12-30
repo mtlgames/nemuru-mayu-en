@@ -198,3 +198,51 @@ def scan(tree, original, spans, banks):
     errors += [f"{KEPT.name}: DAT{n:03}+{a:#x} is listed but nothing is found there"
                for n, a, _, _ in sorted(set(listed) - met)]
     return errors, len(met)
+
+
+def main() -> int:
+    """Scan build/nemuru_en.bin directly against the clean original disc."""
+    import insert
+    import tour
+    from extract import word
+
+    built_cue = ROOT / "build/nemuru_en.cue"
+    orig_cue = ROOT / "rom/Nemuru Mayu (Japan).cue"
+    banks = insert.script()
+    checked = sorted({*PROGRAMS, 38, 39, 118, 133})
+    with tempfile.TemporaryDirectory() as temp:
+        tree = Path(temp)
+        sub = tree / "SUB000"
+        sub.mkdir()
+        pristine = {}
+        for number in checked:
+            name = "SLPS_025.97" if not number else f"DAT{number:03}.BIN"
+            pristine[number] = tour.disc_file(orig_cue, name)
+            dst = tree / name if not number else sub / name
+            dst.write_bytes(tour.disc_file(built_cue, name))
+        spans = {38: [], 39: [], 118: [], 133: []}
+        for bank in banks.values():
+            for row in bank:
+                if "command" in row:
+                    spans[118].append((row["offset"], row["offset"] + row["size"]))
+        for row in banks["names"]:
+            spans[38].append((row["offset"], row["offset"] + row["max"] + 1))
+        records, lore = pristine[15], pristine[39]
+        for row in banks["lore"]:
+            if row["box"] == "bestiary":
+                start, _ = struct.unpack_from("<II", records, 0x546E8 + 8 * row["enemy"])
+                spans[39].append((row["offset"], start + word(lore, start)))
+            else:
+                spans[39].append((row["offset"], row["offset"] + 24))
+        for row in banks["battle_names"]:
+            spans[133].append((row["offset"], row["offset"] + 24))
+        errors, listed = scan(tree, pristine, spans, banks)
+    if errors:
+        print(f"leftover: {len(errors)} errors:\n" + "\n".join(errors[:60]), file=sys.stderr)
+        return 1
+    print(f"leftover: ok ({listed} listed non-text/kept runs, no Japanese left on build/nemuru_en.bin)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
