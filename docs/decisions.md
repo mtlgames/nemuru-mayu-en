@@ -16,7 +16,7 @@ D1 to D8 come from the owner's standing answers in the harness prompt, given bef
 | D6 | 2026-12-29 | Specs and plans | need approval, pre-approved | Pre-approved; go through every checkpoint without asking. |
 | D7 | 2026-12-29 | Existing saves or savestates | provide, none | None provided; build the debug tool as usual. |
 | D8 | 2026-12-29 | Review agent | claude, codex, opencode, antigravity | codex, run through the skill's `review_agent.py`. |
-| D9 | 2026-12-29 | Publishing | release and visibility | Never run `gh release create` or change the repo's visibility. The run ends at a built and verified release zip. |
+| D9 | 2026-12-29 | Publishing | release and visibility | Never run `gh release create` or change the repo's visibility. The run ends at a built and verified release zip. Replaced by D35 for v1.0. |
 
 Taken by the agent under D6 (pre-approved) during phase 6; the owner can overrule any of them.
 
@@ -47,3 +47,4 @@ Taken by the agent under D6 (pre-approved) during phase 6; the owner can overrul
 | D33 | 2026-12-30 | Labyrinth notices joining a name and a word in 26 bytes | shorten names, longer buffer, narrow second word | Full names; the second word is "GET" (as in the game's own "LP GET"), or narrow: "Start", "End", "Lost!", "Lost", "Added". |
 | D34 | 2026-12-30 | Doll screen name, "闘神のドール" in 72 px and 16 bytes | "War God Doll", widen the sprite | "War God's Doll" whole: narrow letters in a sprite 108 px wide, the frame has room. |
 | D28 | 2026-12-30 | Dungeon plaque: the frame is narrow at its waist | abbreviate, redraw the frame, reorder | "LABYRINTH / OF / IZIMU": the long words go in the wide bands, no code or frame change. |
+| D35 | 2026-12-31 | Publishing v1.0 | - | The owner asked to publish, then clean up: repo public, GitHub release v1.0. Later releases still need the owner's word. |

@@ -85,7 +85,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
       `8aba9141cd83b71c69cad64043d9cee0cb878f0b`; re-applied to clean original byte-for-byte; `patchaudit.py` ok, 5.0 MB
       carried, no original data) packaged into `release/Nemuru_Mayu_EN_v1.0.zip` (`Nemuru_Mayu_EN_v1.0.xdelta` +
       `README.md`).
-- **Next:** Ready for the owner's review and publishing (`gh release create` is never run automatically).
+- **Next:** v1.0 is published (D35): https://github.com/mtlgames/nemuru-mayu-en/releases/tag/v1.0. Fix player reports
+  (`gh issue list --label bug`); a new release needs the owner's word.
   - A text edit makes its story chapter stale: `batches.py chapters`, `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`,
     `tools/review.py chapter NAME ...` (skips chapters whose current text was read), fix or rule on the findings, repeat until
     `tools/review.py verdicts` exits 0. Never write a verdict by hand.
